@@ -104,6 +104,37 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
 - **Hierarchy navigation**: the breadcrumb, "Part of", "Includes", "Step out" and two-finger double-tap all select a concept
   along the path. Selecting the root resets the view.
 
+## Exploded view
+
+- **What explodes**: `explodeTarget` (store) picks the selected concept if it has at least two (non-intimate) parts, otherwise its
+  nearest ancestor on the selection path that does, so a single bone explodes its region. Never the whole body.
+- **Motion**: each part moves straight away from the group's bounding-box centre by (part centre − group centre) × 1.6 × amount
+  (`EXPLODE_SPREAD`), so neighbours separate in proportion and the group keeps its shape. Amount 0–1: the Explode button eases to
+  0.5, the slider sets it directly.
+- **GPU**: offsets live in `partOffset`, an RGBA32F texture indexed by meshId, in world space. The shared `vertexBody` chunk adds
+  `inverse(mat3(modelMatrix)) * offset` after reading part state, in every pass (opaque, ghost depth/colour, pick). LOD 0 and LOD 1 have
+  slightly different dequantize matrices, so each draw converts with its own. Modesty boxes test the pre-offset position, so a masked
+  region travels with its part. Picking therefore follows the exploded geometry exactly.
+- **Focus**: while exploded, the group is drawn solid and tappable whatever its layers, and everything else drops to the faded alpha
+  and lets taps through. Tapping a part inside the group selects and highlights it without collapsing or zooming; the camera keeps the whole
+  exploded group framed (tighter margin, `frameExploded`). When the selection is the group itself, nothing is tinted.
+- **Exits**: Done, closing the drawer, tapping empty space, reset view / double-tap, or selecting anything outside the group (search,
+  breadcrumb, Step out past it) eases the parts home over 450 ms (`EXPLODE_CLOSE_MS`), then clears the state and re-frames the selection.
+- **UI**: the drawer footer swaps Frame / Step out / Explode for "Pulling apart: X", a spread slider and Done. On phones the sheet folds to
+  its title and the slider while exploded.
+
+## Launch, search and tips
+
+- **Splash**: the native launch image (`Splash.imageset`, dark, glass body from the app icon) is rendered by `app-store/src/splash.mjs`
+  from `app/ui/splash.css` itself, so the hand-off to the web splash (`app/ui/Splash.tsx`) is pixel-identical. The web splash sweeps a
+  scan band down the body as systems load (min 1.3 s), then fades while the 3D view settles in. Re-run `node app-store/src/splash.mjs`
+  (from `app-store/src`) after changing the splash look. Web view and launch background are `#010203`.
+- **Search** (`app/search.ts`, `app/ui/SearchSheet.tsx`): English, Hebrew and Latin names, diacritics and niqqud ignored. Ranking: exact →
+  whole first word → prefix → word start → substring, shorter names first. Synthetic system concepts are excluded (the layer panel covers
+  them). A concept that sits on no part's path (e.g. "skull") is reached under the deepest ancestor all its parts share.
+- **Top bar**: search, plus a reset-view button that appears once the camera rests away from home (`onAway`) or something is selected.
+- **Tips**: three first-run cards (tap, move, layers), persisted as `settings.tipsSeen`; selecting anything counts as done.
+
 ## Camera (`app/camera-rig.ts`)
 
 Replaces OrbitControls. Pose = target + yaw/pitch/distance.

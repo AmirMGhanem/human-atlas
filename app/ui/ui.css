@@ -97,7 +97,8 @@
  flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
  padding:0 16px 8px;
 }
-.id.is-sheet.is-compact .id-body,.id.is-sheet.is-compact .id-foot{display:none}
+/* Collapsed, the sheet keeps the explode slider so the spread can be tuned with the most room for the model. */
+.id.is-sheet.is-compact .id-body,.id.is-sheet.is-compact .id-foot:not(.is-explode){display:none}
 .id-latin{margin:2px 0 0;font-size:15px;font-style:italic;color:var(--text-muted)}
 .id-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .id-chip{
@@ -131,6 +132,29 @@
  color:var(--text-primary);font-size:14px;font-weight:600;touch-action:manipulation;
 }
 
+.id-action:disabled{opacity:.45}
+/* Three actions on a phone: icon above label keeps each one wide enough to tap. */
+@media (max-width:430px){
+ .id-foot:not(.is-explode) .id-action{flex-direction:column;gap:2px;min-height:52px;padding:4px 6px;font-size:12px}
+}
+
+/* Exploded view: the footer becomes a spread slider and Done. */
+.id-foot.is-explode{align-items:center;gap:12px}
+.id-explode{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.id-explode-label{font-size:12px;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.id-action.is-done{flex:none;padding:0 18px;color:#062026;background:var(--accent);border-color:var(--accent)}
+.id-slider{
+ width:100%;height:44px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;touch-action:pan-y;
+}
+.id-slider::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:var(--bg-elevated)}
+.id-slider::-webkit-slider-thumb{
+ -webkit-appearance:none;width:26px;height:26px;margin-top:-11px;border-radius:50%;
+ background:var(--text-primary);border:0;box-shadow:0 2px 6px rgba(0,0,0,.45),0 0 0 4px rgba(77,208,225,.25);
+}
+.id-slider::-moz-range-track{height:4px;border-radius:2px;background:var(--bg-elevated)}
+.id-slider::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--text-primary);border:0}
+.id-slider:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+
 /* ---------- Reduced motion: fades only, no slides ---------- */
 @media (prefers-reduced-motion: reduce){
  .lp-stack{animation-name:ui-fade-in}
@@ -161,3 +185,44 @@
  .lp-name-short{display:inline;font-size:11px}
  .lp-row{font-size:11px;gap:8px}
 }
+
+/* ---------- Top bar (search, reset view), left of the settings gear ---------- */
+
+@keyframes tb-pop{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:none}}
+.tb{
+ position:fixed;z-index:12;top:calc(env(safe-area-inset-top) + 10px);right:calc(env(safe-area-inset-right) + 62px);
+ display:flex;flex-direction:row-reverse;gap:8px;
+ /* Same physical order in Hebrew: the gear it sits beside stays top-right in both directions. */
+ direction:ltr;
+}
+.tb-btn{
+ box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;
+ border:1px solid var(--border);border-radius:50%;background:rgba(38,38,38,.86);color:var(--text-primary);
+ -webkit-backdrop-filter:blur(24px) saturate(1.2);backdrop-filter:blur(24px) saturate(1.2);touch-action:manipulation;
+}
+.tb-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tb-pop{animation:tb-pop 200ms cubic-bezier(.2,.8,.2,1) both}
+@media (prefers-reduced-motion: reduce){.tb-pop{animation-name:ui-fade-in}}
+
+/* ---------- First-run tips ---------- */
+
+@keyframes tp-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.tp{
+ position:fixed;z-index:13;left:0;right:0;margin:0 auto;bottom:calc(env(safe-area-inset-bottom) + 16px);
+ box-sizing:border-box;width:min(400px,calc(100vw - 24px));padding:16px 16px 10px;
+ background:rgba(38,38,38,.9);border:1px solid var(--border);border-radius:18px;
+ -webkit-backdrop-filter:blur(24px) saturate(1.2);backdrop-filter:blur(24px) saturate(1.2);
+ animation:tp-rise 360ms 250ms cubic-bezier(.2,.8,.2,1) both;
+}
+.tp-card{display:flex;align-items:flex-start;gap:12px;animation:ui-fade-in 220ms ease-out both}
+.tp-icon{flex:none;margin-top:1px;color:var(--accent)}
+.tp-text{margin:0;font-size:15px;line-height:1.45;color:var(--text-primary)}
+.tp-foot{display:flex;align-items:center;gap:6px;margin-top:10px}
+.tp-dots{display:flex;gap:6px;margin-inline-end:auto}
+.tp-dots span{width:6px;height:6px;border-radius:50%;background:var(--text-muted);opacity:.4;transition:opacity 200ms,background 200ms}
+.tp-dots span.is-on{background:var(--accent);opacity:1}
+.tp-skip,.tp-next{min-height:44px;padding:0 12px;border:0;border-radius:12px;background:transparent;font-size:14px;touch-action:manipulation}
+.tp-skip{color:var(--text-muted)}
+.tp-next{color:#062026;background:var(--accent);font-weight:600;padding:0 16px}
+.tp-skip:focus-visible,.tp-next:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion: reduce){.tp{animation-name:ui-fade-in}}

@@ -1,0 +1,45 @@
+/* Launch splash. The native launch screen (ios/.../Splash.imageset) is rendered from this same stylesheet by
+   app-store/src/splash.mjs, so the hand-off from iOS to the web view is seamless. The stage is a centred square of
+   side max(vw,vh): exactly how UIKit aspect-fills the square launch image. Keep geometry in stage-relative units. */
+
+@keyframes sp-out{from{opacity:1}to{opacity:0}}
+@keyframes sp-in{from{opacity:0}to{opacity:1}}
+
+.sp{position:fixed;inset:0;z-index:30;overflow:hidden;background:#010203;pointer-events:none}
+.sp.is-leaving{animation:sp-out 650ms cubic-bezier(.4,0,.2,1) both}
+.sp-stage{
+ position:absolute;left:50%;top:50%;width:max(100vw,100vh);height:max(100vw,100vh);transform:translate(-50%,-50%);
+ background:
+  radial-gradient(24% 30% at 50% 50%,#0a2a31 0%,#05121a 55%,rgba(5,18,26,0) 100%),
+  radial-gradient(75% 75% at 50% 50%,#03080b 0%,#010203 100%);
+}
+/* The figure: 40% of the stage tall, centred. --scan is the band's lower edge, 0–1 down the figure. */
+.sp-fig{position:absolute;left:50%;top:50%;height:40%;aspect-ratio:570/1536;transform:translate(-50%,-50%);--scan:0;--band:.16}
+.sp-fig img{position:absolute;inset:0;width:100%;height:100%;-webkit-user-drag:none}
+.sp-inside{
+ clip-path:inset(calc(max(0,var(--scan) - var(--band)) * 100%) -50% calc((1 - var(--scan)) * 100%) -50%);
+ transition:clip-path 900ms cubic-bezier(.4,0,.2,1);
+}
+.sp-line{
+ position:absolute;left:-55%;right:-55%;top:calc(var(--scan) * 100%);height:2px;margin-top:-1px;background:#9ff3fb;
+ box-shadow:0 0 10px 2px rgba(95,227,240,.7),0 0 34px 6px rgba(95,227,240,.25);
+ -webkit-mask:linear-gradient(90deg,transparent,#000 25%,#000 75%,transparent);mask:linear-gradient(90deg,transparent,#000 25%,#000 75%,transparent);
+ transition:top 900ms cubic-bezier(.4,0,.2,1),opacity 300ms;
+}
+.sp.is-native .sp-line,.sp.is-native .sp-inside{opacity:0}
+.sp-text{
+ position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 9vh);text-align:center;
+ animation:sp-in 500ms 200ms ease-out both;
+}
+.sp-name{margin:0;font-size:17px;font-weight:600;color:#e8f6f8;letter-spacing:.01em}
+.sp-status{margin:6px 0 0;font-size:13px;color:rgba(200,225,230,.55);font-variant-numeric:tabular-nums}
+.sp-error{color:#f0b4a8}
+
+/* The 3D view settles in as the splash fades. */
+@keyframes sp-arrive{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+.viewport.is-arriving canvas{animation:sp-arrive 900ms cubic-bezier(.2,.8,.2,1) both}
+
+@media (prefers-reduced-motion: reduce){
+ .sp-inside,.sp-line{transition:none}
+ .viewport.is-arriving canvas{animation-name:sp-in}
+}

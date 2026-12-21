@@ -42,15 +42,26 @@ export interface Settings {
  motion:MotionPref;
  quality:Quality;
  language:Language;
+ /** First-run tips were shown and dismissed. Reset settings shows them again. */
+ tipsSeen:boolean;
 }
 // First launch follows the device language (WKWebView reports Hebrew on Hebrew devices; Info.plist declares en + he).
 const deviceLanguage=():Language=>typeof navigator!=='undefined'&&navigator.language?.toLowerCase().startsWith('he')?'he':'en';
-export const DEFAULT_SETTINGS:Settings={body:'male',showIntimate:false,showLatin:true,haptics:true,motion:'system',quality:'balanced',language:deviceLanguage()};
+export const DEFAULT_SETTINGS:Settings={body:'male',showIntimate:false,showLatin:true,haptics:true,motion:'system',quality:'balanced',language:deviceLanguage(),tipsSeen:false};
 
 /** Selected concept plus the hierarchy path it was reached by (root 'body' → concept). */
 export interface Selection {concept:string;path:string[]}
+/** Exploded view: the concept whose parts are pulled apart, and how far (0–1). `animate` says whether the viewer eases
+ *  to the new amount (buttons) or jumps (slider drags). Collapsing animates to 0 and then clears the state. */
+export interface Explode {concept:string;amount:number;animate:boolean;closing?:boolean}
+/** Opening spread of the Explode button; the slider goes from 0 to 1. */
+export const EXPLODE_DEFAULT=.5;
+export const EXPLODE_CLOSE_MS=450;
+
 /** Screen space covered by floating UI (CSS px). The camera frames selections in what remains. */
 export interface Insets {right:number;bottom:number;left:number}
+
+export type Sheet='settings'|'credits'|'search';
 
 interface State {
  index:AtlasIndex|null;
@@ -60,6 +71,7 @@ interface State {
  insets:Insets;
  /** Incremented to ask the viewer to re-frame the current selection (or the body when none). */
  frameNonce:number;
+ explode:Explode|null;
  /** Incremented to ask the viewer to return to the home view. */
  resetNonce:number;
 
@@ -74,17 +86,21 @@ interface State {
  setInsets:(insets:Partial<Insets>)=>void;
  frame:()=>void;
  resetView:()=>void;
+ /** Pull apart the group a selection belongs to (see explodeTarget). */
+ explodeStart:(concept:string)=>void;
+ setExplodeAmount:(amount:number)=>void;
+ explodeEnd:()=>void;
 
  settings:Settings;
  setSetting:<K extends keyof Settings>(key:K,value:Settings[K])=>void;
  resetSettings:()=>void;
  /** Which full-screen sheet is open over the viewer, if any. */
- sheet:'settings'|'credits'|null;
- openSheet:(sheet:'settings'|'credits'|null)=>void;
+ sheet:Sheet|null;
+ openSheet:(sheet:Sheet|null)=>void;
 }
 
 export const useAtlas=create<State>()(persist((set,get)=>({
- index:null,layers:{...DEFAULT_LAYERS},isolated:null,selection:null,insets:{right:0,bottom:0,left:0},frameNonce:0,resetNonce:0,
+ index:null,layers:{...DEFAULT_LAYERS},isolated:null,selection:null,insets:{right:0,bottom:0,left:0},frameNonce:0,resetNonce:0,explode:null,
 
  setIndex:index=>set({index}),
  // on ↔ faded; an isolated-off layer comes back on.
@@ -98,15 +114,23 @@ export const useAtlas=create<State>()(persist((set,get)=>({
   const at=path.indexOf(concept);set(s=>({selection:{concept,path:at>=0?path.slice(0,at+1):[...path,concept]},frameNonce:s.frameNonce+1}));
  },
  stepOut:()=>{const sel=get().selection;if(!sel)return;const parent=sel.path.at(-2);if(!parent)get().clearSelection();else get().selectConcept(parent,sel.path);},
- clearSelection:()=>set({selection:null}),
+ clearSelection:()=>{set({selection:null});get().explodeEnd();},
  setInsets:insets=>set(s=>{const next={...s.insets,...insets};return next.right===s.insets.right&&next.bottom===s.insets.bottom&&next.left===s.insets.left?s:{insets:next};}),
  frame:()=>set(s=>({frameNonce:s.frameNonce+1})),
- resetView:()=>set(s=>({resetNonce:s.resetNonce+1})),
+ resetView:()=>{get().explodeEnd();set(s=>({resetNonce:s.resetNonce+1}));},
+ explodeStart:concept=>{if(get().explode)return;set({explode:{concept,amount:EXPLODE_DEFAULT,animate:true}});},
+ setExplodeAmount:amount=>set(s=>s.explode&&!s.explode.closing?{explode:{...s.explode,amount,animate:false}}:s),
+ explodeEnd:()=>{
+  const e=get().explode;if(!e||e.closing)return;
+  set({explode:{...e,amount:0,animate:true,closing:true}});
+  // Clear once the parts are home, then re-frame the selection (if any) in the normal view.
+  window.setTimeout(()=>{if(get().explode?.closing){set({explode:null});if(get().selection)get().frame();}},EXPLODE_CLOSE_MS);
+ },
 
  settings:{...DEFAULT_SETTINGS},
  // Switching body invalidates the index and selection; page.tsx reloads the atlas for the new body.
  setSetting:(key,value)=>set(s=>key==='body'&&value!==s.settings.body
-  ?{settings:{...s.settings,[key]:value},index:null,selection:null,isolated:null,layers:{...DEFAULT_LAYERS}}
+  ?{settings:{...s.settings,[key]:value},index:null,selection:null,explode:null,isolated:null,layers:{...DEFAULT_LAYERS}}
   :{settings:{...s.settings,[key]:value}}),
  resetSettings:()=>set(s=>s.settings.body===DEFAULT_SETTINGS.body?{settings:{...DEFAULT_SETTINGS}}:{settings:{...DEFAULT_SETTINGS},index:null,selection:null,isolated:null,layers:{...DEFAULT_LAYERS}}),
  sheet:null,
@@ -119,6 +143,18 @@ export const useAtlas=create<State>()(persist((set,get)=>({
  merge:(saved,current)=>({...current,settings:{...DEFAULT_SETTINGS,...(saved as {settings?:Partial<Settings>})?.settings,body:'male'}}),
  migrate:state=>state as never,
 }));
+
+/** The group Explode pulls apart for a selection: the selected concept itself if it has at least two parts, otherwise its
+ *  nearest ancestor that does (a single bone explodes the region it belongs to). Never the whole body. */
+export function explodeTarget(s:Pick<State,'index'|'selection'>):string|null{
+ if(!s.index||!s.selection)return null;
+ for(const id of [...s.selection.path].reverse()){
+  if(id==='body')break;
+  const parts=s.index.concept(id)?.parts.filter(i=>s.index!.atlas.parts[i].intimate!=='hide'&&s.index!.atlas.parts[i].intimate!=='cover');
+  if(parts&&parts.length>=2)return id;
+ }
+ return null;
+}
 
 /** Parts (mesh indices) of the current selection, or null. */
 export const selectionParts=(s:Pick<State,'index'|'selection'>)=>s.selection&&s.index?s.index.concept(s.selection.concept)?.parts??null:null;

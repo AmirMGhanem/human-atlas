@@ -1,12 +1,15 @@
 import {useEffect,useRef,useState} from 'react';
 import {loadAtlas} from './atlas';
 import {buildIndex} from './atlas-index';
-import {useT} from './i18n';
-import {groupOfSystem,selectionParts,useAtlas,type Quality} from './store';
+import {EXPLODE_CLOSE_MS,groupOfSystem,selectionParts,useAtlas,type Quality} from './store';
 import CreditsSheet from './ui/CreditsSheet';
 import InfoDrawer from './ui/InfoDrawer';
 import LayerPanel from './ui/LayerPanel';
 import SettingsSheet from './ui/SettingsSheet';
+import SearchSheet from './ui/SearchSheet';
+import Splash from './ui/Splash';
+import Tips from './ui/Tips';
+import TopBar from './ui/TopBar';
 import {Viewer} from './viewer';
 
 // Dev stats + perf toggles stay on until the release build sets VITE_STATS=0.
@@ -24,10 +27,9 @@ function usePrefersReducedMotion(){
 export default function Home(){
  const host=useRef<HTMLDivElement>(null),viewer=useRef<Viewer|null>(null);
  const index=useAtlas(s=>s.index),layers=useAtlas(s=>s.layers),selection=useAtlas(s=>s.selection),insets=useAtlas(s=>s.insets);
- const frameNonce=useAtlas(s=>s.frameNonce),resetNonce=useAtlas(s=>s.resetNonce),settings=useAtlas(s=>s.settings);
- // 'start' = loading, a number = percent loaded, null = nothing to show. Text is translated at render time.
- const [progress,setProgress]=useState<number|'start'|null>('start'),[error,setError]=useState('');
- const t=useT();
+ const frameNonce=useAtlas(s=>s.frameNonce),resetNonce=useAtlas(s=>s.resetNonce),settings=useAtlas(s=>s.settings),explode=useAtlas(s=>s.explode);
+ // Share of systems loaded (0–1) until the first full frame is drawn, then null. Text is translated at render time.
+ const [progress,setProgress]=useState<number|null>(0),[error,setError]=useState(''),[arriving,setArriving]=useState(false),[away,setAway]=useState(false);
  const systemReduce=usePrefersReducedMotion(),reduceMotion=settings.motion==='reduce'||(settings.motion==='system'&&systemReduce);
  // Document language and direction follow the UI language (Hebrew is right-to-left).
  useEffect(()=>{document.documentElement.lang=settings.language;document.documentElement.dir=settings.language==='he'?'rtl':'ltr';},[settings.language]);
@@ -37,7 +39,7 @@ export default function Home(){
 
  // (Re)load the anatomy whenever the body changes; the store drops the old index on switch.
  useEffect(()=>{
-  let live=true;setError('');setProgress('start');
+  let live=true;setError('');setProgress(0);
   loadAtlas(settings.body).then(a=>{if(live)useAtlas.getState().setIndex(buildIndex(a));},e=>{if(live)setError(String(e?.message??e));});
   return()=>{live=false;};
  },[settings.body]);
@@ -49,9 +51,10 @@ export default function Home(){
    onTap:part=>{if(part<0)s().clearSelection();else s().selectPart(part);},
    onDoubleTap:()=>s().resetView(),
    onTwoFingerDoubleTap:()=>s().stepOut(),
-   onProgress:(n,total)=>setProgress(n<total?Math.round(n/total*100):null),
-   onReady:ms=>console.log('[ready]',(ms/1000).toFixed(2),'s since launch'),
+   onProgress:(n,total)=>setProgress(n/total),
+   onReady:ms=>{setProgress(null);console.log('[ready]',(ms/1000).toFixed(2),'s since launch');},
    onError:setError,
+   onAway:setAway,
   },{stats:STATS,dpr});
   viewer.current=v;
   // Dev builds only: handles for the browser test scripts.
@@ -62,13 +65,28 @@ export default function Home(){
  },[index]);
 
  // Store → viewer.
+ const explodeParts=explode&&index?index.concept(explode.concept)?.parts??null:null;
  useEffect(()=>{
   const parts=selectionParts({index,selection});
-  viewer.current?.setView({layer:sys=>layers[groupOfSystem(sys)],selected:parts?new Set(parts):null,showIntimate:settings.showIntimate});
- },[index,layers,selection,settings.showIntimate]);
+  // While a group is exploded it shows in its own colours; only a structure picked inside it is highlighted.
+  const highlight=parts&&!(explode&&selection?.concept===explode.concept);
+  viewer.current?.setView({layer:sys=>layers[groupOfSystem(sys)],selected:highlight?new Set(parts):null,focus:explodeParts?new Set(explodeParts):null,showIntimate:settings.showIntimate});
+ },[index,layers,selection,settings.showIntimate,explode?.concept,explodeParts]); // eslint-disable-line react-hooks/exhaustive-deps
+ useEffect(()=>{viewer.current?.setExplode(explodeParts,explode?.amount??0,explode?.animate===false||reduceMotion?0:explode?.closing?EXPLODE_CLOSE_MS:600);},[explodeParts,explode?.amount,explode?.animate,explode?.closing,reduceMotion]); // eslint-disable-line react-hooks/exhaustive-deps
+ // Picking something outside the exploded group (search, the breadcrumb, stepping out past it) puts the group back together.
+ useEffect(()=>{
+  if(!explode||explode.closing||!selection||!explodeParts)return;
+  const inGroup=new Set(explodeParts),parts=selectionParts({index,selection})??[];
+  if(!parts.every(i=>inGroup.has(i)))useAtlas.getState().explodeEnd();
+ },[selection]); // eslint-disable-line react-hooks/exhaustive-deps
  // Frame on selection change, and again when the drawer opening changes the free screen area.
  useEffect(()=>{viewer.current?.setInsets(insets);},[insets,index]);
- useEffect(()=>{const parts=selectionParts(useAtlas.getState());if(parts)viewer.current?.frameParts(parts);},[frameNonce,insets.left,insets.right,insets.bottom]);
+ // While exploded, picking a part inside the group highlights it without zooming in: the camera keeps the whole group.
+ useEffect(()=>{
+  const st=useAtlas.getState(),parts=selectionParts(st);
+  if(st.explode&&!st.explode.closing)viewer.current?.frameExplodedGroup();
+  else if(parts)viewer.current?.frameParts(parts);
+ },[frameNonce,insets.left,insets.right,insets.bottom]);
  useEffect(()=>{if(resetNonce)viewer.current?.resetView();},[resetNonce]);
  useEffect(()=>{viewer.current?.setReducedMotion(reduceMotion);},[reduceMotion,index]);
  useEffect(()=>{if(viewer.current)viewer.current.spin=spin;},[spin,index]);
@@ -76,10 +94,13 @@ export default function Home(){
  useEffect(()=>{viewer.current?.setLod(lod);},[lod,index]);
 
  return <main className="app">
-  <div className="viewport" ref={host} key={settings.body}/>
-  {(progress!==null||error)&&<div className="app-status" role="status">{error?t('status.error',{detail:error}):progress==='start'||progress===null?t('status.loading'):t('status.loadingPct',{p:progress})}</div>}
+  <div className={`viewport${arriving?' is-arriving':''}`} ref={host} key={settings.body}/>
+  <Splash progress={progress} error={error} onLeave={()=>setArriving(true)}/>
   {index&&<LayerPanel/>}
   {index&&<InfoDrawer/>}
+  {index&&<TopBar away={away}/>}
+  <SearchSheet/>
+  {index&&<Tips ready={arriving}/>}
   <SettingsSheet/>
   <CreditsSheet/>
   {STATS&&<div className="dev-tools">

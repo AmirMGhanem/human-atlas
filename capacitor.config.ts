@@ -7,7 +7,7 @@ const config:CapacitorConfig={
  webDir:'dist',
  ios:{
   contentInset:'never',
-  backgroundColor:'#1A1A1A',
+  backgroundColor:'#010203',
   // Lets Safari's Web Inspector attach to TestFlight builds (iOS 16.4+). Turned off for App Store release.
   webContentsDebuggingEnabled:process.env.CAP_RELEASE!=='1',
  },

@@ -12,12 +12,18 @@ const ACCENT=new T.Color('#4DD0E1');
 export const DIM_ALPHA=.35,FADED_ALPHA=.14;
 
 export type LayerState='on'|'faded'|'off';
+/** How far exploded parts travel: at amount 1, each part's distance from the group centre grows by this factor. */
+const EXPLODE_SPREAD=1.6;
 export interface PartView {layer:(system:SystemId)=>LayerState;selected:ReadonlySet<number>|null;
+ /** Exploded-view group: drawn solid and tappable whatever its layers; everything else fades back and lets taps through. */
+ focus?:ReadonlySet<number>|null;
  /** When false, parts flagged `intimate: hide` are not drawn or tappable, and `mask` parts are clipped by the modesty boxes. */
  showIntimate:boolean}
 export interface ViewerEvents {
  onTap:(part:number)=>void;onDoubleTap:()=>void;onTwoFingerDoubleTap:()=>void;
  onProgress:(loaded:number,total:number)=>void;onReady:(ms:number)=>void;onError:(message:string)=>void;
+ /** Whether the camera has come to rest away from the home view (drives the reset button). */
+ onAway?:(away:boolean)=>void;
 }
 
 // Each system has: LOD0 + LOD1 opaque meshes (draw parts with opacity 1), a ghost depth pre-pass and a ghost colour
@@ -26,8 +32,9 @@ export interface ViewerEvents {
 const GHOST_VERTEX=`${VERTEX_HEAD}
 varying vec3 vNormalV;varying vec3 vViewPos;
 void main(){
- ${vertexBody('position')}
- vec4 mv=modelViewMatrix*vec4(position,1.);vViewPos=-mv.xyz;vNormalV=normalize(normalMatrix*normal);
+ vec3 pos=position;
+ ${vertexBody('pos')}
+ vec4 mv=modelViewMatrix*vec4(pos,1.);vViewPos=-mv.xyz;vNormalV=normalize(normalMatrix*normal);
  gl_Position=projectionMatrix*mv;
 }`;
 const GHOST_DEPTH_FRAGMENT=`${FRAGMENT_HEAD}void main(){if(vPart.r<.5||vPart.b>.996)discard;${MODESTY_DISCARD}gl_FragColor=vec4(0.);}`;
@@ -51,7 +58,7 @@ export class Viewer {
  readonly camera=new T.PerspectiveCamera(32,1,.01,50);
  readonly rig:CameraRig;
  private scene=new T.Scene();
- private stateWidth:number;private stateData:Uint8Array<ArrayBuffer>;private stateTexture:T.DataTexture;private flagsTexture:T.DataTexture;
+ private stateWidth:number;private offsetData:Float32Array<ArrayBuffer>;private offsetTexture:T.DataTexture;private stateData:Uint8Array<ArrayBuffer>;private stateTexture:T.DataTexture;private flagsTexture:T.DataTexture;
  private uniforms:SharedUniforms;
  private picker:Picker;private stats:Stats|null=null;
  private materials:T.Material[]=[];private ghostDepthMaterial:T.ShaderMaterial;
@@ -75,8 +82,12 @@ export class Viewer {
   // Static per-part flags: R = clipped by the modesty boxes.
   const flags=new Uint8Array(this.stateWidth*4);atlas.parts.forEach((p,i)=>{if(p.intimate==='mask')flags[i*4]=255;});
   this.flagsTexture=new T.DataTexture(flags,this.stateWidth,1,T.RGBAFormat,T.UnsignedByteType);this.flagsTexture.minFilter=this.flagsTexture.magFilter=T.NearestFilter;this.flagsTexture.needsUpdate=true;
+  // Exploded-view offsets, in each system's model space (written by applyExplode).
+  this.offsetData=new Float32Array(this.stateWidth*4);
+  this.offsetTexture=new T.DataTexture(this.offsetData,this.stateWidth,1,T.RGBAFormat,T.FloatType);this.offsetTexture.minFilter=this.offsetTexture.magFilter=T.NearestFilter;this.offsetTexture.needsUpdate=true;
+  this.worldOffset=new Float32Array(atlas.parts.length*3);
   const boxes=atlas.modesty?.boxes??[],pad=(i:number,k:0|1)=>boxes[i]?vec(boxes[i][k]):new T.Vector3();
-  this.uniforms={partState:{value:this.stateTexture},partFlags:{value:this.flagsTexture},stateWidth:{value:this.stateWidth},modesty:{value:1},
+  this.uniforms={partState:{value:this.stateTexture},partFlags:{value:this.flagsTexture},partOffset:{value:this.offsetTexture},stateWidth:{value:this.stateWidth},modesty:{value:1},
    modestyMin:{value:Array.from({length:MAX_MODESTY_BOXES},(_,i)=>pad(i,0))},modestyMax:{value:Array.from({length:MAX_MODESTY_BOXES},(_,i)=>pad(i,1))},modestyCount:{value:Math.min(boxes.length,MAX_MODESTY_BOXES)}};
   this.picker=new Picker(this.uniforms);
   this.ghostDepthMaterial=new T.ShaderMaterial({vertexShader:GHOST_VERTEX,fragmentShader:GHOST_DEPTH_FRAGMENT,uniforms:{...this.uniforms},side:T.DoubleSide,colorWrite:false});
@@ -160,16 +171,17 @@ export class Viewer {
   // An opaque skin hides everything inside it, so with skin on and nothing selected only the body surface is drawn.
   // Saves most of the GPU work, and hides any internal geometry that pokes through the skin (e.g. the disabled female model's
   // borrowed male muscles are bulkier than her body). A selection fades the skin and brings the inside back.
-  const skinSolid=!sel&&view.layer('integumentary')==='on';
+  const focus=view.focus??null;
+  const skinSolid=!sel&&!focus&&view.layer('integumentary')==='on';
   this.atlas.parts.forEach((p,i)=>{
    // Hidden intimate parts stay hidden even when a selection includes them (e.g. stepping out to a region).
    // Cover parts close the skin where the genital skin was cut out; they only exist while that skin is hidden.
    const banned=view.showIntimate?p.intimate==='cover':p.intimate==='hide';
-   const layer=view.layer(p.system),selected=!banned&&!!sel?.has(i);
-   const visible=!banned&&(layer!=='off'||selected)&&!(skinSolid&&p.system!=='integumentary');
+   const layer=view.layer(p.system),selected=!banned&&!!sel?.has(i),inFocus=!banned&&!!focus?.has(i);
+   const visible=!banned&&(layer!=='off'||selected||inFocus)&&!(skinSolid&&p.system!=='integumentary');
    const base=layer==='on'?1:FADED_ALPHA;
-   const alpha=selected?1:sel?Math.min(base,DIM_ALPHA):base;
-   const pickable=!banned&&(selected||layer==='on');
+   const alpha=selected||inFocus?1:focus?Math.min(base,FADED_ALPHA):sel?Math.min(base,DIM_ALPHA):base;
+   const pickable=!banned&&(focus?inFocus:selected||layer==='on');
    d[i*4]=visible?255:0;d[i*4+1]=selected?255:0;d[i*4+2]=Math.round(alpha*255);d[i*4+3]=pickable?255:0;
    const f=flags.get(p.system)??{opaque:false,ghost:false,pickable:false};
    if(visible&&alpha>=.996)f.opaque=true;if(visible&&alpha<.996)f.ghost=true;if(pickable)f.pickable=true;flags.set(p.system,f);
@@ -192,10 +204,53 @@ export class Viewer {
  /** Fly the camera to fit the given parts (or the whole body), in the space not covered by UI. */
  frameParts(parts:readonly number[]|null,dur=this.motionMs){
   if(!parts?.length){this.rig.flyTo(this.homePose(),dur);return;}
-  const box=new T.Box3();for(const i of parts){const b=this.atlas.parts[i].bounds;box.expandByPoint(vec(b[0]));box.expandByPoint(vec(b[1]));}
-  this.rig.flyTo(this.rig.fit(box),dur);
+  this.rig.flyTo(this.rig.fit(this.boxOf(parts)),dur);
  }
- private homePose(){return this.rig.fit(this.body,.3,.05);}
+ // At home the standing body fills most of the free height.
+ /** World bounds of parts where they are drawn now, exploded-view offsets included. */
+ private boxOf(parts:readonly number[]){
+  const box=new T.Box3(),o=this.worldOffset,lo=new T.Vector3(),hi=new T.Vector3();
+  for(const i of parts){const b=this.atlas.parts[i].bounds,d=new T.Vector3(o[i*3],o[i*3+1],o[i*3+2]);box.expandByPoint(lo.fromArray(b[0]).add(d));box.expandByPoint(hi.fromArray(b[1]).add(d));}
+  return box;
+ }
+
+ // ---------- exploded view ----------
+ // Each part of the group moves straight away from the group's centre, by its distance from it times EXPLODE_SPREAD × amount,
+ // so neighbours separate in proportion and the group keeps its shape. The camera keeps the whole group in frame.
+ private worldOffset:Float32Array;
+ private explodeParts:readonly number[]=[];private explodeCenter=new T.Vector3();
+ private explodeAmount=0;private explodeAnim:{from:number;to:number;t0:number;dur:number}|null=null;
+ /** Pose that fits the whole exploded group. Its bounding sphere is mostly empty space, so it gets a tighter margin. */
+ frameExploded(){return this.rig.fit(this.boxOf(this.explodeParts),this.rig.pose.yaw,this.rig.pose.pitch,1.15);}
+ /** Fly back to the whole exploded group (Frame while exploded). */
+ frameExplodedGroup(dur=this.motionMs){if(this.explodeAmount>0)this.rig.flyTo(this.frameExploded(),dur);}
+ /** Explode `parts` to `amount` (0–1) over `dur` ms; parts null (or amount 0) collapses. */
+ setExplode(parts:readonly number[]|null,amount:number,dur=this.motionMs){
+  if(parts&&parts!==this.explodeParts){
+   // A new group starts from closed; the old one must already be collapsed (the store collapses before switching).
+   this.explodeParts=parts;const box=new T.Box3();
+   for(const i of parts){const b=this.atlas.parts[i].bounds;box.expandByPoint(vec(b[0]));box.expandByPoint(vec(b[1]));}
+   box.getCenter(this.explodeCenter);
+  }
+  const to=parts?amount:0;
+  if(dur<=0||Math.abs(to-this.explodeAmount)<1e-4){this.explodeAnim=null;this.applyExplode(to);return;}
+  this.explodeAnim={from:this.explodeAmount,to,t0:performance.now(),dur};
+ }
+ private applyExplode(amount:number){
+  this.explodeAmount=amount;
+  const o=this.worldOffset,d=this.offsetData,c=this.explodeCenter,k=amount*EXPLODE_SPREAD;
+  o.fill(0);d.fill(0);
+  if(k>0){
+   for(const i of this.explodeParts){
+    const b=this.atlas.parts[i].bounds;
+    for(let a=0;a<3;a++){const v=((b[0][a]+b[1][a])/2-c.getComponent(a))*k;o[i*3+a]=v;d[i*4+a]=v;}
+   }
+   this.rig.flyTo(this.frameExploded(),0);
+  }
+  this.offsetTexture.needsUpdate=true;this.dirty=true;
+ }
+
+ private homePose(){return this.rig.fitUpright(this.body,.3,.05,1.12);}
  resetView(dur=this.motionMs){this.rig.home=this.homePose();this.rig.goHome(dur);}
  setInsets(i:Insets){this.rig.setInsets(i);this.dirty=true;}
  setLod(lod:'full'|'low'|'auto'){this.lod=lod;this.applyVisibility();}
@@ -223,12 +278,22 @@ export class Viewer {
  };
  setPixelRatio(dpr:number){this.renderer.setPixelRatio(Math.min(devicePixelRatio,dpr));if(this.stats)this.stats.extra.dpr=`${this.renderer.getPixelRatio()}`;this.resize();}
 
- private wasMoving=false;
+ private wasMoving=false;private away=false;
+ private checkAway(){
+  const p=this.rig.pose,h=this.rig.home;
+  const away=Math.abs(Math.atan2(Math.sin(p.yaw-h.yaw),Math.cos(p.yaw-h.yaw)))>.08||Math.abs(p.pitch-h.pitch)>.08
+   ||Math.abs(Math.log(p.distance/h.distance))>.08||p.target.distanceTo(h.target)>.04;
+  if(away!==this.away){this.away=away;this.events.onAway?.(away);}
+ }
  private loop=(now:number)=>{
   if(this.disposed)return;this.frame=requestAnimationFrame(this.loop);
   const dt=Math.min(.05,(now-this.last)/1000);this.last=now;
+  if(this.explodeAnim){
+   const a=this.explodeAnim,t=Math.min(1,(now-a.t0)/a.dur),e=1-(1-t)**3;
+   this.applyExplode(a.from+(a.to-a.from)*e);if(t>=1)this.explodeAnim=null;
+  }
   if(this.rig.update(dt))this.dirty=true;
-  const moving=this.rig.moving;if(moving!==this.wasMoving){this.wasMoving=moving;this.applyVisibility();}
+  const moving=this.rig.moving;if(moving!==this.wasMoving){this.wasMoving=moving;this.applyVisibility();if(!moving)this.checkAway();}
   if(this.stats)this.stats.extra.lod=`${this.lod}${this.lod==='auto'?' → '+(moving?'low':'full'):''}`;
   let cpu=0;const render=this.dirty;
   if(render){const t=performance.now();this.renderer.render(this.scene,this.camera);cpu=performance.now()-t;this.dirty=false;}
@@ -238,7 +303,7 @@ export class Viewer {
  dispose(){
   this.disposed=true;cancelAnimationFrame(this.frame);this.observer.disconnect();this.rig.dispose();
   const geos=new Set<T.BufferGeometry>();this.scene.traverse(o=>{if((o as T.Mesh).isMesh)geos.add((o as T.Mesh).geometry);});geos.forEach(g=>g.dispose());
-  this.materials.forEach(m=>m.dispose());this.picker.dispose();this.stateTexture.dispose();this.flagsTexture.dispose();this.scene.environment?.dispose();this.stats?.dispose();
+  this.materials.forEach(m=>m.dispose());this.picker.dispose();this.stateTexture.dispose();this.flagsTexture.dispose();this.offsetTexture.dispose();this.scene.environment?.dispose();this.stats?.dispose();
   this.renderer.dispose();this.renderer.domElement.remove();
  }
 }

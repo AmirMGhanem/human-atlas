@@ -10,8 +10,9 @@ const PICK_VERTEX=`${VERTEX_HEAD}
 varying float vId;
 void main(){
  vId=_meshid;
- ${vertexBody('position')}
- gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);
+ vec3 pos=position;
+ ${vertexBody('pos')}
+ gl_Position=projectionMatrix*modelViewMatrix*vec4(pos,1.);
 }`;
 const PICK_FRAGMENT=`${FRAGMENT_HEAD}
 varying float vId;

@@ -1,6 +1,6 @@
 import {useEffect, useId, useRef, useState, type CSSProperties} from 'react';
-import {ArrowUpLeft, Focus, X} from 'lucide-react';
-import {useAtlas, type Selection} from '../store';
+import {ArrowUpLeft, Expand, Focus, X} from 'lucide-react';
+import {explodeTarget, useAtlas, type Selection} from '../store';
 import {SYSTEMS, type SystemId} from '../anatomy';
 import {breadcrumb, explanationFor, systemsOf, type Crumb} from '../atlas-index';
 import {localizeExplanation, useConceptName, useLanguage, useSystemName, useT} from '../i18n';
@@ -37,6 +37,11 @@ export default function InfoDrawer(){
  const setInsets=useAtlas(s=>s.setInsets);
  const showLatin=useAtlas(s=>s.settings.showLatin);
  const showIntimate=useAtlas(s=>s.settings.showIntimate);
+ const explode=useAtlas(s=>s.explode);
+ const target=useAtlas(explodeTarget);
+ const explodeStart=useAtlas(s=>s.explodeStart);
+ const setExplodeAmount=useAtlas(s=>s.setExplodeAmount);
+ const explodeEnd=useAtlas(s=>s.explodeEnd);
  const t=useT();
  const lang=useLanguage();
  const conceptName=useConceptName();
@@ -45,6 +50,7 @@ export default function InfoDrawer(){
 
  const wide=useWide();
  const titleId=useId();
+ const sliderId=useId();
  const drawerRef=useRef<HTMLElement>(null);
  const [held,setHeld]=useState<Selection|null>(selection);
  const [leaving,setLeaving]=useState(false);
@@ -83,6 +89,10 @@ export default function InfoDrawer(){
 
  // A light tap whenever a new concept is selected.
  useEffect(()=>{if(activeConcept)haptic.light();},[activeConcept]);
+
+ // On a phone, exploding folds the sheet down to its title and the slider so the model gets the screen; Done unfolds it.
+ const exploding=!!explode&&!explode.closing;
+ useEffect(()=>{if(!wide)setCompact(exploding);},[exploding]); // eslint-disable-line react-hooks/exhaustive-deps
 
  // Long breadcrumbs collapse again when the selection moves.
  useEffect(()=>{setCrumbsOpen(false);},[activeConcept]);
@@ -211,16 +221,43 @@ export default function InfoDrawer(){
     )}
    </div>
 
-   <footer className="id-foot">
-    <button type="button" className="id-action" onClick={()=>frame()}>
-     <Focus size={18}/>{t('drawer.frame')}
-    </button>
-    {parent&&(
-     <button type="button" className="id-action" onClick={()=>stepOut()}>
-      <ArrowUpLeft size={18} className="ico-flip"/>{t('drawer.stepOut')}
+   {explode&&!explode.closing?(
+    <footer className="id-foot is-explode">
+     <div className="id-explode">
+      <label className="id-explode-label" htmlFor={sliderId}>
+       {t('explode.of',{name:nameOf(explode.concept)})}
+      </label>
+      <input
+       id={sliderId}
+       className="id-slider"
+       type="range"
+       min={0}
+       max={1}
+       step={.01}
+       value={explode.amount}
+       aria-valuetext={`${Math.round(explode.amount*100)}%`}
+       onChange={e=>setExplodeAmount(Number(e.target.value))}
+      />
+     </div>
+     <button type="button" className="id-action is-done" onClick={()=>{explodeEnd();haptic.light();}}>{t('explode.done')}</button>
+    </footer>
+   ):(
+    <footer className="id-foot">
+     <button type="button" className="id-action" onClick={()=>frame()}>
+      <Focus size={18}/>{t('drawer.frame')}
      </button>
-    )}
-   </footer>
+     {parent&&(
+      <button type="button" className="id-action" onClick={()=>stepOut()}>
+       <ArrowUpLeft size={18} className="ico-flip"/>{t('drawer.stepOut')}
+      </button>
+     )}
+     {target&&(
+      <button type="button" className="id-action" disabled={!!explode} onClick={()=>{explodeStart(target);haptic.medium();}}>
+       <Expand size={18}/>{t('explode.start')}
+      </button>
+     )}
+    </footer>
+   )}
   </aside>
  );
 }

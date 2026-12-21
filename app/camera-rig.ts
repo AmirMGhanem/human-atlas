@@ -52,11 +52,20 @@ export class CameraRig {
  setBounds(box:T.Box3){this.bounds.copy(box).expandByScalar(.15);this.maxDistance=Math.max(4,box.getSize(new T.Vector3()).length()*3);}
 
  /** Pose that fits a box in the area left free by UI insets, keeping the current viewing direction. */
- fit(box:T.Box3,yaw=this.pose.yaw,pitch=this.pose.pitch):Pose{
+ fit(box:T.Box3,yaw=this.pose.yaw,pitch=this.pose.pitch,margin=1.55):Pose{
   const sphere=box.getBoundingSphere(new T.Sphere()),tanV=Math.tan(T.MathUtils.degToRad(this.camera.fov/2));
   const fw=Math.max(80,this.width-this.insets.left-this.insets.right),fh=Math.max(80,this.height-this.insets.bottom);
   const tan=Math.min(tanV*fh/this.height,tanV*this.camera.aspect*fw/this.width);
-  return {target:sphere.center.clone(),yaw,pitch,distance:T.MathUtils.clamp(sphere.radius/tan*1.55,this.minDistance,this.maxDistance)};
+  return {target:sphere.center.clone(),yaw,pitch,distance:T.MathUtils.clamp(sphere.radius/tan*margin,this.minDistance,this.maxDistance)};
+ }
+ /** Like fit, but by the box's own height and width rather than its bounding sphere: a standing body fills a tall
+  *  screen instead of being sized for its diagonal. */
+ fitUpright(box:T.Box3,yaw:number,pitch:number,margin:number):Pose{
+  const size=box.getSize(new T.Vector3()),tanV=Math.tan(T.MathUtils.degToRad(this.camera.fov/2));
+  const fw=Math.max(80,this.width-this.insets.left-this.insets.right),fh=Math.max(80,this.height-this.insets.bottom);
+  const tanH=tanV*fh/this.height,tanW=tanV*this.camera.aspect*fw/this.width,depth=Math.max(size.x,size.z)/2;
+  const distance=Math.max(size.y/2/tanH,Math.max(size.x,size.z)/2/tanW)*margin+depth;
+  return {target:box.getCenter(new T.Vector3()),yaw,pitch,distance:T.MathUtils.clamp(distance,this.minDistance,this.maxDistance)};
  }
  flyTo(to:Pose,dur=450){
   const from={...this.pose,target:this.pose.target.clone()};

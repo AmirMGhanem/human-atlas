@@ -71,6 +71,26 @@ const EN = {
  'credits.oss': 'Open-source software',
  'credits.unavailable': 'License texts unavailable.',
 
+ 'search.open': 'Search',
+ 'search.close': 'Close search',
+ 'search.placeholder': 'Search {n} structures',
+ 'search.suggested': 'Try',
+ 'search.none': 'Nothing matches “{q}”. Try another name or a Latin term.',
+ 'view.reset': 'Reset view',
+
+ 'explode.start': 'Explode',
+ 'explode.done': 'Done',
+ 'explode.of': 'Pulling apart: {name}',
+
+ 'tips.label': 'Tips',
+ 'tips.tap': 'Tap any structure to see its name, its Latin term and what it does.',
+ 'tips.move': 'Drag to turn the body. Pinch to zoom, and use two fingers to move it.',
+ 'tips.layers': 'Open layers to fade skin, muscle or bone. Hold a layer to see it on its own.',
+ 'tips.next': 'Next',
+ 'tips.done': 'Start exploring',
+ 'tips.skip': 'Skip tips',
+ 'tips.step': 'Tip {i} of {n}',
+
 } as const;
 
 export type Key = keyof typeof EN;
@@ -139,6 +159,26 @@ const HE: Record<Key, string> = {
  'credits.changes': 'שינויים:',
  'credits.oss': 'תוכנה בקוד פתוח',
  'credits.unavailable': 'נוסחי הרישיונות אינם זמינים.',
+
+ 'search.open': 'חיפוש',
+ 'search.close': 'סגור חיפוש',
+ 'search.placeholder': 'חיפוש בין {n} מבנים',
+ 'search.suggested': 'נסו',
+ 'search.none': 'לא נמצא דבר עבור „{q}”. נסו שם אחר או מונח לטיני.',
+ 'view.reset': 'איפוס תצוגה',
+
+ 'explode.start': 'פירוק',
+ 'explode.done': 'סיום',
+ 'explode.of': 'מפרקים: {name}',
+
+ 'tips.label': 'טיפים',
+ 'tips.tap': 'הקישו על כל מבנה כדי לראות את שמו, את המונח הלטיני ואת תפקידו.',
+ 'tips.move': 'גררו כדי לסובב את הגוף. צבטו כדי להתקרב, והזיזו אותו בשתי אצבעות.',
+ 'tips.layers': 'פתחו את השכבות כדי לעמעם עור, שריר או עצם. לחיצה ארוכה על שכבה מציגה רק אותה.',
+ 'tips.next': 'הבא',
+ 'tips.done': 'מתחילים',
+ 'tips.skip': 'דלגו על הטיפים',
+ 'tips.step': 'טיפ {i} מתוך {n}',
 
 };
 

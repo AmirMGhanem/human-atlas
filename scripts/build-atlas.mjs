@@ -32,7 +32,9 @@ function bodyParts3D(){
  const table=name=>fs.readFileSync(at('data/bp3d/tables/'+name),'utf8').trim().split('\n').slice(1).map(l=>l.replace(/\r$/,'').split('\t'));
  const tree=kind=>{const parent=new Map(),name=new Map();for(const [a,an,b,bn] of table(`${kind}_inclusion_relation_list.txt`)){parent.set(b,a);name.set(a,an);name.set(b,bn);}return {parent,name};};
  const isa=tree('isa'),partof=tree('partof');
- const parts=manifest.parts.map(p=>({...p,concept:p.conceptId,source:chunks[p.chunk]})),partIndex=new Map(parts.map((p,i)=>[p.id,i]));
+ // The source files the brain's ventricles (lateral, third, fourth) under the heart; they belong to the nervous system.
+ const system=p=>p.system==='cardiac'&&/^(left |right )?(lateral|third|fourth) ventricle$/i.test(p.name)?'nervous':p.system;
+ const parts=manifest.parts.map(p=>({...p,system:system(p),concept:p.conceptId,source:chunks[p.chunk]})),partIndex=new Map(parts.map((p,i)=>[p.id,i]));
  const concepts=new Map(manifest.concepts.map(c=>[c.id,{id:c.id,name:c.name,parts:c.elements.map(e=>partIndex.get(e)).filter(i=>i!==undefined).sort((a,b)=>a-b)}]));
 
  // TA terms are unsided; BodyParts3D meshes are usually "left X"/"right X" under an IS-A parent "X".
