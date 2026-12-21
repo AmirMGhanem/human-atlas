@@ -19,7 +19,17 @@ const shots={
  }},
  // Hebrew UI (right-to-left), with a structure selected.
  hebrew:{language:'he',run:p=>select(p,'FMA50801')},
- skull:{run:p=>select(p,'FMA53672')},
+ liver:{run:p=>select(p,'FMA7197')},
+ // Exploded skull with the spread slider showing (1.1).
+ explode:{run:async p=>{
+  // "skull" is on no part's path; select it under the deepest ancestor its parts share, as search does.
+  await closePanel(p);
+  await store(p,m=>{const s=m.useAtlas.getState(),c=s.index.concept('FMA46565'),paths=c.parts.map(i=>s.index.atlas.parts[i].path);
+   let n=0;while(paths.every(q=>n<q.length&&q[n]===paths[0][n]))n++;
+   s.selectConcept(c.id,[...paths[0].slice(0,n),c.id]);s.explodeStart(c.id);});
+  await settle(p,1400);
+  await store(p,m=>m.useAtlas.getState().setExplodeAmount(.7));await settle(p,900);
+ }},
  skeleton:{run:async p=>{
   await store(p,m=>m.useAtlas.getState().isolateLayer('bones'));
   await openPanel(p);
