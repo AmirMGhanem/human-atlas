@@ -17,6 +17,9 @@ const EXPLODE_SPREAD=1.6;
 export interface PartView {layer:(system:SystemId)=>LayerState;selected:ReadonlySet<number>|null;
  /** Exploded-view group: drawn solid and tappable whatever its layers; everything else fades back and lets taps through. */
  focus?:ReadonlySet<number>|null;
+ /** Supporting structures for the selection (a muscle card's attachment bones): drawn solid with a warm tint whatever
+  *  their layer, never dimmed by the selection. */
+ context?:ReadonlySet<number>|null;
  /** When false, parts flagged `intimate: hide` are not drawn or tappable, and `mask` parts are clipped by the modesty boxes. */
  showIntimate:boolean}
 export interface ViewerEvents {
@@ -24,7 +27,12 @@ export interface ViewerEvents {
  onProgress:(loaded:number,total:number)=>void;onReady:(ms:number)=>void;onError:(message:string)=>void;
  /** Whether the camera has come to rest away from the home view (drives the reset button). */
  onAway?:(away:boolean)=>void;
+ /** Screen positions of the markers set with setMarkers, after every frame that moved them. */
+ onMarkers?:(markers:MarkerScreen[])=>void;
 }
+/** A point to track on screen (a muscle's origin or insertion). `parts`: structures that may cover it without hiding it. */
+export interface Marker {id:string;pos:[number,number,number];part:number;parts:readonly number[]}
+export interface MarkerScreen {id:string;x:number;y:number;visible:boolean}
 
 // Each system has: LOD0 + LOD1 opaque meshes (draw parts with opacity 1), a ghost depth pre-pass and a ghost colour
 // pass (both on LOD1) that draw only translucent parts. The pre-pass keeps the nearest translucent surface, so ghosts
@@ -119,7 +127,7 @@ export class Viewer {
    shader.vertexShader=VERTEX_HEAD+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n'+vertexBody('transformed'));
    shader.fragmentShader='uniform vec3 accent;\n'+FRAGMENT_HEAD+shader.fragmentShader
     .replace('#include <clipping_planes_fragment>','#include <clipping_planes_fragment>\nif(vPart.r<.5||vPart.b<.996)discard;\n'+MODESTY_DISCARD)
-    .replace('#include <color_fragment>','#include <color_fragment>\nfloat sel=step(.5,vPart.g);diffuseColor.rgb=mix(diffuseColor.rgb,accent*.42,sel*.9);')
+    .replace('#include <color_fragment>','#include <color_fragment>\nfloat sel=step(.75,vPart.g);float ctx=step(.25,vPart.g)-sel;diffuseColor.rgb=mix(diffuseColor.rgb,accent*.42,sel*.9);diffuseColor.rgb=mix(diffuseColor.rgb,vec3(1.,.74,.36),ctx*.38);')
     // Fresnel rim so overlapping structures separate; brighter and cyan on the selection.
     .replace('#include <opaque_fragment>','float rimF=pow(1.-clamp(abs(dot(normal,normalize(vViewPosition))),0.,1.),3.);\noutgoingLight+=mix(vec3(.16,.17,.19),accent*.4,sel)*rimF;\n#include <opaque_fragment>');
   };
@@ -177,17 +185,17 @@ export class Viewer {
    // Hidden intimate parts stay hidden even when a selection includes them (e.g. stepping out to a region).
    // Cover parts close the skin where the genital skin was cut out; they only exist while that skin is hidden.
    const banned=view.showIntimate?p.intimate==='cover':p.intimate==='hide';
-   const layer=view.layer(p.system),selected=!banned&&!!sel?.has(i),inFocus=!banned&&!!focus?.has(i);
-   const visible=!banned&&(layer!=='off'||selected||inFocus)&&!(skinSolid&&p.system!=='integumentary');
+   const layer=view.layer(p.system),selected=!banned&&!!sel?.has(i),inFocus=!banned&&!!focus?.has(i),inContext=!banned&&!selected&&!!view.context?.has(i);
+   const visible=!banned&&(layer!=='off'||selected||inFocus||inContext)&&!(skinSolid&&p.system!=='integumentary');
    const base=layer==='on'?1:FADED_ALPHA;
-   const alpha=selected||inFocus?1:focus?Math.min(base,FADED_ALPHA):sel?Math.min(base,DIM_ALPHA):base;
-   const pickable=!banned&&(focus?inFocus:selected||layer==='on');
-   d[i*4]=visible?255:0;d[i*4+1]=selected?255:0;d[i*4+2]=Math.round(alpha*255);d[i*4+3]=pickable?255:0;
+   const alpha=selected||inFocus||inContext?1:focus?Math.min(base,FADED_ALPHA):sel?Math.min(base,DIM_ALPHA):base;
+   const pickable=!banned&&(focus?inFocus:selected||inContext||layer==='on');
+   d[i*4]=visible?255:0;d[i*4+1]=selected?255:inContext?110:0;d[i*4+2]=Math.round(alpha*255);d[i*4+3]=pickable?255:0;
    const f=flags.get(p.system)??{opaque:false,ghost:false,pickable:false};
    if(visible&&alpha>=.996)f.opaque=true;if(visible&&alpha<.996)f.ghost=true;if(pickable)f.pickable=true;flags.set(p.system,f);
   });
   for(const [id,m] of this.systems)Object.assign(m,flags.get(id)??{opaque:false,ghost:false,pickable:false});
-  this.stateTexture.needsUpdate=true;this.applyVisibility();
+  this.stateTexture.needsUpdate=true;this.markersStale=true;this.applyVisibility();
  }
 
  /** Systems with nothing to draw in a pass skip that pass entirely: no draw call, no vertex work. */
@@ -278,6 +286,28 @@ export class Viewer {
  };
  setPixelRatio(dpr:number){this.renderer.setPixelRatio(Math.min(devicePixelRatio,dpr));if(this.stats)this.stats.extra.dpr=`${this.renderer.getPixelRatio()}`;this.resize();}
 
+ // ---------- markers (screen-space pins over 3D points) ----------
+ private markers:Marker[]=[];private markerVisible=new Map<string,boolean>();private markersStale=false;
+ /** Track these points on screen; null clears. Occlusion is checked when the camera comes to rest. */
+ setMarkers(markers:Marker[]|null){this.markers=markers??[];this.markerVisible.clear();this.markersStale=true;this.dirty=true;if(!this.markers.length)this.events.onMarkers?.([]);}
+ private emitMarkers(atRest:boolean){
+  if(!this.markers.length||!this.events.onMarkers)return;
+  const w=this.host.clientWidth,h=this.host.clientHeight,o=this.worldOffset,v=new T.Vector3();
+  const out:MarkerScreen[]=this.markers.map(m=>{
+   v.set(m.pos[0]+o[m.part*3],m.pos[1]+o[m.part*3+1],m.pos[2]+o[m.part*3+2]).project(this.camera);
+   const x=(v.x+1)/2*w,y=(1-v.y)/2*h,onScreen=v.z<1&&x>=0&&x<=w&&y>=0&&y<=h;
+   // At rest, a pin is hidden when something other than its own muscle and bones is drawn in front of it.
+   if(atRest&&this.ready&&onScreen&&(this.markersStale||!this.markerVisible.has(m.id))){
+    const hit=this.picker.pick(this.renderer,this.camera,x,y,w,h);
+    // See-through (dimmed or faded) structures in front don't hide a pin; only solid ones do.
+    this.markerVisible.set(m.id,hit<0||m.parts.includes(hit)||this.stateData[hit*4+2]<254);
+   }
+   return {id:m.id,x,y,visible:onScreen&&(this.markerVisible.get(m.id)??true)};
+  });
+  if(atRest)this.markersStale=false;else this.markersStale=true;
+  this.events.onMarkers(out);
+ }
+
  private wasMoving=false;private away=false;
  private checkAway(){
   const p=this.rig.pose,h=this.rig.home;
@@ -293,10 +323,10 @@ export class Viewer {
    this.applyExplode(a.from+(a.to-a.from)*e);if(t>=1)this.explodeAnim=null;
   }
   if(this.rig.update(dt))this.dirty=true;
-  const moving=this.rig.moving;if(moving!==this.wasMoving){this.wasMoving=moving;this.applyVisibility();if(!moving)this.checkAway();}
+  const moving=this.rig.moving;if(moving!==this.wasMoving){this.wasMoving=moving;this.applyVisibility();if(!moving){this.checkAway();this.dirty=true;}}
   if(this.stats)this.stats.extra.lod=`${this.lod}${this.lod==='auto'?' → '+(moving?'low':'full'):''}`;
   let cpu=0;const render=this.dirty;
-  if(render){const t=performance.now();this.renderer.render(this.scene,this.camera);cpu=performance.now()-t;this.dirty=false;}
+  if(render){const t=performance.now();this.renderer.render(this.scene,this.camera);cpu=performance.now()-t;this.dirty=false;this.emitMarkers(!moving);}
   this.stats?.frame(now,render,cpu,this.renderer);
  };
 

@@ -1,14 +1,14 @@
 import {useEffect, useState} from 'react';
-import {Hand, Layers, Move3d} from 'lucide-react';
+import {BookmarkPlus, Hand, Layers, Move3d} from 'lucide-react';
 import {useAtlas} from '../store';
 import {useT} from '../i18n';
 import type {Key} from '../i18n';
 import {haptic} from './haptics';
 import './ui.css';
 
-const STEPS:{key:Key;Icon:typeof Hand}[]=[{key:'tips.tap',Icon:Hand},{key:'tips.move',Icon:Move3d},{key:'tips.layers',Icon:Layers}];
+const STEPS:{key:Key;Icon:typeof Hand}[]=[{key:'tips.tap',Icon:Hand},{key:'tips.move',Icon:Move3d},{key:'tips.layers',Icon:Layers},{key:'tips.study',Icon:BookmarkPlus}];
 
-/** Three first-run tips over the model, shown once after the splash. Selecting a structure counts as having got the idea. */
+/** Four first-run tips over the model, shown once after the splash. Selecting a structure counts as having got the idea. */
 export default function Tips({ready}:{ready:boolean}){
  const t=useT();
  const seen=useAtlas(s=>s.settings.tipsSeen);

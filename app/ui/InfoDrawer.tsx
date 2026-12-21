@@ -1,10 +1,13 @@
 import {useEffect, useId, useRef, useState, type CSSProperties} from 'react';
-import {ArrowUpLeft, Expand, Focus, X} from 'lucide-react';
+import {ArrowUpLeft, BookmarkPlus, Expand, Focus, X} from 'lucide-react';
 import {explodeTarget, useAtlas, type Selection} from '../store';
 import {SYSTEMS, type SystemId} from '../anatomy';
 import {breadcrumb, explanationFor, systemsOf, type Crumb} from '../atlas-index';
 import {localizeExplanation, useConceptName, useLanguage, useSystemName, useT} from '../i18n';
 import {haptic} from './haptics';
+import MuscleCard from './MuscleCard';
+import type {CardView} from '../study/cards';
+import {entitled} from '../entitlements';
 import './ui.css';
 
 // Wide = side drawer (tablet, landscape phone). Everything else = bottom sheet.
@@ -27,7 +30,7 @@ function useWide(){
  return wide;
 }
 
-export default function InfoDrawer(){
+export default function InfoDrawer({card}:{card:CardView|null}){
  const index=useAtlas(s=>s.index);
  const selection=useAtlas(s=>s.selection);
  const selectConcept=useAtlas(s=>s.selectConcept);
@@ -42,6 +45,7 @@ export default function InfoDrawer(){
  const explodeStart=useAtlas(s=>s.explodeStart);
  const setExplodeAmount=useAtlas(s=>s.setExplodeAmount);
  const explodeEnd=useAtlas(s=>s.explodeEnd);
+ const setAdding=useAtlas(s=>s.setAdding);
  const t=useT();
  const lang=useLanguage();
  const conceptName=useConceptName();
@@ -190,6 +194,8 @@ export default function InfoDrawer(){
      })}
     </nav>
 
+    {card&&<MuscleCard view={card}/>}
+
     {explanation.text&&(
      <section>
       <h3 className="id-h">
@@ -254,6 +260,11 @@ export default function InfoDrawer(){
      {target&&(
       <button type="button" className="id-action" disabled={!!explode} onClick={()=>{explodeStart(target);haptic.medium();}}>
        <Expand size={18}/>{t('explode.start')}
+      </button>
+     )}
+     {entitled('studySets')&&concept.id!=='body'&&!concept.id.startsWith('system:')&&(
+      <button type="button" className="id-action" onClick={()=>{setAdding(concept.id);haptic.light();}}>
+       <BookmarkPlus size={18}/>{t('add.button')}
       </button>
      )}
     </footer>

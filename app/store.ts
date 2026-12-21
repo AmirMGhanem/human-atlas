@@ -2,6 +2,7 @@ import {create} from 'zustand';
 import {persist} from 'zustand/middleware';
 import type {SystemId} from './anatomy';
 import type {AtlasIndex} from './atlas-index';
+import type {CardIndex} from './study/cards';
 
 // The whole app's mutable state. Viewer subscribes and renders; UI reads and calls actions. Keep it small.
 
@@ -44,10 +45,12 @@ export interface Settings {
  language:Language;
  /** First-run tips were shown and dismissed. Reset settings shows them again. */
  tipsSeen:boolean;
+ /** The study sets sheet was opened once; until then its button carries a "new" dot. */
+ studySeen:boolean;
 }
 // First launch follows the device language (WKWebView reports Hebrew on Hebrew devices; Info.plist declares en + he).
 const deviceLanguage=():Language=>typeof navigator!=='undefined'&&navigator.language?.toLowerCase().startsWith('he')?'he':'en';
-export const DEFAULT_SETTINGS:Settings={body:'male',showIntimate:false,showLatin:true,haptics:true,motion:'system',quality:'balanced',language:deviceLanguage(),tipsSeen:false};
+export const DEFAULT_SETTINGS:Settings={body:'male',showIntimate:false,showLatin:true,haptics:true,motion:'system',quality:'balanced',language:deviceLanguage(),tipsSeen:false,studySeen:false};
 
 /** Selected concept plus the hierarchy path it was reached by (root 'body' → concept). */
 export interface Selection {concept:string;path:string[]}
@@ -61,10 +64,28 @@ export const EXPLODE_CLOSE_MS=450;
 /** Screen space covered by floating UI (CSS px). The camera frames selections in what remains. */
 export interface Insets {right:number;bottom:number;left:number}
 
-export type Sheet='settings'|'credits'|'search';
+export type Sheet='settings'|'credits'|'search'|'study';
+
+/** Flashcard session over one study set: the remaining queue (concept ids) and whether the answer is showing. */
+export interface Review {setId:string;queue:string[];done:number;total:number;revealed:boolean}
 
 interface State {
  index:AtlasIndex|null;
+ /** Muscle cards, loaded after the anatomy. */
+ cards:CardIndex|null;
+ setCards:(cards:CardIndex|null)=>void;
+ /** Concept waiting for a study set to be picked (the Add to set picker is open). */
+ adding:string|null;
+ setAdding:(concept:string|null)=>void;
+ /** Set whose structures are all highlighted on the body. */
+ showingSet:string|null;
+ showSet:(id:string|null)=>void;
+ review:Review|null;
+ startReview:(setId:string,queue:string[])=>void;
+ reveal:()=>void;
+ /** Next card; `again` puts the current one back a few cards later. */
+ nextCard:(again:boolean,gap:number)=>void;
+ endReview:()=>void;
  layers:Record<LayerGroupId,LayerState>;
  isolated:LayerGroupId|null;
  selection:Selection|null;
@@ -85,6 +106,9 @@ interface State {
  clearSelection:()=>void;
  setInsets:(insets:Partial<Insets>)=>void;
  frame:()=>void;
+ /** Fly to these parts (an attachment, a nerve) without changing the selection; cleared by the next selection. */
+ frameTarget:number[]|null;
+ frameOn:(parts:number[])=>void;
  resetView:()=>void;
  /** Pull apart the group a selection belongs to (see explodeTarget). */
  explodeStart:(concept:string)=>void;
@@ -100,23 +124,40 @@ interface State {
 }
 
 export const useAtlas=create<State>()(persist((set,get)=>({
- index:null,layers:{...DEFAULT_LAYERS},isolated:null,selection:null,insets:{right:0,bottom:0,left:0},frameNonce:0,resetNonce:0,explode:null,
+ index:null,cards:null,adding:null,showingSet:null,review:null,layers:{...DEFAULT_LAYERS},isolated:null,selection:null,insets:{right:0,bottom:0,left:0},frameNonce:0,resetNonce:0,explode:null,
 
  setIndex:index=>set({index}),
+ setCards:cards=>set({cards}),
+ setAdding:adding=>set({adding}),
+ showSet:id=>{set({showingSet:id,selection:null});get().explodeEnd();},
+ startReview:(setId,queue)=>{
+  if(!queue.length)return;get().explodeEnd();
+  set(s=>({review:{setId,queue,done:0,total:queue.length,revealed:false},sheet:null,showingSet:null,selection:null,frameNonce:s.frameNonce+1}));
+ },
+ reveal:()=>set(s=>s.review?{review:{...s.review,revealed:true}}:s),
+ nextCard:(again,gap)=>set(s=>{
+  const r=s.review;if(!r)return s;
+  const [cur,...rest]=r.queue;
+  const queue=again&&cur?[...rest.slice(0,gap),cur,...rest.slice(gap)]:rest;
+  return {review:{...r,queue,done:again?r.done:r.done+1,revealed:false},frameNonce:s.frameNonce+1};
+ }),
+ endReview:()=>set(s=>({review:null,frameNonce:s.frameNonce+1})),
  // on ↔ faded; an isolated-off layer comes back on.
  toggleLayer:id=>set(s=>({isolated:null,layers:{...s.layers,[id]:s.layers[id]==='on'?'faded':'on'}})),
  isolateLayer:id=>set(s=>s.isolated===id?{isolated:null,layers:{...DEFAULT_LAYERS}}:{isolated:id,layers:Object.fromEntries(LAYER_GROUPS.map(g=>[g.id,g.id===id?'on':'off'])) as Record<LayerGroupId,LayerState>}),
  showAllLayers:()=>set({isolated:null,layers:{...DEFAULT_LAYERS}}),
 
- selectPart:part=>{const p=get().index?.atlas.parts[part];if(!p)return;set(s=>({selection:{concept:p.concept,path:p.path},frameNonce:s.frameNonce+1}));},
+ selectPart:part=>{const p=get().index?.atlas.parts[part];if(!p)return;set(s=>({selection:{concept:p.concept,path:p.path},showingSet:null,frameTarget:null,frameNonce:s.frameNonce+1}));},
  selectConcept:(concept,path)=>{
   if(concept==='body'){get().clearSelection();get().resetView();return;}
-  const at=path.indexOf(concept);set(s=>({selection:{concept,path:at>=0?path.slice(0,at+1):[...path,concept]},frameNonce:s.frameNonce+1}));
+  const at=path.indexOf(concept);set(s=>({selection:{concept,path:at>=0?path.slice(0,at+1):[...path,concept]},showingSet:null,frameTarget:null,frameNonce:s.frameNonce+1}));
  },
  stepOut:()=>{const sel=get().selection;if(!sel)return;const parent=sel.path.at(-2);if(!parent)get().clearSelection();else get().selectConcept(parent,sel.path);},
- clearSelection:()=>{set({selection:null});get().explodeEnd();},
+ clearSelection:()=>{set({selection:null,showingSet:null});get().explodeEnd();},
  setInsets:insets=>set(s=>{const next={...s.insets,...insets};return next.right===s.insets.right&&next.bottom===s.insets.bottom&&next.left===s.insets.left?s:{insets:next};}),
- frame:()=>set(s=>({frameNonce:s.frameNonce+1})),
+ frame:()=>set(s=>({frameTarget:null,frameNonce:s.frameNonce+1})),
+ frameTarget:null,
+ frameOn:parts=>set(s=>({frameTarget:parts,frameNonce:s.frameNonce+1})),
  resetView:()=>{get().explodeEnd();set(s=>({resetNonce:s.resetNonce+1}));},
  explodeStart:concept=>{if(get().explode)return;set({explode:{concept,amount:EXPLODE_DEFAULT,animate:true}});},
  setExplodeAmount:amount=>set(s=>s.explode&&!s.explode.closing?{explode:{...s.explode,amount,animate:false}}:s),
@@ -130,7 +171,7 @@ export const useAtlas=create<State>()(persist((set,get)=>({
  settings:{...DEFAULT_SETTINGS},
  // Switching body invalidates the index and selection; page.tsx reloads the atlas for the new body.
  setSetting:(key,value)=>set(s=>key==='body'&&value!==s.settings.body
-  ?{settings:{...s.settings,[key]:value},index:null,selection:null,explode:null,isolated:null,layers:{...DEFAULT_LAYERS}}
+  ?{settings:{...s.settings,[key]:value},index:null,cards:null,selection:null,explode:null,review:null,showingSet:null,isolated:null,layers:{...DEFAULT_LAYERS}}
   :{settings:{...s.settings,[key]:value}}),
  resetSettings:()=>set(s=>s.settings.body===DEFAULT_SETTINGS.body?{settings:{...DEFAULT_SETTINGS}}:{settings:{...DEFAULT_SETTINGS},index:null,selection:null,isolated:null,layers:{...DEFAULT_LAYERS}}),
  sheet:null,

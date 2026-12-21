@@ -4,7 +4,8 @@ How to try it:
 1. Tap any structure on the body to open its details (name, Latin term, explanation).
 2. Tap the layers button on the left to fade layers; long-press a layer to isolate it.
 3. New in 1.1: open a structure such as the skull (search, top right) and tap Explode in its details panel. Drag the slider to spread the parts; Done puts them back.
-4. Open Settings (gear, top right) to change the language (English or Hebrew) and other preferences.
+4. New in 1.2: tap a muscle (for example the shoulder muscles) to see its muscle card: origin, insertion, nerve, blood supply and action, with pins on the model. Tap "Add to set" in its details panel, then open Study sets (book icon, top right) to see the set, add notes, and tap Review to quiz yourself on the model. Share creates a plain text message containing the set; Import accepts that message. Sets are stored only on the device.
+5. Open Settings (gear, top right) to change the language (English or Hebrew) and other preferences.
 
 Settings → "Show intimate anatomy" is off by default. When it is on, the untextured anatomical model shows external genitalia for educational completeness. It is never shown unless the user turns it on.
 

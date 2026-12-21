@@ -135,6 +135,27 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
 - **Top bar**: search, plus a reset-view button that appears once the camera rests away from home (`onAway`) or something is selected.
 - **Tips**: three first-run cards (tap, move, layers), persisted as `settings.tipsSeen`; selecting anything counts as done.
 
+## Study (muscle cards, study sets, review, sharing)
+
+- **Cards**: `data/muscles/cards.json` (authored, see its README) → `scripts/build-cards.mjs` → `public/atlas/male/cards.json`, one card
+  per muscle with its parts per side. Attachment pins come from the source meshes: muscle vertices within an adaptive distance of the
+  origin/insertion bones (spatial hash), split at the muscle's long axis when one bone is both; the pin is the contact point nearest the
+  contacts' centroid. `app/study/cards.ts` maps parts to cards; a concept shows a card when all its parts belong to one.
+- **On the body**: the card's attachment bones get the context tint (state texture G = 110 → warm tint in the shader). Pins are DOM
+  elements placed by `viewer.setMarkers` / `onMarkers`; at rest each pin is hidden when a solid part other than its muscle covers it
+  (picked at the pin's pixel; faded or translucent parts don't count).
+- **Atlas fix**: anything IS-A "muscle organ" (FMA5022) is filed under muscles (`build-atlas.mjs`), so tibialis, fibularis and others no
+  longer show with bones.
+- **Study sets** (`app/study/sets.ts`): Zustand persisted to Capacitor Preferences (UserDefaults; localStorage on the web), written to a
+  backup key first and read back from it if the main copy is damaged; `migrateStudy` repairs anything malformed. Limits: 100 sets, 500
+  structures each.
+- **Review** (`app/study/leitner.ts`): five Leitner boxes (0/1/3/7/14 days). Again → box 0 and the card comes back three cards later;
+  Shaky → at least box 1, due tomorrow; Knew it → next box. During review the camera frames each structure above the answer panel and
+  taps on the model are ignored.
+- **Sharing** (`app/study/share.ts`): `BE1-` + base64url JSON of the set's name, FMA ids and (optionally) notes, inside a plain message
+  with the App Store link. No server; import finds the code anywhere in pasted text and skips ids this version doesn't know.
+- **Pro readiness**: `app/entitlements.ts` lists the features a future Pro unlock could cover; `entitled()` always returns true today.
+
 ## Camera (`app/camera-rig.ts`)
 
 Replaces OrbitControls. Pose = target + yaw/pitch/distance.

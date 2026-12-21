@@ -7,9 +7,10 @@
   },
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 3016",
-    "atlas": "node scripts/build-atlas.mjs && node scripts/validate-atlas.mjs",
+    "atlas": "node scripts/build-atlas.mjs && node scripts/build-cards.mjs && node scripts/validate-atlas.mjs",
     "build": "npm run atlas && npm run licenses && vite build",
     "check": "tsc --noEmit",
+    "test": "vitest run",
     "licenses": "node scripts/build-licenses.mjs"
   },
   "dependencies": {
@@ -17,6 +18,7 @@
     "@capacitor/core": "8.5.3",
     "@capacitor/haptics": "8.0.2",
     "@capacitor/ios": "8.5.3",
+    "@capacitor/preferences": "8.0.2",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
     "lucide-react": "1.31.0",
@@ -41,7 +43,8 @@
     "meshoptimizer": "^1.2.0",
     "tailwindcss": "4.2.1",
     "typescript": "5.9.3",
-    "vite": "8.0.13"
+    "vite": "8.0.13",
+    "vitest": "4.1.12"
   },
   "type": "module",
   "license": "MIT"

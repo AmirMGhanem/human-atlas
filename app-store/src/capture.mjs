@@ -30,6 +30,26 @@ const shots={
   await settle(p,1400);
   await store(p,m=>m.useAtlas.getState().setExplodeAmount(.7));await settle(p,900);
  }},
+ // Muscle card with attachment pins (1.2). The drawer scrolls to the card on a phone.
+ card:{run:async p=>{
+  await select(p,'FMA32544');
+  await p.evaluate(()=>{const b=document.querySelector('.id-body');const c=document.querySelector('.mc');if(b&&c)b.scrollTop=c.offsetTop-b.offsetTop-8;});
+  await settle(p,900);
+ }},
+ // A study set mid-way through the term (1.2).
+ studyset:{run:async p=>{
+  await seedSet(p);
+  await store(p,m=>m.useAtlas.getState().openSheet('study'));await settle(p,500);
+  await p.evaluate(()=>document.querySelector('.sd-set').click());await settle(p,900);
+ }},
+ // Review on the model, answer revealed (1.2).
+ review:{run:async p=>{
+  const id=await seedSet(p);
+  // On a device the review bar sits below the status bar; give the capture the same top inset so it clears the island.
+  if(!pad)await p.addStyleTag({content:'.rv-top{top:62px!important}'});
+  await p.evaluate(id=>window.__store.getState().startReview(id,window.__study.getState().sets.find(s=>s.id===id).items.map(i=>i.concept).reverse()),id);await settle(p,2200);
+  await p.evaluate(()=>document.querySelector('.rv-btn.is-primary').click());await settle(p,1200);
+ }},
  skeleton:{run:async p=>{
   await store(p,m=>m.useAtlas.getState().isolateLayer('bones'));
   await openPanel(p);
@@ -39,6 +59,21 @@ const shots={
   await scene(p,{layers:{arterial:'on',venous:'on',cardiac:'on',nervous:'on',integumentary:'faded'},alpha:{integumentary:.18},tint:{integumentary:'#4DD0E1'},frame:[.35,1],yaw:.3,zoom:pad?.68:.58});
  }},
 };
+// A realistic shoulder/arm set: a few known, a few shaky, the rest new, with notes.
+async function seedSet(p){
+ return p.evaluate(()=>{
+  const st=window.__study.getState(),s=window.__store.getState(),day=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
+  const id=st.createSet('Upper limb – midterm');
+  const d=new Date(Date.now()+12*864e5);st.setExam(id,d.toISOString().slice(0,10));
+  const names=['right supraspinatus','right infraspinatus','right teres minor','subscapularis','acromial part of right deltoid','long head of right biceps brachii','right brachialis','right coracobrachialis','right brachioradialis','lateral head of right triceps brachii'];
+  const ids=[];for(const n of names){const c=s.index.atlas.concepts.find(c=>c.name===n||c.name==='right '+n);if(c){st.addItem(id,c.id);ids.push(c.id);}}
+  ids.slice(0,4).forEach(c=>{st.grade(id,c,'knew');st.grade(id,c,'knew');});
+  ids.slice(4,6).forEach(c=>st.grade(id,c,'shaky'));
+  st.setNote(id,ids[0],'Starts abduction; deltoid takes over after ~15°');
+  st.setNote(id,ids[5],'Crosses the shoulder and the elbow');
+  return id;
+ });
+}
 const b=await launch();
 for(const [name,shot] of Object.entries(shots)){
  if(only&&!only.split(',').includes(name))continue;

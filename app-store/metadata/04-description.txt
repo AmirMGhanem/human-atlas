@@ -2,6 +2,10 @@ Body Explorer is a 3D atlas of the human body that fits in your pocket. Turn it,
 
 More than 2,000 individually selectable structures, from the largest bones to the smallest nerve branches, all rendered in real time on your iPhone or iPad.
 
+STUDY FOR YOUR EXAM
+Every muscle has a card with its origin, insertion, nerve, blood supply and action, in English and Hebrew. Pins show where it attaches, and the bones it attaches to light up on the model.
+Save structures into study sets, add your own notes, then review them on the 3D body: the app shows a structure, you name it, and the ones you miss come back sooner. Share a set with classmates as a simple message, with no account needed.
+
 TAP TO LEARN
 Tap any part to see its name, its Latin term, the systems it belongs to and a short explanation of what it does. Step out to the region it sits in, or step in to the parts it contains.
 
@@ -9,7 +13,7 @@ TAKE IT APART
 Explode the skull, the heart or any part of the body and watch its pieces drift apart, like an exploded diagram you can turn in your hand. Set the spread with a slider and tap any piece to learn what it is.
 
 FIND ANYTHING
-Search all 3,400 structures by their English, Hebrew or Latin name and fly straight to them.
+Search all 3,400 structures by their English, Hebrew or Latin name and fly straight to them. Search an attachment, such as "greater tubercle", to find the muscles that attach there.
 
 PEEL BACK THE LAYERS
 Skin, muscles, arteries, veins, nerves, bones, ligaments and organs each have their own layer. Fade any of them to glass to see what lies beneath, or long-press a layer to see that system on its own.
@@ -25,7 +29,7 @@ MADE FOR STUDYING
 • Intimate anatomy is hidden by default and can be turned on in Settings
 
 OFFLINE AND PRIVATE
-Everything runs on your device. No account, no ads, no tracking, and nothing is collected. It works on a plane, in a lecture hall or anywhere without a signal.
+Everything runs on your device, including your study sets and notes. No account, no ads, no tracking, and nothing is collected. It works on a plane, in a lecture hall or anywhere without a signal.
 
 Built on open scientific data: BodyParts3D (© The Database Center for Life Science, CC BY 4.0). Full credits are in Settings.
 

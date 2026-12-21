@@ -16,6 +16,7 @@ export default function SearchSheet(){
  const conceptName=useConceptName();
  const systemName=useSystemName();
  const index=useAtlas(s=>s.index);
+ const cards=useAtlas(s=>s.cards);
  const open=useAtlas(s=>s.sheet==='search');
  const openSheet=useAtlas(s=>s.openSheet);
  const selectConcept=useAtlas(s=>s.selectConcept);
@@ -25,7 +26,7 @@ export default function SearchSheet(){
  const inputRef=useRef<HTMLInputElement>(null);
  const titleId=useId(),listId=useId();
 
- const searchIndex=useMemo(()=>index?buildSearch(index):null,[index]);
+ const searchIndex=useMemo(()=>index?buildSearch(index,cards):null,[index,cards]);
  const hits=useMemo(()=>searchIndex?(query.trim()?search(searchIndex,query,{showIntimate}):suggestions(searchIndex)):[],[searchIndex,query,showIntimate]);
 
  useEffect(()=>{
@@ -81,7 +82,7 @@ export default function SearchSheet(){
        const sys=SYSTEMS.find(s=>s.id===systemsOf(index,hit.concept)[0]);
        const name=conceptName(hit.concept);
        // Secondary line: Latin when shown, otherwise the English name under a Hebrew one.
-       const sub=showLatin&&hit.concept.latin?hit.concept.latin:lang==='he'&&hit.concept.he?displayName(hit.concept.name):'';
+       const sub=hit.via?t(hit.via==='origin'?'card.origin':'card.insertion'):showLatin&&hit.concept.latin?hit.concept.latin:lang==='he'&&hit.concept.he?displayName(hit.concept.name):'';
        return (
         <li key={hit.concept.id}>
          <button type="button" className={typed?'sr-row':'sr-chip'} style={{'--c':sys?.color} as CSSProperties} onClick={()=>pick(hit)}>

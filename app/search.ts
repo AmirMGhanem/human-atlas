@@ -1,10 +1,12 @@
 import type {AtlasIndex} from './atlas-index';
 import type {AtlasConcept} from './atlas';
+import type {CardIndex} from './study/cards';
 
 // Concept search over English, Hebrew and Latin names. Built once per atlas; a query is a linear scan (~3.5k concepts).
 
-export interface SearchHit {concept:AtlasConcept;path:string[]}
-interface Entry {concept:AtlasConcept;keys:string[];path:string[];intimate:boolean}
+/** `via`: the hit matched a muscle's attachment rather than its name ("greater tubercle" → supraspinatus). */
+export interface SearchHit {concept:AtlasConcept;path:string[];via?:'origin'|'insertion'}
+interface Entry {concept:AtlasConcept;keys:string[];path:string[];intimate:boolean;origin?:string[];insertion?:string[]}
 export interface SearchIndex {entries:Entry[];byName:Map<string,Entry>}
 
 /** Lower case, no Hebrew points or Latin diacritics, one space between words. */
@@ -15,7 +17,7 @@ const sharedPrefix=(paths:string[][])=>{
  return paths[0].slice(0,n);
 };
 
-export function buildSearch(index:AtlasIndex):SearchIndex{
+export function buildSearch(index:AtlasIndex,cards?:CardIndex|null):SearchIndex{
  const parts=index.atlas.parts,entries:Entry[]=[];
  for(const c of index.atlas.concepts){
   // Whole systems are the layer panel's job; listing them here would also duplicate names ("Heart" the system and the organ).
@@ -27,13 +29,19 @@ export function buildSearch(index:AtlasIndex):SearchIndex{
   const keys=[c.name,c.he,c.latin].filter((k):k is string=>!!k).map(norm);
   entries.push({concept:c,keys,path,intimate:c.parts.every(i=>parts[i].intimate==='hide')});
  }
- return {entries,byName:new Map(entries.map(e=>[e.concept.name.toLowerCase(),e]))};
+ const byName=new Map(entries.map(e=>[e.concept.name.toLowerCase(),e]));
+ // Muscle cards add their attachments as secondary keys on the muscle's own (side-less) entry.
+ for(const card of cards?.cards??[]){
+  const e=byName.get(card.key)??byName.get(card.key+' muscle');if(!e)continue;
+  e.origin=[card.origin.en,card.origin.he].map(norm);e.insertion=[card.insertion.en,card.insertion.he].map(norm);
+ }
+ return {entries,byName};
 }
 
 /** Best matches first: whole name, then whole first word, then name start, then a word start, then anywhere; shorter names win ties. */
 export function search(s:SearchIndex,query:string,{showIntimate,limit=40}:{showIntimate:boolean;limit?:number}):SearchHit[]{
  const q=norm(query);if(!q)return [];
- const scored:{e:Entry;score:number}[]=[];
+ const scored:{e:Entry;score:number;via?:SearchHit['via']}[]=[];
  for(const e of s.entries){
   if(e.intimate&&!showIntimate)continue;
   let best=Infinity;
@@ -43,9 +51,15 @@ export function search(s:SearchIndex,query:string,{showIntimate,limit=40}:{showI
    const rank=k===q?0:at===0&&wholeWord?1:at===0?2:wholeWord?3:k[at-1]===' '?4:5;
    best=Math.min(best,rank*1000+k.length);
   }
-  if(best<Infinity)scored.push({e,score:best});
+  // Attachment text only counts for a whole word or a word start, and ranks below every name match.
+  let via:SearchHit['via'];
+  if(best===Infinity&&q.length>=4)for(const end of ['origin','insertion'] as const)for(const k of e[end]??[]){
+   const at=k.indexOf(q);if(at<0||(at>0&&k[at-1]!==' '))continue;
+   const score=6000+(end==='insertion'?0:1)*100+k.length;if(score<best){best=score;via=end;}
+  }
+  if(best<Infinity)scored.push({e,score:best,via});
  }
- return scored.sort((a,b)=>a.score-b.score).slice(0,limit).map(({e})=>({concept:e.concept,path:e.path}));
+ return scored.sort((a,b)=>a.score-b.score).slice(0,limit).map(({e,via})=>via?{concept:e.concept,path:e.path,via}:{concept:e.concept,path:e.path});
 }
 
 /** Starting points shown before anything is typed (English source names). */

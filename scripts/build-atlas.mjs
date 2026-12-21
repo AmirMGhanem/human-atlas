@@ -33,7 +33,11 @@ function bodyParts3D(){
  const tree=kind=>{const parent=new Map(),name=new Map();for(const [a,an,b,bn] of table(`${kind}_inclusion_relation_list.txt`)){parent.set(b,a);name.set(a,an);name.set(b,bn);}return {parent,name};};
  const isa=tree('isa'),partof=tree('partof');
  // The source files the brain's ventricles (lateral, third, fourth) under the heart; they belong to the nervous system.
- const system=p=>p.system==='cardiac'&&/^(left |right )?(lateral|third|fourth) ventricle$/i.test(p.name)?'nervous':p.system;
+ // It also files some skeletal muscles (tibialis anterior, fibularis, subscapularis, levator scapulae, tensor fasciae latae,
+ // the pharyngeal muscles) under bones, connective tissue or airway; anything IS-A "muscle organ" goes to the muscle layer.
+ const isMuscle=id=>{for(let c=id,hops=0;c&&hops<20;c=isa.parent.get(c),hops++)if(c==='FMA5022')return true;return false;};
+ const system=p=>p.system==='cardiac'&&/^(left |right )?(lateral|third|fourth) ventricle$/i.test(p.name)?'nervous'
+  :p.system!=='muscular'&&p.system!=='cardiac'&&isMuscle(p.conceptId)?'muscular':p.system;
  const parts=manifest.parts.map(p=>({...p,system:system(p),concept:p.conceptId,source:chunks[p.chunk]})),partIndex=new Map(parts.map((p,i)=>[p.id,i]));
  const concepts=new Map(manifest.concepts.map(c=>[c.id,{id:c.id,name:c.name,parts:c.elements.map(e=>partIndex.get(e)).filter(i=>i!==undefined).sort((a,b)=>a-b)}]));
 

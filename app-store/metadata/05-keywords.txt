@@ -1,1 +1,1 @@
-anatomy,skeleton,muscles,organs,bones,brain,heart,nerves,medical,nursing,biology,physiology,student
+anatomy,skeleton,muscles,organs,bones,brain,heart,nerves,medical,nursing,physiology,flashcards,exam

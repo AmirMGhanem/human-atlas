@@ -1,6 +1,7 @@
-New in 1.1
-• Explode: pull the skull, the heart or any part of the body apart to see how it fits together. Drag the slider to set the spread, and tap any piece to learn what it is.
-• Search: find any of 3,400 structures by its English, Hebrew or Latin name.
-• A new launch screen, a reset-view button and quick tips for first-time users.
-• The body now fills the screen on iPhone.
-• Fixed: the brain's ventricles were listed under the heart.
+New in 1.2: study tools, free for everyone.
+• Muscle cards: tap a muscle to see its origin, insertion, nerve, blood supply and action, in English and Hebrew. Pins mark where it attaches, and the bones it attaches to light up.
+• Study sets: save structures into sets for each exam, add your own notes, and set an exam date.
+• Review on the model: the app shows a structure, you name it, then mark Again, Shaky or Knew it. Missed structures come back sooner.
+• Share a set with classmates as a message they paste into the app. No account needed.
+• Search by attachment: type "greater tubercle" to find the muscles that attach there.
+• Fixed: tibialis, fibularis and other muscles were listed under bones.

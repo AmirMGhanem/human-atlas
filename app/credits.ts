@@ -27,7 +27,7 @@ export const DATA_SOURCES:DataSource[]=[
   credit:'Latin and Hebrew anatomical terms from Wikidata (wikidata.org), linked by FMA identifiers.',
   license:'CC0 1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/',
   url:'https://www.wikidata.org',
-  usedFor:'Latin terms under structure names, and Hebrew structure names.',
+  usedFor:'Latin terms under structure names, Hebrew structure names, and a cross-check for the muscle cards (origin, insertion, nerve, blood supply, action), which were written and reviewed for this app.',
  },
  {
   id:'human-atlas',title:'Human Atlas (upstream project)',

@@ -133,10 +133,11 @@
 }
 
 .id-action:disabled{opacity:.45}
-/* Three actions on a phone: icon above label keeps each one wide enough to tap. */
-@media (max-width:430px){
+/* Up to four actions on a phone or in the narrow side drawer: icon above label keeps each one wide enough to tap. */
+@media (max-width:520px){
  .id-foot:not(.is-explode) .id-action{flex-direction:column;gap:2px;min-height:52px;padding:4px 6px;font-size:12px}
 }
+.id.is-wide .id-foot:not(.is-explode) .id-action{flex-direction:column;gap:2px;min-height:52px;padding:4px 6px;font-size:12px;min-width:0}
 
 /* Exploded view: the footer becomes a spread slider and Done. */
 .id-foot.is-explode{align-items:center;gap:12px}
@@ -200,6 +201,8 @@
  border:1px solid var(--border);border-radius:50%;background:rgba(38,38,38,.86);color:var(--text-primary);
  -webkit-backdrop-filter:blur(24px) saturate(1.2);backdrop-filter:blur(24px) saturate(1.2);touch-action:manipulation;
 }
+.tb-btn{position:relative}
+.tb-new{position:absolute;top:6px;right:6px;width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px #262626}
 .tb-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .tb-pop{animation:tb-pop 200ms cubic-bezier(.2,.8,.2,1) both}
 @media (prefers-reduced-motion: reduce){.tb-pop{animation-name:ui-fade-in}}
