@@ -1,1 +1,6 @@
-First release. Explore a complete 3D human body offline: tap any structure to learn it, peel back layers, and use the app in English or Hebrew.
+New in 1.1
+• Explode: pull the skull, the heart or any part of the body apart to see how it fits together. Drag the slider to set the spread, and tap any piece to learn what it is.
+• Search: find any of 3,400 structures by its English, Hebrew or Latin name.
+• A new launch screen, a reset-view button and quick tips for first-time users.
+• The body now fills the screen on iPhone.
+• Fixed: the brain's ventricles were listed under the heart.

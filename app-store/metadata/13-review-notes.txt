@@ -3,7 +3,8 @@ Body Explorer is an offline 3D anatomy atlas for education. No account or sign-i
 How to try it:
 1. Tap any structure on the body to open its details (name, Latin term, explanation).
 2. Tap the layers button on the left to fade layers; long-press a layer to isolate it.
-3. Open Settings (gear, top right) to change the language (English or Hebrew) and other preferences.
+3. New in 1.1: open a structure such as the skull (search, top right) and tap Explode in its details panel. Drag the slider to spread the parts; Done puts them back.
+4. Open Settings (gear, top right) to change the language (English or Hebrew) and other preferences.
 
 Settings → "Show intimate anatomy" is off by default. When it is on, the untextured anatomical model shows external genitalia for educational completeness. It is never shown unless the user turns it on.
 
