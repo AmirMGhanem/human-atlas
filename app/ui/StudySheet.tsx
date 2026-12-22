@@ -207,7 +207,7 @@ function SetDetail({set}:{set:StudySet}){
     </div>
    )}
    {playable>=MIN_ROUND&&(
-    <button type="button" className="sd-btn sd-find" onClick={()=>{if(startPractice({kind:'set',id:set.id})){openSheet(null);haptic.medium();}}}>
+    <button type="button" className="sd-btn sd-find" onClick={()=>{if(startPractice({kind:'set',id:set.id})===true){openSheet(null);haptic.medium();}}}>
      <Crosshair size={18} aria-hidden="true"/>{t('ready.find')}
     </button>
    )}

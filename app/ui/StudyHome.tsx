@@ -11,7 +11,9 @@ import {dailyQueue, MIN_ROUND, playableOf, roundSize, sceneSize, startDaily, sta
 import {haptic} from './haptics';
 import './game.css';
 import {toast} from './Toast';
-import {entitled} from '../entitlements';
+import {entitled, practiceLeft} from '../entitlements';
+import {usePro} from '../pro';
+import './pro.css';
 
 const SCENES:(Scene|'mixed')[]=['mixed','muscles','bones','organs','heart','arteries','veins','nerves','joints'];
 export const CATEGORIES:SetCategory[]=['upper-limb','lower-limb','head-neck','trunk','organs','vessels-nerves'];
@@ -29,6 +31,9 @@ export function StudyToday(){
  const streak=streakOf(activity,day);
  const due=useMemo(()=>sets.reduce((n,s)=>n+queue(s.items.filter(i=>index?.concept(i.concept)),'due',day).length,0),[sets,index,day]);
  const todays=daily?.day===day?daily.answers:[];
+ // Free rounds left today (null = unlimited); re-read when a round is played or Pro changes.
+ useStudy(s=>s.practice);usePro(s=>s.pro||!s.available);
+ const left=practiceLeft();
  const total=study?dailyQueue(day).length:0;
  const doneToday=total>0&&todays.length>=total;
  const playable=total>0;
@@ -37,8 +42,9 @@ export function StudyToday(){
 
  const play=()=>{if(startDaily()){openSheet(null);haptic.medium();}};
  const practice=(scene:Scene|'mixed')=>{
-  if(startPractice({kind:'random',scene:scene==='mixed'?undefined:scene})){openSheet(null);haptic.medium();}
-  else toast(t('game.unavailable'));
+  const r=startPractice({kind:'random',scene:scene==='mixed'?undefined:scene});
+  if(r===true){openSheet(null);haptic.medium();}
+  else if(r===false)toast(t('game.unavailable'));
  };
 
  return (
@@ -74,6 +80,12 @@ export function StudyToday(){
      <div className="sh-chips">
       {scenes.map(s=><button key={s} type="button" className="sh-chip" onClick={()=>practice(s)}>{t(`scene.${s}`)}</button>)}
      </div>
+     {left!==null&&(
+      <p className="sh-left">
+       <span>{t('pro.left',{n:left})}</span>
+       <button type="button" onClick={()=>{openSheet('pro');haptic.light();}}>{t('pro.unlimited')}</button>
+      </p>
+     )}
     </section>
    )}
   </>
@@ -140,7 +152,7 @@ export function ReadySetDetail({set,onAdded}:{set:ReadySet;onAdded:(id:string)=>
    <p className="sh-desc">{setText(set.description,lang)}</p>
    <div className="sd-actions">
     {canFind&&(
-     <button type="button" className="sd-btn is-primary" onClick={()=>{if(startPractice({kind:'ready',id:set.id})){openSheet(null);haptic.medium();}}}>
+     <button type="button" className="sd-btn is-primary" onClick={()=>{if(startPractice({kind:'ready',id:set.id})===true){openSheet(null);haptic.medium();}}}>
       <Crosshair size={18} aria-hidden="true"/>{t('ready.find')}
      </button>
     )}

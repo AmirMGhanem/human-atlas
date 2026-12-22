@@ -1,5 +1,6 @@
 import {useAtlas, type Game} from '../store';
 import {useStudy} from '../study/sets';
+import {practiceLeft} from '../entitlements';
 import {today} from '../study/leitner';
 import {DAILY_COUNT, dailyPick, practicePick, sideless, type Findable, type Scene} from '../study/game';
 
@@ -41,8 +42,10 @@ export function sceneSize(scene:Scene){
  return roundSize(pool.filter(f=>f.scene===scene));
 }
 
-export function startPractice(source:Game['source']={kind:'random'}):boolean{
+/** Starts a practice round. 'limit' = today's free rounds are used up: the Pro sheet is opened instead. */
+export function startPractice(source:Game['source']={kind:'random'}):boolean|'limit'{
  const st=useAtlas.getState(),study=st.study;if(!study||!useStudy.getState().hydrated)return false;
+ if(practiceLeft()===0){if(st.game)st.endGame();st.openSheet('pro');return 'limit';}
  let pool:Findable[];
  if(source.kind==='set')pool=playableOf(useStudy.getState().sets.find(s=>s.id===source.id)?.items.map(i=>i.concept)??[]);
  else if(source.kind==='ready')pool=playableOf(study.sets.find(s=>s.id===source.id)?.items??[]);
@@ -51,5 +54,6 @@ export function startPractice(source:Game['source']={kind:'random'}):boolean{
  const queue=practicePick(pool,PRACTICE_COUNT,nameOf,Math.random,scene);
  if(!queue.length)return false;
  st.startGame({mode:'practice',day:today(),source:source.kind==='daily'?{kind:'random'}:source,queue});
+ useStudy.getState().notePractice();
  return true;
 }

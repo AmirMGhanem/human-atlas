@@ -49,9 +49,14 @@ export interface Settings {
  tipsSeen:boolean;
  /** The study sets sheet was opened once; until then its button carries a "new" dot. */
  studySeen:boolean;
+ /** Daily challenge reminder (local notification) and its time, "HH:MM". */
+ reminder:boolean;
+ reminderTime:string;
+ /** The reminder was offered once after a finished daily (whatever the answer), so it isn't offered again. */
+ reminderAsked:boolean;
 }
 // First launch follows the device language (Info.plist declares every supported language, so WKWebView reports it).
-export const DEFAULT_SETTINGS:Settings={body:'male',showIntimate:false,showLatin:true,haptics:true,motion:'system',quality:'balanced',language:deviceLanguage(),tipsSeen:false,studySeen:false};
+export const DEFAULT_SETTINGS:Settings={body:'male',showIntimate:false,showLatin:true,haptics:true,motion:'system',quality:'balanced',language:deviceLanguage(),tipsSeen:false,studySeen:false,reminder:false,reminderTime:'19:00',reminderAsked:false};
 
 /** Selected concept plus the hierarchy path it was reached by (root 'body' → concept). */
 export interface Selection {concept:string;path:string[]}
@@ -65,7 +70,7 @@ export const EXPLODE_CLOSE_MS=450;
 /** Screen space covered by floating UI (CSS px). The camera frames selections in what remains. */
 export interface Insets {right:number;bottom:number;left:number}
 
-export type Sheet='settings'|'credits'|'search'|'study';
+export type Sheet='settings'|'credits'|'search'|'study'|'pro';
 
 /** A "Find it" round. Daily: the day's five structures (progress is also saved in the study store, so a round can be
  *  resumed). Practice: a study set, a ready-made set or a random pick. `phase`: ask = looking · found = tapped it ·

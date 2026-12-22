@@ -172,7 +172,18 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
   doesn't reset the view (its first tap already answered); the header has a reset button.
 - **Rating** (`app/rating.ts`, `RatingPlugin` in `ios/App/App/SceneDelegate.swift`): Apple's prompt after a good round or a review of
   8+ cards, only on device, from the third day of use, after 3 active days, at most once per 120 days (Apple also caps it).
-- **Pro readiness**: `app/entitlements.ts` lists the features a future Pro unlock could cover; `entitled()` always returns true today.
+- **Daily reminder** (`app/reminders.ts`, 1.4): `@capacitor/local-notifications`, no server. 14 days are scheduled
+  ahead and rebuilt on launch, on return to the app, after the daily, and when the time or language changes; today's is
+  skipped once the daily is done. Offered once under a finished daily (iOS asks for permission then); on/off and time in
+  Settings. Tapping it opens today's challenge.
+- **Share image** (`app/ui/shareCard.ts`, 1.4): a 1080×1350 canvas card (squares, score, time, streak, in the
+  player's language) shared through `@capacitor/share` with the text grid; the plain text share is the fallback.
+- **Body Explorer Pro** (`app/pro.ts`, `app/ui/ProSheet.tsx`, 1.4): RevenueCat (`@revenuecat/purchases-capacitor`),
+  entitlement `pro`, offering with `$rc_annual` (7-day free trial) and `$rc_monthly` packages; products
+  `com.burrowcode.bodyexplorer.pro.yearly` / `.monthly`. The public SDK key comes from `VITE_RC_IOS_KEY` at build time.
+  Pro unlocks unlimited "Find it" practice; free users get `FREE_PRACTICE` (3) rounds a day (`entitlements.ts`), the
+  daily challenge never counts. Without a key, on the web, or before the plans load, nothing is limited. The last
+  known Pro state is cached for offline launches.
 
 ## Camera (`app/camera-rig.ts`)
 

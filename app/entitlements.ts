@@ -1,14 +1,27 @@
-// The single seam for a future paid tier. Every study feature asks `entitled(feature)` before it shows itself.
-// Today everything is free, so it always answers true and no paywall exists anywhere in the app.
-// When Pro launches: read the StoreKit purchase (or a redeemed offer code) here, and let the UI show an unlock
-// wherever this returns false. Nothing else in the app needs to know how access is decided.
+import {usePro} from './pro';
+import {useStudy} from './study/sets';
+import {today} from './study/leitner';
 
-export type Feature='muscleCards'|'studySets'|'review'|'share';
+// The single seam for the paid tier. Pro (1.4) unlocks one thing: unlimited "Find it" practice. Everything else, the
+// daily challenge included, is free, and the other features keep their checks so a future Pro can grow here.
+// While purchases can't be offered (no key, web, offline before the first load) nothing is limited.
 
-/** Features that a future Pro tier would cover. Listed so the paywall copy and the checks stay in step. */
-export const PRO_FEATURES:readonly Feature[]=['muscleCards','studySets','review','share'];
+export type Feature='muscleCards'|'studySets'|'review'|'share'|'unlimitedPractice';
+
+/** Features Pro covers today. */
+export const PRO_FEATURES:readonly Feature[]=['unlimitedPractice'];
+/** Free practice rounds per day (the daily challenge doesn't count). */
+export const FREE_PRACTICE=3;
 
 export function entitled(feature:Feature):boolean{
- void feature;
- return true;
+ if(!PRO_FEATURES.includes(feature))return true;
+ const {pro,available}=usePro.getState();
+ return pro||!available;
+}
+
+/** Free practice rounds left today; null when practice is unlimited (Pro, or purchases unavailable). */
+export function practiceLeft(st=useStudy.getState(),day=today()):number|null{
+ if(entitled('unlimitedPractice'))return null;
+ const used=st.practice.day===day?st.practice.count:0;
+ return Math.max(0,FREE_PRACTICE-used);
 }

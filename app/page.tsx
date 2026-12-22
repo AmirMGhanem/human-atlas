@@ -27,6 +27,9 @@ import AddToSet from './ui/AddToSet';
 import ReviewPanel from './ui/ReviewPanel';
 import Toast from './ui/Toast';
 import ShowingSet from './ui/ShowingSet';
+import ProSheet from './ui/ProSheet';
+import {initPro} from './pro';
+import {initReminders} from './reminders';
 
 // Dev stats + perf toggles stay on until the release build sets VITE_STATS=0.
 const STATS=import.meta.env.VITE_STATS!=='0';
@@ -45,6 +48,8 @@ export default function Home(){
  const index=useAtlas(s=>s.index),layers=useAtlas(s=>s.layers),selection=useAtlas(s=>s.selection),insets=useAtlas(s=>s.insets);
  const cards=useAtlas(s=>s.cards),review=useAtlas(s=>s.review),showingSet=useAtlas(s=>s.showingSet);
  const game=useAtlas(s=>s.game),study=useAtlas(s=>s.study),sheet=useAtlas(s=>s.sheet);
+ // Purchases and reminders start once, beside the anatomy load (both are no-ops off the device).
+ useEffect(()=>{void initPro();initReminders();},[]);
  // A wrong tap in the game tints what was tapped for a moment, so the player sees what they hit.
  const [flash,setFlash]=useState<number[]|null>(null);
  const shownSetConcepts=useStudy(s=>showingSet?s.sets.find(x=>x.id===showingSet)?.items.map(i=>i.concept).join(' ')??'':'');
@@ -197,6 +202,7 @@ export default function Home(){
   {index&&!game&&<Tips ready={arriving}/>}
   <SettingsSheet/>
   <CreditsSheet/>
+  <ProSheet/>
   {STATS&&<div className="dev-tools">
    <button onClick={()=>setSpin(s=>!s)}>{spin?'Stop':'Spin'}</button>
    <button onClick={()=>setDpr(d=>DPRS[(DPRS.indexOf(d)+1)%DPRS.length])}>DPR {dpr}</button>

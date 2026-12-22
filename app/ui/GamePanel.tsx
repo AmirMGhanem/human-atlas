@@ -1,15 +1,18 @@
 import {useEffect, useId, useRef, useState} from 'react';
-import {Check, Flame, RotateCcw, Share2, X} from 'lucide-react';
+import {Bell, Check, Flame, RotateCcw, Share2, X} from 'lucide-react';
 import {useAtlas, type Game} from '../store';
 import {useStudy} from '../study/sets';
 import {clock, dailyNumber, found, grid, MAX_TRIES, totalMs, type Answer} from '../study/game';
 import {streakOf} from '../study/streak';
-import {useConceptName, useT} from '../i18n';
+import {useConceptName, useLanguage, useT} from '../i18n';
+import {Capacitor} from '@capacitor/core';
 import {startPractice} from './gameStart';
 import {maybeAskForRating} from '../rating';
 import {haptic} from './haptics';
 import {toast} from './Toast';
 import {entitled} from '../entitlements';
+import {drawCard, shareCard} from './shareCard';
+import {enableReminders} from '../reminders';
 import './game.css';
 
 const APP_LINK='https://apps.apple.com/app/id6823626044';
@@ -150,6 +153,7 @@ function Results({game,titleId}:{game:Game;titleId:string}){
  const index=useAtlas(s=>s.index);
  const endGame=useAtlas(s=>s.endGame);
  const activity=useStudy(s=>s.activity);
+ const lang=useLanguage();
  const [shared,setShared]=useState(false);
  const n=found(game.answers),total=game.queue.length,ms=totalMs(game.answers);
  const streak=streakOf(activity);
@@ -157,6 +161,13 @@ function Results({game,titleId}:{game:Game;titleId:string}){
   if(!entitled('share'))return;
   haptic.light();
   const text=shareText(t,game,n,ms);
+  // A picture of the result first (shares better in chats and stories); the plain text grid if that isn't possible.
+  // The picture keeps translate()'s direction isolates, so "#12" stays whole inside right-to-left text.
+  const card=drawCard(game.answers,{lang,title:t('game.shareTitle',{n:dailyNumber(game.day)}),score:t('game.score',{k:n,n:total}),
+   time:clock(ms),streak:streak>0?t('game.streak',{n:streak}):null,footer:t('share.cardFooter')});
+  const r=await shareCard(card,text,`body-explorer-daily-${dailyNumber(game.day)}`);
+  if(r==='shared'){setShared(true);return;}
+  if(r==='cancelled')return;
   try{
    if(navigator.share){await navigator.share({text});setShared(true);return;}
   }catch(e){if((e as Error)?.name==='AbortError')return;}
@@ -185,6 +196,7 @@ function Results({game,titleId}:{game:Game;titleId:string}){
     </ol>
     {game.mode==='daily'&&<p className="gm-hint">{t('game.tomorrow')}</p>}
    </div>
+   {game.mode==='daily'&&<ReminderOffer/>}
    <div className="gm-actions">
     {game.mode==='daily'?(
      <>
@@ -199,6 +211,30 @@ function Results({game,titleId}:{game:Game;titleId:string}){
     )}
    </div>
   </>
+ );
+}
+
+/** After the first finished daily: offer the reminder once (on the device; iOS then asks for permission). */
+function ReminderOffer(){
+ const t=useT();
+ const asked=useAtlas(s=>s.settings.reminderAsked);
+ const setSetting=useAtlas(s=>s.setSetting);
+ const time=useAtlas(s=>s.settings.reminderTime);
+ const [state,setState]=useState<'offer'|'on'|'denied'|null>(asked?null:'offer');
+ if(!Capacitor.isNativePlatform()||!state)return null;
+ if(state!=='offer')return <p className="gm-remind-done" role="status">{state==='on'?t('remind.set',{time}):t('remind.denied')}</p>;
+ return (
+  <div className="gm-remind">
+   <Bell size={20} aria-hidden="true" className="gm-remind-icon"/>
+   <div className="gm-remind-text">
+    <p className="gm-remind-title">{t('remind.offerTitle')}</p>
+    <p className="gm-remind-body">{t('remind.offerBody')}</p>
+   </div>
+   <div className="gm-remind-actions">
+    <button type="button" className="gm-btn is-small is-primary" onClick={async()=>{haptic.light();setState(await enableReminders()?'on':'denied');}}>{t('remind.offerYes')}</button>
+    <button type="button" className="gm-btn is-small" onClick={()=>{setSetting('reminderAsked',true);setState(null);}}>{t('remind.offerNo')}</button>
+   </div>
+  </div>
  );
 }
 

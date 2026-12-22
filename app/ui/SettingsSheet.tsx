@@ -1,4 +1,7 @@
-import {useEffect, useId, useRef, type ReactNode} from 'react';
+import {useEffect, useId, useRef, useState, type ReactNode} from 'react';
+import {Capacitor} from '@capacitor/core';
+import {usePro} from '../pro';
+import {enableReminders, remindersAllowed} from '../reminders';
 import {ChevronRight, Settings, X} from 'lucide-react';
 import {Check} from 'lucide-react';
 import {useAtlas, type Language, type MotionPref, type Quality} from '../store';
@@ -106,6 +109,50 @@ function SegmentedRow<T extends string>({label,description,help,value,options,on
  );
 }
 
+/** Pro status, or what it adds; opens the Pro sheet. Hidden where purchases can't be made (web, no key). */
+function ProSection(){
+ const t=useT();
+ const openSheet=useAtlas(s=>s.openSheet);
+ const {pro,available}=usePro();
+ if(!pro&&!available)return null;
+ return (
+  <Section title={t('pro.title')}>
+   <button type="button" className="st-link" onClick={()=>openSheet('pro')}>
+    <span className="st-row-text">
+     <span className="st-label">{pro?t('pro.active'):t('pro.see')}</span>
+     {!pro&&<span className="st-desc">{t('pro.settingsDesc')}</span>}
+    </span>
+    <ChevronRight size={18} aria-hidden="true" className="ico-flip"/>
+   </button>
+  </Section>
+ );
+}
+
+/** Daily challenge reminder: on/off and the time. Turning it on asks iOS for permission the first time. */
+function ReminderSection(){
+ const t=useT();
+ const on=useAtlas(s=>s.settings.reminder);
+ const time=useAtlas(s=>s.settings.reminderTime);
+ const setSetting=useAtlas(s=>s.setSetting);
+ const [denied,setDenied]=useState(false);
+ const timeId=useId();
+ useEffect(()=>{if(on)void remindersAllowed().then(ok=>setDenied(!ok));},[on]);
+ if(!Capacitor.isNativePlatform())return null;
+ return (
+  <Section title={t('settings.daily')}>
+   <SwitchRow label={t('settings.reminder')} description={t('settings.reminderDesc')} checked={on&&!denied}
+    onChange={async v=>{if(v){const ok=await enableReminders();setDenied(!ok);}else setSetting('reminder',false);}}/>
+   {on&&!denied&&(
+    <div className="st-row">
+     <label htmlFor={timeId} className="st-label">{t('settings.reminderTime')}</label>
+     <input id={timeId} type="time" className="st-time" value={time} onChange={e=>{if(e.target.value)setSetting('reminderTime',e.target.value);}}/>
+    </div>
+   )}
+   {denied&&<p className="st-help st-row">{t('remind.denied')}</p>}
+  </Section>
+ );
+}
+
 export default function SettingsSheet(){
  const t=useT();
  const settings=useAtlas(s=>s.settings);
@@ -169,6 +216,9 @@ export default function SettingsSheet(){
          <LanguageGrid label={t('settings.language')} value={settings.language} onChange={v=>setSetting('language',v)}/>
         </div>
        </Section>
+
+       <ProSection/>
+       <ReminderSection/>
 
        <Section title={t('settings.anatomy')}>
         <SwitchRow
