@@ -92,6 +92,17 @@
 }
 .st-seg-btn[aria-pressed="true"]{background:var(--bg-elevated);border-color:var(--accent);color:var(--text-primary);font-weight:600}
 
+/* Language picker: every language in its own script, two or three to a row. */
+.st-langs{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:6px}
+.st-lang{
+ display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:44px;margin:0;padding:0 12px;box-sizing:border-box;
+ border:1px solid var(--border);border-radius:10px;background:transparent;color:var(--text-muted);
+ font-size:15px;font-weight:500;text-align:start;touch-action:manipulation;
+}
+.st-lang[aria-checked="true"]{background:var(--bg-elevated);border-color:var(--accent);color:var(--text-primary);font-weight:600}
+.st-lang svg{flex:none;color:var(--accent)}
+.st-lang-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
 /* Row-style buttons (navigation, reset, licence toggles). */
 .st-link{
  display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;box-sizing:border-box;

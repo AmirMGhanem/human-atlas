@@ -425,7 +425,9 @@ async function writeBody(body){
   systems.push({id:system,name:SYSTEM_NAMES[system],file:full.file,parts:list.length,triangles:full.triangles,vertices:full.vertices,bytes:full.bytes,lod1:low});
  }
  const intimate=p=>p.intimate??(modesty.hide.test(p.name)?'hide':modesty.mask.test(p.name)?'mask':undefined);
- const conceptList=[...concepts.values()].map(c=>{const out={...c},latin=latinFor(c.id),he=body.heFor(c.id);if(latin)out.latin=latin;if(he)out.he=he;return out;});
+ // Typos in the upstream FMA names, fixed at the source of every display.
+ const NAME_FIXES=[[/subdivisionof /g,'subdivision of ']];
+ const conceptList=[...concepts.values()].map(c=>{const out={...c},latin=latinFor(c.id);if(latin)out.latin=latin;for(const [re,to] of NAME_FIXES)out.name=out.name.replace(re,to);return out;});
  const atlas={
   body:body.id,version:body.version,source:body.source,triangles:totalTriangles,systems,partial:body.partial??[],
   modesty:{boxes:modesty.boxes},

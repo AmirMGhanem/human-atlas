@@ -1,0 +1,357 @@
+{
+ "names": [
+  {
+   "id": "FMA16580",
+   "en": "bony pelvis",
+   "chosen": "骨性骨盤",
+   "note": "Wikidata 寛骨 is the hip bone (os coxae), a different structure; 骨性骨盤 used to keep it distinct from 'pelvis' (骨盤)"
+  },
+  {
+   "id": "FMA22934",
+   "en": "brachial vein",
+   "chosen": "上腕静脈",
+   "note": "Wikidata 腕頭静脈 is the brachiocephalic vein (wrong concept); 上腕静脈 is correct"
+  },
+  {
+   "id": "FMA18883",
+   "en": "external iliac vein",
+   "chosen": "外腸骨静脈",
+   "note": "Wikidata 総腸骨静脈 is the common iliac vein (wrong); 外腸骨静脈 used"
+  },
+  {
+   "id": "FMA10663",
+   "en": "suprascapular artery",
+   "chosen": "肩甲上動脈",
+   "note": "Wikidata 上肩甲骨 is not an artery name; 肩甲上動脈 used"
+  },
+  {
+   "id": "FMA12845",
+   "en": "subcostal vein",
+   "chosen": "肋下静脈",
+   "note": "Wikidata 亜前縁脈 is an insect-wing vein term; 肋下静脈 used"
+  },
+  {
+   "id": "FMA13354",
+   "en": "intercostal muscle",
+   "chosen": "肋間筋",
+   "note": "Wikidata 内肋間筋 is only the internal intercostal; generic 肋間筋 used"
+  },
+  {
+   "id": "FMA32520",
+   "en": "intrinsic muscle of shoulder",
+   "chosen": "肩の内在筋",
+   "note": "Wikidata 肩甲上腕筋 is narrower; literal 肩の内在筋 used"
+  },
+  {
+   "id": "FMA22800",
+   "en": "anterior ulnar recurrent artery",
+   "chosen": "前尺側反回動脈",
+   "note": "Wikidata 掌側枝 is a generic 'palmar branch'; 前尺側反回動脈 used (TA treats it as the anterior branch of the ulnar recurrent artery)"
+  },
+  {
+   "id": "FMA14820",
+   "en": "ascending branch of inferior branch of ileocolic artery",
+   "chosen": "回結腸動脈下枝上行枝",
+   "note": "Wikidata 回結腸動脈結腸枝 (colic branch) is the TA equivalent; kept the FMA structure literally as 回結腸動脈下枝上行枝"
+  },
+  {
+   "id": "FMA52672",
+   "en": "communicating branch of nasociliary nerve with ciliary ganglion",
+   "chosen": "鼻毛様体神経の毛様体神経節との交通枝",
+   "note": "Equivalent of 毛様体神経節の感覚根/交通枝 (sensory root); FMA wording kept literally"
+  },
+  {
+   "id": "FMA49893",
+   "en": "coronary artery",
+   "chosen": "冠状動脈",
+   "note": "JAA form 冠状動脈 used throughout (all coronary branches); clinical texts often write 冠動脈"
+  },
+  {
+   "id": "FMA3862",
+   "en": "anterior interventricular branch of left coronary artery",
+   "chosen": "左冠状動脈前室間枝",
+   "note": "前室間枝 (anatomical) chosen over clinical 左前下行枝 (LAD)"
+  },
+  {
+   "id": "FMA3840",
+   "en": "posterior interventricular branch of right coronary artery",
+   "chosen": "右冠状動脈後室間枝",
+   "note": "後室間枝 (anatomical) chosen over clinical 後下行枝"
+  },
+  {
+   "id": "FMA3818",
+   "en": "marginal branch of right coronary artery",
+   "chosen": "右冠状動脈縁枝",
+   "note": "縁枝 (TA Ramus marginalis dexter) chosen over clinical 鋭角枝"
+  },
+  {
+   "id": "FMA22314",
+   "en": "gluteus maximus",
+   "chosen": "大殿筋",
+   "note": "殿 (current JAA spelling) used for all gluteal names instead of older 臀"
+  },
+  {
+   "id": "FMA62000",
+   "en": "telencephalon",
+   "chosen": "終脳",
+   "note": "終脳 used; Wikidata 大脳 is broader/colloquial"
+  },
+  {
+   "id": "FMA55675",
+   "en": "neuraxis",
+   "chosen": "中枢神経系",
+   "note": "FMA 'neuraxis' = CNS; rendered 中枢神経系 here and in every 'X of neuraxis' name rather than literal 神経軸"
+  },
+  {
+   "id": "FMA62493",
+   "en": "hippocampus",
+   "chosen": "海馬",
+   "note": "FMA hippocampus (distinct from hippocampal formation 海馬体) rendered 海馬; Wikidata 固有海馬 is a possible alternative"
+  },
+  {
+   "id": "FMA62211",
+   "en": "medial geniculate body",
+   "chosen": "内側膝状体",
+   "note": "内側膝状体 (body) used; Wikidata 内側膝状核 is the nucleus"
+  },
+  {
+   "id": "FMA51061",
+   "en": "calcaneal tendon",
+   "chosen": "踵骨腱",
+   "note": "踵骨腱 (anatomical) used; アキレス腱 is the common eponym"
+  },
+  {
+   "id": "FMA58838",
+   "en": "suspensory ligament of lens",
+   "chosen": "水晶体提靱帯",
+   "note": "水晶体提靱帯 (TA zonular fibres) used; チン小帯 is the eponym also widely used"
+  },
+  {
+   "id": "FMA24981",
+   "en": "left leg",
+   "chosen": "左下腿",
+   "note": "FMA 'leg' = crus → 下腿; Wikidata 右足/左足 means foot, wrong"
+  },
+  {
+   "id": "FMA13278",
+   "en": "anterior segmental artery",
+   "chosen": "前上葉区動脈",
+   "note": "Lung segmental vessels/bronchi built compositionally as <区域名>区動脈/区静脈/区気管支樹 (e.g. 前上葉区動脈 = A3). Japanese texts also say 前上葉枝 or simply A3; convention applies to all segmental lung names"
+  },
+  {
+   "id": "FMA68194",
+   "en": "lateral segmental artery",
+   "chosen": "外側中葉区動脈",
+   "note": "Unsided 'lateral/medial segmental' lung names taken as right middle lobe S4/S5 (外側中葉区/内側中葉区); assumption based on FMA usage"
+  },
+  {
+   "id": "FMA8714",
+   "en": "superior segmental artery",
+   "chosen": "上下葉区動脈",
+   "note": "Lung 'superior segment' (S6) rendered 上下葉区 (JAA 上-下葉区, hyphen dropped)"
+  },
+  {
+   "id": "FMA68734",
+   "en": "accessory subsuperior branch of posterior basal segmental artery",
+   "chosen": "後肺底区動脈副亜上枝",
+   "note": "Subsuperior segment (S*) = 亜上区; 副亜上枝 built compositionally"
+  },
+  {
+   "id": "FMA15800",
+   "en": "anterior inferior segmental tributary of middle hepatic vein",
+   "chosen": "中肝静脈前下区域流入枝",
+   "note": "'tributary' rendered 流入枝 throughout (vein/bile-duct tributaries); no single fixed JAA word, some texts just use 枝"
+  },
+  {
+   "id": "FMA71868",
+   "en": "anterior inferior tributary of right hepatic biliary tree",
+   "chosen": "右肝管樹前下区域流入枝",
+   "note": "'hepatic biliary tree' rendered 肝管樹 and liver Couinaud sectors/segments as 前下区域/後上区域 etc.; compositional"
+  },
+  {
+   "id": "FMA15748",
+   "en": "anterior sector of right liver",
+   "chosen": "右肝前区域",
+   "note": "Couinaud sector → 区域 (右肝前区域); 'right liver' rendered 右肝; compositional"
+  },
+  {
+   "id": "FMA15414",
+   "en": "right portal vein",
+   "chosen": "門脈右枝",
+   "note": "FMA 'right/left portal vein' = right/left branch of portal vein → 門脈右枝/門脈左枝; unsided generic 'portal vein' → 門脈, which duplicates 'hepatic portal vein'"
+  },
+  {
+   "id": "FMA8615",
+   "en": "pulmonary arterial trunk",
+   "chosen": "肺動脈幹",
+   "note": "Same Japanese as 'pulmonary trunk' (肺動脈幹); FMA distinguishes them but Japanese has no separate term"
+  },
+  {
+   "id": "FMA50060",
+   "en": "chest wall",
+   "chosen": "胸壁",
+   "note": "Same as 'thoracic wall' (胸壁); synonyms in Japanese"
+  },
+  {
+   "id": "FMA4088",
+   "en": "left superior intercostal artery",
+   "chosen": "左最上肋間動脈",
+   "note": "TA superior/supreme intercostal artery = 最上肋間動脈; both FMA classes get the same name"
+  },
+  {
+   "id": "FMA67396",
+   "en": "articular disk of symphysis",
+   "chosen": "恥骨間円板",
+   "note": "Assumed pubic symphysis → 恥骨間円板; FMA name is generic"
+  },
+  {
+   "id": "FMA64875",
+   "en": "anterior suboccipital muscle",
+   "chosen": "前後頭下筋",
+   "note": "No standard Japanese group term; literal 前後頭下筋"
+  },
+  {
+   "id": "FMA7253",
+   "en": "anterior cusp of aortic valve",
+   "chosen": "大動脈弁前半月弁",
+   "note": "Older nomenclature (anterior/posterior cusps) kept literally as 前半月弁/後半月弁; TA uses right/left/non-coronary"
+  },
+  {
+   "id": "FMA87543",
+   "en": "anterior chest wall",
+   "chosen": "前胸部壁",
+   "note": "Distinguished from 'anterior thoracic wall' (前胸壁) as 前胸部壁"
+  },
+  {
+   "id": "FMA14812",
+   "en": "celiac trunk",
+   "chosen": "腹腔動脈幹",
+   "note": "FMA has both 'celiac artery' (腹腔動脈) and 'celiac trunk'; the latter rendered 腹腔動脈幹"
+  },
+  {
+   "id": "FMA55723",
+   "en": "lower central secondary incisor tooth",
+   "chosen": "下顎中切歯",
+   "note": "Permanent teeth named without 永久 when specific (下顎中切歯, as in dental texts); generic classes 'secondary X tooth' use 永久切歯 etc."
+  },
+  {
+   "id": "FMA7166",
+   "en": "left side of heart",
+   "chosen": "左心",
+   "note": "左心 used (Wikidata 左心系)"
+  },
+  {
+   "id": "FMA86063",
+   "en": "myocardial zone 11",
+   "chosen": "心筋区域11",
+   "note": "FMA abstract zone; literal 心筋区域11"
+  },
+  {
+   "id": "FMA49443",
+   "en": "anatomical cluster",
+   "chosen": "解剖学的集合体",
+   "note": "FMA abstract node; 解剖学的集合体 vs 'anatomical set' 解剖学的集合"
+  },
+  {
+   "id": "FMA55250",
+   "en": "conus elasticus",
+   "chosen": "弾性円錐",
+   "note": "Paired left/right halves of 弾性円錐 per FMA"
+  },
+  {
+   "id": "FMA67329",
+   "en": "insula",
+   "chosen": "島",
+   "note": "JAA 島 used; Wikidata 島皮質 common alternative"
+  },
+  {
+   "id": "FMA12515",
+   "en": "left eyeball",
+   "chosen": "左眼球",
+   "note": "眼 (eye) vs 眼球 (eyeball) kept distinct"
+  },
+  {
+   "id": "FMA16581",
+   "en": "pelvic girdle",
+   "chosen": "下肢帯",
+   "note": "下肢帯 (JAA) used instead of older 腰帯"
+  }
+ ],
+ "cards": [
+  {
+   "key": "superficial perineal",
+   "field": "name",
+   "note": "Card name is 'Superficial transverse perineal' = 浅会陰横筋 (TA: musculus transversus perinei superficialis). The model structure for this key (FMA 'superficial perineal muscle') is named 浅会陰筋 in names-out, which is a broader/different concept. Card and model name therefore differ; the card status in the source is also 'disputed'. Reviewer should decide whether the 3D structure really is the superficial transverse perineal muscle."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "name",
+   "note": "English card says 'Anterolateral papillary muscle (left ventricle)' -> 前外側乳頭筋（左心室）. The model names (names-out) use 左心室外側乳頭筋 (literal from FMA 'lateral papillary muscle'). Japanese textbooks usually call the LV muscles 前乳頭筋 / 後乳頭筋 (TA: m. papillaris anterior/posterior); the 'anterolateral/posteromedial' wording is clinical. Kept the English meaning; terms differ from the model label."
+  },
+  {
+   "key": "flexor accessorius",
+   "field": "name",
+   "note": "Japanese standard name is 足底方形筋; 副屈筋 added in parentheses only to mirror the English dual name. The model shows 足底方形筋."
+  },
+  {
+   "key": "coccygeus",
+   "field": "name",
+   "note": "尾骨筋（坐骨尾骨筋）mirrors the English dual name; Japanese teaching normally uses just 尾骨筋 (model name)."
+  },
+  {
+   "key": "inferior oblique",
+   "field": "action",
+   "note": "Extorsion/intorsion rendered as 外旋（外方回旋）/内旋（内方回旋）; some Japanese ophthalmology texts use 外方回旋・内方回旋 alone or 外回旋・内回旋."
+  },
+  {
+   "key": "first lumbrical of foot",
+   "field": "action",
+   "note": "MTP joint kept as 'MTP関節', hand joints as MP関節 / PIP関節 / DIP関節 / IP関節 / CM関節 (Japanese clinical abbreviations; MCP in English = MP in Japanese usage, CMC = CM). Applied to all hand and foot cards."
+  },
+  {
+   "key": "anconeus",
+   "field": "nerve",
+   "note": "Source gives roots C7, C8, T1. Most references give C7–C8 (some C6–C8); T1 for anconeus is unusual. Translated as given."
+  },
+  {
+   "key": "levatores costarum longi",
+   "field": "nerve",
+   "note": "Source says 'thoracic spinal nerves (C8–T11)'; C8 is a cervical nerve, so the label is internally inconsistent (breves card says 'C8–T11 spinal nerves'). Translated literally as 胸神経の後枝（C8–T11）."
+  },
+  {
+   "key": "levatores costarum longi",
+   "field": "group",
+   "note": "Source groups breves as 'Thoracic wall (deep back)' but longi as 'Deep back muscles (segmental)'; inconsistent between the two parts of the same muscle. Kept as given."
+  },
+  {
+   "key": "puborectalis",
+   "field": "nerve",
+   "note": "Nerve to levator ani given as S3, S4 here but S4 alone for pubococcygeus and iliococcygeus; minor inconsistency in the source. Kept as given."
+  },
+  {
+   "key": "pectoralis major",
+   "field": "group",
+   "note": "'Anterior axioappendicular' has no established Japanese term; rendered descriptively as 前方の体幹上肢筋 (used for pectoralis major/minor, serratus anterior, subclavius). Japanese texts usually group these simply as 胸部の筋 / 浅胸筋."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "artery",
+   "note": "'Marginal branches of the circumflex' rendered as 回旋枝の鈍縁枝 (obtuse marginal), the usual Japanese term for the LCx marginal branches."
+  },
+  {
+   "key": "tensor fasciae latae",
+   "field": "insertion",
+   "note": "Eponyms Gerdy, Zinn, Passavant kept in Latin script with Japanese suffix (Gerdy結節, Zinn輪, Passavant隆起), a common style in Japanese textbooks; katakana (ガーディー結節, チン, パッサーバン) is also used."
+  },
+  {
+   "key": "digastric",
+   "field": "nerve",
+   "note": "CN V3 written as 第V脳神経第3枝 (with 下顎神経) to keep the Roman numeral, consistent with 第VII脳神経 etc. elsewhere."
+  },
+  {
+   "key": "soleus",
+   "field": "origin",
+   "note": "English 'Posterior head and upper fibula' read as posterior surface of the fibular head and upper fibula (腓骨頭の後面および腓骨上部); the English is ambiguous."
+  }
+ ]
+}

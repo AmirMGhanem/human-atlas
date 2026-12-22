@@ -3,6 +3,9 @@ import {persist} from 'zustand/middleware';
 import type {SystemId} from './anatomy';
 import type {AtlasIndex} from './atlas-index';
 import type {CardIndex} from './study/cards';
+import {deviceLanguage,isLanguage,type Language} from './languages';
+import type {StudyData} from './study/data';
+import {judge,judgeIndex,MAX_TRIES,type Answer,type JudgeIndex,type Verdict} from './study/game';
 
 // The whole app's mutable state. Viewer subscribes and renders; UI reads and calls actions. Keep it small.
 
@@ -32,8 +35,7 @@ export type BodyId='male';
 export type Quality='high'|'balanced'|'battery';
 /** system follows iOS "Reduce Motion"; reduce = instant camera moves, no momentum; full = always animate. */
 export type MotionPref='system'|'reduce'|'full';
-/** UI language. Hebrew switches the layout to right-to-left. Anatomy names fall back to English where no Hebrew term exists. */
-export type Language='en'|'he';
+export type {Language} from './languages';
 export interface Settings {
  body:BodyId;
  /** External genitalia are hidden (and the skin covered over) unless this is on. */
@@ -48,8 +50,7 @@ export interface Settings {
  /** The study sets sheet was opened once; until then its button carries a "new" dot. */
  studySeen:boolean;
 }
-// First launch follows the device language (WKWebView reports Hebrew on Hebrew devices; Info.plist declares en + he).
-const deviceLanguage=():Language=>typeof navigator!=='undefined'&&navigator.language?.toLowerCase().startsWith('he')?'he':'en';
+// First launch follows the device language (Info.plist declares every supported language, so WKWebView reports it).
 export const DEFAULT_SETTINGS:Settings={body:'male',showIntimate:false,showLatin:true,haptics:true,motion:'system',quality:'balanced',language:deviceLanguage(),tipsSeen:false,studySeen:false};
 
 /** Selected concept plus the hierarchy path it was reached by (root 'body' → concept). */
@@ -66,11 +67,33 @@ export interface Insets {right:number;bottom:number;left:number}
 
 export type Sheet='settings'|'credits'|'search'|'study';
 
+/** A "Find it" round. Daily: the day's five structures (progress is also saved in the study store, so a round can be
+ *  resumed). Practice: a study set, a ready-made set or a random pick. `phase`: ask = looking · found = tapped it ·
+ *  revealed = gave up or ran out of tries, the answer is shown · done = results. */
+export interface Game {
+ mode:'daily'|'practice';
+ day:number;
+ /** What the round came from, to label it and offer "Play again". */
+ source:{kind:'daily'}|{kind:'set';id:string}|{kind:'ready';id:string}|{kind:'random';scene?:import('./study/game').Scene};
+ queue:string[];at:number;answers:Answer[];tries:number;
+ /** How many answers the round already had when it started (a resumed daily), so reopening results isn't a new round. */
+ from:number;
+ phase:'ask'|'found'|'revealed'|'done';
+ /** The last tap's verdict (wrong, other side…), for feedback; `nonce` changes with every tap so feedback replays. */
+ last:Verdict|null;nonce:number;
+ /** performance.now() when the current question started (moved forward while the app is in the background). */
+ started:number;
+}
+const QUESTION_CAP_MS=5*60_000;
+
 /** Flashcard session over one study set: the remaining queue (concept ids) and whether the answer is showing. */
 export interface Review {setId:string;queue:string[];done:number;total:number;revealed:boolean}
 
 interface State {
  index:AtlasIndex|null;
+ /** Structure names in the UI language (English names live in the atlas itself). */
+ names:{lang:Language;map:Map<string,string>}|null;
+ setNames:(names:{lang:Language;map:Map<string,string>}|null)=>void;
  /** Muscle cards, loaded after the anatomy. */
  cards:CardIndex|null;
  setCards:(cards:CardIndex|null)=>void;
@@ -86,6 +109,20 @@ interface State {
  /** Next card; `again` puts the current one back a few cards later. */
  nextCard:(again:boolean,gap:number)=>void;
  endReview:()=>void;
+ /** Ready-made sets and game data (study.json), loaded after the anatomy. */
+ study:StudyData|null;
+ setStudy:(d:StudyData|null)=>void;
+ game:Game|null;
+ /** Starts a round; `answers` resumes a saved daily round part-way. */
+ startGame:(g:{mode:Game['mode'];day:number;source:Game['source'];queue:string[];answers?:Answer[];tries?:number})=>void;
+ /** A tap on the model during a round (part index, -1 for empty space). */
+ gameTap:(part:number)=>Verdict|null;
+ /** "Show me": give up on the current structure. */
+ gameReveal:()=>void;
+ gameNext:()=>void;
+ /** Pauses the question clock while the app is in the background. */
+ gameShift:(ms:number)=>void;
+ endGame:()=>void;
  layers:Record<LayerGroupId,LayerState>;
  isolated:LayerGroupId|null;
  selection:Selection|null;
@@ -124,10 +161,11 @@ interface State {
 }
 
 export const useAtlas=create<State>()(persist((set,get)=>({
- index:null,cards:null,adding:null,showingSet:null,review:null,layers:{...DEFAULT_LAYERS},isolated:null,selection:null,insets:{right:0,bottom:0,left:0},frameNonce:0,resetNonce:0,explode:null,
+ index:null,names:null,cards:null,study:null,game:null,adding:null,showingSet:null,review:null,layers:{...DEFAULT_LAYERS},isolated:null,selection:null,insets:{right:0,bottom:0,left:0},frameNonce:0,resetNonce:0,explode:null,
 
  setIndex:index=>set({index}),
  setCards:cards=>set({cards}),
+ setNames:names=>set({names}),
  setAdding:adding=>set({adding}),
  showSet:id=>{set({showingSet:id,selection:null});get().explodeEnd();},
  startReview:(setId,queue)=>{
@@ -142,6 +180,41 @@ export const useAtlas=create<State>()(persist((set,get)=>({
   return {review:{...r,queue,done:again?r.done:r.done+1,revealed:false},frameNonce:s.frameNonce+1};
  }),
  endReview:()=>set(s=>({review:null,frameNonce:s.frameNonce+1})),
+ setStudy:study=>set({study}),
+ startGame:({mode,day,source,queue,answers=[],tries=0})=>{
+  if(!queue.length)return;get().explodeEnd();
+  const done=answers.length>=queue.length;
+  set(s=>({game:{mode,day,source,queue,at:Math.min(answers.length,queue.length-1),answers,from:answers.length,tries:done?0:Math.max(0,Math.min(MAX_TRIES-1,tries)),phase:done?'done':'ask',last:null,nonce:0,started:performance.now()},
+   review:null,sheet:null,showingSet:null,selection:null,adding:null,resetNonce:s.resetNonce+1}));
+ },
+ gameTap:part=>{
+  const g=get().game,ix=judgeOf(get().index);if(!g||!ix||g.phase!=='ask')return null;
+  const target=g.queue[g.at],v=judge(ix,target,part);
+  if(v.kind==='miss')return v;
+  if(v.kind==='correct'){
+   const ms=Math.min(QUESTION_CAP_MS,performance.now()-g.started);
+   set({game:{...g,phase:'found',last:v,nonce:g.nonce+1,answers:[...g.answers,{id:target,tries:g.tries+1,found:true,ms}]}});
+  }else{
+   const tries=g.tries+1;
+   if(tries>=MAX_TRIES){
+    const ms=Math.min(QUESTION_CAP_MS,performance.now()-g.started);
+    set(s=>({game:{...g,tries,phase:'revealed',last:v,nonce:g.nonce+1,answers:[...g.answers,{id:target,tries,found:false,ms}]},frameNonce:s.frameNonce+1}));
+   }else set({game:{...g,tries,last:v,nonce:g.nonce+1}});
+  }
+  return v;
+ },
+ gameReveal:()=>{
+  const g=get().game;if(!g||g.phase!=='ask')return;
+  const ms=Math.min(QUESTION_CAP_MS,performance.now()-g.started);
+  set(s=>({game:{...g,phase:'revealed',last:null,answers:[...g.answers,{id:g.queue[g.at],tries:g.tries,found:false,ms}]},frameNonce:s.frameNonce+1}));
+ },
+ gameNext:()=>{
+  const g=get().game;if(!g||(g.phase!=='found'&&g.phase!=='revealed'))return;
+  if(g.at+1>=g.queue.length){set({game:{...g,phase:'done',last:null}});return;}
+  set(s=>({game:{...g,at:g.at+1,tries:0,phase:'ask',last:null,started:performance.now()},resetNonce:s.resetNonce+1}));
+ },
+ gameShift:ms=>set(s=>s.game&&s.game.phase==='ask'?{game:{...s.game,started:s.game.started+ms}}:s),
+ endGame:()=>set(s=>({game:null,resetNonce:s.resetNonce+1})),
  // on ↔ faded; an isolated-off layer comes back on.
  toggleLayer:id=>set(s=>({isolated:null,layers:{...s.layers,[id]:s.layers[id]==='on'?'faded':'on'}})),
  isolateLayer:id=>set(s=>s.isolated===id?{isolated:null,layers:{...DEFAULT_LAYERS}}:{isolated:id,layers:Object.fromEntries(LAYER_GROUPS.map(g=>[g.id,g.id===id?'on':'off'])) as Record<LayerGroupId,LayerState>}),
@@ -171,7 +244,7 @@ export const useAtlas=create<State>()(persist((set,get)=>({
  settings:{...DEFAULT_SETTINGS},
  // Switching body invalidates the index and selection; page.tsx reloads the atlas for the new body.
  setSetting:(key,value)=>set(s=>key==='body'&&value!==s.settings.body
-  ?{settings:{...s.settings,[key]:value},index:null,cards:null,selection:null,explode:null,review:null,showingSet:null,isolated:null,layers:{...DEFAULT_LAYERS}}
+  ?{settings:{...s.settings,[key]:value},index:null,cards:null,study:null,game:null,selection:null,explode:null,review:null,showingSet:null,isolated:null,layers:{...DEFAULT_LAYERS}}
   :{settings:{...s.settings,[key]:value}}),
  resetSettings:()=>set(s=>s.settings.body===DEFAULT_SETTINGS.body?{settings:{...DEFAULT_SETTINGS}}:{settings:{...DEFAULT_SETTINGS},index:null,selection:null,isolated:null,layers:{...DEFAULT_LAYERS}}),
  sheet:null,
@@ -181,9 +254,17 @@ export const useAtlas=create<State>()(persist((set,get)=>({
  // Only preferences persist; anatomy state starts fresh each launch.
  partialize:s=>({settings:s.settings}),
  // v1 could store body 'female', which no longer exists: always male.
- merge:(saved,current)=>({...current,settings:{...DEFAULT_SETTINGS,...(saved as {settings?:Partial<Settings>})?.settings,body:'male'}}),
+ merge:(saved,current)=>{
+  const st={...DEFAULT_SETTINGS,...(saved as {settings?:Partial<Settings>})?.settings,body:'male' as const};
+  // A language this build doesn't know (stored by a newer or older build) falls back to the device's.
+  if(!isLanguage(st.language))st.language=deviceLanguage();
+  return {...current,settings:st};
+ },
  migrate:state=>state as never,
 }));
+
+const judges=new WeakMap<object,JudgeIndex>();
+const judgeOf=(index:AtlasIndex|null)=>{if(!index)return null;let j=judges.get(index.atlas);if(!j){j=judgeIndex(index.atlas);judges.set(index.atlas,j);}return j;};
 
 /** The group Explode pulls apart for a selection: the selected concept itself if it has at least two parts, otherwise its
  *  nearest ancestor that does (a single bone explodes the region it belongs to). Never the whole body. */

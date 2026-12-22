@@ -1,0 +1,314 @@
+{
+ "names": [
+  {
+   "id": "FMA7096",
+   "en": "right atrium",
+   "chosen": "Atrium droit",
+   "note": "Modern nomenclature 'atrium' (Kamina, TA); classic Rouvière and clinical French use 'oreillette'. Applied to all atrium names."
+  },
+  {
+   "id": "FMA12514",
+   "en": "right eyeball",
+   "chosen": "Bulbe de l'œil droit",
+   "note": "'Bulbe de l'œil' (TA: bulbus oculi) chosen over Wikidata 'globe oculaire'; both are used in teaching. Applied throughout."
+  },
+  {
+   "id": "FMA22314",
+   "en": "gluteus maximus",
+   "chosen": "Muscle grand glutéal",
+   "note": "Modern 'muscle grand glutéal' (TA) instead of classic 'grand fessier'; same for moyen/petit glutéal."
+  },
+  {
+   "id": "FMA22443",
+   "en": "adductor magnus",
+   "chosen": "Muscle grand adducteur",
+   "note": "Disagrees with Wikidata 'muscle troisième adducteur' (obsolete); 'grand adducteur' is standard."
+  },
+  {
+   "id": "FMA43885",
+   "en": "adductor minimus",
+   "chosen": "Muscle adducteur minime",
+   "note": "Wikidata says 'muscle petit adducteur', but in older French nomenclature 'petit adducteur' meant adductor brevis; used 'adducteur minime' to avoid confusion. Uncertain."
+  },
+  {
+   "id": "FMA62004",
+   "en": "medulla oblongata",
+   "chosen": "Moelle allongée",
+   "note": "TA-based 'moelle allongée'; many French courses still say 'bulbe rachidien' (Wikidata)."
+  },
+  {
+   "id": "FMA9921",
+   "en": "lumbar vertebra",
+   "chosen": "Vertèbre lombaire",
+   "note": "Used 'lombaire' throughout (vertèbre, veine, artère, rotateurs), not TA-French 'lombal(e)'."
+  },
+  {
+   "id": "FMA60331",
+   "en": "right middle finger",
+   "chosen": "Médius droit",
+   "note": "'Médius' chosen; Wikidata 'majeur'. Both current."
+  },
+  {
+   "id": "FMA22797",
+   "en": "right ulnar artery",
+   "chosen": "Artère ulnaire droite",
+   "note": "Modern 'ulnaire'/'fibulaire' used throughout (no 'cubital'/'péronier')."
+  },
+  {
+   "id": "FMA14781",
+   "en": "right gastro-epiploic artery",
+   "chosen": "Artère gastro-omentale droite",
+   "note": "Modern 'gastro-omentale' used for gastro-epiploic arteries and veins (TA), Wikidata has 'gastro-épiploïque' for the veins."
+  },
+  {
+   "id": "FMA15414",
+   "en": "right portal vein",
+   "chosen": "Branche droite de la veine porte",
+   "note": "FMA 'right/left portal vein' rendered 'branche droite/gauche de la veine porte' (French usage); Wikidata 'rameau'. Branch-of-portal-vein names built on this."
+  },
+  {
+   "id": "FMA49144",
+   "en": "check ligament of right lateral rectus",
+   "chosen": "Aileron ligamentaire du muscle droit latéral droit",
+   "note": "'Aileron ligamentaire' (Rouvière) for check ligament; Wikidata 'expansion fibreuse'. Uncertain which is preferred."
+  },
+  {
+   "id": "FMA7252",
+   "en": "right posterior cusp of aortic valve",
+   "chosen": "Valvule semi-lunaire postérieure droite de la valve aortique",
+   "note": "FMA cusp naming translated literally (right/left posterior). TA names these non-coronary and left coronary cusps; Wikidata labels conflict with each other."
+  },
+  {
+   "id": "FMA7249",
+   "en": "right anterior cusp of pulmonary valve",
+   "chosen": "Valvule semi-lunaire antérieure droite de la valve du tronc pulmonaire",
+   "note": "Literal FMA naming; TA calls pulmonary cusps anterior/right/left. Wikidata maps this to 'valvule semi-lunaire droite'."
+  },
+  {
+   "id": "FMA7253",
+   "en": "anterior cusp of aortic valve",
+   "chosen": "Valvule semi-lunaire antérieure de la valve aortique",
+   "note": "Literal; this is the right coronary cusp in TA (Wikidata 'valvule coronaire droite')."
+  },
+  {
+   "id": "FMA7250",
+   "en": "posterior cusp of pulmonary valve",
+   "chosen": "Valvule semi-lunaire postérieure de la valve du tronc pulmonaire",
+   "note": "Literal FMA; Wikidata says 'valvule semi-lunaire gauche'."
+  },
+  {
+   "id": "FMA50443",
+   "en": "right lateral frontobasal artery",
+   "chosen": "Artère frontobasale latérale droite",
+   "note": "Compositional 'artère frontobasale latérale' (TA a. frontobasalis lateralis); Wikidata gives 'rameau orbitofrontal de l'artère cérébrale moyenne'."
+  },
+  {
+   "id": "FMA50343",
+   "en": "right medial frontobasal artery",
+   "chosen": "Artère frontobasale médiale droite",
+   "note": "Compositional 'artère frontobasale médiale'; Wikidata 'artère orbitofrontale médiale'."
+  },
+  {
+   "id": "FMA50684",
+   "en": "right splenial artery",
+   "chosen": "Artère du splénium droite",
+   "note": "'Artère du splénium' is compositional; Wikidata 'rameau dorsal du corps calleux' (TA r. corporis callosi dorsalis)."
+  },
+  {
+   "id": "FMA5042",
+   "en": "right superior intercostal artery",
+   "chosen": "Artère intercostale supérieure droite",
+   "note": "Kept distinct from 'supreme intercostal artery' (artère intercostale suprême) to mirror FMA; they are the same TA structure."
+  },
+  {
+   "id": "FMA23119",
+   "en": "medial collateral artery",
+   "chosen": "Artère collatérale moyenne",
+   "note": "TA a. collateralis media = 'artère collatérale moyenne'; Wikidata 'médiale'."
+  },
+  {
+   "id": "FMA59512",
+   "en": "right lateral nasal cartilage",
+   "chosen": "Cartilage nasal latéral droit",
+   "note": "'Cartilage nasal latéral'; TA now treats it as processus lateralis of the septal cartilage (Wikidata)."
+  },
+  {
+   "id": "FMA46604",
+   "en": "right aryepiglotticus",
+   "chosen": "Muscle ary-épiglottique droit",
+   "note": "'Muscle ary-épiglottique'; TA treats it as the aryepiglottic part of the oblique arytenoid (Wikidata)."
+  },
+  {
+   "id": "FMA59992",
+   "en": "faucial part of mouth",
+   "chosen": "Partie isthmique de la bouche",
+   "note": "Compositional 'partie isthmique de la bouche' (isthme du gosier); no standard French term."
+  },
+  {
+   "id": "FMA9550",
+   "en": "outflow part of right atrium",
+   "chosen": "Partie d'éjection de l'atrium droit",
+   "note": "Compositional; no standard French term."
+  },
+  {
+   "id": "FMA15809",
+   "en": "right hemiliver",
+   "chosen": "Hémifoie droit",
+   "note": "'Hémifoie droit/gauche'; French surgical texts often just say 'foie droit/gauche'."
+  },
+  {
+   "id": "FMA15041",
+   "en": "taenia coli",
+   "chosen": "Ténia du côlon",
+   "note": "'Ténia' (TA French); Rouvière/Kamina also say 'bandelette'."
+  },
+  {
+   "id": "FMA14778",
+   "en": "right hepatic artery",
+   "chosen": "Artère hépatique droite",
+   "note": "'Artère hépatique droite'; Wikidata 'rameau droit de l'artère hépatique propre' (TA ramus dexter)."
+  },
+  {
+   "id": "FMA3862",
+   "en": "anterior interventricular branch of left coronary artery",
+   "chosen": "Rameau interventriculaire antérieur de l'artère coronaire gauche",
+   "note": "Kept 'rameau interventriculaire antérieur' (TA ramus); clinically 'artère interventriculaire antérieure'."
+  },
+  {
+   "id": "FMA7165",
+   "en": "right side of heart",
+   "chosen": "Côté droit du cœur",
+   "note": "'Côté droit du cœur'; French textbooks usually say 'cœur droit'."
+  },
+  {
+   "id": "FMA87543",
+   "en": "anterior chest wall",
+   "chosen": "Paroi antérieure de la poitrine",
+   "note": "'Poitrine' used for FMA 'chest' and 'thorax' for 'thorax' so the synonym pairs stay distinct."
+  },
+  {
+   "id": "FMA50737",
+   "en": "celiac artery",
+   "chosen": "Tronc cœliaque",
+   "note": "Same name as 'celiac trunk' (FMA synonyms; French has only 'tronc cœliaque')."
+  },
+  {
+   "id": "FMA14824",
+   "en": "marginal colic artery",
+   "chosen": "Artère marginale du côlon",
+   "note": "Same as 'marginal artery of colon' (synonyms)."
+  },
+  {
+   "id": "FMA26100",
+   "en": "eighth thoracic intervertebral symphysis",
+   "chosen": "Huitième symphyse intervertébrale thoracique",
+   "note": "Ordinal kept as in FMA ('huitième symphyse…'). Did not resolve to vertebral levels (T8-T9) because the FMA definition is unclear."
+  },
+  {
+   "id": "FMA57142",
+   "en": "right lower central secondary incisor tooth",
+   "chosen": "Incisive centrale inférieure permanente droite",
+   "note": "FMA 'secondary' = permanent dentition, so 'permanente'."
+  },
+  {
+   "id": "FMA258850",
+   "en": "right intermediate tendon",
+   "chosen": "Tendon intermédiaire droit",
+   "note": "FMA has no parent context (likely the digastric or omohyoid); translated literally."
+  },
+  {
+   "id": "FMA22744",
+   "en": "right iliocostalis cervicis",
+   "chosen": "Muscle ilio-costal du cou droit",
+   "note": "Named as separate muscles ('muscle ilio-costal du cou'); Wikidata treats them as parts ('partie cervicale du muscle ilio-costal')."
+  },
+  {
+   "id": "FMA49054",
+   "en": "right lateral rectus",
+   "chosen": "Muscle droit latéral de l'œil droit",
+   "note": "Input latin field is wrong (says Musculus pterygoideus externus). Translated from the English: muscle droit latéral de l'œil."
+  }
+ ],
+ "cards": [
+  {
+   "key": "*",
+   "field": "action",
+   "note": "Ankle movements written as 'flexion plantaire' / 'flexion dorsale' (unambiguous, international usage). Classic French teaching (Rouvière, Kamina) often calls dorsiflexion 'flexion' and plantarflexion 'extension' of the ankle; students from that tradition should read flexion dorsale = flexion de la cheville."
+  },
+  {
+   "key": "*",
+   "field": "nerve",
+   "note": "Cranial nerves written 'NC III', 'NC V3' etc. (nerf crânien + Roman numeral); some French texts use the Roman numeral alone or 'nerf III'."
+  },
+  {
+   "key": "*",
+   "field": "nerve",
+   "note": "TA-French nerve names used to match the app: nerf ischiatique (= sciatique), nerf fibulaire (= sciatique poplité externe / péronier), nerf glutéal (= fessier), nerf pudendal (= honteux interne). Older names not added except where the English itself gives the synonym (tibialis anterior: 'fibulaire (péronier) profond')."
+  },
+  {
+   "key": "*",
+   "field": "artery",
+   "note": "'Deep femoral artery' rendered 'artère profonde de la cuisse' and 'deep brachial' 'artère profonde du bras', following the app's names (French TA). Branches of arteries rendered 'rameau', of nerves 'branche', as in the app names."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "name",
+   "note": "The English card says 'Anterolateral papillary muscle (left ventricle)'; the app's structure name is 'Muscle papillaire latéral du ventricule gauche' (FMA term). Translated the card name as written; the two names differ in both languages."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "artery",
+   "note": "LAD rendered with the French abbreviation IVA (artère interventriculaire antérieure); same in the right-ventricle papillary cards."
+  },
+  {
+   "key": "anterior papillary muscle of ventricle",
+   "field": "name",
+   "note": "English card name '(right ventricle)' rendered with the app's full name 'Muscle papillaire antérieur du ventricule droit'; same for posterior and septal."
+  },
+  {
+   "key": "dorsal interossei of hand",
+   "field": "action",
+   "note": "Kept the English mnemonics DAB / PAD (also in palmar interossei); they are not French acronyms (French students may learn 'DAB/PAD' from English sources or none at all). Consider dropping or explaining them in French."
+  },
+  {
+   "key": "lumbar rotator",
+   "field": "name",
+   "note": "Card names for the rotatores, interspinales and intertransversarii are plural as in the English card ('Muscles rotateurs des lombes'), while the app's structure names are singular for some ('Muscle rotateur des lombes', 'Muscle interépineux du thorax')."
+  },
+  {
+   "key": "flexor accessorius",
+   "field": "name",
+   "note": "Name given as 'Muscle carré plantaire (accessoire du long fléchisseur des orteils)': app term first, plus the traditional French synonym for 'flexor accessorius'."
+  },
+  {
+   "key": "vastus medialis",
+   "field": "action",
+   "note": "Kept the English abbreviation VMO (vastus medialis obliquus), which French physiotherapy texts also use."
+  },
+  {
+   "key": "flexor digitorum superficialis",
+   "field": "action",
+   "note": "Joint abbreviations kept in French form: MTP, MCP, CMC, IP, IPP (= PIP), IPD (= DIP)."
+  },
+  {
+   "key": "superficial perineal",
+   "field": "*",
+   "note": "English source card is marked 'disputed'; translated as given."
+  },
+  {
+   "key": "biceps femoris",
+   "field": "nerve",
+   "note": "English source: root range (L5–S2) is written only after the short head, so it is unclear whether it covers both heads. Kept the same position in French."
+  },
+  {
+   "key": "levatores costarum longi",
+   "field": "nerve",
+   "note": "English source: says 'thoracic spinal nerves' but gives roots C8–T11 (C8 is not thoracic). Kept as written."
+  },
+  {
+   "key": "interspinalis thoracis",
+   "field": "origin",
+   "note": "English source is odd: interspinales thoracis are described only at T1–T2 and T11–T12; wording 'upper (T2) and lower (T12)' kept as is."
+  }
+ ]
+}

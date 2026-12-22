@@ -1,0 +1,781 @@
+{
+ "names": [
+  {
+   "id": "FMA68734",
+   "en": "accessory subsuperior branch of posterior basal segmental artery",
+   "chosen": "Добавочная субверхушечная ветвь задней базальной сегментарной артерии",
+   "note": "\"Subsuperior\" (B*) rendered as субверхушечный; Russian texts also use \"подверхушечный\"/\"субапикальный\"; no single standard term"
+  },
+  {
+   "id": "FMA84926",
+   "en": "anatomical compartment space",
+   "chosen": "Анатомическое пространство-компартмент",
+   "note": "FMA abstract class; compositional rendering"
+  },
+  {
+   "id": "FMA9338",
+   "en": "anatomical conduit space",
+   "chosen": "Анатомическое пространство-канал",
+   "note": "FMA abstract class; compositional rendering"
+  },
+  {
+   "id": "FMA62955",
+   "en": "anatomical entity",
+   "chosen": "Анатомическое образование",
+   "note": "Wikidata \"анатомическая сущность\"; chose \"анатомическое образование\", the usual Russian term"
+  },
+  {
+   "id": "FMA67135",
+   "en": "anatomical structure",
+   "chosen": "Анатомическая структура",
+   "note": "Wikidata label \"послеродовая анатомическая структура\" is a different (narrower) concept; used plain \"анатомическая структура\""
+  },
+  {
+   "id": "FMA3862",
+   "en": "anterior interventricular branch of left coronary artery",
+   "chosen": "Передняя межжелудочковая ветвь левой венечной артерии",
+   "note": "Wikidata uses \"коронарной\"; MAT/Sapin use \"венечная артерия\" — used венечная throughout"
+  },
+  {
+   "id": "FMA15419",
+   "en": "anterior branch of right portal vein",
+   "chosen": "Передняя ветвь правой ветви воротной вены",
+   "note": "FMA \"right portal vein\" rendered as \"правая ветвь воротной вены\" (TA: ramus dexter venae portae) throughout; nested names get long"
+  },
+  {
+   "id": "FMA71868",
+   "en": "anterior inferior tributary of right hepatic biliary tree",
+   "chosen": "Передний нижний приток жёлчного дерева правой половины печени",
+   "note": "\"Hepatic biliary tree\" rendered as \"жёлчное дерево ... половины печени\"; FMA left/right liver = левая/правая половина печени (Couinaud); compositional"
+  },
+  {
+   "id": "FMA15750",
+   "en": "anterior sector of left liver",
+   "chosen": "Передний сектор левой половины печени",
+   "note": "FMA \"left liver\" = functional left hemiliver -> \"левая половина печени\""
+  },
+  {
+   "id": "FMA7253",
+   "en": "anterior cusp of aortic valve",
+   "chosen": "Передняя полулунная заслонка клапана аорты",
+   "note": "FMA \"anterior cusp of aortic valve\" has no TA98 equivalent (TA: right/left/posterior semilunar cusps); literal rendering"
+  },
+  {
+   "id": "FMA7247",
+   "en": "left anterior cusp of pulmonary valve",
+   "chosen": "Левая передняя полулунная заслонка клапана лёгочного ствола",
+   "note": "FMA-specific cusp name \"left anterior cusp of pulmonary valve\"; literal rendering"
+  },
+  {
+   "id": "FMA24896",
+   "en": "left arm",
+   "chosen": "Левое плечо",
+   "note": "FMA \"arm\" = brachium = \"плечо\" in Russian anatomy (not the whole upper limb); lay readers may expect \"рука\""
+  },
+  {
+   "id": "FMA242611",
+   "en": "left archicortex",
+   "chosen": "Старая кора левого полушария",
+   "note": "Archicortex = \"старая кора\" (paleocortex = \"древняя кора\") in Russian texts"
+  },
+  {
+   "id": "FMA67396",
+   "en": "articular disk of symphysis",
+   "chosen": "Суставной диск симфиза",
+   "note": "Generic FMA \"articular disk of symphysis\"; for the pubic symphysis TA term is \"межлобковый диск\"; kept literal"
+  },
+  {
+   "id": "FMA3736",
+   "en": "ascending aorta",
+   "chosen": "Восходящая часть аорты",
+   "note": "Wikidata \"восходящая аорта\"; chose TA-Russian \"восходящая часть аорты\""
+  },
+  {
+   "id": "FMA3789",
+   "en": "abdominal aorta",
+   "chosen": "Брюшная часть аорты",
+   "note": "Wikidata \"брюшная аорта\"; chose TA-Russian \"брюшная часть аорты\""
+  },
+  {
+   "id": "FMA14826",
+   "en": "left colic artery",
+   "chosen": "Левая ободочная артерия",
+   "note": "Wikidata \"ободочно-кишечная\"; TA-Russian is \"левая ободочная артерия\""
+  },
+  {
+   "id": "FMA5889",
+   "en": "autonomic ganglion",
+   "chosen": "Вегетативный узел",
+   "note": "Wikidata \"автономический ганглий\"; chose \"вегетативный узел\" (Russian teaching); \"автономный ганглий\" also used"
+  },
+  {
+   "id": "FMA12520",
+   "en": "axis",
+   "chosen": "Осевой позвонок",
+   "note": "Wikidata \"эпистрофей\" is archaic; used \"осевой позвонок\""
+  },
+  {
+   "id": "FMA270201",
+   "en": "basicranial part of head proper",
+   "chosen": "Базикраниальная часть собственно головы",
+   "note": "FMA \"basicranial part of head proper\"; no standard Russian term, compositional"
+  },
+  {
+   "id": "FMA83857",
+   "en": "brachium of neuraxis",
+   "chosen": "Ручка центральной нервной системы",
+   "note": "FMA \"neuraxis\" rendered as \"центральная нервная система\" throughout"
+  },
+  {
+   "id": "FMA9706",
+   "en": "bile duct",
+   "chosen": "Общий жёлчный проток",
+   "note": "FMA \"bile duct\" = common bile duct -> \"общий жёлчный проток\"; Wikidata \"жёлчные пути\" is broader"
+  },
+  {
+   "id": "FMA5018",
+   "en": "bone organ",
+   "chosen": "Кость как орган",
+   "note": "FMA \"bone organ\" rendered \"кость как орган\" (no parentheses allowed)"
+  },
+  {
+   "id": "FMA55107",
+   "en": "cartilage organ",
+   "chosen": "Хрящ как орган",
+   "note": "FMA \"cartilage organ\" rendered \"хрящ как орган\""
+  },
+  {
+   "id": "FMA50737",
+   "en": "celiac artery",
+   "chosen": "Чревная артерия",
+   "note": "\"Celiac artery\" and \"celiac trunk\" are synonyms; rendered \"чревная артерия\" vs \"чревный ствол\" to keep them distinguishable"
+  },
+  {
+   "id": "FMA23082",
+   "en": "cervical rotator",
+   "chosen": "Вращатель шеи",
+   "note": "Mm. rotatores cervicis = \"вращатели шеи\"; singular \"вращатель шеи\""
+  },
+  {
+   "id": "FMA49143",
+   "en": "check ligament of lateral rectus",
+   "chosen": "Сдерживающая связка латеральной прямой мышцы глаза",
+   "note": "\"Check ligament\" rendered \"сдерживающая связка\"; Russian sources vary (связка-ограничитель, ограничивающая связка)"
+  },
+  {
+   "id": "FMA58298",
+   "en": "choroid",
+   "chosen": "Собственно сосудистая оболочка глаза",
+   "note": "Choroid = \"собственно сосудистая оболочка\" (TA-Russian); Wikidata \"хориоидеа\" is a loanword"
+  },
+  {
+   "id": "FMA84081",
+   "en": "circumventricular organ of neuraxis",
+   "chosen": "Циркумвентрикулярный орган",
+   "note": "Wikidata uses plural; FMA \"of neuraxis\" dropped as redundant"
+  },
+  {
+   "id": "FMA22907",
+   "en": "left arteria princeps pollicis",
+   "chosen": "Артерия большого пальца левой кисти",
+   "note": "Arteria princeps pollicis = \"артерия большого пальца кисти\" (TA-Russian)"
+  },
+  {
+   "id": "FMA13324",
+   "en": "cephalic vein",
+   "chosen": "Латеральная подкожная вена руки",
+   "note": "Cephalic/basilic veins: \"латеральная/медиальная подкожная вена руки\" (TA-Russian)"
+  },
+  {
+   "id": "FMA61681",
+   "en": "back of abdomen",
+   "chosen": "Поясничная область",
+   "note": "FMA \"back of abdomen\" (Lumbus) -> \"поясничная область\""
+  },
+  {
+   "id": "FMA3807",
+   "en": "right conus artery",
+   "chosen": "Правая артерия артериального конуса",
+   "note": "FMA \"right conus artery\" = TA ramus coni arteriosi of RCA; rendered \"правая артерия артериального конуса\""
+  },
+  {
+   "id": "FMA55252",
+   "en": "left conus elasticus",
+   "chosen": "Левый эластический конус",
+   "note": "FMA treats conus elasticus as bilateral; \"левый эластический конус\" is unusual in Russian texts"
+  },
+  {
+   "id": "FMA32518",
+   "en": "deep extrinsic muscle of shoulder",
+   "chosen": "Глубокая наружная мышца плечевого пояса",
+   "note": "FMA \"shoulder\" in \"extrinsic muscle of shoulder\" rendered \"плечевой пояс\" (muscles connecting trunk to shoulder girdle); compositional"
+  },
+  {
+   "id": "FMA32561",
+   "en": "deep postvertebral muscle",
+   "chosen": "Глубокая заднепозвоночная мышца",
+   "note": "FMA \"postvertebral muscle\" has no standard Russian term; compositional \"заднепозвоночная\""
+  },
+  {
+   "id": "FMA59992",
+   "en": "faucial part of mouth",
+   "chosen": "Зевная часть полости рта",
+   "note": "\"Faucial part of mouth\" — compositional; Russian has зев (fauces) but no fixed term for this FMA part"
+  },
+  {
+   "id": "FMA72925",
+   "en": "left fornix of forebrain",
+   "chosen": "Левая половина свода мозга",
+   "note": "FMA \"left fornix\" (half of the fornix) rendered \"левая половина свода мозга\""
+  },
+  {
+   "id": "FMA7595",
+   "en": "floating rib",
+   "chosen": "Колеблющееся ребро",
+   "note": "Wikidata \"плавающие ребра\"; TA-Russian \"колеблющиеся рёбра\" (costae fluctuantes); both used"
+  },
+  {
+   "id": "FMA86464",
+   "en": "corpus callosum",
+   "chosen": "Мозолистое тело",
+   "note": "Generic: Russian texts use \"венечный\" for coronary; \"коронарный\" is common in clinical speech"
+  },
+  {
+   "id": "FMA87217",
+   "en": "descending thoracic aorta",
+   "chosen": "Грудная часть нисходящей аорты",
+   "note": "\"Descending thoracic aorta\" -> \"грудная часть нисходящей аорты\""
+  },
+  {
+   "id": "FMA49033",
+   "en": "extra-ocular muscle",
+   "chosen": "Наружная мышца глазного яблока",
+   "note": "Wikidata \"глазодвигательные мышцы\"; chose \"наружная мышца глазного яблока\" (TA: musculi externi bulbi oculi)"
+  },
+  {
+   "id": "FMA24517",
+   "en": "cuneiform bone",
+   "chosen": "Клиновидная кость стопы",
+   "note": "Cuneiform bone of foot: \"клиновидная кость стопы\" to avoid confusion with sphenoid (клиновидная кость)"
+  },
+  {
+   "id": "FMA26100",
+   "en": "eighth thoracic intervertebral symphysis",
+   "chosen": "Восьмой грудной межпозвоночный симфиз",
+   "note": "Symphysis intervertebralis = \"межпозвоночный симфиз\"; level given ordinally like FMA (\"восьмой грудной\")"
+  },
+  {
+   "id": "FMA49038",
+   "en": "lateral rectus",
+   "chosen": "Латеральная прямая мышца глаза",
+   "note": "INPUT ERROR: latin field says \"Musculus pterygoideus externus\" (lateral pterygoid); the structure is the lateral rectus of the eye (Musculus rectus lateralis bulbi). Translated as lateral rectus"
+  },
+  {
+   "id": "FMA58245",
+   "en": "lacrimal canaliculus",
+   "chosen": "Слёзный каналец",
+   "note": "Wikidata label \"Каналикулит\" is a disease (canaliculitis); used \"слёзный каналец\""
+  },
+  {
+   "id": "FMA67329",
+   "en": "insula",
+   "chosen": "Островковая доля",
+   "note": "Wikidata \"Центральная доля\" is an old synonym; used \"островковая доля\" (TA-Russian; also \"островок\")"
+  },
+  {
+   "id": "FMA24978",
+   "en": "left knee",
+   "chosen": "Левое колено",
+   "note": "Wikidata \"левый коленный сустав\" is the joint; FMA \"knee\" is the region -> \"левое колено\""
+  },
+  {
+   "id": "FMA24981",
+   "en": "left leg",
+   "chosen": "Левая голень",
+   "note": "FMA \"leg\" = crus = \"голень\" (not the whole lower limb)"
+  },
+  {
+   "id": "FMA24966",
+   "en": "left hip",
+   "chosen": "Левая тазобедренная область",
+   "note": "FMA \"hip\" is the region (regio coxae) -> \"тазобедренная область\""
+  },
+  {
+   "id": "FMA67687",
+   "en": "hindbrain",
+   "chosen": "Ромбовидный мозг",
+   "note": "Hindbrain = rhombencephalon = \"ромбовидный мозг\"; note \"задний мозг\" in Russian = metencephalon"
+  },
+  {
+   "id": "FMA7477",
+   "en": "irregular bone",
+   "chosen": "Смешанная кость",
+   "note": "\"Irregular bone\" -> \"смешанная кость\" (Russian textbook classification); \"неправильная кость\" also seen"
+  },
+  {
+   "id": "FMA61975",
+   "en": "lamina terminalis",
+   "chosen": "Конечная пластинка",
+   "note": "Wikidata \"терминальная пластинка\"; TA-Russian \"конечная пластинка\""
+  },
+  {
+   "id": "FMA14809",
+   "en": "ileal artery",
+   "chosen": "Подвздошно-кишечная артерия",
+   "note": "Ileal arteries = \"подвздошно-кишечные артерии\" (TA-Russian)"
+  },
+  {
+   "id": "FMA67598",
+   "en": "leaf of cardiac valve",
+   "chosen": "Листок клапана сердца",
+   "note": "FMA \"leaf of cardiac valve\" vs \"cusp of cardiac valve\" (створка): rendered \"листок клапана сердца\" to keep them distinct; not a standard term"
+  },
+  {
+   "id": "FMA82673",
+   "en": "inferior systemic venous tree",
+   "chosen": "Нижнее венозное дерево большого круга кровообращения",
+   "note": "FMA \"systemic venous tree\" -> \"системное венозное дерево\"; compositional"
+  },
+  {
+   "id": "FMA58401",
+   "en": "investing fascia of right upper limb",
+   "chosen": "Собственная фасция правой верхней конечности",
+   "note": "Only the right-sided investing fascia of upper limb exists in input (no left pair)"
+  },
+  {
+   "id": "FMA21376",
+   "en": "great saphenous vein",
+   "chosen": "Большая подкожная вена ноги",
+   "note": "Great saphenous vein: \"большая подкожная вена ноги\" (TA-Russian)"
+  },
+  {
+   "id": "FMA22846",
+   "en": "interspinalis thoracis",
+   "chosen": "Межостистая мышца груди",
+   "note": "Interspinales thoracis = \"межостистые мышцы груди\"; singular form used"
+  },
+  {
+   "id": "FMA59637",
+   "en": "internal nose",
+   "chosen": "Внутренний нос",
+   "note": "FMA \"internal nose\" (nasal cavity region) rendered literally \"внутренний нос\"; Russian teaching usually says \"полость носа\""
+  },
+  {
+   "id": "FMA7184",
+   "en": "lower limb",
+   "chosen": "Нижняя конечность",
+   "note": "INPUT ERROR: latin field \"Crus humanum\" means leg (голень), not lower limb; translated as lower limb \"нижняя конечность\""
+  },
+  {
+   "id": "FMA22474",
+   "en": "muscle of posterior compartment of leg",
+   "chosen": "Мышца задней группы голени",
+   "note": "Wikidata/latin \"икра\"/\"Sura\" is the calf region, not a muscle; translated literally as muscle of posterior compartment of leg"
+  },
+  {
+   "id": "FMA23119",
+   "en": "medial collateral artery",
+   "chosen": "Средняя коллатеральная артерия",
+   "note": "FMA name \"medial collateral artery\" but latin is Arteria collateralis media = \"средняя коллатеральная артерия\" (TA-Russian); followed the latin"
+  },
+  {
+   "id": "FMA52621",
+   "en": "ophthalmic nerve",
+   "chosen": "Глазной нерв",
+   "note": "Wikidata \"глазничный нерв\"; TA-Russian is \"глазной нерв\" (n. ophthalmicus)"
+  },
+  {
+   "id": "FMA14754",
+   "en": "middle suprarenal artery",
+   "chosen": "Средняя надпочечниковая артерия",
+   "note": "Wikidata \"надпочечная\"; TA-Russian \"средняя надпочечниковая артерия\""
+  },
+  {
+   "id": "FMA74877",
+   "en": "mammillary body",
+   "chosen": "Сосцевидное тело",
+   "note": "Wikidata plural; used singular \"сосцевидное тело\""
+  },
+  {
+   "id": "FMA55723",
+   "en": "lower central secondary incisor tooth",
+   "chosen": "Нижний центральный постоянный резец",
+   "note": "\"Secondary\" tooth = permanent (\"постоянный\"); моляр/премоляр used (textbook alt.: большой/малый коренной зуб)"
+  },
+  {
+   "id": "FMA54398",
+   "en": "lower jaw",
+   "chosen": "Область нижней челюсти",
+   "note": "FMA \"lower jaw\" (region) vs \"mandible\" (bone): rendered \"область нижней челюсти\" to distinguish from the bone \"нижняя челюсть\""
+  },
+  {
+   "id": "FMA37347",
+   "en": "muscle of pectoral girdle",
+   "chosen": "Мышца пояса верхней конечности",
+   "note": "Pectoral girdle = \"пояс верхней конечности\"; FMA \"shoulder\" = \"плечевой пояс\"; in Russian these overlap"
+  },
+  {
+   "id": "FMA22967",
+   "en": "median antebrachial vein",
+   "chosen": "Промежуточная вена предплечья",
+   "note": "Median antebrachial/cubital veins = \"промежуточная вена предплечья/локтя\" (TA-Russian), not \"срединная\""
+  },
+  {
+   "id": "FMA7482",
+   "en": "musculoskeletal system",
+   "chosen": "Опорно-двигательный аппарат",
+   "note": "\"Musculoskeletal system\" -> \"опорно-двигательный аппарат\" (standard Russian)"
+  },
+  {
+   "id": "FMA53672",
+   "en": "neurocranium",
+   "chosen": "Мозговой череп",
+   "note": "Wikidata \"неврокраниум\" is a loanword; used \"мозговой череп\""
+  },
+  {
+   "id": "FMA3818",
+   "en": "marginal branch of right coronary artery",
+   "chosen": "Правая краевая ветвь правой венечной артерии",
+   "note": "TA ramus marginalis dexter -> \"правая краевая ветвь\""
+  },
+  {
+   "id": "FMA14831",
+   "en": "marginal artery of colon",
+   "chosen": "Краевая артерия ободочной кишки",
+   "note": "FMA has both \"marginal artery of colon\" and \"marginal colic artery\"; rendered slightly differently to keep them distinct"
+  },
+  {
+   "id": "FMA9551",
+   "en": "outflow part of left atrium",
+   "chosen": "Выводная часть левого предсердия",
+   "note": "\"Outflow part\" rendered \"выводная часть\"; Russian texts also use \"путь оттока\""
+  },
+  {
+   "id": "FMA86063",
+   "en": "myocardial zone 11",
+   "chosen": "Зона миокарда 11",
+   "note": "FMA myocardial zones (AHA segments) rendered \"зона миокарда N\"; Russian cardiology says \"сегмент N\" of LV"
+  },
+  {
+   "id": "FMA60338",
+   "en": "left second toe",
+   "chosen": "Второй палец левой стопы",
+   "note": "Wikidata \"указательный палец левой ноги\" is wrong (toes have no index finger); used \"второй палец левой стопы\""
+  },
+  {
+   "id": "FMA67943",
+   "en": "pons",
+   "chosen": "Мост",
+   "note": "Wikidata \"варолиев мост\" (eponym); used TA-Russian \"мост\""
+  },
+  {
+   "id": "FMA71904",
+   "en": "pre-hepatic portal vein",
+   "chosen": "Внепечёночная часть воротной вены",
+   "note": "FMA \"pre-hepatic portal vein\" rendered \"внепечёночная часть воротной вены\"; compositional"
+  },
+  {
+   "id": "FMA15757",
+   "en": "region of anterior sector of left liver (in-vivo)",
+   "chosen": "Прижизненная область переднего сектора левой половины печени",
+   "note": "\"(in-vivo)\" in FMA name rendered as \"прижизненная\" (parentheses not allowed)"
+  },
+  {
+   "id": "FMA9637",
+   "en": "portion of tissue",
+   "chosen": "Ткань",
+   "note": "FMA \"portion of tissue\" rendered simply \"ткань\"; \"portion of connective tissue\" -> \"соединительная ткань\""
+  },
+  {
+   "id": "FMA50379",
+   "en": "polar temporal artery",
+   "chosen": "Артерия височного полюса",
+   "note": "A. temporalis polaris = \"артерия височного полюса\""
+  },
+  {
+   "id": "FMA43942",
+   "en": "plantar arch",
+   "chosen": "Подошвенная артериальная дуга",
+   "note": "Latin given is Arcus plantaris profundus; rendered \"подошвенная артериальная дуга\""
+  },
+  {
+   "id": "FMA7246",
+   "en": "pulmonary valve",
+   "chosen": "Клапан лёгочного ствола",
+   "note": "Wikidata \"пульмональный клапан\"; TA-Russian \"клапан лёгочного ствола\""
+  },
+  {
+   "id": "FMA23709",
+   "en": "scaphoid",
+   "chosen": "Ладьевидная кость кисти",
+   "note": "Scaphoid of hand rendered \"ладьевидная кость кисти\" to distinguish from navicular of foot"
+  },
+  {
+   "id": "FMA8615",
+   "en": "pulmonary arterial trunk",
+   "chosen": "Лёгочный артериальный ствол",
+   "note": "FMA has both \"pulmonary trunk\" and \"pulmonary arterial trunk\"; second rendered \"лёгочный артериальный ствол\""
+  },
+  {
+   "id": "FMA62394",
+   "en": "peduncle of midbrain",
+   "chosen": "Ножка мозга",
+   "note": "FMA \"peduncle of midbrain\" = cerebral peduncle = \"ножка мозга\""
+  },
+  {
+   "id": "FMA7478",
+   "en": "pneumatized bone",
+   "chosen": "Воздухоносная кость",
+   "note": "Pneumatized bone = \"воздухоносная кость\" (Russian textbook term); Wikidata \"пневматизированная\""
+  },
+  {
+   "id": "FMA228667",
+   "en": "set of organ parts",
+   "chosen": "Совокупность частей органов",
+   "note": "Wikidata label \"множество органов растений\" (plant organs) is wrong; used \"совокупность частей органов\""
+  },
+  {
+   "id": "FMA46490",
+   "en": "subdivision of mouth",
+   "chosen": "Часть рта",
+   "note": "Wikidata \"часть губы\" is wrong (subdivision of mouth); used \"часть рта\""
+  },
+  {
+   "id": "FMA7475",
+   "en": "short bone",
+   "chosen": "Короткая кость",
+   "note": "Wikidata \"губчатые кости\" is a different classification; used \"короткая кость\" (os breve)"
+  },
+  {
+   "id": "FMA33642",
+   "en": "right shoulder",
+   "chosen": "Правый плечевой пояс",
+   "note": "FMA \"shoulder\" (region) rendered \"плечевой пояс\" because \"плечо\" is reserved for FMA \"arm\" (brachium); Wikidata \"правое плечо\""
+  },
+  {
+   "id": "FMA55670",
+   "en": "solid organ",
+   "chosen": "Неполостной орган",
+   "note": "\"Solid organ\" rendered \"неполостной орган\"; no fixed Russian term (also \"солидный/компактный орган\")"
+  },
+  {
+   "id": "FMA50652",
+   "en": "splenial artery",
+   "chosen": "Артерия валика мозолистого тела",
+   "note": "FMA \"splenial artery\" (posterior pericallosal) -> \"артерия валика мозолистого тела\"; compositional"
+  },
+  {
+   "id": "FMA9348",
+   "en": "subaortic curtain of left ventricle",
+   "chosen": "Подаортальная занавеска левого желудочка",
+   "note": "\"Subaortic curtain\" — compositional, no standard Russian term"
+  },
+  {
+   "id": "FMA83738",
+   "en": "subarachnoid incisure",
+   "chosen": "Подпаутинная вырезка",
+   "note": "\"Subarachnoid incisure\" — compositional, no standard Russian term"
+  },
+  {
+   "id": "FMA242186",
+   "en": "subcortex of left cerebral hemisphere",
+   "chosen": "Подкорка левого полушария большого мозга",
+   "note": "\"Subcortex\" rendered \"подкорка\"; colloquial in Russian physiology, flag for review"
+  },
+  {
+   "id": "FMA69803",
+   "en": "subdivision of anterior division of internal iliac artery",
+   "chosen": "Отдел передней ветви внутренней подвздошной артерии",
+   "note": "FMA \"subdivision of <vessel/nervous system>\" rendered \"отдел ...\"; \"subdivision of <other>\" rendered \"часть ...\""
+  },
+  {
+   "id": "FMA65551",
+   "en": "subdivisionof autonomic nervous system",
+   "chosen": "Отдел вегетативной нервной системы",
+   "note": "INPUT TYPO: \"subdivisionof autonomic nervous system\" (missing space)"
+  },
+  {
+   "id": "FMA55093",
+   "en": "submandibular gland",
+   "chosen": "Поднижнечелюстная железа",
+   "note": "Wikidata \"подчелюстная\"; TA-Russian \"поднижнечелюстная железа\""
+  },
+  {
+   "id": "FMA58838",
+   "en": "suspensory ligament of lens",
+   "chosen": "Ресничный поясок",
+   "note": "Suspensory ligament of lens = zonula ciliaris = \"ресничный поясок\" (TA-Russian); Wikidata \"циннова связка\" is the eponym"
+  },
+  {
+   "id": "FMA50695",
+   "en": "superior vermian branch of medial branch of superior cerebellar artery",
+   "chosen": "Верхняя червячная ветвь медиальной ветви верхней мозжечковой артерии",
+   "note": "\"Superior vermian branch\" -> \"верхняя червячная ветвь\"; compositional"
+  },
+  {
+   "id": "FMA45623",
+   "en": "systemic arterial system",
+   "chosen": "Артериальная система большого круга кровообращения",
+   "note": "\"Systemic\" rendered \"большого круга кровообращения\" throughout"
+  },
+  {
+   "id": "FMA72063",
+   "en": "set of cervical vertebrae",
+   "chosen": "Совокупность шейных позвонков",
+   "note": "FMA \"set of ...\" rendered \"совокупность ...\" throughout"
+  },
+  {
+   "id": "FMA12525",
+   "en": "seventh cervical vertebra",
+   "chosen": "Седьмой шейный позвонок",
+   "note": "Wikidata \"выступающий позвонок\" (vertebra prominens) is a valid synonym; kept the ordinal form for consistency"
+  },
+  {
+   "id": "FMA43933",
+   "en": "superficial medial plantar artery",
+   "chosen": "Поверхностная медиальная подошвенная артерия",
+   "note": "\"Superficial medial plantar artery\" (FMA) ~ superficial branch of medial plantar artery; kept literal"
+  },
+  {
+   "id": "FMA7166",
+   "en": "left side of heart",
+   "chosen": "Левая половина сердца",
+   "note": "\"Left side of heart\" -> \"левая половина сердца\" (clinicians also say \"левые отделы сердца\")"
+  },
+  {
+   "id": "FMA22432",
+   "en": "vastus medialis",
+   "chosen": "Медиальная широкая мышца бедра",
+   "note": "Wikidata label \"ватсус\" is garbage; used \"медиальная широкая мышца бедра\""
+  },
+  {
+   "id": "FMA60340",
+   "en": "left third toe",
+   "chosen": "Третий палец левой стопы",
+   "note": "Wikidata \"средний палец левой ноги\"; Russian anatomy numbers toes: \"третий палец левой стопы\""
+  },
+  {
+   "id": "FMA9576",
+   "en": "thorax",
+   "chosen": "Грудь",
+   "note": "FMA \"thorax\" (body region) -> \"грудь\"; Wikidata \"торакс\" is a loanword"
+  },
+  {
+   "id": "FMA59086",
+   "en": "tarsal plate of eyelid",
+   "chosen": "Хрящ века",
+   "note": "Tarsal plate (tarsus palpebrae) = \"хрящ века\" (TA-Russian); \"тарзальная пластинка\" also used"
+  },
+  {
+   "id": "FMA50624",
+   "en": "thalamoperforating artery",
+   "chosen": "Таламопрободающая артерия",
+   "note": "Thalamoperforating artery -> \"таламопрободающая артерия\"; compositional"
+  },
+  {
+   "id": "FMA11337",
+   "en": "zone of continuity",
+   "chosen": "Зона перехода",
+   "note": "FMA \"zone of continuity\" -> \"зона перехода\"; compositional"
+  },
+  {
+   "id": "FMA7234",
+   "en": "tricuspid valve",
+   "chosen": "Трёхстворчатый клапан",
+   "note": "Wikidata \"трикуспидальный\"; TA-Russian \"трёхстворчатый клапан\""
+  },
+  {
+   "id": "FMA54159",
+   "en": "tendon of right levator palpebrae superioris",
+   "chosen": "Сухожилие мышцы, поднимающей правое верхнее веко",
+   "note": "Only right-sided tendon of levator palpebrae in input"
+  }
+ ],
+ "cards": [
+  {
+   "key": "pectoralis major",
+   "field": "origin",
+   "note": "Russian convention: ribs, costal cartilages, metatarsals, metacarpals and digits numbered with Roman numerals (I–VI хрящи рёбер, II–IV плюсневых костей, II–V пальцев) in every card, as in Сапин/Привес. Numbers unchanged; spinal levels kept as C5, T12 etc. (not the Russian Th12)."
+  },
+  {
+   "key": "inferior oblique",
+   "field": "nerve",
+   "note": "Cranial nerves written as 'нерв (III пара)', the usual Russian textbook form for 'CN III'; V3 kept as V3."
+  },
+  {
+   "key": "fibularis longus",
+   "field": "action",
+   "note": "Russian tradition pairs eversion/inversion of the foot with пронация/супинация; rendered 'эверсия (пронация)' and 'инверсия (супинация)' here and in fibularis brevis/tertius, tibialis anterior/posterior."
+  },
+  {
+   "key": "tibialis anterior",
+   "field": "nerve",
+   "note": "'Deep fibular (peroneal) nerve': Russian has a single term (малоберцовый), so the synonym in brackets is dropped."
+  },
+  {
+   "key": "gastrocnemius",
+   "field": "group",
+   "note": "'Compartment' rendered as 'группа мышц' (Russian teaching uses groups/layers rather than compartments); 'hamstrings' rendered as 'Задняя группа мышц бедра'."
+  },
+  {
+   "key": "adductor magnus",
+   "field": "origin",
+   "note": "'Hamstring part' rendered as 'седалищно-мыщелковая часть' (pars ischiocondylaris), the Russian term; a literal 'сгибательная часть' would contradict the action (it extends the hip)."
+  },
+  {
+   "key": "adductor minimus",
+   "field": "name",
+   "note": "Matched the names file 'Малая приводящая мышца'. Russian texts more often say 'наименьшая'; 'малая' is easy to confuse with the короткая приводящая (adductor brevis)."
+  },
+  {
+   "key": "superficial perineal",
+   "field": "name",
+   "note": "The card says 'Superficial transverse perineal' (Поверхностная поперечная мышца промежности), but the names file has 'Поверхностная мышца промежности' (FMA 'superficial perineal muscle'). The card follows the English card. A student tapping the model sees a different name. The source card is already marked disputed."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "name",
+   "note": "The card says 'Anterolateral' (Переднелатеральная), but the names file has 'Латеральная сосочковая мышца левого желудочка'. Kept as in the English card."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "artery",
+   "note": "LAD rendered as ПМЖВ (передняя межжелудочковая ветвь), the usual Russian abbreviation. 'Coronary' written as венечная to match the names file."
+  },
+  {
+   "key": "levatores costarum longi",
+   "field": "nerve",
+   "note": "English source problem: 'posterior rami of thoracic spinal nerves (C8–T11)' labels thoracic nerves with a C8 range, and the muscle spans only about T7–T10. Kept as given."
+  },
+  {
+   "key": "lumbar rotator",
+   "field": "origin",
+   "note": "Mamillary process = 'сосцевидный отросток' in Russian, the same word as the mastoid process. That is correct but may confuse; also used in medial lumbar intertransversarius."
+  },
+  {
+   "key": "dorsal interossei of hand",
+   "field": "action",
+   "note": "Mnemonics DAB/PAD and the abbreviation VMO (vastus medialis) kept in Latin script because Russian has no equivalent. Joint abbreviations (MTP, MCP, IP, PIP, DIP, CMC) written out in full, since Russian cards do not use them."
+  },
+  {
+   "key": "serratus posterior inferior",
+   "field": "name",
+   "note": "Word order follows the names file ('Нижняя задняя зубчатая мышца'). Сапин uses 'Задняя нижняя'; both are in use."
+  },
+  {
+   "key": "third plantar interosseous of foot",
+   "field": "nerve",
+   "note": "English source inconsistency: the 1st and 2nd plantar interossei say 'deep branch', the 3rd does not. Translated as given."
+  },
+  {
+   "key": "palmar interossei of hand",
+   "field": "name",
+   "note": "English source inconsistency: the dorsal interossei name has '(hand)', the palmar does not. Translated as given."
+  },
+  {
+   "key": "pectoralis major",
+   "field": "group",
+   "note": "'Anterior axioappendicular' has no Russian equivalent; rendered descriptively as 'передние мышцы между туловищем и плечевым поясом' (also pectoralis minor, serratus anterior, subclavius)."
+  }
+ ]
+}

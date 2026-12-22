@@ -11,6 +11,13 @@ import Splash from './ui/Splash';
 import Tips from './ui/Tips';
 import TopBar from './ui/TopBar';
 import {Viewer} from './viewer';
+import {haptic} from './ui/haptics';
+import {dirOf} from './languages';
+import {applyPack, loadPack} from './names';
+import {loadStudyData} from './study/data';
+import {layersFor} from './study/game';
+import GamePanel from './ui/GamePanel';
+import Dock from './ui/Dock';
 import {cardFor, loadCards} from './study/cards';
 import {useStudy} from './study/sets';
 import {markerBus} from './ui/Pins';
@@ -37,13 +44,16 @@ export default function Home(){
  const host=useRef<HTMLDivElement>(null),viewer=useRef<Viewer|null>(null);
  const index=useAtlas(s=>s.index),layers=useAtlas(s=>s.layers),selection=useAtlas(s=>s.selection),insets=useAtlas(s=>s.insets);
  const cards=useAtlas(s=>s.cards),review=useAtlas(s=>s.review),showingSet=useAtlas(s=>s.showingSet);
+ const game=useAtlas(s=>s.game),study=useAtlas(s=>s.study),sheet=useAtlas(s=>s.sheet);
+ // A wrong tap in the game tints what was tapped for a moment, so the player sees what they hit.
+ const [flash,setFlash]=useState<number[]|null>(null);
  const shownSetConcepts=useStudy(s=>showingSet?s.sets.find(x=>x.id===showingSet)?.items.map(i=>i.concept).join(' ')??'':'');
  const frameNonce=useAtlas(s=>s.frameNonce),resetNonce=useAtlas(s=>s.resetNonce),settings=useAtlas(s=>s.settings),explode=useAtlas(s=>s.explode);
  // Share of systems loaded (0–1) until the first full frame is drawn, then null. Text is translated at render time.
  const [progress,setProgress]=useState<number|null>(0),[error,setError]=useState(''),[arriving,setArriving]=useState(false),[away,setAway]=useState(false);
  const systemReduce=usePrefersReducedMotion(),reduceMotion=settings.motion==='reduce'||(settings.motion==='system'&&systemReduce);
  // Document language and direction follow the UI language (Hebrew is right-to-left).
- useEffect(()=>{document.documentElement.lang=settings.language;document.documentElement.dir=settings.language==='he'?'rtl':'ltr';},[settings.language]);
+ useEffect(()=>{document.documentElement.lang=settings.language;document.documentElement.dir=dirOf(settings.language);},[settings.language]);
  // Dev overrides for measuring; they follow the Graphics setting until touched.
  const [spin,setSpin]=useState(false),[dpr,setDpr]=useState(QUALITY[settings.quality].dpr),[lod,setLod]=useState<'full'|'low'|'auto'>(QUALITY[settings.quality].lod);
  useEffect(()=>{setDpr(QUALITY[settings.quality].dpr);setLod(QUALITY[settings.quality].lod);},[settings.quality]);
@@ -54,16 +64,41 @@ export default function Home(){
   loadAtlas(settings.body).then(a=>{if(live)useAtlas.getState().setIndex(buildIndex(a));},e=>{if(live)setError(String(e?.message??e));});
   // Cards are extra: a missing or broken file leaves the app working without them.
   loadCards(settings.body).then(c=>{if(live)useAtlas.getState().setCards(c);},()=>{});
+  // Ready-made sets and the game: also extra.
+  loadStudyData(settings.body).then(d=>{if(live)useAtlas.getState().setStudy(d);},()=>{});
   return()=>{live=false;};
  },[settings.body]);
+ // Names and card facts in the UI language. English needs no pack; a pack that fails leaves English showing.
+ useEffect(()=>{
+  let live=true;const lang=settings.language,st=useAtlas.getState;
+  if(lang==='en'){st().setNames(null);return;}
+  loadPack(settings.body,lang).then(p=>{
+   if(!live)return;
+   st().setNames({lang,map:p.names});
+   const c=st().cards;if(c)st().setCards(applyPack(c,p));
+  },()=>{if(live)st().setNames(null);});
+  return()=>{live=false;};
+ },[settings.body,settings.language,!!cards]); // eslint-disable-line react-hooks/exhaustive-deps
  useEffect(()=>{
   if(!index||!host.current)return;
   const s=useAtlas.getState;
   const v=new Viewer(host.current,index.atlas,{
    // Haptics fire in InfoDrawer whenever the selected concept changes.
    // During a flashcard review the model can be turned but taps never pick (that would give the answer away).
-   onTap:part=>{if(s().review)return;if(part<0)s().clearSelection();else s().selectPart(part);},
-   onDoubleTap:()=>s().resetView(),
+   // During a "Find it" round a tap is an answer.
+   onTap:part=>{
+    if(s().game){
+     const v=s().gameTap(part);if(!v||v.kind==='miss')return;
+     if(v.kind==='correct'){haptic.medium();setFlash(null);return;}
+     haptic.light();
+     const c=s().index?.concept(v.tapped),parts=c&&c.parts.length<=40?c.parts:[part];
+     setFlash(parts);
+     return;
+    }
+    if(s().review)return;if(part<0)s().clearSelection();else s().selectPart(part);
+   },
+   // In a round the first tap of a double tap has already answered; resetting too would hide where it landed.
+   onDoubleTap:()=>{if(!s().game)s().resetView();},
    onTwoFingerDoubleTap:()=>s().stepOut(),
    onProgress:(n,total)=>setProgress(n/total),
    onReady:ms=>{setProgress(null);console.log('[ready]',(ms/1000).toFixed(2),'s since launch');},
@@ -79,27 +114,41 @@ export default function Home(){
   // eslint-disable-next-line react-hooks/exhaustive-deps
  },[index]);
 
+ useEffect(()=>{if(!flash)return;const id=setTimeout(()=>setFlash(null),900);return ()=>clearTimeout(id);},[flash]);
+ useEffect(()=>{if(!game||game.phase!=='ask')setFlash(null);},[game?.phase,game?.at]); // eslint-disable-line react-hooks/exhaustive-deps
+
  // Store → viewer.
  const explodeParts=explode&&index?index.concept(explode.concept)?.parts??null:null;
  // What is highlighted: the flashcard being reviewed, else a study set shown on the body, else the selection.
  const reviewConcept=review?.queue[0]??null;
  const card=!review&&selection?cardFor(cards,index,selection.concept):null;
+ const gameTarget=game?game.queue[game.at]:null,gameShown=!!game&&(game.phase==='found'||game.phase==='revealed');
  useEffect(()=>{
+  // A round shows only what its question needs (the scene's layers), and lights the answer once found or shown.
+  if(game&&index){
+   const target=gameTarget?index.concept(gameTarget):undefined;
+   const scene=gameTarget?study?.findable.get(gameTarget)?.scene:undefined;
+   const sys=target?target.parts.map(i=>index.atlas.parts[i].system):[];
+   const want=scene?layersFor(scene,sys):{muscular:'on' as const,skeletal:'on' as const};
+   viewer.current?.setView({layer:s=>want[s]??'off',selected:gameShown&&target?new Set(target.parts):null,focus:null,
+    context:flash?new Set(flash):null,showIntimate:false});
+   return;
+  }
   const parts=reviewConcept?index?.concept(reviewConcept)?.parts??null:showingSet?shownSetConcepts.split(' ').filter(Boolean).flatMap(c=>index?.concept(c)?.parts??[]):selectionParts({index,selection});
   // While a group is exploded it shows in its own colours; only a structure picked inside it is highlighted.
   const highlight=parts&&!(!review&&explode&&selection?.concept===explode.concept);
   // A muscle card brings its attachment bones forward, tinted, whatever the bone layer.
   const context=card?new Set(card.sides.flatMap(sd=>[...sd.origin.bones,...sd.insertion.bones])):null;
   viewer.current?.setView({layer:sys=>layers[groupOfSystem(sys)],selected:highlight?new Set(parts):null,focus:!review&&explodeParts?new Set(explodeParts):null,context,showIntimate:settings.showIntimate});
- },[index,layers,selection,settings.showIntimate,explode?.concept,explodeParts,reviewConcept,showingSet,shownSetConcepts,card]); // eslint-disable-line react-hooks/exhaustive-deps
+ },[index,layers,selection,settings.showIntimate,explode?.concept,explodeParts,reviewConcept,showingSet,shownSetConcepts,card,game?.phase,gameTarget,flash,study]); // eslint-disable-line react-hooks/exhaustive-deps
  // Origin and insertion pins for the card on screen.
  useEffect(()=>{
-  if(!card){viewer.current?.setMarkers(null);return;}
+  if(!card||game){viewer.current?.setMarkers(null);return;}
   viewer.current?.setMarkers(card.sides.flatMap(sd=>(['origin','insertion'] as const).flatMap(end=>{
    const a=sd[end];if(!a.pin)return [];
    return [{id:`${sd.side}-${end}`,pos:a.pin,part:a.bones[0]??sd.parts[0],parts:[...sd.parts,...a.bones]}];
   })));
- },[card]);
+ },[card,!!game]); // eslint-disable-line react-hooks/exhaustive-deps
  useEffect(()=>{viewer.current?.setExplode(explodeParts,explode?.amount??0,explode?.animate===false||reduceMotion?0:explode?.closing?EXPLODE_CLOSE_MS:600);},[explodeParts,explode?.amount,explode?.animate,explode?.closing,reduceMotion]); // eslint-disable-line react-hooks/exhaustive-deps
  // Picking something outside the exploded group (search, the breadcrumb, stepping out past it) puts the group back together.
  useEffect(()=>{
@@ -112,6 +161,12 @@ export default function Home(){
  // While exploded, picking a part inside the group highlights it without zooming in: the camera keeps the whole group.
  useEffect(()=>{
   const st=useAtlas.getState();
+  const g=st.game;
+  if(g){
+   const t=g.phase==='revealed'?st.index?.concept(g.queue[g.at]):null;
+   if(t)viewer.current?.frameParts(t.parts);
+   return;
+  }
   const rc=st.review?.queue[0],shown=st.showingSet?useStudy.getState().sets.find(x=>x.id===st.showingSet):null;
   const parts=rc?st.index?.concept(rc)?.parts??null:st.frameTarget?st.frameTarget:shown?shown.items.flatMap(i=>st.index?.concept(i.concept)?.parts??[]):selectionParts(st);
   if(st.review&&!rc){viewer.current?.resetView();return;}
@@ -127,17 +182,19 @@ export default function Home(){
  return <main className="app">
   <div className={`viewport${arriving?' is-arriving':''}`} ref={host} key={settings.body}/>
   <Splash progress={progress} error={error} onLeave={()=>setArriving(true)}/>
-  {index&&!review&&<LayerPanel/>}
-  {index&&!review&&<InfoDrawer card={card}/>}
-  {index&&!review&&<Pins/>}
-  {index&&!review&&<TopBar away={away}/>}
+  {index&&!review&&!game&&<LayerPanel/>}
+  {index&&!review&&!game&&<InfoDrawer card={card}/>}
+  {index&&!review&&!game&&<Pins/>}
+  {index&&!review&&!game&&<TopBar away={away}/>}
+  {index&&!review&&!game&&!selection&&!showingSet&&!sheet&&progress===null&&settings.tipsSeen&&<Dock/>}
   {index&&<ReviewPanel/>}
+  {index&&<GamePanel/>}
   <StudySheet/>
   <AddToSet/>
   <Toast/>
-  {index&&!review&&<ShowingSet/>}
+  {index&&!review&&!game&&<ShowingSet/>}
   <SearchSheet/>
-  {index&&<Tips ready={arriving}/>}
+  {index&&!game&&<Tips ready={arriving}/>}
   <SettingsSheet/>
   <CreditsSheet/>
   {STATS&&<div className="dev-tools">

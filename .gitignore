@@ -48,3 +48,9 @@ next-env.d.ts
 # generated at build time (scripts/build-atlas.mjs, scripts/build-licenses.mjs)
 /public/atlas/
 /public/licenses.json
+
+# Localized store screenshots: ~25 MB per language, regenerated from app-store/src/captions/<L>.json
+/app-store/screenshots/*/
+!/app-store/screenshots/iphone-6.9/
+!/app-store/screenshots/ipad-13/
+/app-store/src/renders/*/

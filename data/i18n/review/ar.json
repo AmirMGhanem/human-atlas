@@ -1,0 +1,390 @@
+{
+ "names": [
+  {
+   "id": "FMA49893",
+   "en": "coronary artery",
+   "chosen": "الشريان الإكليلي",
+   "note": "UMD uses إكليلي for coronary; Wikidata/common teaching uses التاجي. Chose الإكليلي everywhere (also for all coronary branches and الجيب الإكليلي) because التاجي is reserved for the mitral valve (الصمام التاجي). Reviewer may prefer التاجي."
+  },
+  {
+   "id": "FMA7235",
+   "en": "mitral valve",
+   "chosen": "الصمام التاجي",
+   "note": "التاجي kept for mitral (UMD); 'المترالي' also seen. This is why coronary = الإكليلي."
+  },
+  {
+   "id": "FMA62008",
+   "en": "hypothalamus",
+   "chosen": "الوطاء",
+   "note": "UMD الوطاء chosen; تحت المهاد (Wikidata) is equally common in teaching. Used consistently (الفرع الوطائي, المادة الرمادية للوطاء)."
+  },
+  {
+   "id": "FMA23119",
+   "en": "medial collateral artery",
+   "chosen": "الشريان الجانبي الأوسط",
+   "note": "FMA English says 'medial' but TA Latin is Arteria collateralis media (middle collateral artery). Followed the Latin: الشريان الجانبي الأوسط."
+  },
+  {
+   "id": "FMA49038",
+   "en": "lateral rectus",
+   "chosen": "العضلة المستقيمة الوحشية",
+   "note": "Input Latin is wrong (Musculus pterygoideus externus). Translated as the eye muscle lateral rectus per English/Wikidata."
+  },
+  {
+   "id": "FMA38512",
+   "en": "supinator",
+   "chosen": "العضلة المستلقية",
+   "note": "UMD-style العضلة المستلقية. Wikidata 'عضلة باسطة' is wrong (that means extensor). Some texts use العضلة الاستلقائية."
+  },
+  {
+   "id": "FMA22440",
+   "en": "pectineus",
+   "chosen": "العضلة المشطية",
+   "note": "UMD العضلة المشطية; Wikidata 'عضلة عانية' disagrees. Note مشطي also used for metatarsal (العظم المشطي)."
+  },
+  {
+   "id": "FMA50652",
+   "en": "splenial artery",
+   "chosen": "شريان الجزء الخلفي للجسم الثفني",
+   "note": "No standard Arabic term known; built compositionally (artery of the splenium/posterior part of corpus callosum)."
+  },
+  {
+   "id": "FMA24896",
+   "en": "left arm",
+   "chosen": "العضد الأيسر",
+   "note": "FMA 'arm' = brachium (upper arm) → العضد, not الذراع."
+  },
+  {
+   "id": "FMA23727",
+   "en": "capitate",
+   "chosen": "العظم الكبير",
+   "note": "العظم الكبير (classical os magnum) chosen; العظم الرأسي also used."
+  },
+  {
+   "id": "FMA3947",
+   "en": "internal carotid artery",
+   "chosen": "الشريان السباتي الباطن",
+   "note": "'internal' rendered الباطن throughout (UMD: السباتي الباطن، الوداجي الباطن، الحرقفي الباطن، الصدري الباطن); Wikidata often uses غائر. Exception: internal capsule = المحفظة الداخلية (established)."
+  },
+  {
+   "id": "FMA4944",
+   "en": "hemiazygos vein",
+   "chosen": "الوريد نصف الفرد",
+   "note": "نصف الفرد chosen; Wikidata ردف الفرد."
+  },
+  {
+   "id": "FMA7597",
+   "en": "first rib",
+   "chosen": "الضلع الأولى",
+   "note": "ضلع treated as feminine (classical): الضلع الأولى اليسرى. Many modern texts use masculine (الضلع الأول الأيسر)."
+  },
+  {
+   "id": "FMA15750",
+   "en": "anterior sector of left liver",
+   "chosen": "القطاع الأمامي من الكبد الأيسر",
+   "note": "Sided liver phrases treat الكبد as masculine (الكبد الأيسر/الأيمن), as in modern surgical usage; classical Arabic treats كبد as feminine."
+  },
+  {
+   "id": "FMA9600",
+   "en": "prostate",
+   "chosen": "البروستاتة",
+   "note": "البروستاتة chosen; UMD also lists الموثة."
+  },
+  {
+   "id": "FMA55675",
+   "en": "neuraxis",
+   "chosen": "المحور العصبي",
+   "note": "FMA 'neuraxis' (= CNS) rendered المحور العصبي consistently in all grouping nodes; Latin suggests الجهاز العصبي المركزي."
+  },
+  {
+   "id": "FMA242611",
+   "en": "left archicortex",
+   "chosen": "القشرة العتيقة اليسرى",
+   "note": "القشرة العتيقة; alternatives القشرة البدئية."
+  },
+  {
+   "id": "FMA9607",
+   "en": "thymus",
+   "chosen": "التوتة",
+   "note": "التوتة (UMD) chosen over الغدة الزعترية (Wikidata)."
+  },
+  {
+   "id": "FMA13354",
+   "en": "intercostal muscle",
+   "chosen": "عضلة وربية",
+   "note": "intercostal = وربي (UMD) throughout (العضلة الوربية الظاهرة/الباطنة/الأعمق، الشريان الوربي الخلفي); بين الأضلاع also used."
+  },
+  {
+   "id": "FMA45950",
+   "en": "head of gastrocnemius",
+   "chosen": "رأس عضلة بطن الساق",
+   "note": "gastrocnemius = عضلة بطن الساق; alternatives العضلة التوأمية الساقية / الساقية البطنية."
+  },
+  {
+   "id": "FMA23709",
+   "en": "scaphoid",
+   "chosen": "العظم القاربي",
+   "note": "Hand scaphoid = العظم القاربي, foot navicular = العظم الزورقي, to keep them distinct (UMD uses زورقي for both)."
+  },
+  {
+   "id": "FMA9710",
+   "en": "vomer",
+   "chosen": "عظم الميكعة",
+   "note": "عظم الميكعة (UMD); Wikidata 'عظم حاجزي'."
+  },
+  {
+   "id": "FMA7647",
+   "en": "spinal cord",
+   "chosen": "الحبل الشوكي",
+   "note": "الحبل الشوكي chosen; النخاع الشوكي equally common."
+  },
+  {
+   "id": "FMA39988",
+   "en": "flexor retinaculum of wrist",
+   "chosen": "القيد المثني للرسغ",
+   "note": "القيد المثني للرسغ; texts also use 'الرباط الحلقي' / 'قيد العضلات المثنية'."
+  },
+  {
+   "id": "FMA78448",
+   "en": "lateral ventricle",
+   "chosen": "البطين الجانبي",
+   "note": "Brain lateral ventricle = البطين الجانبي (established), while 'lateral' elsewhere = الوحشي."
+  },
+  {
+   "id": "FMA55723",
+   "en": "lower central secondary incisor tooth",
+   "chosen": "القاطعة المركزية الدائمة السفلية",
+   "note": "'secondary' (FMA, = permanent dentition) rendered الدائمة; molar = الرحى, premolar = الضاحكة."
+  },
+  {
+   "id": "FMA61841",
+   "en": "amygdala",
+   "chosen": "الجسم اللوزي",
+   "note": "Followed Latin Corpus amygdaloideum: الجسم اللوزي (Wikidata 'لوزة دماغية')."
+  },
+  {
+   "id": "FMA13407",
+   "en": "sternocleidomastoid",
+   "chosen": "العضلة القصية الترقوية الخشائية",
+   "note": "mastoid = الخشائي (UMD); Wikidata uses حلمية."
+  },
+  {
+   "id": "FMA52748",
+   "en": "mandible",
+   "chosen": "الفك السفلي",
+   "note": "mandible = الفك السفلي; FMA region 'lower jaw' rendered ناحية الفك السفلي to keep the two distinct (same for upper jaw / maxilla)."
+  },
+  {
+   "id": "FMA3932",
+   "en": "brachiocephalic artery",
+   "chosen": "الشريان العضدي الرأسي",
+   "note": "Rendered literally الشريان العضدي الرأسي; TA name is Truncus brachiocephalicus (الجذع العضدي الرأسي)."
+  },
+  {
+   "id": "FMA7184",
+   "en": "lower limb",
+   "chosen": "الطرف السفلي",
+   "note": "Input Latin 'Crus humanum' is wrong (crus = leg). Translated as lower limb."
+  },
+  {
+   "id": "FMA19090",
+   "en": "pubococcygeus",
+   "chosen": "العضلة العانية العصعصية",
+   "note": "Wikidata label 'عضلات كيجل' is a popular name; used العضلة العانية العصعصية."
+  },
+  {
+   "id": "FMA37451",
+   "en": "abductor digiti minimi of foot",
+   "chosen": "العضلة المبعدة لخنصر القدم",
+   "note": "General: in Arabic the side adjective goes at the end of the phrase and agrees with the noun it qualifies; with feminine/feminine phrases (العضلة ... القدم اليسرى) it is grammatically ambiguous but reads naturally."
+  },
+  {
+   "id": "FMA71710",
+   "en": "left lobe branch of left hepatic artery",
+   "chosen": "فرع الفص الأيسر من الشريان الكبدي الأيسر",
+   "note": "Double side: فرع الفص الأيسر من الشريان الكبدي الأيسر."
+  },
+  {
+   "id": "FMA68734",
+   "en": "accessory subsuperior branch of posterior basal segmental artery",
+   "chosen": "الفرع تحت العلوي الإضافي للشريان القطعي القاعدي الخلفي",
+   "note": "Compositional (تحت العلوي الإضافي); no established Arabic term."
+  },
+  {
+   "id": "FMA9348",
+   "en": "subaortic curtain of left ventricle",
+   "chosen": "الستارة تحت الأبهرية للبطين الأيسر",
+   "note": "Compositional: الستارة تحت الأبهرية."
+  },
+  {
+   "id": "FMA9564",
+   "en": "inflow part of left ventricle",
+   "chosen": "الجزء الوارد من البطين الأيسر",
+   "note": "inflow/outflow part rendered الجزء الوارد / الجزء الصادر; compositional."
+  },
+  {
+   "id": "FMA61473",
+   "en": "left pectoral part of chest",
+   "chosen": "الناحية الصدرية اليسرى",
+   "note": "Rendered الناحية الصدرية."
+  },
+  {
+   "id": "FMA86063",
+   "en": "myocardial zone 11",
+   "chosen": "منطقة عضلة القلب 11",
+   "note": "FMA numbered zone; compositional with Western digits."
+  },
+  {
+   "id": "FMA15739",
+   "en": "hepatovenous segment ii",
+   "chosen": "القطعة الكبدية الوريدية الثانية",
+   "note": "Compositional (القطعة الكبدية الوريدية + ordinal)."
+  },
+  {
+   "id": "FMA24969",
+   "en": "left thigh",
+   "chosen": "الفخذ الأيسر",
+   "note": "فخذ and كتف treated as masculine for side agreement (modern usage); classical feminine."
+  },
+  {
+   "id": "FMA61970",
+   "en": "commissure of fornix of forebrain",
+   "chosen": "صوار قبو الدماغ الأمامي",
+   "note": "Wikidata says صوار الحصين (hippocampal commissure); kept literal صوار قبو الدماغ الأمامي."
+  },
+  {
+   "id": "FMA19234",
+   "en": "deferent duct",
+   "chosen": "الأسهر",
+   "note": "الأسهر chosen; القناة الناقلة للمني also used."
+  },
+  {
+   "id": "FMA22800",
+   "en": "anterior ulnar recurrent artery",
+   "chosen": "الشريان الزندي الراجع الأمامي",
+   "note": "Latin given is Ramus anterior arteriae recurrentis ulnaris; FMA treats it as an artery, kept الشريان."
+  },
+  {
+   "id": "FMA45738",
+   "en": "platysma",
+   "chosen": "العضلة الجلدية للعنق",
+   "note": "العضلة الجلدية للعنق; UMD also has الملحفية."
+  },
+  {
+   "id": "FMA50737",
+   "en": "celiac artery",
+   "chosen": "الشريان البطني",
+   "note": "celiac = البطني (UMD, also الزلاقي). celiac artery = الشريان البطني, celiac trunk = الجذع البطني."
+  },
+  {
+   "id": "FMA43882",
+   "en": "gracilis",
+   "chosen": "العضلة الرشيقة",
+   "note": "العضلة الرشيقة; also النحيلة."
+  },
+  {
+   "id": "FMA7206",
+   "en": "duodenum",
+   "chosen": "الاثنا عشري",
+   "note": "الاثنا عشري; UMD also العفج."
+  },
+  {
+   "id": "FMA62004",
+   "en": "medulla oblongata",
+   "chosen": "النخاع المستطيل",
+   "note": "النخاع المستطيل; UMD also البصلة."
+  }
+ ],
+ "cards": [
+  {
+   "key": "*",
+   "field": "*",
+   "note": "Punctuation: Arabic comma (،) and Arabic semicolon (؛) used throughout in place of , and ; — same segment structure as the English. Root labels (C5, L4–S1), CN roman numerals, VMO/LAD/DAB/PAD and Western digits kept in Latin script."
+  },
+  {
+   "key": "*",
+   "field": "*",
+   "note": "Terminology aligned to names-out/ar-*.json: cervical = عنقي (not رقبي) everywhere incl. العروة العنقية and الشريان العنقي العميق/الصاعد/المستعرض; coronary = الإكليلي; radius/ulna/sternum = عظم الكعبرة/عظم الزند/عظم القص; manubrium = قبضة القص; metatarsal/metacarpal = العظم المشطي/السنعي; phalanx = السلامية; little toe = خنصر القدم; scaphoid = العظم القاربي vs navicular = العظم الزورقي; trapezium = العظم المربعي; tricuspid/mitral leaflets = الوريقات. Shadda dropped to match the names files (المقربة، المدورة، الكابة)."
+  },
+  {
+   "key": "*",
+   "field": "*",
+   "note": "Ribs treated as feminine (الضلع الأولى/الثانية، الضلع العلوية/السفلية) to follow the names files (FMA first rib = الضلع الأولى); many modern texts use masculine."
+  },
+  {
+   "key": "*",
+   "field": "name",
+   "note": "Where the English card name is plural (Levatores costarum, Rotatores, Interossei, Lumbricals, Intertransversarii, Interspinales, intercostals) the card uses the plural العضلات ...; the names files have the singular or a 'مجموعة ...' grouping label with the same terms."
+  },
+  {
+   "key": "gastrocnemius",
+   "field": "name",
+   "note": "عضلة بطن الساق, as in the names files; العضلة التوأمية الساقية is also common in Arabic teaching (التوأمية is used here for the gemelli)."
+  },
+  {
+   "key": "supinator",
+   "field": "name",
+   "note": "العضلة المستلقية, as in the names files (UMD style); some texts use الباطحة. The verb for supination on the cards is تبطح (biceps, supinator)."
+  },
+  {
+   "key": "gracilis",
+   "field": "name",
+   "note": "العضلة الرشيقة (names files); النحيلة/الناحلة also used."
+  },
+  {
+   "key": "trapezius",
+   "field": "name",
+   "note": "العضلة شبه المنحرفة (names files); UMD also has المربعة المنحرفة. Do not confuse with the trapezoid bone العظم شبه المنحرف — both terms are as in the names files."
+  },
+  {
+   "key": "pectineus",
+   "field": "name",
+   "note": "مشطي is used both for pectineus/pectineal line (الخط المشطي) and metatarsal (العظم المشطي), following the names files; context disambiguates."
+  },
+  {
+   "key": "flexor accessorius",
+   "field": "name",
+   "note": "Kept the English alias in brackets: العضلة المربعة الأخمصية (المثنية الإضافية); names file has only العضلة المربعة الأخمصية. Same for coccygeus (الإسكية العصعصية)."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "artery",
+   "note": "'Diagonal branches of the LAD' rendered الفروع القطرية من الشريان النازل الأمامي الأيسر (LAD); the names files call the parent الشريان الأمامي بين البطينين — LAD acronym kept so both read together. Circumflex = الفرع المنعطف للشريان الإكليلي الأيسر."
+  },
+  {
+   "key": "levatores costarum longi",
+   "field": "nerve",
+   "note": "English source problem: 'Posterior (dorsal) rami of thoracic spinal nerves (C8–T11)' — C8 is not a thoracic nerve, and C8–T11 looks copied from levatores costarum breves; the longi arise about T7–T10. Translated as given."
+  },
+  {
+   "key": "adductor minimus",
+   "field": "origin",
+   "note": "English source: 'most anterior fibres of adductor magnus' — adductor minimus is usually described as the uppermost (superior) part of adductor magnus. Translated as given."
+  },
+  {
+   "key": "vocalis",
+   "field": "action",
+   "note": "English source: 'relaxes posterior and tenses anterior parts during phonation' — a contested/simplified description of vocalis action; translated as given."
+  },
+  {
+   "key": "anconeus",
+   "field": "nerve",
+   "note": "English source gives radial nerve (C7, C8, T1); most references give C7–C8 (some C6–C8). T1 kept as given."
+  },
+  {
+   "key": "interspinalis thoracis",
+   "field": "origin",
+   "note": "English 'Spinous processes of upper (T2) and lower (T12) thoracic vertebrae' / insertion '(T1; T11)' is awkward (thoracic interspinales exist only at the top and bottom of the thoracic spine); translated literally."
+  },
+  {
+   "key": "pectoralis major",
+   "field": "origin",
+   "note": "English uses the abbreviation 'ext. oblique aponeurosis'; expanded to سفاق المائلة الظاهرة."
+  },
+  {
+   "key": "omohyoid",
+   "field": "origin",
+   "note": "English puts the inferior belly in 'origin' and the superior belly in 'insertion' (labels inside the text); kept the same split."
+  }
+ ]
+}

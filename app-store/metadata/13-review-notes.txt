@@ -2,10 +2,13 @@ Body Explorer is an offline 3D anatomy atlas for education. No account or sign-i
 
 How to try it:
 1. Tap any structure on the body to open its details (name, Latin term, explanation).
-2. Tap the layers button on the left to fade layers; long-press a layer to isolate it.
-3. Open a structure such as the skull (search, top right) and tap Explode in its details panel. Drag the slider to spread the parts; Done puts them back.
-4. Tap a muscle (for example the shoulder muscles) to see its muscle card: origin, insertion, nerve, blood supply and action, with pins on the model. Tap "Add to set" in its details panel, then open Study sets (book icon, top right) to see the set, add notes, and tap Review to quiz yourself on the model. Share creates a plain text message containing the set; Import accepts that message. Sets are stored only on the device.
-5. Open Settings (gear, top right) to change the language (English or Hebrew) and other preferences.
+2. Daily challenge: with nothing selected, tap "Daily challenge" at the bottom of the main screen. The app names a structure; find it on the body and tap it (three tries, or "Show me"). After five structures it shows the result, which can be shared as text.
+3. Study: tap "Study" at the bottom of the main screen (or the book icon, top right). It shows the streak, cards due, quick "Find it" rounds by system, your own study sets and 26 ready-made sets. Open a ready-made set and tap "Find them on the body" or "Review as flashcards".
+4. Tap a muscle (for example the shoulder muscles) to see its muscle card: origin, insertion, nerve, blood supply and action, with pins on the model. "Add to set" saves it to a study set; sets can be reviewed as flashcards, shared as a plain text message and imported from that message. Everything is stored only on the device.
+5. Open a structure such as the skull (search, top right) and tap Explode in its details panel.
+6. Settings (gear, top right): the app is available in 12 languages; the language can be changed there.
+
+The app may show Apple's standard rating prompt after a completed challenge or review session, at most once every 120 days and never in the first days of use.
 
 Settings → "Show intimate anatomy" is off by default. When it is on, the untextured anatomical model shows external genitalia for educational completeness. It is never shown unless the user turns it on.
 

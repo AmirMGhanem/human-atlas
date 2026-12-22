@@ -6,17 +6,23 @@ import {queue, status, today, type ReviewMode} from '../study/leitner';
 import {decodeSet, encodeSet, shareMessage, type SharedSet} from '../study/share';
 import {cardFor, factText} from '../study/cards';
 import {entitled} from '../entitlements';
+import {localeOf} from '../languages';
 import {SYSTEMS} from '../anatomy';
 import {systemsOf} from '../atlas-index';
 import {useConceptName, useLanguage, useT} from '../i18n';
 import {haptic} from './haptics';
+import {ReadySetDetail, ReadySets, StudyToday} from './StudyHome';
+import {MIN_ROUND, playableOf, roundSize, startPractice} from './gameStart';
+import {setText} from '../study/data';
+import {Crosshair} from 'lucide-react';
 import {toast} from './Toast';
 import './settings.css';
 import './study.css';
 
-type View={kind:'list'}|{kind:'set';id:string}|{kind:'import'};
+type View={kind:'list'}|{kind:'set';id:string}|{kind:'import'}|{kind:'ready';id:string};
 
-/** Study sets: the list, one set (progress, items, notes, review, share), and importing a shared set. */
+/** Study home: streak, due cards, the daily challenge, quick "Find it" rounds, the student's sets and ready-made sets;
+ *  then one set (progress, items, notes, review, share), a ready-made set, and importing a shared set. */
 export default function StudySheet(){
  const t=useT();
  const open=useAtlas(s=>s.sheet==='study');
@@ -24,6 +30,8 @@ export default function StudySheet(){
  const [view,setView]=useState<View>({kind:'list'});
  const titleId=useId();
  const sets=useStudy(s=>s.sets);
+ const lang=useLanguage();
+ const study=useAtlas(s=>s.study);
 
  useEffect(()=>{
   if(!open)return;
@@ -32,10 +40,12 @@ export default function StudySheet(){
  },[open,openSheet]);
  // A set deleted elsewhere (or undone) falls back to the list.
  useEffect(()=>{if(view.kind==='set'&&!sets.some(s=>s.id===view.id))setView({kind:'list'});},[sets,view]);
+ useEffect(()=>{if(view.kind==='ready'&&!study?.sets.some(s=>s.id===view.id))setView({kind:'list'});},[study,view]);
 
  if(!open||!entitled('studySets'))return null;
  const current=view.kind==='set'?sets.find(s=>s.id===view.id)??null:null;
- const title=view.kind==='import'?t('study.import'):current?current.name:t('study.title');
+ const ready=view.kind==='ready'?study?.sets.find(s=>s.id===view.id)??null:null;
+ const title=view.kind==='import'?t('study.import'):current?current.name:ready?setText(ready.name,lang):t('study.title');
  const back=view.kind!=='list';
  return (
   <>
@@ -49,7 +59,15 @@ export default function StudySheet(){
      <button type="button" className="st-icon-btn" aria-label={t('study.close')} onClick={()=>openSheet(null)}><X size={20}/></button>
     </header>
     <div className="st-body">
-     {view.kind==='list'&&<SetList onOpen={id=>setView({kind:'set',id})} onImport={()=>setView({kind:'import'})}/>}
+     {view.kind==='list'&&<>
+      <StudyToday/>
+      <section className="st-section" aria-labelledby="sh-mine">
+       <h3 id="sh-mine" className="st-h">{t('home.mySets')}</h3>
+       <SetList onOpen={id=>setView({kind:'set',id})} onImport={()=>setView({kind:'import'})}/>
+      </section>
+      <ReadySets onOpen={id=>setView({kind:'ready',id})}/>
+     </>}
+     {view.kind==='ready'&&ready&&<ReadySetDetail set={ready} onAdded={id=>setView({kind:'set',id})}/>}
      {view.kind==='set'&&current&&<SetDetail set={current}/>}
      {view.kind==='import'&&<Import onDone={id=>setView({kind:'set',id})}/>}
     </div>
@@ -141,6 +159,8 @@ function SetDetail({set}:{set:StudySet}){
  // Items whose structure isn't in this model (a set shared from a newer version) are kept but not shown or reviewed.
  const known=useMemo(()=>set.items.filter(i=>index?.concept(i.concept)),[set.items,index]);
  const due=queue(known,'due',day);
+ const study=useAtlas(s=>s.study);
+ const playable=useMemo(()=>study?roundSize(playableOf(known.map(i=>i.concept))):0,[known,study]);
 
  const review=(mode:ReviewMode)=>{
   if(!entitled('review'))return;
@@ -160,7 +180,7 @@ function SetDetail({set}:{set:StudySet}){
   const del=st.deleteSet(set.id);if(!del)return;haptic.medium();
   toast(t('study.deleted',{name:del.set.name}),{label:t('study.undo'),run:()=>useStudy.getState().restoreSet(del.set,del.at)});
  };
- const examLabel=set.exam?new Intl.DateTimeFormat(lang==='he'?'he-IL':'en-GB',{day:'numeric',month:'long'}).format(new Date(set.exam+'T12:00:00')):'';
+ const examLabel=set.exam?new Intl.DateTimeFormat(localeOf(lang),{day:'numeric',month:'long'}).format(new Date(set.exam+'T12:00:00')):'';
 
  return (
   <>
@@ -185,6 +205,11 @@ function SetDetail({set}:{set:StudySet}){
       <Eye size={18} aria-hidden="true"/>{t('study.showOnBody')}
      </button>
     </div>
+   )}
+   {playable>=MIN_ROUND&&(
+    <button type="button" className="sd-btn sd-find" onClick={()=>{if(startPractice({kind:'set',id:set.id})){openSheet(null);haptic.medium();}}}>
+     <Crosshair size={18} aria-hidden="true"/>{t('ready.find')}
+    </button>
    )}
    {known.length>0&&due.length>0&&due.length<known.length&&(
     <div className="sd-links">

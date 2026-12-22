@@ -1,0 +1,45 @@
+{
+ "setName": "Miembro superior – parcial",
+ "panels": {
+  "01-hero": {
+   "title": "Mira el interior\ndel cuerpo humano.",
+   "sub": "Más de 2000 estructuras en 3D. Gíralo, amplíalo y desármalo."
+  },
+  "02-daily": {
+   "title": "Un reto nuevo\ncada día.",
+   "sub": "Encuentra 5 estructuras en el cuerpo. Mantén tu racha y comparte tu resultado."
+  },
+  "03-card": {
+   "title": "Conoce cada\nmúsculo.",
+   "sub": "Origen, inserción, inervación, irrigación y acción, con marcadores en el modelo."
+  },
+  "04-home": {
+   "title": "Hecha para\ntus exámenes.",
+   "sub": "26 listas preparadas, tus listas y las tarjetas para hoy, en un solo lugar."
+  },
+  "05-review": {
+   "title": "Ponte a prueba\nen el cuerpo.",
+   "sub": "Nombra la estructura y comprueba la tarjeta. Las que fallas vuelven antes."
+  },
+  "06-explode": {
+   "title": "Desármalo\npieza a pieza.",
+   "sub": "Separa el cráneo, el corazón o cualquier región y toca una pieza para conocerla."
+  },
+  "07-tap": {
+   "title": "Toca una parte\ny apréndela.",
+   "sub": "Nombres, términos en latín y la función de cada estructura."
+  },
+  "08-layers": {
+   "title": "Descubre el cuerpo\ncapa a capa.",
+   "sub": "Atenúa la piel, el músculo o el hueso para ver lo que hay debajo."
+  },
+  "09-languages": {
+   "title": "12 idiomas.",
+   "sub": "Cada estructura y cada ficha de músculo en tu idioma, con el latín al lado."
+  },
+  "10-offline": {
+   "title": "Sin conexión\ny privada.",
+   "sub": "Sin cuenta, sin anuncios, sin recopilar datos. Funciona en cualquier lugar."
+  }
+ }
+}

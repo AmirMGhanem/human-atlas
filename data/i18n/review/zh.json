@@ -1,0 +1,381 @@
+{
+ "names": [
+  {
+   "id": "FMA37448",
+   "en": "abductor hallucis",
+   "chosen": "姆展肌",
+   "note": "Hallux written 姆 throughout (姆展肌, 姆长伸肌, 姆趾…), as in 人卫 textbooks; 名词委 standard character is 𧿹 (U+27FF9, CJK Ext-B, poor font support). Wikidata shows 𧿹. Switch globally if fonts allow."
+  },
+  {
+   "id": "FMA22533",
+   "en": "extensor hallucis longus",
+   "chosen": "姆长伸肌",
+   "note": "Hallux = 姆 (not 拇) to keep hand/foot muscles distinct; 拇长伸肌 is reserved for extensor pollicis longus."
+  },
+  {
+   "id": "FMA7597",
+   "en": "first rib",
+   "chosen": "第1肋",
+   "note": "Ordinals for ribs/vertebrae/digits/metacarpals use Arabic numerals (第1肋, 第5腰椎, 第2趾), the textbook convention; teeth keep 第一/第二 (第一磨牙)."
+  },
+  {
+   "id": "FMA26097",
+   "en": "fifth thoracic intervertebral symphysis",
+   "chosen": "第5胸椎椎间联合",
+   "note": "\"intervertebral symphysis of Tn\" rendered 第n胸椎椎间联合 (the joint below vertebra n); no standard Chinese term at this granularity."
+  },
+  {
+   "id": "FMA15743",
+   "en": "hepatovenous segment v",
+   "chosen": "肝静脉段V",
+   "note": "FMA-specific concept; rendered 肝静脉段V literally. Not a textbook term."
+  },
+  {
+   "id": "FMA7253",
+   "en": "anterior cusp of aortic valve",
+   "chosen": "主动脉瓣前半月瓣",
+   "note": "Cusps of semilunar valves rendered 半月瓣 (主动脉瓣前半月瓣). FMA cusp naming (anterior/posterior) differs from TA (right/left/posterior); literal."
+  },
+  {
+   "id": "FMA7254",
+   "en": "left posterior cusp of aortic valve",
+   "chosen": "主动脉瓣左后半月瓣",
+   "note": "Literal 主动脉瓣左后半月瓣; TA would call this the left (coronary) semilunar cusp 左半月瓣."
+  },
+  {
+   "id": "FMA7247",
+   "en": "left anterior cusp of pulmonary valve",
+   "chosen": "肺动脉瓣左前半月瓣",
+   "note": "Literal 肺动脉瓣左前半月瓣; TA equivalent is 肺动脉瓣左半月瓣."
+  },
+  {
+   "id": "FMA3807",
+   "en": "right conus artery",
+   "chosen": "右圆锥动脉",
+   "note": "右圆锥动脉 (conus branch); Chinese texts more often say 动脉圆锥支."
+  },
+  {
+   "id": "FMA64875",
+   "en": "anterior suboccipital muscle",
+   "chosen": "枕下前肌",
+   "note": "FMA grouping; 枕下前肌 is compositional, not a textbook term."
+  },
+  {
+   "id": "FMA32582",
+   "en": "posterior suboccipital muscle",
+   "chosen": "枕下后肌",
+   "note": "FMA grouping; 枕下后肌 is compositional."
+  },
+  {
+   "id": "FMA70352",
+   "en": "left costocervical artery",
+   "chosen": "左肋颈动脉",
+   "note": "FMA has both costocervical artery and costocervical trunk; trunk = 肋颈干 (standard), artery rendered 肋颈动脉 only to keep the two nodes distinct."
+  },
+  {
+   "id": "FMA70348",
+   "en": "left thyrocervical artery",
+   "chosen": "左甲状颈动脉",
+   "note": "Same as costocervical: trunk = 甲状颈干, artery = 甲状颈动脉 to keep nodes distinct."
+  },
+  {
+   "id": "FMA50737",
+   "en": "celiac artery",
+   "chosen": "腹腔动脉",
+   "note": "celiac artery 腹腔动脉 vs celiac trunk 腹腔干 (standard) kept distinct."
+  },
+  {
+   "id": "FMA16580",
+   "en": "bony pelvis",
+   "chosen": "骨盆",
+   "note": "Wikidata 髋骨 (hip bone) is wrong for bony pelvis; used 骨盆."
+  },
+  {
+   "id": "FMA46291",
+   "en": "digastric",
+   "chosen": "二腹肌",
+   "note": "Wikidata 二腹肌前腹 (anterior belly only) is narrower; used 二腹肌."
+  },
+  {
+   "id": "FMA52748",
+   "en": "mandible",
+   "chosen": "下颌骨",
+   "note": "Wikidata 上顎 (upper jaw) is wrong; used 下颌骨."
+  },
+  {
+   "id": "FMA61834",
+   "en": "putamen",
+   "chosen": "壳",
+   "note": "Wikidata label is unrelated (a comedy group); used 壳."
+  },
+  {
+   "id": "FMA43942",
+   "en": "plantar arch",
+   "chosen": "足底弓",
+   "note": "Latin given is Arcus plantaris profundus and Wikidata 掌动脉弓 (palmar) is wrong; used 足底弓."
+  },
+  {
+   "id": "FMA49038",
+   "en": "lateral rectus",
+   "chosen": "外直肌",
+   "note": "Input Latin is wrong (Musculus pterygoideus externus); used 外直肌 (extra-ocular)."
+  },
+  {
+   "id": "FMA78467",
+   "en": "cerebral aqueduct",
+   "chosen": "中脑水管",
+   "note": "Used standard 中脑水管 rather than Wikidata 大腦導水管."
+  },
+  {
+   "id": "FMA50454",
+   "en": "cerebral arterial circle",
+   "chosen": "大脑动脉环",
+   "note": "Used 大脑动脉环 (standard) rather than eponym Willis环."
+  },
+  {
+   "id": "FMA61841",
+   "en": "amygdala",
+   "chosen": "杏仁体",
+   "note": "Standard 杏仁体 (Corpus amygdaloideum); Wikidata 杏仁核 is the common/neuroscience term."
+  },
+  {
+   "id": "FMA67687",
+   "en": "hindbrain",
+   "chosen": "菱脑",
+   "note": "菱脑 (rhombencephalon) for hindbrain; 后脑 reserved for metencephalon."
+  },
+  {
+   "id": "FMA45728",
+   "en": "anatomical lobe",
+   "chosen": "解剖叶",
+   "note": "Wikidata 乳葉 (mammary lobe) is wrong; used 解剖叶."
+  },
+  {
+   "id": "FMA74657",
+   "en": "integument",
+   "chosen": "体被",
+   "note": "Wikidata 珠被 is a botany term; used 体被."
+  },
+  {
+   "id": "FMA14768",
+   "en": "left gastric artery",
+   "chosen": "胃左动脉",
+   "note": "Side placement follows Chinese standard: 胃左动脉, 胃网膜左动脉, 肝左管, 肝左叶, 肝左动脉, 肝左静脉, 门静脉左支 (not 左胃动脉 etc.)."
+  },
+  {
+   "id": "FMA14826",
+   "en": "left colic artery",
+   "chosen": "左结肠动脉",
+   "note": "左结肠动脉 / 右结肠动脉 (side first), per 系统解剖学; Wikidata zh shows 结肠左静脉 for the vein."
+  },
+  {
+   "id": "FMA15415",
+   "en": "left portal vein",
+   "chosen": "门静脉左支",
+   "note": "FMA left/right portal vein = 门静脉左支/右支; its sub-branches rendered 门静脉左支前支 etc."
+  },
+  {
+   "id": "FMA15810",
+   "en": "left hemiliver",
+   "chosen": "左半肝",
+   "note": "left/right liver (hemiliver, sector) = 左半肝/右半肝, 右半肝前扇区; Couinaud-style terms, compositional."
+  },
+  {
+   "id": "FMA71861",
+   "en": "anterior tributary of right hepatic biliary tree",
+   "chosen": "右肝胆道树前属支",
+   "note": "\"hepatic biliary tree\" tributaries rendered compositionally (右肝胆道树前属支); no textbook equivalent."
+  },
+  {
+   "id": "FMA3870",
+   "en": "right anterior branch of anterior interventricular branch of left coronary artery",
+   "chosen": "左冠状动脉前室间支右前支",
+   "note": "Rightward anterior branches of the LAD (to the right ventricle): 左冠状动脉前室间支右前支; compositional."
+  },
+  {
+   "id": "FMA3860",
+   "en": "diagonal branch of anterior descending branch of left coronary artery",
+   "chosen": "左冠状动脉前降支对角支",
+   "note": "前降支 kept as in the English (anterior descending) though other names use 前室间支; both are standard Chinese."
+  },
+  {
+   "id": "FMA52628",
+   "en": "lacrimal nerve",
+   "chosen": "泪腺神经",
+   "note": "Standard 泪腺神经 (not 泪神经)."
+  },
+  {
+   "id": "FMA63822",
+   "en": "posterior intercostal arteries",
+   "chosen": "肋间后动脉群",
+   "note": "Plural FMA node vs singular; plural rendered 肋间后动脉群 to stay distinct."
+  },
+  {
+   "id": "FMA58742",
+   "en": "investing fascia of right thigh",
+   "chosen": "右大腿封套筋膜",
+   "note": "\"investing fascia\" = 封套筋膜 (also 被覆筋膜 in some texts)."
+  },
+  {
+   "id": "FMA86033",
+   "en": "opponens digiti minimi of foot",
+   "chosen": "小趾对跖肌",
+   "note": "小趾对跖肌 (TA term); some texts use 小趾对掌肌 or omit."
+  },
+  {
+   "id": "FMA16581",
+   "en": "pelvic girdle",
+   "chosen": "下肢带",
+   "note": "pectoral girdle = 上肢带, pelvic girdle = 下肢带 (名词委); 肩带/盆带 also used."
+  },
+  {
+   "id": "FMA55723",
+   "en": "lower central secondary incisor tooth",
+   "chosen": "下颌恒中切牙",
+   "note": "secondary = permanent 恒; rendered 下颌恒中切牙 etc."
+  },
+  {
+   "id": "FMA87543",
+   "en": "anterior chest wall",
+   "chosen": "前胸壁",
+   "note": "anterior chest wall 前胸壁 vs anterior thoracic wall 胸廓前壁 distinguished artificially; FMA treats them as different nodes."
+  },
+  {
+   "id": "FMA8615",
+   "en": "pulmonary arterial trunk",
+   "chosen": "肺动脉主干",
+   "note": "pulmonary trunk 肺动脉干 vs pulmonary arterial trunk 肺动脉主干 distinguished only to keep FMA nodes distinct."
+  },
+  {
+   "id": "FMA87217",
+   "en": "descending thoracic aorta",
+   "chosen": "胸主动脉",
+   "note": "Rendered 胸主动脉 (the Chinese term for the descending thoracic aorta)."
+  },
+  {
+   "id": "FMA61681",
+   "en": "back of abdomen",
+   "chosen": "腰部",
+   "note": "FMA back of abdomen = lumbar region; rendered 腰部."
+  },
+  {
+   "id": "FMA59992",
+   "en": "faucial part of mouth",
+   "chosen": "口腔咽峡部",
+   "note": "口腔咽峡部 is compositional."
+  },
+  {
+   "id": "FMA23048",
+   "en": "lateral proper palmar digital artery of little finger",
+   "chosen": "小指外侧指掌侧固有动脉",
+   "note": "Literal 外侧/内侧 kept; Chinese texts usually say 桡侧/尺侧 for digital vessels."
+  },
+  {
+   "id": "FMA22800",
+   "en": "anterior ulnar recurrent artery",
+   "chosen": "尺侧返动脉前支",
+   "note": "TA treats it as a branch: 尺侧返动脉前支 (posterior likewise 后支)."
+  },
+  {
+   "id": "FMA70485",
+   "en": "anterior division of renal artery",
+   "chosen": "肾动脉前干",
+   "note": "renal artery divisions = 肾动脉前干/后干."
+  },
+  {
+   "id": "FMA86063",
+   "en": "myocardial zone 11",
+   "chosen": "心肌区11",
+   "note": "FMA-specific numbered myocardial zones; literal 心肌区11."
+  },
+  {
+   "id": "FMA59637",
+   "en": "internal nose",
+   "chosen": "鼻腔",
+   "note": "internal nose = 鼻腔 (nasal cavity proper as FMA uses it); septum of internal nose 鼻腔中隔."
+  },
+  {
+   "id": "FMA50652",
+   "en": "splenial artery",
+   "chosen": "胼胝体压部动脉",
+   "note": "胼胝体压部动脉 (splenial = of splenium of corpus callosum), compositional."
+  }
+ ],
+ "cards": [
+  {
+   "key": "*",
+   "field": "*",
+   "note": "Hallux written 姆 (姆趾, 姆展肌, 姆长屈肌…) to match the app's structure names (names-out zh uses 姆, see zh names flags); 名词委 standard character is 𧿹 (Ext-B). If the names switch to 𧿹/踇, switch the cards too."
+  },
+  {
+   "key": "*",
+   "field": "nerve",
+   "note": "Spinal roots kept as Latin labels joined with the Chinese enumeration comma (C5、C6) and en dash for ranges (L2–L4); cranial nerves as Latin Roman numerals in full-width parentheses, e.g. 动眼神经（III）, 下颌神经（V3）. Full-width Chinese punctuation (；，：（）) used throughout in place of the English ASCII punctuation; the semicolon structure is preserved."
+  },
+  {
+   "key": "*",
+   "field": "group",
+   "note": "'Anterior axioappendicular' has no established Chinese textbook equivalent (Chinese texts group these as 胸上肢肌); rendered compositionally as 中轴-上肢前群肌."
+  },
+  {
+   "key": "*",
+   "field": "artery",
+   "note": "LAD rendered 前室间支（LAD）; Chinese clinical texts also say 前降支. Names data uses 前室间… for these vessels, so 前室间支 kept for consistency."
+  },
+  {
+   "key": "infraspinatus",
+   "field": "insertion",
+   "note": "Greater-tubercle facets rendered 上部小面/中部小面/下部小面 (supraspinatus/infraspinatus/teres minor); Chinese textbooks usually just say 大结节上部/中部/下部."
+  },
+  {
+   "key": "lumbar rotator",
+   "field": "origin",
+   "note": "Mamillary process rendered 乳头突 (not 乳突) to avoid confusion with the mastoid process 乳突; same in medial lumbar intertransversarius."
+  },
+  {
+   "key": "superficial perineal",
+   "field": "name",
+   "note": "Card name 会阴浅横肌 (superficial transverse perineal) is the correct textbook term; the app's structure-names node for this key is 'superficial perineal muscle' = 会阴浅层肌 (a broader group), so the 3D label and card title will differ. Card status is 'disputed' in the source."
+  },
+  {
+   "key": "uvular",
+   "field": "name",
+   "note": "Name kept as 悬雍垂肌 to match the structure names, but the structure names call the uvula itself 腭垂 (used in the card body). 名词委 lists 腭垂肌 for musculus uvulae; consider switching the name to 腭垂肌 for internal consistency."
+  },
+  {
+   "key": "external anal sphincter",
+   "field": "nerve",
+   "note": "Inferior anal (rectal) nerve rendered 肛神经（直肠下神经）; Chinese texts use 肛神经 as the primary term and 肛动脉 for the inferior rectal artery (here 肛动脉（直肠下动脉）)."
+  },
+  {
+   "key": "gluteus medius",
+   "field": "action",
+   "note": "Trendelenburg sign kept as the eponym 'Trendelenburg征', as in Chinese clinical texts."
+  },
+  {
+   "key": "levatores costarum longi",
+   "field": "nerve",
+   "note": "English source: says 'thoracic spinal nerves (C8–T11)' — C8 is not thoracic, and the stated origin is only T7–T10, so C8–T11 seems copied from the breves card. Translated as given."
+  },
+  {
+   "key": "anconeus",
+   "field": "nerve",
+   "note": "English source: roots given as C7, C8, T1; most references give C7–C8 (some C6–C8). Translated as given."
+  },
+  {
+   "key": "third plantar interosseous of foot",
+   "field": "nerve",
+   "note": "English source: the first and second plantar interossei say 'deep branch' of the lateral plantar nerve, the third does not (the 4th-space interossei are usually supplied by the superficial branch). Translated as given; worth checking for consistency."
+  },
+  {
+   "key": "pectoralis major",
+   "field": "insertion",
+   "note": "Added the Chinese synonym （大结节嵴） after 结节间沟外侧唇, and （小结节嵴） for the medial lip in teres major, because Chinese textbooks name these crests; no new fact."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "name",
+   "note": "Key says 'lateral' but the English name is 'Anterolateral'; translated the English name 前外侧乳头肌（左心室）."
+  }
+ ]
+}

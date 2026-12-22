@@ -1,0 +1,1739 @@
+{
+ "inferior oblique": {
+  "name": "Músculo oblíquo inferior do bulbo do olho",
+  "group": "Músculos extrínsecos do bulbo do olho",
+  "origin": "Face orbital da maxila, lateral ao sulco nasolacrimal (parte anterior do assoalho da órbita)",
+  "insertion": "Parte posterolateral da esclera, profundamente ao músculo reto lateral",
+  "nerve": "Nervo oculomotor (NC III), ramo inferior",
+  "artery": "Ramos musculares da artéria oftálmica; artéria infraorbital",
+  "action": "Faz extorsão (rotação lateral), eleva e abduz o olho; elevador puro com o olho aduzido"
+ },
+ "inferior rectus": {
+  "name": "Músculo reto inferior do bulbo do olho",
+  "group": "Músculos extrínsecos do bulbo do olho",
+  "origin": "Anel tendíneo comum (anel de Zinn) ao redor do canal óptico",
+  "insertion": "Parte inferior da esclera, cerca de 6,5 mm atrás do limbo da córnea",
+  "nerve": "Nervo oculomotor (NC III), ramo inferior",
+  "artery": "Ramos musculares da artéria oftálmica; artéria infraorbital",
+  "action": "Abaixa, aduz e faz extorsão (rotação lateral) do olho; abaixador puro com o olho abduzido"
+ },
+ "lateral rectus": {
+  "name": "Músculo reto lateral do bulbo do olho",
+  "group": "Músculos extrínsecos do bulbo do olho",
+  "origin": "Anel tendíneo comum, onde transpõe a fissura orbital superior",
+  "insertion": "Parte lateral da esclera, cerca de 7 mm atrás do limbo da córnea",
+  "nerve": "Nervo abducente (NC VI)",
+  "artery": "Ramos musculares da artéria oftálmica; artéria lacrimal",
+  "action": "Abduz o olho"
+ },
+ "levator palpebrae superioris": {
+  "name": "Músculo levantador da pálpebra superior",
+  "group": "Músculos extrínsecos do bulbo do olho",
+  "origin": "Asa menor do esfenoide, acima e à frente do canal óptico",
+  "insertion": "Tarso da pálpebra superior e pele da pálpebra superior, por meio de sua aponeurose",
+  "nerve": "Nervo oculomotor (NC III), ramo superior; fibras simpáticas para o músculo tarsal superior",
+  "artery": "Ramos musculares da artéria oftálmica (artéria supraorbital)",
+  "action": "Eleva e retrai a pálpebra superior"
+ },
+ "medial rectus": {
+  "name": "Músculo reto medial do bulbo do olho",
+  "group": "Músculos extrínsecos do bulbo do olho",
+  "origin": "Anel tendíneo comum (anel de Zinn) ao redor do canal óptico",
+  "insertion": "Parte medial da esclera, cerca de 5,5 mm atrás do limbo da córnea",
+  "nerve": "Nervo oculomotor (NC III), ramo inferior",
+  "artery": "Ramos musculares da artéria oftálmica",
+  "action": "Aduz o olho"
+ },
+ "superior oblique": {
+  "name": "Músculo oblíquo superior do bulbo do olho",
+  "group": "Músculos extrínsecos do bulbo do olho",
+  "origin": "Corpo do esfenoide, superomedial ao canal óptico",
+  "insertion": "Parte posterossuperolateral da esclera, profundamente ao músculo reto superior, após passar pela tróclea",
+  "nerve": "Nervo troclear (NC IV)",
+  "artery": "Ramos musculares da artéria oftálmica",
+  "action": "Faz intorsão (rotação medial), abaixa e abduz o olho; abaixador puro com o olho aduzido"
+ },
+ "superior rectus": {
+  "name": "Músculo reto superior do bulbo do olho",
+  "group": "Músculos extrínsecos do bulbo do olho",
+  "origin": "Anel tendíneo comum (anel de Zinn) ao redor do canal óptico",
+  "insertion": "Parte superior da esclera, cerca de 7,5 mm atrás do limbo da córnea",
+  "nerve": "Nervo oculomotor (NC III), ramo superior",
+  "artery": "Ramos musculares da artéria oftálmica (artéria supraorbital)",
+  "action": "Eleva, aduz e faz intorsão (rotação medial) do olho; elevador puro com o olho abduzido"
+ },
+ "first lumbrical of foot": {
+  "name": "Primeiro músculo lumbrical do pé",
+  "group": "Planta do pé, segunda camada",
+  "origin": "Lado medial do tendão do músculo flexor longo dos dedos para o segundo dedo",
+  "insertion": "Lado medial da expansão extensora e da falange proximal do segundo dedo do pé",
+  "nerve": "Nervo plantar medial (S2, S3)",
+  "artery": "Artéria metatarsal plantar (do arco plantar)",
+  "action": "Flete a articulação MTF e estende as articulações interfalângicas do segundo dedo do pé"
+ },
+ "first plantar interosseous of foot": {
+  "name": "Primeiro músculo interósseo plantar do pé",
+  "group": "Planta do pé, quarta camada",
+  "origin": "Base e face medial do terceiro osso metatarsal",
+  "insertion": "Lado medial da base da falange proximal do terceiro dedo do pé e expansão extensora",
+  "nerve": "Nervo plantar lateral (S2, S3), ramo profundo",
+  "artery": "Artérias metatarsais plantares (do arco plantar)",
+  "action": "Aduz o terceiro dedo em direção ao segundo; flete sua articulação MTF"
+ },
+ "second lumbrical of foot": {
+  "name": "Segundo músculo lumbrical do pé",
+  "group": "Planta do pé, segunda camada",
+  "origin": "Lados adjacentes dos tendões do músculo flexor longo dos dedos para o segundo e o terceiro dedos",
+  "insertion": "Lado medial da expansão extensora e da falange proximal do terceiro dedo do pé",
+  "nerve": "Nervo plantar lateral (S2, S3), ramo profundo",
+  "artery": "Artéria metatarsal plantar (do arco plantar)",
+  "action": "Flete a articulação MTF e estende as articulações interfalângicas do terceiro dedo do pé"
+ },
+ "second plantar interosseous of foot": {
+  "name": "Segundo músculo interósseo plantar do pé",
+  "group": "Planta do pé, quarta camada",
+  "origin": "Base e face medial do quarto osso metatarsal",
+  "insertion": "Lado medial da base da falange proximal do quarto dedo do pé e expansão extensora",
+  "nerve": "Nervo plantar lateral (S2, S3), ramo profundo",
+  "artery": "Artérias metatarsais plantares (do arco plantar)",
+  "action": "Aduz o quarto dedo em direção ao segundo; flete sua articulação MTF"
+ },
+ "third lumbrical of foot": {
+  "name": "Terceiro músculo lumbrical do pé",
+  "group": "Planta do pé, segunda camada",
+  "origin": "Lados adjacentes dos tendões do músculo flexor longo dos dedos para o terceiro e o quarto dedos",
+  "insertion": "Lado medial da expansão extensora e da falange proximal do quarto dedo do pé",
+  "nerve": "Nervo plantar lateral (S2, S3), ramo profundo",
+  "artery": "Artéria metatarsal plantar (do arco plantar)",
+  "action": "Flete a articulação MTF e estende as articulações interfalângicas do quarto dedo do pé"
+ },
+ "third plantar interosseous of foot": {
+  "name": "Terceiro músculo interósseo plantar do pé",
+  "group": "Planta do pé, quarta camada",
+  "origin": "Base e face medial do quinto osso metatarsal",
+  "insertion": "Lado medial da base da falange proximal do dedo mínimo do pé e expansão extensora",
+  "nerve": "Nervo plantar lateral (S2, S3)",
+  "artery": "Artérias metatarsais plantares (do arco plantar)",
+  "action": "Aduz o dedo mínimo do pé em direção ao segundo dedo; flete sua articulação MTF"
+ },
+ "fourth lumbrical of foot": {
+  "name": "Quarto músculo lumbrical do pé",
+  "group": "Planta do pé, segunda camada",
+  "origin": "Lados adjacentes dos tendões do músculo flexor longo dos dedos para o quarto e o quinto dedos",
+  "insertion": "Lado medial da expansão extensora e da falange proximal do dedo mínimo do pé",
+  "nerve": "Nervo plantar lateral (S2, S3), ramo profundo",
+  "artery": "Artéria metatarsal plantar (do arco plantar)",
+  "action": "Flete a articulação MTF e estende as articulações interfalângicas do dedo mínimo do pé"
+ },
+ "abductor digiti minimi of foot": {
+  "name": "Músculo abdutor do dedo mínimo do pé",
+  "group": "Planta do pé, primeira camada",
+  "origin": "Processos medial e lateral do túber do calcâneo; aponeurose plantar",
+  "insertion": "Lado lateral da base da falange proximal do dedo mínimo do pé",
+  "nerve": "Nervo plantar lateral (S2, S3)",
+  "artery": "Artéria plantar lateral",
+  "action": "Abduz e flete o dedo mínimo do pé; sustenta o arco longitudinal lateral"
+ },
+ "flexor digiti minimi brevis of foot": {
+  "name": "Músculo flexor curto do dedo mínimo do pé",
+  "group": "Planta do pé, terceira camada",
+  "origin": "Base do quinto osso metatarsal e bainha do tendão do músculo fibular longo",
+  "insertion": "Lado lateral da base da falange proximal do dedo mínimo do pé",
+  "nerve": "Nervo plantar lateral (S2, S3), ramo superficial",
+  "artery": "Artéria plantar lateral",
+  "action": "Flete o dedo mínimo do pé na articulação MTF"
+ },
+ "flexor hallucis brevis": {
+  "name": "Músculo flexor curto do hálux",
+  "group": "Planta do pé, terceira camada",
+  "origin": "Faces plantares do osso cuboide e do cuneiforme lateral; tendão do músculo tibial posterior",
+  "insertion": "Cabeças medial e lateral: ambos os lados da base da falange proximal do hálux, por meio dos sesamoides",
+  "nerve": "Nervo plantar medial (S2, S3)",
+  "artery": "Artéria plantar medial; primeira artéria metatarsal plantar",
+  "action": "Flete o hálux na articulação MTF; sustenta o arco longitudinal medial"
+ },
+ "gastrocnemius": {
+  "name": "Músculo gastrocnêmio",
+  "group": "Compartimento posterior da perna, superficial",
+  "origin": "Cabeça lateral: côndilo lateral do fêmur; cabeça medial: face poplítea acima do côndilo medial",
+  "insertion": "Face posterior do calcâneo pelo tendão do calcâneo (de Aquiles)",
+  "nerve": "Nervo tibial (S1, S2)",
+  "artery": "Artérias surais (ramos da artéria poplítea)",
+  "action": "Faz flexão plantar do tornozelo; flete o joelho; eleva o calcanhar na marcha"
+ },
+ "biceps femoris": {
+  "name": "Músculo bíceps femoral",
+  "group": "Compartimento posterior da coxa (isquiotibiais)",
+  "origin": "Cabeça longa: túber isquiático; cabeça curta: lábio lateral da linha áspera do fêmur",
+  "insertion": "Lado lateral da cabeça da fíbula; côndilo lateral da tíbia",
+  "nerve": "Cabeça longa: parte tibial do nervo isquiático; cabeça curta: parte fibular comum (L5–S2)",
+  "artery": "Ramos perfurantes da artéria femoral profunda; artéria glútea inferior",
+  "action": "Flete o joelho e roda lateralmente a perna fletida; a cabeça longa estende o quadril"
+ },
+ "adductor hallucis": {
+  "name": "Músculo adutor do hálux",
+  "group": "Planta do pé, terceira camada",
+  "origin": "Cabeça oblíqua: bases dos ossos metatarsais 2–4; cabeça transversa: ligamentos plantares das articulações MTF 3–5",
+  "insertion": "Lado lateral da base da falange proximal do hálux, por meio do sesamoide lateral",
+  "nerve": "Nervo plantar lateral (S2, S3), ramo profundo",
+  "artery": "Arco plantar e artérias metatarsais plantares",
+  "action": "Aduz o hálux; ajuda a manter o arco transverso do pé"
+ },
+ "opponens digiti minimi of foot": {
+  "name": "Músculo oponente do dedo mínimo do pé",
+  "group": "Planta do pé, terceira camada",
+  "origin": "Ligamento plantar longo e bainha do tendão do músculo fibular longo",
+  "insertion": "Margem lateral do quinto osso metatarsal",
+  "nerve": "Nervo plantar lateral (S2, S3), ramo superficial",
+  "artery": "Artéria plantar lateral",
+  "action": "Traciona o quinto osso metatarsal em sentido plantar e medial; sustenta o arco lateral"
+ },
+ "abductor hallucis": {
+  "name": "Músculo abdutor do hálux",
+  "group": "Planta do pé, primeira camada",
+  "origin": "Processo medial do túber do calcâneo; retináculo dos músculos flexores; aponeurose plantar",
+  "insertion": "Lado medial da base da falange proximal do hálux, com o sesamoide medial",
+  "nerve": "Nervo plantar medial (S2, S3)",
+  "artery": "Artéria plantar medial",
+  "action": "Abduz e flete o hálux na articulação MTF; sustenta o arco longitudinal medial"
+ },
+ "adductor brevis": {
+  "name": "Músculo adutor curto",
+  "group": "Compartimento medial da coxa (adutores)",
+  "origin": "Corpo e ramo inferior do púbis",
+  "insertion": "Linha pectínea e parte proximal da linha áspera do fêmur",
+  "nerve": "Nervo obturatório (L2–L4), ramo anterior",
+  "artery": "Artéria femoral profunda; artéria obturatória",
+  "action": "Aduz a coxa no quadril; flexão fraca do quadril"
+ },
+ "adductor longus": {
+  "name": "Músculo adutor longo",
+  "group": "Compartimento medial da coxa (adutores)",
+  "origin": "Corpo do púbis, abaixo da crista púbica",
+  "insertion": "Terço médio da linha áspera do fêmur",
+  "nerve": "Nervo obturatório (L2–L4), ramo anterior",
+  "artery": "Artéria femoral profunda; artéria obturatória",
+  "action": "Aduz a coxa no quadril; auxilia a flexão"
+ },
+ "adductor magnus": {
+  "name": "Músculo adutor magno",
+  "group": "Compartimento medial da coxa (adutores)",
+  "origin": "Parte adutora: ramos inferior do púbis e do ísquio; parte isquiotibial: túber isquiático",
+  "insertion": "Parte adutora: tuberosidade glútea, linha áspera; parte isquiotibial: tubérculo do adutor",
+  "nerve": "Parte adutora: nervo obturatório (L2–L4); parte isquiotibial: parte tibial do isquiático (L4)",
+  "artery": "Artéria femoral profunda e seus ramos perfurantes; artéria obturatória",
+  "action": "Aduz a coxa; a parte adutora flete o quadril, a parte isquiotibial o estende"
+ },
+ "adductor minimus": {
+  "name": "Músculo adutor mínimo",
+  "group": "Compartimento medial da coxa (adutores)",
+  "origin": "Ramo inferior do púbis (fibras mais anteriores do músculo adutor magno)",
+  "insertion": "Parte proximal da linha áspera, medial à tuberosidade glútea",
+  "nerve": "Nervo obturatório (L2–L4), ramo posterior",
+  "artery": "Artéria circunflexa femoral medial; primeira artéria perfurante",
+  "action": "Aduz e roda lateralmente a coxa"
+ },
+ "extensor digitorum longus": {
+  "name": "Músculo extensor longo dos dedos",
+  "group": "Compartimento anterior da perna",
+  "origin": "Côndilo lateral da tíbia; três quartos superiores da face anterior da fíbula; membrana interóssea",
+  "insertion": "Falanges média e distal dos quatro dedos laterais, por meio das expansões extensoras",
+  "nerve": "Nervo fibular profundo (L5, S1)",
+  "artery": "Artéria tibial anterior",
+  "action": "Estende os quatro dedos laterais; faz dorsiflexão do tornozelo"
+ },
+ "extensor hallucis brevis": {
+  "name": "Músculo extensor curto do hálux",
+  "group": "Dorso do pé",
+  "origin": "Face superolateral do calcâneo (com o músculo extensor curto dos dedos)",
+  "insertion": "Face dorsal da base da falange proximal do hálux",
+  "nerve": "Nervo fibular profundo (L5, S1)",
+  "artery": "Artéria dorsal do pé (artéria tarsal lateral)",
+  "action": "Estende o hálux na articulação MTF"
+ },
+ "extensor hallucis longus": {
+  "name": "Músculo extensor longo do hálux",
+  "group": "Compartimento anterior da perna",
+  "origin": "Parte média da face anterior da fíbula; membrana interóssea",
+  "insertion": "Face dorsal da base da falange distal do hálux",
+  "nerve": "Nervo fibular profundo (L5, S1)",
+  "artery": "Artéria tibial anterior",
+  "action": "Estende o hálux; faz dorsiflexão do tornozelo"
+ },
+ "fibularis brevis": {
+  "name": "Músculo fibular curto",
+  "group": "Compartimento lateral da perna",
+  "origin": "Dois terços inferiores da face lateral da fíbula",
+  "insertion": "Tuberosidade no lado lateral da base do quinto osso metatarsal",
+  "nerve": "Nervo fibular superficial (L5, S1, S2)",
+  "artery": "Artéria fibular",
+  "action": "Everte o pé; flexão plantar fraca do tornozelo"
+ },
+ "fibularis longus": {
+  "name": "Músculo fibular longo",
+  "group": "Compartimento lateral da perna",
+  "origin": "Cabeça e dois terços superiores da face lateral da fíbula; côndilo lateral da tíbia",
+  "insertion": "Base do primeiro osso metatarsal e cuneiforme medial (face plantar), pelo sulco do cuboide",
+  "nerve": "Nervo fibular superficial (L5, S1, S2)",
+  "artery": "Artérias tibial anterior e fibular",
+  "action": "Everte o pé; flexão plantar fraca; sustenta os arcos transverso e lateral"
+ },
+ "fibularis tertius": {
+  "name": "Músculo fibular terceiro",
+  "group": "Compartimento anterior da perna",
+  "origin": "Terço inferior da face anterior da fíbula; membrana interóssea",
+  "insertion": "Dorso da base do quinto osso metatarsal",
+  "nerve": "Nervo fibular profundo (L5, S1)",
+  "artery": "Artéria tibial anterior",
+  "action": "Faz dorsiflexão do tornozelo; everte o pé"
+ },
+ "flexor accessorius": {
+  "name": "Músculo quadrado plantar (flexor acessório)",
+  "group": "Planta do pé, segunda camada",
+  "origin": "Cabeça medial: face medial do calcâneo; cabeça lateral: face plantar lateral do calcâneo",
+  "insertion": "Margem posterolateral do tendão do músculo flexor longo dos dedos",
+  "nerve": "Nervo plantar lateral (S2, S3)",
+  "artery": "Artérias plantares lateral e medial",
+  "action": "Auxilia o músculo flexor longo dos dedos na flexão dos quatro dedos laterais; corrige sua tração oblíqua"
+ },
+ "flexor digitorum brevis": {
+  "name": "Músculo flexor curto dos dedos",
+  "group": "Planta do pé, primeira camada",
+  "origin": "Processo medial do túber do calcâneo; aponeurose plantar; septos intermusculares",
+  "insertion": "Ambos os lados das falanges médias dos quatro dedos laterais (tendões bifurcados)",
+  "nerve": "Nervo plantar medial (S2, S3)",
+  "artery": "Artérias plantares medial e lateral",
+  "action": "Flete os quatro dedos laterais nas articulações interfalângicas proximais"
+ },
+ "flexor digitorum longus": {
+  "name": "Músculo flexor longo dos dedos",
+  "group": "Compartimento posterior da perna, profundo",
+  "origin": "Face posterior da tíbia, abaixo da linha do músculo sóleo",
+  "insertion": "Bases plantares das falanges distais dos quatro dedos laterais",
+  "nerve": "Nervo tibial (S2, S3)",
+  "artery": "Artéria tibial posterior",
+  "action": "Flete os quatro dedos laterais; faz flexão plantar do tornozelo; sustenta o arco longitudinal"
+ },
+ "flexor hallucis longus": {
+  "name": "Músculo flexor longo do hálux",
+  "group": "Compartimento posterior da perna, profundo",
+  "origin": "Dois terços inferiores da face posterior da fíbula; parte inferior da membrana interóssea",
+  "insertion": "Base plantar da falange distal do hálux",
+  "nerve": "Nervo tibial (S2, S3)",
+  "artery": "Artéria fibular (ramo da artéria tibial posterior)",
+  "action": "Flete o hálux; flexão plantar fraca; sustenta o arco longitudinal medial (impulsão)"
+ },
+ "gemellus inferior": {
+  "name": "Músculo gêmeo inferior",
+  "group": "Região glútea, rotadores laterais profundos",
+  "origin": "Parte superior do túber isquiático",
+  "insertion": "Face medial do trocanter maior, pelo tendão do músculo obturador interno",
+  "nerve": "Nervo do músculo quadrado femoral (L4, L5, S1)",
+  "artery": "Artéria glútea inferior; artéria circunflexa femoral medial",
+  "action": "Roda lateralmente a coxa estendida; abduz a coxa fletida; estabiliza a cabeça do fêmur"
+ },
+ "gemellus superior": {
+  "name": "Músculo gêmeo superior",
+  "group": "Região glútea, rotadores laterais profundos",
+  "origin": "Face externa da espinha isquiática",
+  "insertion": "Face medial do trocanter maior, pelo tendão do músculo obturador interno",
+  "nerve": "Nervo do músculo obturador interno (L5, S1, S2)",
+  "artery": "Artéria glútea inferior",
+  "action": "Roda lateralmente a coxa estendida; abduz a coxa fletida; estabiliza a cabeça do fêmur"
+ },
+ "gluteus maximus": {
+  "name": "Músculo glúteo máximo",
+  "group": "Região glútea, superficial",
+  "origin": "Ílio atrás da linha glútea posterior; face dorsal do sacro e cóccix; ligamento sacrotuberal",
+  "insertion": "Maioria das fibras: trato iliotibial; fibras profundas inferiores: tuberosidade glútea do fêmur",
+  "nerve": "Nervo glúteo inferior (L5, S1, S2)",
+  "artery": "Artérias glúteas inferior e superior",
+  "action": "Estende e roda lateralmente a coxa; estabiliza a coxa; as fibras superiores abduzem"
+ },
+ "gluteus medius": {
+  "name": "Músculo glúteo médio",
+  "group": "Região glútea (abdutores)",
+  "origin": "Face glútea do ílio entre as linhas glúteas anterior e posterior; crista ilíaca",
+  "insertion": "Face lateral do trocanter maior do fêmur",
+  "nerve": "Nervo glúteo superior (L4–S1)",
+  "artery": "Artéria glútea superior",
+  "action": "Abduz e roda medialmente a coxa; mantém a pelve nivelada no apoio unipodal (sinal de Trendelenburg se fraco)"
+ },
+ "gluteus minimus": {
+  "name": "Músculo glúteo mínimo",
+  "group": "Região glútea (abdutores)",
+  "origin": "Face glútea do ílio entre as linhas glúteas anterior e inferior",
+  "insertion": "Face anterior do trocanter maior do fêmur",
+  "nerve": "Nervo glúteo superior (L4–S1)",
+  "artery": "Artéria glútea superior",
+  "action": "Abduz e roda medialmente a coxa; estabiliza a pelve durante a marcha"
+ },
+ "gracilis": {
+  "name": "Músculo grácil",
+  "group": "Compartimento medial da coxa (adutores)",
+  "origin": "Corpo do púbis e ramo inferior do púbis",
+  "insertion": "Parte superior da face medial da tíbia (pata de ganso)",
+  "nerve": "Nervo obturatório, ramo anterior (L2, L3)",
+  "artery": "Artérias circunflexa femoral medial e femoral profunda",
+  "action": "Aduz a coxa; flete o joelho e roda medialmente a perna"
+ },
+ "iliacus": {
+  "name": "Músculo ilíaco",
+  "group": "Iliopsoas (flexores do quadril)",
+  "origin": "Fossa ilíaca, crista ilíaca e asa do sacro",
+  "insertion": "Trocanter menor do fêmur (pelo tendão do iliopsoas)",
+  "nerve": "Nervo femoral (L2, L3)",
+  "artery": "Ramo ilíaco da artéria iliolombar",
+  "action": "Flete o quadril (com o músculo psoas maior); flete o tronco sobre a coxa quando o fêmur está fixo"
+ },
+ "obturator externus": {
+  "name": "Músculo obturador externo",
+  "group": "Compartimento medial da coxa",
+  "origin": "Face externa da membrana obturadora e do púbis e ísquio adjacentes",
+  "insertion": "Fossa trocantérica do fêmur",
+  "nerve": "Nervo obturatório, ramo posterior (L3, L4)",
+  "artery": "Artéria obturatória",
+  "action": "Roda lateralmente a coxa; estabiliza a cabeça do fêmur no acetábulo"
+ },
+ "obturator internus": {
+  "name": "Músculo obturador interno",
+  "group": "Região glútea profunda (rotadores laterais)",
+  "origin": "Face pélvica da membrana obturadora e do osso do quadril adjacente",
+  "insertion": "Face medial do trocanter maior (pelo forame isquiático menor)",
+  "nerve": "Nervo do músculo obturador interno (L5–S2)",
+  "artery": "Artérias pudenda interna e obturatória",
+  "action": "Roda lateralmente a coxa estendida; abduz a coxa fletida; estabiliza o quadril"
+ },
+ "pectineus": {
+  "name": "Músculo pectíneo",
+  "group": "Compartimento medial da coxa (adutores)",
+  "origin": "Linha pectínea do púbis (ramo superior do púbis)",
+  "insertion": "Linha pectínea do fêmur, logo abaixo do trocanter menor",
+  "nerve": "Nervo femoral (L2, L3); pode receber um ramo do nervo obturatório",
+  "artery": "Artérias circunflexa femoral medial e obturatória",
+  "action": "Aduz e flete a coxa; auxilia a rotação medial"
+ },
+ "piriformis": {
+  "name": "Músculo piriforme",
+  "group": "Região glútea profunda (rotadores laterais)",
+  "origin": "Face anterior do sacro (S2–S4); ligamento sacrotuberal",
+  "insertion": "Margem superior do trocanter maior do fêmur",
+  "nerve": "Nervo do músculo piriforme (S1, S2)",
+  "artery": "Artérias glúteas superior e inferior",
+  "action": "Roda lateralmente a coxa estendida; abduz a coxa fletida; estabiliza o quadril"
+ },
+ "plantaris": {
+  "name": "Músculo plantar",
+  "group": "Compartimento posterior da perna (superficial)",
+  "origin": "Linha supracondilar lateral do fêmur; ligamento poplíteo oblíquo",
+  "insertion": "Face posterior do calcâneo, medial ao tendão do calcâneo ou junto com ele",
+  "nerve": "Nervo tibial (S1, S2)",
+  "artery": "Artéria poplítea (artérias surais)",
+  "action": "Auxilia fracamente o músculo gastrocnêmio na flexão plantar do tornozelo e na flexão do joelho"
+ },
+ "popliteus": {
+  "name": "Músculo poplíteo",
+  "group": "Compartimento posterior da perna (profundo)",
+  "origin": "Face lateral do côndilo lateral do fêmur (sulco poplíteo); menisco lateral",
+  "insertion": "Face posterior da tíbia, acima da linha do músculo sóleo",
+  "nerve": "Nervo tibial (L4–S1)",
+  "artery": "Artérias inferior medial e inferior lateral do joelho",
+  "action": "Destrava o joelho estendido (roda lateralmente o fêmur sobre a tíbia fixa); flete fracamente o joelho"
+ },
+ "psoas major": {
+  "name": "Músculo psoas maior",
+  "group": "Iliopsoas (flexores do quadril)",
+  "origin": "Corpos e discos de T12–L5; processos transversos de L1–L5",
+  "insertion": "Trocanter menor do fêmur (pelo tendão do iliopsoas)",
+  "nerve": "Ramos anteriores dos nervos lombares (L1–L3)",
+  "artery": "Artérias lombares",
+  "action": "Flete o quadril (com o músculo ilíaco); flete lateralmente a coluna lombar; flete o tronco quando a coxa está fixa"
+ },
+ "quadratus femoris": {
+  "name": "Músculo quadrado femoral",
+  "group": "Região glútea profunda (rotadores laterais)",
+  "origin": "Margem lateral do túber isquiático",
+  "insertion": "Tubérculo quadrado na crista intertrocantérica do fêmur",
+  "nerve": "Nervo do músculo quadrado femoral (L4–S1)",
+  "artery": "Artéria circunflexa femoral medial",
+  "action": "Roda lateralmente a coxa; estabiliza a cabeça do fêmur no acetábulo"
+ },
+ "rectus femoris": {
+  "name": "Músculo reto femoral",
+  "group": "Compartimento anterior da coxa (quadríceps)",
+  "origin": "Cabeça reta: espinha ilíaca anterior inferior; cabeça refletida: ílio acima do acetábulo",
+  "insertion": "Base da patela; pelo ligamento da patela até a tuberosidade da tíbia",
+  "nerve": "Nervo femoral (L2–L4)",
+  "artery": "Artéria circunflexa femoral lateral (ramo descendente)",
+  "action": "Estende o joelho; flete o quadril (única cabeça do quadríceps que cruza o quadril)"
+ },
+ "sartorius": {
+  "name": "Músculo sartório",
+  "group": "Compartimento anterior da coxa",
+  "origin": "Espinha ilíaca anterior superior e a incisura logo abaixo dela",
+  "insertion": "Parte superior da face medial da tíbia (pata de ganso)",
+  "nerve": "Nervo femoral (L2, L3)",
+  "artery": "Artéria femoral (ramos musculares)",
+  "action": "Flete, abduz e roda lateralmente o quadril; flete o joelho"
+ },
+ "semimembranosus": {
+  "name": "Músculo semimembranáceo",
+  "group": "Compartimento posterior da coxa (isquiotibiais)",
+  "origin": "Impressão superolateral no túber isquiático",
+  "insertion": "Parte posterior do côndilo medial da tíbia; fibras refletidas formam o ligamento poplíteo oblíquo",
+  "nerve": "Divisão tibial do nervo isquiático (L5–S2)",
+  "artery": "Ramos perfurantes da artéria femoral profunda",
+  "action": "Estende o quadril; flete o joelho; roda medialmente a perna com o joelho fletido"
+ },
+ "semitendinosus": {
+  "name": "Músculo semitendíneo",
+  "group": "Compartimento posterior da coxa (isquiotibiais)",
+  "origin": "Túber isquiático (tendão comum com a cabeça longa do músculo bíceps femoral)",
+  "insertion": "Parte superior da face medial da tíbia (pata de ganso)",
+  "nerve": "Divisão tibial do nervo isquiático (L5–S2)",
+  "artery": "Ramos perfurantes da artéria femoral profunda",
+  "action": "Estende o quadril; flete o joelho; roda medialmente a perna com o joelho fletido"
+ },
+ "soleus": {
+  "name": "Músculo sóleo",
+  "group": "Compartimento posterior da perna (superficial; tríceps sural)",
+  "origin": "Face posterior da cabeça e parte superior da fíbula; linha do músculo sóleo e margem medial da tíbia",
+  "insertion": "Face posterior do calcâneo pelo tendão do calcâneo",
+  "nerve": "Nervo tibial (S1, S2)",
+  "artery": "Artérias tibial posterior, fibular e surais (da poplítea)",
+  "action": "Faz flexão plantar do tornozelo; músculo postural que estabiliza a perna sobre o pé na posição ortostática"
+ },
+ "tensor fasciae latae": {
+  "name": "Músculo tensor da fáscia lata",
+  "group": "Região glútea",
+  "origin": "Espinha ilíaca anterior superior; parte anterior do lábio externo da crista ilíaca",
+  "insertion": "Trato iliotibial, que se fixa no côndilo lateral da tíbia (tubérculo de Gerdy)",
+  "nerve": "Nervo glúteo superior (L4–S1)",
+  "artery": "Artéria glútea superior; ramo ascendente da artéria circunflexa femoral lateral",
+  "action": "Abduz, roda medialmente e flete a coxa; tensiona o trato iliotibial para estabilizar o joelho estendido"
+ },
+ "tibialis anterior": {
+  "name": "Músculo tibial anterior",
+  "group": "Compartimento anterior da perna",
+  "origin": "Côndilo lateral e metade superior da face lateral da tíbia; membrana interóssea",
+  "insertion": "Faces medial e inferior do cuneiforme medial; base do primeiro osso metatarsal",
+  "nerve": "Nervo fibular (peroneal) profundo (L4, L5)",
+  "artery": "Artéria tibial anterior",
+  "action": "Faz dorsiflexão do tornozelo e inverte o pé; sustenta o arco longitudinal medial"
+ },
+ "tibialis posterior": {
+  "name": "Músculo tibial posterior",
+  "group": "Compartimento posterior da perna (profundo)",
+  "origin": "Membrana interóssea; face posterior da tíbia abaixo da linha do músculo sóleo; face posterior da fíbula",
+  "insertion": "Tuberosidade do navicular; cuneiformes, cuboide, sustentáculo do tálus e bases dos metatarsais 2–4",
+  "nerve": "Nervo tibial (L4, L5)",
+  "artery": "Artérias tibial posterior e fibular",
+  "action": "Faz flexão plantar do tornozelo e inverte o pé; sustenta o arco longitudinal medial"
+ },
+ "vastus intermedius": {
+  "name": "Músculo vasto intermédio",
+  "group": "Compartimento anterior da coxa (quadríceps)",
+  "origin": "Faces anterior e lateral dos dois terços superiores do corpo do fêmur",
+  "insertion": "Base da patela (tendão do quadríceps); pelo ligamento da patela até a tuberosidade da tíbia",
+  "nerve": "Nervo femoral (L2–L4)",
+  "artery": "Artérias circunflexa femoral lateral e femoral profunda",
+  "action": "Estende o joelho"
+ },
+ "vastus lateralis": {
+  "name": "Músculo vasto lateral",
+  "group": "Compartimento anterior da coxa (quadríceps)",
+  "origin": "Trocanter maior, parte superior da linha intertrocantérica e lábio lateral da linha áspera",
+  "insertion": "Base e margem laterais da patela; pelo ligamento da patela até a tuberosidade da tíbia",
+  "nerve": "Nervo femoral (L2–L4)",
+  "artery": "Artéria circunflexa femoral lateral (ramo descendente)",
+  "action": "Estende o joelho"
+ },
+ "vastus medialis": {
+  "name": "Músculo vasto medial",
+  "group": "Compartimento anterior da coxa (quadríceps)",
+  "origin": "Parte inferior da linha intertrocantérica, linha espiral, lábio medial da linha áspera, linha supracondilar medial",
+  "insertion": "Base e margem mediais da patela; pelo ligamento da patela até a tuberosidade da tíbia",
+  "nerve": "Nervo femoral (L2–L4)",
+  "artery": "Artéria femoral (ramos musculares e artéria descendente do joelho); artéria femoral profunda",
+  "action": "Estende o joelho; as fibras oblíquas inferiores (VMO) ajudam a manter o deslizamento central da patela"
+ },
+ "pectoralis major": {
+  "name": "Músculo peitoral maior",
+  "group": "Região peitoral (axioapendiculares anteriores)",
+  "origin": "Clavicular: clavícula medial; esternocostal: esterno, cartilagens 1–6; abdominal: aponeurose do oblíquo externo",
+  "insertion": "Lábio lateral do sulco intertubercular do úmero",
+  "nerve": "Nervos peitorais lateral e medial (C5–T1)",
+  "artery": "Ramo peitoral da artéria toracoacromial",
+  "action": "Aduz e roda medialmente o braço; a parte clavicular o flete, a esternocostal estende o braço fletido"
+ },
+ "coccygeus": {
+  "name": "Músculo coccígeo (isquiococcígeo)",
+  "group": "Diafragma da pelve",
+  "origin": "Espinha isquiática e ligamento sacroespinal",
+  "insertion": "Margens laterais da parte inferior do sacro e do cóccix",
+  "nerve": "Ramos dos ramos anteriores de S4 e S5",
+  "artery": "Artéria glútea inferior",
+  "action": "Sustenta as vísceras pélvicas com o músculo levantador do ânus; flete o cóccix"
+ },
+ "superficial perineal": {
+  "name": "Músculo transverso superficial do períneo",
+  "group": "Espaço superficial do períneo",
+  "origin": "Face interna do ramo do ísquio, perto do túber isquiático",
+  "insertion": "Corpo do períneo",
+  "nerve": "Ramo perineal do nervo pudendo (S2–S4)",
+  "artery": "Artéria perineal (da artéria pudenda interna)",
+  "action": "Fixa e sustenta o corpo do períneo, ajudando a sustentar o assoalho pélvico"
+ },
+ "external anal sphincter": {
+  "name": "Músculo esfíncter externo do ânus",
+  "group": "Trígono anal do períneo",
+  "origin": "Circunda o canal anal; posteriormente fixado ao ligamento anococcígeo e ao cóccix",
+  "insertion": "Corpo do períneo, anteriormente",
+  "nerve": "Nervo anal (retal) inferior, do nervo pudendo (S2–S4)",
+  "artery": "Artéria retal inferior",
+  "action": "Fecha voluntariamente o canal anal (continência fecal)"
+ },
+ "external intercostal": {
+  "name": "Músculos intercostais externos",
+  "group": "Parede torácica",
+  "origin": "Margem inferior da costela de cima (do tubérculo à junção costocondral)",
+  "insertion": "Margem superior da costela de baixo; as fibras seguem em sentido inferoanterior",
+  "nerve": "Nervos intercostais (T1–T11)",
+  "artery": "Artérias intercostais posteriores e anteriores",
+  "action": "Elevam as costelas na inspiração; impedem que os espaços intercostais abaúlem ou se retraiam"
+ },
+ "external oblique": {
+  "name": "Músculo oblíquo externo do abdome",
+  "group": "Parede anterolateral do abdome",
+  "origin": "Faces externas das costelas 5–12",
+  "insertion": "Linha alba, tubérculo púbico e metade anterior da crista ilíaca",
+  "nerve": "Nervos toracoabdominais (T7–T11) e nervo subcostal (T12)",
+  "artery": "Artérias intercostais posteriores inferiores e subcostal; artérias epigástricas superior e inferior",
+  "action": "Comprime o abdome; flete o tronco; unilateralmente o inclina para o mesmo lado e o roda para o lado oposto"
+ },
+ "iliococcygeus": {
+  "name": "Músculo iliococcígeo",
+  "group": "Diafragma da pelve (levantador do ânus)",
+  "origin": "Parte posterior do arco tendíneo do músculo levantador do ânus e espinha isquiática",
+  "insertion": "Ligamento anococcígeo e cóccix",
+  "nerve": "Nervo do músculo levantador do ânus (S4) e ramos do nervo pudendo",
+  "artery": "Artérias glútea inferior e pudenda interna",
+  "action": "Sustenta as vísceras pélvicas e eleva o assoalho pélvico; resiste aos aumentos da pressão intra-abdominal"
+ },
+ "innermost intercostal": {
+  "name": "Músculos intercostais íntimos",
+  "group": "Parede torácica",
+  "origin": "Face interna da costela de cima, parte lateral do espaço intercostal",
+  "insertion": "Face interna da costela de baixo; situam-se profundamente aos vasos e nervo intercostais",
+  "nerve": "Nervos intercostais",
+  "artery": "Artérias intercostais posteriores e anteriores",
+  "action": "Provavelmente atuam com os intercostais internos (abaixam as costelas na expiração forçada)"
+ },
+ "internal intercostal": {
+  "name": "Músculos intercostais internos",
+  "group": "Parede torácica",
+  "origin": "Assoalho do sulco da costela e cartilagem costal da costela de cima",
+  "insertion": "Margem superior da costela de baixo; as fibras seguem em sentido inferoposterior",
+  "nerve": "Nervos intercostais (T1–T11)",
+  "artery": "Artérias intercostais posteriores e anteriores",
+  "action": "Abaixam as costelas na expiração forçada; as partes intercondrais ajudam a elevar as costelas na inspiração"
+ },
+ "pectoralis minor": {
+  "name": "Músculo peitoral menor",
+  "group": "Região peitoral (axioapendiculares anteriores)",
+  "origin": "Costelas 3–5, perto de suas cartilagens costais",
+  "insertion": "Margem medial e face superior do processo coracoide da escápula",
+  "nerve": "Nervo peitoral medial (C8, T1)",
+  "artery": "Ramo peitoral da artéria toracoacromial",
+  "action": "Estabiliza a escápula tracionando-a anteroinferiormente contra a parede torácica; eleva as costelas na inspiração forçada"
+ },
+ "pubococcygeus": {
+  "name": "Músculo pubococcígeo",
+  "group": "Diafragma da pelve (levantador do ânus)",
+  "origin": "Face posterior do corpo do púbis; parte anterior do arco tendíneo do músculo levantador do ânus",
+  "insertion": "Ligamento anococcígeo e cóccix; algumas fibras para o corpo do períneo e órgãos pélvicos",
+  "nerve": "Nervo do músculo levantador do ânus (S4) e ramos do nervo pudendo",
+  "artery": "Artérias glútea inferior e pudenda interna",
+  "action": "Sustenta as vísceras pélvicas; ajuda a manter a continência urinária e fecal"
+ },
+ "puborectalis": {
+  "name": "Músculo puborretal",
+  "group": "Diafragma da pelve (levantador do ânus)",
+  "origin": "Face posterior dos corpos dos púbis",
+  "insertion": "Forma com o do lado oposto uma alça em U atrás da junção anorretal",
+  "nerve": "Nervo do músculo levantador do ânus (S3, S4) e nervo anal inferior",
+  "artery": "Artérias glútea inferior, pudenda interna e retal inferior",
+  "action": "Mantém o ângulo anorretal, essencial para a continência fecal; relaxa durante a defecação"
+ },
+ "serratus anterior": {
+  "name": "Músculo serrátil anterior",
+  "group": "Axioapendiculares anteriores (cíngulo do membro superior)",
+  "origin": "Faces externas das partes laterais das costelas 1–8 (ou 9)",
+  "insertion": "Face anterior (costal) da margem medial da escápula",
+  "nerve": "Nervo torácico longo (C5–C7)",
+  "artery": "Artérias torácica lateral e toracodorsal",
+  "action": "Protrai e roda superiormente a escápula; mantém-na contra a parede torácica (escápula alada se paralisado)"
+ },
+ "subclavius": {
+  "name": "Músculo subclávio",
+  "group": "Axioapendiculares anteriores (região peitoral)",
+  "origin": "Junção da primeira costela com sua cartilagem costal",
+  "insertion": "Face inferior do terço médio da clavícula (sulco do músculo subclávio)",
+  "nerve": "Nervo subclávio (C5, C6)",
+  "artery": "Artéria toracoacromial (ramo clavicular)",
+  "action": "Ancora e abaixa a clavícula"
+ },
+ "transversus thoracis": {
+  "name": "Músculo transverso do tórax",
+  "group": "Parede torácica",
+  "origin": "Face posterior da parte inferior do esterno e processo xifoide",
+  "insertion": "Faces internas das cartilagens costais 2–6",
+  "nerve": "Nervos intercostais (T2–T6)",
+  "artery": "Artéria torácica interna (ramos intercostais anteriores)",
+  "action": "Abaixa fracamente as costelas e as cartilagens costais (expiração)"
+ },
+ "levatores costarum breves": {
+  "name": "Músculos levantadores curtos das costelas",
+  "group": "Parede torácica (dorso profundo)",
+  "origin": "Ápices dos processos transversos de C7 e T1–T11",
+  "insertion": "Costela imediatamente abaixo, entre seu tubérculo e seu ângulo",
+  "nerve": "Ramos posteriores dos nervos espinais C8–T11",
+  "artery": "Artérias intercostais posteriores",
+  "action": "Elevam as costelas; papel menor na flexão lateral e na rotação da coluna vertebral"
+ },
+ "levatores costarum longi": {
+  "name": "Músculos levantadores longos das costelas",
+  "group": "Parede torácica (dorso profundo)",
+  "origin": "Ápices dos processos transversos das vértebras torácicas inferiores (cerca de T7–T10)",
+  "insertion": "Face externa da costela dois níveis abaixo, entre o tubérculo e o ângulo",
+  "nerve": "Ramos posteriores dos nervos espinais C8–T11",
+  "artery": "Ramos dorsais das artérias intercostais posteriores",
+  "action": "Elevam as costelas (papel menor); estendem, fletem lateralmente e rodam a coluna torácica"
+ },
+ "abductor digiti minimi of hand": {
+  "name": "Músculo abdutor do dedo mínimo da mão",
+  "group": "Músculos hipotenares",
+  "origin": "Osso pisiforme, tendão do músculo flexor ulnar do carpo e ligamento piso-hamático",
+  "insertion": "Lado medial da base da falange proximal do dedo mínimo; expansão extensora",
+  "nerve": "Ramo profundo do nervo ulnar (C8, T1)",
+  "artery": "Ramo palmar profundo da artéria ulnar",
+  "action": "Abduz o dedo mínimo; auxilia a flexão de sua articulação MCF"
+ },
+ "deltoid": {
+  "name": "Músculo deltoide",
+  "group": "Músculos escapuloumerais (do ombro)",
+  "origin": "Clavicular: terço lateral da clavícula; acromial: acrômio; espinal: espinha da escápula",
+  "insertion": "Tuberosidade para o músculo deltoide do úmero",
+  "nerve": "Nervo axilar (C5, C6)",
+  "artery": "Artéria circunflexa posterior do úmero; ramo deltóideo da artéria toracoacromial",
+  "action": "Parte acromial abduz o braço além de ~15°; clavicular flete e roda medialmente; espinal estende e roda lateralmente"
+ },
+ "flexor pollicis brevis": {
+  "name": "Músculo flexor curto do polegar",
+  "group": "Músculos tenares",
+  "origin": "Cabeça superficial: retináculo dos músculos flexores, tubérculo do trapézio; cabeça profunda: trapezoide, capitato",
+  "insertion": "Lado lateral da base da falange proximal do polegar (pelo sesamoide radial)",
+  "nerve": "Cabeça superficial: ramo recorrente do nervo mediano (C8, T1); cabeça profunda: ramo profundo do nervo ulnar",
+  "artery": "Ramo palmar superficial da artéria radial",
+  "action": "Flete a articulação MCF do polegar; auxilia a oposição"
+ },
+ "flexor digiti minimi brevis of hand": {
+  "name": "Músculo flexor curto do dedo mínimo da mão",
+  "group": "Músculos hipotenares",
+  "origin": "Hâmulo do osso hamato e retináculo dos músculos flexores",
+  "insertion": "Lado medial da base da falange proximal do dedo mínimo",
+  "nerve": "Ramo profundo do nervo ulnar (C8, T1)",
+  "artery": "Ramo palmar profundo da artéria ulnar",
+  "action": "Flete a articulação MCF do dedo mínimo"
+ },
+ "extensor carpi ulnaris": {
+  "name": "Músculo extensor ulnar do carpo",
+  "group": "Antebraço posterior, camada superficial",
+  "origin": "Epicôndilo lateral (origem comum dos extensores) e margem posterior da ulna",
+  "insertion": "Tubérculo no lado medial da base do quinto osso metacarpal",
+  "nerve": "Nervo interósseo posterior, do nervo radial (C7, C8)",
+  "artery": "Artéria interóssea posterior",
+  "action": "Estende e aduz (desvio ulnar) o punho"
+ },
+ "flexor carpi ulnaris": {
+  "name": "Músculo flexor ulnar do carpo",
+  "group": "Antebraço anterior, camada superficial",
+  "origin": "Cabeça umeral: epicôndilo medial; cabeça ulnar: olécrano e margem posterior da ulna",
+  "insertion": "Osso pisiforme; por ligamentos até o hâmulo do hamato e a base do quinto osso metacarpal",
+  "nerve": "Nervo ulnar (C7, C8, T1)",
+  "artery": "Artéria ulnar (incl. artéria recorrente ulnar posterior)",
+  "action": "Flete e aduz (desvio ulnar) o punho"
+ },
+ "pronator teres": {
+  "name": "Músculo pronador redondo",
+  "group": "Antebraço anterior, camada superficial",
+  "origin": "Cabeça umeral: epicôndilo medial; cabeça ulnar: processo coronoide da ulna",
+  "insertion": "Meio da face lateral do rádio (tuberosidade do pronador)",
+  "nerve": "Nervo mediano (C6, C7)",
+  "artery": "Artéria recorrente ulnar anterior; ramos musculares das artérias radial e ulnar",
+  "action": "Prona o antebraço; auxilia a flexão do cotovelo"
+ },
+ "flexor digitorum superficialis": {
+  "name": "Músculo flexor superficial dos dedos",
+  "group": "Antebraço anterior, camada intermédia",
+  "origin": "Cabeça umeroulnar: epicôndilo medial, processo coronoide; cabeça radial: margem anterior do rádio",
+  "insertion": "Lados das falanges médias dos quatro dedos mediais",
+  "nerve": "Nervo mediano (C7, C8, T1)",
+  "artery": "Artérias ulnar e radial (ramos musculares)",
+  "action": "Flete as articulações IFP dos quatro dedos mediais; auxilia a flexão das MCF e do punho"
+ },
+ "triceps brachii": {
+  "name": "Músculo tríceps braquial",
+  "group": "Compartimento posterior do braço",
+  "origin": "Longa: tubérculo infraglenoidal; lateral/medial: face posterior do úmero acima/abaixo do sulco do nervo radial",
+  "insertion": "Face proximal do olécrano da ulna",
+  "nerve": "Nervo radial (C6–C8)",
+  "artery": "Artéria braquial profunda",
+  "action": "Principal extensor do cotovelo; a cabeça longa também estende e aduz o braço no ombro"
+ },
+ "biceps brachii": {
+  "name": "Músculo bíceps braquial",
+  "group": "Compartimento anterior do braço",
+  "origin": "Cabeça curta: ápice do processo coracoide; cabeça longa: tubérculo supraglenoidal da escápula",
+  "insertion": "Tuberosidade do rádio; aponeurose do músculo bíceps braquial até a fáscia do antebraço",
+  "nerve": "Nervo musculocutâneo (C5, C6)",
+  "artery": "Ramos musculares da artéria braquial",
+  "action": "Supina o antebraço e flete o cotovelo; flete fracamente o braço no ombro"
+ },
+ "adductor pollicis": {
+  "name": "Músculo adutor do polegar",
+  "group": "Região tenar (compartimento adutor)",
+  "origin": "Cabeça oblíqua: capitato, trapezoide, bases dos metacarpais 2–3; cabeça transversa: corpo do 3º metacarpal",
+  "insertion": "Lado medial da base da falange proximal do polegar (pelo sesamoide ulnar)",
+  "nerve": "Ramo profundo do nervo ulnar (C8, T1)",
+  "artery": "Arco palmar profundo",
+  "action": "Aduz o polegar em direção à palma; dá força à preensão"
+ },
+ "opponens digiti minimi of hand": {
+  "name": "Músculo oponente do dedo mínimo da mão",
+  "group": "Músculos hipotenares",
+  "origin": "Hâmulo do osso hamato e retináculo dos músculos flexores",
+  "insertion": "Margem medial do quinto osso metacarpal",
+  "nerve": "Ramo profundo do nervo ulnar (C8, T1)",
+  "artery": "Ramo palmar profundo da artéria ulnar",
+  "action": "Traciona o quinto osso metacarpal para a frente e o roda lateralmente, encavando a palma (oposição)"
+ },
+ "abductor pollicis brevis": {
+  "name": "Músculo abdutor curto do polegar",
+  "group": "Músculos tenares",
+  "origin": "Retináculo dos músculos flexores e tubérculos do escafoide e do trapézio",
+  "insertion": "Lado lateral da base da falange proximal do polegar",
+  "nerve": "Ramo recorrente do nervo mediano (C8, T1)",
+  "artery": "Ramo palmar superficial da artéria radial",
+  "action": "Abduz o polegar (nas articulações CMC e MCF); auxilia a oposição"
+ },
+ "abductor pollicis longus": {
+  "name": "Músculo abdutor longo do polegar",
+  "group": "Antebraço posterior, camada profunda",
+  "origin": "Faces posteriores da ulna e do rádio e membrana interóssea",
+  "insertion": "Lado lateral da base do primeiro osso metacarpal",
+  "nerve": "Nervo interósseo posterior, do nervo radial (C7, C8)",
+  "artery": "Artéria interóssea posterior",
+  "action": "Abduz o polegar e o estende na articulação CMC; auxilia o desvio radial do punho"
+ },
+ "anconeus": {
+  "name": "Músculo ancôneo",
+  "group": "Antebraço posterior, camada superficial",
+  "origin": "Face posterior do epicôndilo lateral do úmero",
+  "insertion": "Face lateral do olécrano e parte superior da face posterior da ulna",
+  "nerve": "Nervo radial (C7, C8, T1), pelo nervo da cabeça medial do tríceps",
+  "artery": "Artéria colateral média (ramo da braquial profunda); artéria interóssea recorrente",
+  "action": "Auxilia o tríceps na extensão do cotovelo; estabiliza o cotovelo; abduz a ulna durante a pronação"
+ },
+ "brachialis": {
+  "name": "Músculo braquial",
+  "group": "Compartimento anterior do braço",
+  "origin": "Metade distal da face anterior do úmero",
+  "insertion": "Processo coronoide e tuberosidade da ulna",
+  "nerve": "Nervo musculocutâneo (C5, C6); pequena parte lateral pelo nervo radial (C7)",
+  "artery": "Ramos musculares da artéria braquial; artéria recorrente radial",
+  "action": "Principal flexor do cotovelo em todas as posições do antebraço"
+ },
+ "brachioradialis": {
+  "name": "Músculo braquiorradial",
+  "group": "Antebraço posterior, grupo superficial (lateral)",
+  "origin": "Dois terços proximais da crista supracondilar lateral do úmero",
+  "insertion": "Face lateral da extremidade distal do rádio, logo proximal ao processo estiloide",
+  "nerve": "Nervo radial (C5, C6)",
+  "artery": "Artéria recorrente radial",
+  "action": "Flete o cotovelo, com mais força com o antebraço em semipronação; leva o antebraço à semipronação"
+ },
+ "coracobrachialis": {
+  "name": "Músculo coracobraquial",
+  "group": "Compartimento anterior do braço",
+  "origin": "Ápice do processo coracoide da escápula",
+  "insertion": "Terço médio da face medial do úmero",
+  "nerve": "Nervo musculocutâneo (C5–C7)",
+  "artery": "Ramos musculares da artéria braquial",
+  "action": "Flete e aduz o braço no ombro"
+ },
+ "extensor carpi radialis brevis": {
+  "name": "Músculo extensor radial curto do carpo",
+  "group": "Antebraço posterior, camada superficial",
+  "origin": "Epicôndilo lateral do úmero (origem comum dos extensores)",
+  "insertion": "Face dorsal da base do terceiro osso metacarpal",
+  "nerve": "Ramo profundo do nervo radial (C7, C8)",
+  "artery": "Artéria radial (incl. artéria recorrente radial)",
+  "action": "Estende e abduz (desvio radial) o punho"
+ },
+ "extensor carpi radialis longus": {
+  "name": "Músculo extensor radial longo do carpo",
+  "group": "Antebraço posterior, camada superficial",
+  "origin": "Terço distal da crista supracondilar lateral do úmero",
+  "insertion": "Face dorsal da base do segundo osso metacarpal",
+  "nerve": "Nervo radial (C6, C7)",
+  "artery": "Artéria radial (incl. artéria recorrente radial)",
+  "action": "Estende e abduz (desvio radial) o punho; flexor fraco do cotovelo"
+ },
+ "extensor digiti minimi": {
+  "name": "Músculo extensor do dedo mínimo",
+  "group": "Antebraço posterior, camada superficial",
+  "origin": "Epicôndilo lateral do úmero (origem comum dos extensores)",
+  "insertion": "Expansão extensora do dedo mínimo, até as falanges média e distal",
+  "nerve": "Nervo interósseo posterior, do nervo radial (C7, C8)",
+  "artery": "Artéria interóssea posterior",
+  "action": "Estende o dedo mínimo nas articulações MCF e IF; auxilia a extensão do punho"
+ },
+ "extensor digitorum": {
+  "name": "Músculo extensor dos dedos",
+  "group": "Antebraço posterior, camada superficial",
+  "origin": "Epicôndilo lateral do úmero (origem comum dos extensores)",
+  "insertion": "Expansões extensoras dos quatro dedos mediais, até as falanges média e distal",
+  "nerve": "Nervo interósseo posterior, do nervo radial (C7, C8)",
+  "artery": "Artéria interóssea posterior",
+  "action": "Estende os quatro dedos mediais, principalmente nas articulações MCF; auxilia a extensão do punho"
+ },
+ "extensor indicis": {
+  "name": "Músculo extensor do indicador",
+  "group": "Antebraço posterior, camada profunda",
+  "origin": "Face posterior do terço distal da ulna e membrana interóssea",
+  "insertion": "Expansão extensora do indicador",
+  "nerve": "Nervo interósseo posterior, do nervo radial (C7, C8)",
+  "artery": "Artéria interóssea posterior",
+  "action": "Estende o indicador de forma independente; auxilia a extensão do punho"
+ },
+ "extensor pollicis brevis": {
+  "name": "Músculo extensor curto do polegar",
+  "group": "Antebraço posterior, camada profunda",
+  "origin": "Face posterior do terço distal do rádio e membrana interóssea",
+  "insertion": "Face dorsal da base da falange proximal do polegar",
+  "nerve": "Nervo interósseo posterior, do nervo radial (C7, C8)",
+  "artery": "Artéria interóssea posterior",
+  "action": "Estende o polegar nas articulações MCF e CMC"
+ },
+ "extensor pollicis longus": {
+  "name": "Músculo extensor longo do polegar",
+  "group": "Antebraço posterior, camada profunda",
+  "origin": "Face posterior do terço médio da ulna e membrana interóssea",
+  "insertion": "Face dorsal da base da falange distal do polegar",
+  "nerve": "Nervo interósseo posterior, do nervo radial (C7, C8)",
+  "artery": "Artéria interóssea posterior",
+  "action": "Estende o polegar em todas as suas articulações (IF, MCF, CMC)"
+ },
+ "flexor carpi radialis": {
+  "name": "Músculo flexor radial do carpo",
+  "group": "Antebraço anterior, camada superficial",
+  "origin": "Epicôndilo medial do úmero (origem comum dos flexores)",
+  "insertion": "Base do segundo osso metacarpal (pequena expansão para o terceiro)",
+  "nerve": "Nervo mediano (C6, C7)",
+  "artery": "Ramos musculares da artéria radial",
+  "action": "Flete e abduz (desvio radial) o punho"
+ },
+ "flexor digitorum profundus": {
+  "name": "Músculo flexor profundo dos dedos",
+  "group": "Antebraço anterior, camada profunda",
+  "origin": "Três quartos proximais das faces medial e anterior da ulna; membrana interóssea",
+  "insertion": "Bases palmares das falanges distais dos quatro dedos mediais",
+  "nerve": "Parte medial: nervo ulnar (C8, T1); parte lateral: nervo interósseo anterior, do mediano (C8, T1)",
+  "artery": "Artéria interóssea anterior; artéria ulnar",
+  "action": "Flete as articulações IFD dos quatro dedos mediais; auxilia a flexão das IFP, MCF e do punho"
+ },
+ "flexor pollicis longus": {
+  "name": "Músculo flexor longo do polegar",
+  "group": "Antebraço anterior, camada profunda",
+  "origin": "Face anterior do rádio e membrana interóssea adjacente",
+  "insertion": "Base palmar da falange distal do polegar",
+  "nerve": "Nervo interósseo anterior, do nervo mediano (C7, C8)",
+  "artery": "Artéria interóssea anterior",
+  "action": "Flete o polegar, principalmente na articulação IF"
+ },
+ "infraspinatus": {
+  "name": "Músculo infraespinal",
+  "group": "Manguito rotador",
+  "origin": "Fossa infraespinal da escápula",
+  "insertion": "Tubérculo maior do úmero (faceta média)",
+  "nerve": "Nervo supraescapular (C5, C6)",
+  "artery": "Artéria supraescapular; artéria circunflexa da escápula",
+  "action": "Roda lateralmente o braço; estabiliza a cabeça do úmero na cavidade glenoidal"
+ },
+ "opponens pollicis": {
+  "name": "Músculo oponente do polegar",
+  "group": "Músculos tenares",
+  "origin": "Retináculo dos músculos flexores e tubérculo do trapézio",
+  "insertion": "Margem lateral do primeiro osso metacarpal",
+  "nerve": "Ramo recorrente do nervo mediano (C8, T1)",
+  "artery": "Ramo palmar superficial da artéria radial",
+  "action": "Opõe o polegar: flete e roda medialmente o primeiro osso metacarpal na articulação CMC"
+ },
+ "palmaris longus": {
+  "name": "Músculo palmar longo",
+  "group": "Antebraço anterior, camada superficial",
+  "origin": "Epicôndilo medial do úmero (origem comum dos flexores)",
+  "insertion": "Metade distal do retináculo dos músculos flexores e ápice da aponeurose palmar",
+  "nerve": "Nervo mediano (C7, C8)",
+  "artery": "Ramos musculares da artéria ulnar (recorrente ulnar anterior)",
+  "action": "Flete o punho; tensiona a aponeurose palmar"
+ },
+ "pronator quadratus": {
+  "name": "Músculo pronador quadrado",
+  "group": "Antebraço anterior, camada profunda",
+  "origin": "Quarto distal da face anterior da ulna",
+  "insertion": "Quarto distal da face anterior do rádio",
+  "nerve": "Nervo interósseo anterior, do nervo mediano (C8, T1)",
+  "artery": "Artéria interóssea anterior",
+  "action": "Principal pronador do antebraço; mantém unidas as extremidades distais do rádio e da ulna"
+ },
+ "subscapularis": {
+  "name": "Músculo subescapular",
+  "group": "Manguito rotador",
+  "origin": "Fossa subescapular da escápula",
+  "insertion": "Tubérculo menor do úmero",
+  "nerve": "Nervos subescapulares superior e inferior (C5–C7)",
+  "artery": "Artéria subescapular",
+  "action": "Roda medialmente e aduz o braço; estabiliza a cabeça do úmero na cavidade glenoidal"
+ },
+ "supinator": {
+  "name": "Músculo supinador",
+  "group": "Antebraço posterior, camada profunda",
+  "origin": "Epicôndilo lateral, ligamentos colateral radial e anular, crista do músculo supinador da ulna",
+  "insertion": "Faces lateral, posterior e anterior do terço proximal do rádio",
+  "nerve": "Ramo profundo do nervo radial (C5, C6)",
+  "artery": "Artéria recorrente radial; artéria interóssea recorrente",
+  "action": "Supina o antebraço (principal supinador com o cotovelo estendido)"
+ },
+ "supraspinatus": {
+  "name": "Músculo supraespinal",
+  "group": "Manguito rotador",
+  "origin": "Fossa supraespinal da escápula",
+  "insertion": "Tubérculo maior do úmero (faceta superior)",
+  "nerve": "Nervo supraescapular (C5, C6)",
+  "artery": "Artéria supraescapular",
+  "action": "Inicia a abdução do braço (primeiros ~15°); estabiliza a cabeça do úmero na cavidade glenoidal"
+ },
+ "teres major": {
+  "name": "Músculo redondo maior",
+  "group": "Músculos escapuloumerais (do ombro)",
+  "origin": "Face posterior do ângulo inferior da escápula",
+  "insertion": "Lábio medial do sulco intertubercular do úmero",
+  "nerve": "Nervo subescapular inferior (C5, C6)",
+  "artery": "Artérias toracodorsal e circunflexa da escápula",
+  "action": "Aduz, roda medialmente e estende o braço"
+ },
+ "teres minor": {
+  "name": "Músculo redondo menor",
+  "group": "Manguito rotador",
+  "origin": "Parte média da margem lateral da escápula",
+  "insertion": "Tubérculo maior do úmero (faceta inferior)",
+  "nerve": "Nervo axilar (C5, C6)",
+  "artery": "Artéria circunflexa da escápula; artéria circunflexa posterior do úmero",
+  "action": "Roda lateralmente o braço; estabiliza a cabeça do úmero na cavidade glenoidal"
+ },
+ "dorsal interossei of hand": {
+  "name": "Músculos interósseos dorsais da mão",
+  "group": "Interósseos da mão (4 músculos)",
+  "origin": "Duas cabeças cada, dos lados adjacentes dos ossos metacarpais 1–5",
+  "insertion": "Bases das falanges proximais e expansões extensoras do indicador, médio (ambos os lados) e anular",
+  "nerve": "Ramo profundo do nervo ulnar (C8, T1)",
+  "artery": "Artérias metacarpais dorsais e palmares (arco palmar profundo)",
+  "action": "Abduzem indicador, médio e anular a partir do eixo do dedo médio (DAB); fletem as MCF, estendem as IF"
+ },
+ "lumbricals of hand": {
+  "name": "Músculos lumbricais da mão",
+  "group": "Músculos intrínsecos da mão",
+  "origin": "Tendões do músculo flexor profundo dos dedos na palma (1º–2º unipenados, 3º–4º bipenados)",
+  "insertion": "Lado lateral (radial) das expansões extensoras dos dedos 2–5",
+  "nerve": "1º e 2º: nervo mediano; 3º e 4º: ramo profundo do nervo ulnar (C8, T1)",
+  "artery": "Arcos palmares superficial e profundo (artérias digitais palmares comuns/próprias e metacarpais palmares)",
+  "action": "Fletem as articulações metacarpofalângicas e estendem as articulações interfalângicas dos dedos 2–5"
+ },
+ "palmar interossei of hand": {
+  "name": "Músculos interósseos palmares da mão",
+  "group": "Músculos intrínsecos da mão",
+  "origin": "Faces palmares dos ossos metacarpais 2º, 4º e 5º (lado voltado para o dedo médio)",
+  "insertion": "Expansões extensoras e bases das falanges proximais dos dedos 2, 4 e 5",
+  "nerve": "Ramo profundo do nervo ulnar (C8, T1)",
+  "artery": "Artérias metacarpais palmares do arco palmar profundo",
+  "action": "Aduzem os dedos 2, 4 e 5 em direção ao dedo médio (PAD); auxiliam os lumbricais na flexão das MCF e extensão das IF"
+ },
+ "trapezius": {
+  "name": "Músculo trapézio",
+  "group": "Músculos superficiais do dorso (escapulares)",
+  "origin": "Linha nucal superior, protuberância occipital externa, ligamento nucal, processos espinhosos C7–T12",
+  "insertion": "Terço lateral da clavícula, acrômio e espinha da escápula",
+  "nerve": "Nervo acessório (NC XI); C3, C4 (propriocepção)",
+  "artery": "Artéria cervical transversa (ramo superficial); também artérias dorsal da escápula e intercostais posteriores",
+  "action": "Descendente: eleva a escápula; transversa: retrai; ascendente: abaixa; juntas rodam a cavidade glenoidal para cima"
+ },
+ "lumbar rotator": {
+  "name": "Músculos rotadores do lombo",
+  "group": "Transversoespinais (dorso profundo)",
+  "origin": "Processos mamilares/transversos das vértebras lombares",
+  "insertion": "Lâmina/base do processo espinhoso da vértebra 1–2 níveis acima",
+  "nerve": "Ramos mediais dos ramos posteriores dos nervos espinais",
+  "artery": "Artérias lombares",
+  "action": "Estabilizam as vértebras; auxiliam a extensão e a rotação para o lado oposto; propriocepção"
+ },
+ "cervical rotator": {
+  "name": "Músculos rotadores do pescoço",
+  "group": "Transversoespinais (dorso profundo)",
+  "origin": "Processos transversos das vértebras cervicais",
+  "insertion": "Lâmina/base do processo espinhoso da vértebra 1–2 níveis acima",
+  "nerve": "Ramos mediais dos ramos posteriores dos nervos espinais",
+  "artery": "Artérias vertebral e cervical profunda",
+  "action": "Estabilizam as vértebras; auxiliam a extensão e a rotação para o lado oposto; propriocepção"
+ },
+ "thoracic rotator": {
+  "name": "Músculos rotadores do tórax",
+  "group": "Transversoespinais (dorso profundo)",
+  "origin": "Processos transversos das vértebras torácicas",
+  "insertion": "Lâmina/base do processo espinhoso da vértebra 1–2 níveis acima",
+  "nerve": "Ramos mediais dos ramos posteriores dos nervos espinais",
+  "artery": "Artérias intercostais posteriores",
+  "action": "Estabilizam as vértebras; auxiliam a extensão e a rotação para o lado oposto; propriocepção"
+ },
+ "iliocostalis cervicis": {
+  "name": "Músculo iliocostal do pescoço",
+  "group": "Eretor da espinha (dorso profundo)",
+  "origin": "Ângulos das costelas 3–6",
+  "insertion": "Tubérculos posteriores dos processos transversos de C4–C6",
+  "nerve": "Ramos laterais dos ramos posteriores dos nervos espinais (cervicais inferiores, torácicos superiores)",
+  "artery": "Artérias cervical profunda e intercostais posteriores",
+  "action": "Estende e flete lateralmente a coluna cervical"
+ },
+ "iliocostalis lumborum": {
+  "name": "Músculo iliocostal do lombo",
+  "group": "Eretor da espinha (dorso profundo)",
+  "origin": "Tendão comum do eretor da espinha: crista ilíaca, face posterior do sacro, processos espinhosos lombares",
+  "insertion": "Margens inferiores dos ângulos das 6 costelas inferiores",
+  "nerve": "Ramos laterais dos ramos posteriores dos nervos espinais (torácicos inferiores, lombares)",
+  "artery": "Artérias lombares, subcostal e intercostais posteriores inferiores",
+  "action": "Estende e flete lateralmente a coluna lombar; abaixa as costelas inferiores"
+ },
+ "iliocostalis thoracis": {
+  "name": "Músculo iliocostal do tórax",
+  "group": "Eretor da espinha (dorso profundo)",
+  "origin": "Margens superiores dos ângulos das 6 costelas inferiores",
+  "insertion": "Ângulos das 6 costelas superiores e processo transverso de C7",
+  "nerve": "Ramos laterais dos ramos posteriores dos nervos espinais (torácicos)",
+  "artery": "Artérias intercostais posteriores",
+  "action": "Estende e flete lateralmente a coluna torácica"
+ },
+ "levator scapulae": {
+  "name": "Músculo levantador da escápula",
+  "group": "Músculos superficiais do dorso (escapulares)",
+  "origin": "Tubérculos posteriores dos processos transversos de C1–C4",
+  "insertion": "Margem medial da escápula, do ângulo superior à raiz da espinha",
+  "nerve": "Nervo dorsal da escápula (C5) e nervos cervicais (C3, C4)",
+  "artery": "Artérias dorsal da escápula e cervical transversa",
+  "action": "Eleva a escápula e roda a cavidade glenoidal para baixo; com a escápula fixa, flete lateralmente o pescoço"
+ },
+ "longissimus capitis": {
+  "name": "Músculo longuíssimo da cabeça",
+  "group": "Eretor da espinha (dorso profundo)",
+  "origin": "Processos transversos de T1–T5 e processos articulares de C4–C7",
+  "insertion": "Margem posterior do processo mastoide",
+  "nerve": "Ramos laterais dos ramos posteriores dos nervos espinais (cervicais médios e inferiores)",
+  "artery": "Artérias occipital e cervical profunda",
+  "action": "Estende a cabeça; flete lateralmente e roda a face para o mesmo lado"
+ },
+ "longissimus cervicis": {
+  "name": "Músculo longuíssimo do pescoço",
+  "group": "Eretor da espinha (dorso profundo)",
+  "origin": "Processos transversos de T1–T5",
+  "insertion": "Tubérculos posteriores dos processos transversos de C2–C6",
+  "nerve": "Ramos laterais dos ramos posteriores dos nervos espinais (cervicais inferiores, torácicos superiores)",
+  "artery": "Artérias cervical profunda e intercostais posteriores superiores",
+  "action": "Estende e flete lateralmente a coluna cervical"
+ },
+ "longissimus thoracis": {
+  "name": "Músculo longuíssimo do tórax",
+  "group": "Eretor da espinha (dorso profundo)",
+  "origin": "Tendão comum do eretor da espinha (sacro, crista ilíaca, processos espinhosos lombares); processos transversos lombares",
+  "insertion": "Processos transversos de todas as vértebras torácicas e 9–10 costelas inferiores (do tubérculo ao ângulo)",
+  "nerve": "Ramos laterais dos ramos posteriores dos nervos espinais (torácicos, lombares)",
+  "artery": "Artérias intercostais posteriores, subcostal e lombares",
+  "action": "Estende e flete lateralmente a coluna vertebral; abaixa as costelas"
+ },
+ "rhomboid major": {
+  "name": "Músculo romboide maior",
+  "group": "Músculos superficiais do dorso (escapulares)",
+  "origin": "Processos espinhosos de T2–T5",
+  "insertion": "Margem medial da escápula, da raiz da espinha ao ângulo inferior",
+  "nerve": "Nervo dorsal da escápula (C4, C5)",
+  "artery": "Artéria dorsal da escápula",
+  "action": "Retrai a escápula e roda a cavidade glenoidal para baixo; fixa a escápula à parede torácica"
+ },
+ "rhomboid minor": {
+  "name": "Músculo romboide menor",
+  "group": "Músculos superficiais do dorso (escapulares)",
+  "origin": "Ligamento nucal e processos espinhosos de C7–T1",
+  "insertion": "Margem medial da escápula, na raiz da espinha",
+  "nerve": "Nervo dorsal da escápula (C4, C5)",
+  "artery": "Artéria dorsal da escápula",
+  "action": "Retrai a escápula e roda a cavidade glenoidal para baixo; fixa a escápula à parede torácica"
+ },
+ "semispinalis capitis": {
+  "name": "Músculo semiespinal da cabeça",
+  "group": "Transversoespinais (dorso profundo)",
+  "origin": "Processos transversos de C7–T6 e processos articulares de C4–C6",
+  "insertion": "Osso occipital entre as linhas nucais superior e inferior (parte medial)",
+  "nerve": "Ramos posteriores dos nervos espinais cervicais (incl. nervo occipital maior)",
+  "artery": "Artérias occipital e cervical profunda",
+  "action": "Estende a cabeça; gira levemente a face para o lado oposto"
+ },
+ "semispinalis cervicis": {
+  "name": "Músculo semiespinal do pescoço",
+  "group": "Transversoespinais (dorso profundo)",
+  "origin": "Processos transversos de T1–T6",
+  "insertion": "Processos espinhosos de C2–C5 (principalmente o áxis)",
+  "nerve": "Ramos mediais dos ramos posteriores dos nervos espinais cervicais e torácicos",
+  "artery": "Artérias cervical profunda e vertebral",
+  "action": "Estende a coluna cervical e a roda para o lado oposto"
+ },
+ "semispinalis thoracis": {
+  "name": "Músculo semiespinal do tórax",
+  "group": "Transversoespinais (dorso profundo)",
+  "origin": "Processos transversos de T6–T10",
+  "insertion": "Processos espinhosos de C6–T4",
+  "nerve": "Ramos mediais dos ramos posteriores dos nervos espinais torácicos",
+  "artery": "Artérias intercostais posteriores",
+  "action": "Estende a coluna torácica e a roda para o lado oposto"
+ },
+ "serratus posterior inferior": {
+  "name": "Músculo serrátil posterior inferior",
+  "group": "Músculos intermédios do dorso",
+  "origin": "Processos espinhosos de T11–L2 (pela fáscia toracolombar)",
+  "insertion": "Margens inferiores das costelas 9–12, laterais aos seus ângulos",
+  "nerve": "Ramos anteriores de T9–T12 (nervos intercostais inferiores e subcostal)",
+  "artery": "Artérias intercostais posteriores inferiores e subcostal",
+  "action": "Abaixa as costelas inferiores (tradicionalmente auxilia a expiração forçada); pode ser principalmente proprioceptivo"
+ },
+ "serratus posterior superior": {
+  "name": "Músculo serrátil posterior superior",
+  "group": "Músculos intermédios do dorso",
+  "origin": "Ligamento nucal e processos espinhosos de C7–T3",
+  "insertion": "Margens superiores das costelas 2–5, laterais aos seus ângulos",
+  "nerve": "Ramos anteriores de T2–T5 (2º–5º nervos intercostais)",
+  "artery": "Artérias intercostais posteriores superiores",
+  "action": "Eleva as costelas superiores (tradicionalmente auxilia a inspiração); pode ser principalmente proprioceptivo"
+ },
+ "spinalis": {
+  "name": "Músculo espinal",
+  "group": "Eretor da espinha (dorso profundo)",
+  "origin": "Processos espinhosos de T11–L2 (do tórax); ligamento nucal e C7–T2 (do pescoço)",
+  "insertion": "Processos espinhosos das vértebras torácicas superiores e do áxis; parte da cabeça no osso occipital",
+  "nerve": "Ramos posteriores dos nervos espinais",
+  "artery": "Artérias intercostais posteriores, cervical profunda e lombares",
+  "action": "Estende a coluna vertebral (e a cabeça); flexão lateral fraca"
+ },
+ "spinalis thoracis": {
+  "name": "Músculo espinal do tórax",
+  "group": "Eretor da espinha (dorso profundo)",
+  "origin": "Processos espinhosos de T11–L2",
+  "insertion": "Processos espinhosos das vértebras torácicas superiores (T1–T8)",
+  "nerve": "Ramos posteriores dos nervos espinais torácicos",
+  "artery": "Artérias intercostais posteriores",
+  "action": "Estende a coluna torácica"
+ },
+ "splenius capitis": {
+  "name": "Músculo esplênio da cabeça",
+  "group": "Espinotransversais (dorso profundo, camada superficial)",
+  "origin": "Metade inferior do ligamento nucal e processos espinhosos de C7–T3",
+  "insertion": "Processo mastoide e terço lateral da linha nucal superior",
+  "nerve": "Ramos laterais dos ramos posteriores dos nervos espinais cervicais médios",
+  "artery": "Artéria occipital (principal); artéria cervical profunda",
+  "action": "Bilateralmente estendem cabeça e pescoço; unilateralmente flete lateralmente e roda a face para o mesmo lado"
+ },
+ "splenius cervicis": {
+  "name": "Músculo esplênio do pescoço",
+  "group": "Espinotransversais (dorso profundo, camada superficial)",
+  "origin": "Processos espinhosos de T3–T6",
+  "insertion": "Tubérculos posteriores dos processos transversos de C1–C3",
+  "nerve": "Ramos laterais dos ramos posteriores dos nervos espinais cervicais inferiores",
+  "artery": "Artérias cervical profunda e occipital",
+  "action": "Bilateralmente estendem o pescoço; unilateralmente flete lateralmente e roda o pescoço para o mesmo lado"
+ },
+ "lateral lumbar intertransversarius": {
+  "name": "Músculos intertransversários laterais do lombo",
+  "group": "Músculos segmentares profundos do dorso",
+  "origin": "Processo transverso de uma vértebra lombar",
+  "insertion": "Processo transverso da vértebra acima",
+  "nerve": "Ramos anteriores dos nervos espinais lombares",
+  "artery": "Artérias lombares",
+  "action": "Fletem lateralmente a coluna lombar; estabilizam as vértebras adjacentes"
+ },
+ "medial lumbar intertransversarius": {
+  "name": "Músculos intertransversários mediais do lombo",
+  "group": "Músculos segmentares profundos do dorso",
+  "origin": "Processo mamilar de uma vértebra lombar",
+  "insertion": "Processo acessório da vértebra acima",
+  "nerve": "Ramos mediais dos ramos posteriores dos nervos espinais",
+  "artery": "Artérias lombares",
+  "action": "Fletem lateralmente a coluna lombar; estabilizam as vértebras adjacentes"
+ },
+ "anterior cervical intertransversarii": {
+  "name": "Músculos intertransversários anteriores do pescoço",
+  "group": "Músculos segmentares profundos do dorso",
+  "origin": "Tubérculo anterior de um processo transverso cervical",
+  "insertion": "Tubérculo anterior do processo transverso acima",
+  "nerve": "Ramos anteriores dos nervos espinais cervicais",
+  "artery": "Artéria vertebral (e artéria cervical ascendente)",
+  "action": "Fletem lateralmente a coluna cervical; estabilizam as vértebras adjacentes"
+ },
+ "interspinales lumborum": {
+  "name": "Músculos interespinais do lombo",
+  "group": "Músculos segmentares profundos do dorso",
+  "origin": "Face superior do processo espinhoso de uma vértebra lombar",
+  "insertion": "Face inferior do processo espinhoso da vértebra acima",
+  "nerve": "Ramos mediais dos ramos posteriores dos nervos espinais",
+  "artery": "Artérias lombares",
+  "action": "Estendem a coluna lombar; estabilizam e fornecem retroalimentação proprioceptiva"
+ },
+ "interspinalis thoracis": {
+  "name": "Músculos interespinais do tórax",
+  "group": "Músculos segmentares profundos do dorso",
+  "origin": "Processos espinhosos das vértebras torácicas superior (T2) e inferior (T12)",
+  "insertion": "Processo espinhoso da vértebra acima (T1; T11)",
+  "nerve": "Ramos mediais dos ramos posteriores dos nervos espinais",
+  "artery": "Artérias intercostais posteriores",
+  "action": "Estendem a coluna torácica; estabilizam e fornecem retroalimentação proprioceptiva"
+ },
+ "interspinales cervicis": {
+  "name": "Músculos interespinais do pescoço",
+  "group": "Músculos segmentares profundos do dorso",
+  "origin": "Processos espinhosos de C3–T1",
+  "insertion": "Processo espinhoso da vértebra acima (do áxis a C7)",
+  "nerve": "Ramos mediais dos ramos posteriores dos nervos espinais",
+  "artery": "Artérias cervical profunda e vertebral",
+  "action": "Estendem a coluna cervical; estabilizam e fornecem retroalimentação proprioceptiva"
+ },
+ "posterior cervical intertransversarii": {
+  "name": "Músculos intertransversários posteriores do pescoço",
+  "group": "Músculos segmentares profundos do dorso",
+  "origin": "Tubérculo posterior de um processo transverso cervical",
+  "insertion": "Tubérculo posterior do processo transverso acima",
+  "nerve": "Ramos posteriores dos nervos espinais cervicais (partes laterais em parte por ramos anteriores)",
+  "artery": "Artérias vertebral e cervical profunda",
+  "action": "Fletem lateralmente a coluna cervical; estabilizam as vértebras adjacentes"
+ },
+ "digastric": {
+  "name": "Músculo digástrico",
+  "group": "Músculos supra-hióideos",
+  "origin": "Ventre posterior: incisura mastóidea do osso temporal; ventre anterior: fossa digástrica da mandíbula",
+  "insertion": "Tendão intermédio, preso ao corpo e ao corno maior do hioide por uma alça fibrosa",
+  "nerve": "Ventre anterior: nervo milo-hióideo (NC V3); ventre posterior: nervo facial (NC VII)",
+  "artery": "Ventre anterior: artéria submentual; ventre posterior: artérias occipital e auricular posterior",
+  "action": "Abaixa a mandíbula (abre a boca); eleva e estabiliza o hioide na deglutição e na fala"
+ },
+ "longus colli": {
+  "name": "Músculo longo do pescoço",
+  "group": "Músculos pré-vertebrais",
+  "origin": "Corpos de C5–T3 e tubérculos anteriores dos processos transversos de C3–C5 (três partes)",
+  "insertion": "Tubérculo anterior do atlas, corpos de C2–C4, processos transversos de C5–C6",
+  "nerve": "Ramos anteriores de C2–C6",
+  "artery": "Artérias vertebral, tireóidea inferior e cervical ascendente",
+  "action": "Flete a coluna cervical; as partes oblíquas auxiliam a flexão lateral e a rotação"
+ },
+ "platysma": {
+  "name": "Platisma",
+  "group": "Músculos da expressão facial (pescoço)",
+  "origin": "Fáscia superficial sobre a parte superior dos músculos peitoral maior e deltoide",
+  "insertion": "Margem inferior da mandíbula, pele da parte inferior da face e ângulo da boca (modíolo)",
+  "nerve": "Ramo cervical do nervo facial (NC VII)",
+  "artery": "Ramo submentual da artéria facial e artéria supraescapular",
+  "action": "Tensiona a pele do pescoço; abaixa os ângulos da boca; ajuda a abaixar a mandíbula"
+ },
+ "geniohyoid": {
+  "name": "Músculo gênio-hióideo",
+  "group": "Músculos supra-hióideos",
+  "origin": "Espinha geniana inferior (tubérculo geniano) da mandíbula",
+  "insertion": "Face anterior do corpo do osso hioide",
+  "nerve": "Fibras de C1 conduzidas pelo nervo hipoglosso (NC XII)",
+  "artery": "Artéria lingual (ramo sublingual)",
+  "action": "Traciona o hioide anterossuperiormente, encurtando o assoalho da boca; abaixa a mandíbula com o hioide fixo"
+ },
+ "longus capitis": {
+  "name": "Músculo longo da cabeça",
+  "group": "Músculos pré-vertebrais",
+  "origin": "Tubérculos anteriores dos processos transversos de C3–C6",
+  "insertion": "Parte basilar do osso occipital",
+  "nerve": "Ramos anteriores de C1–C3",
+  "artery": "Artérias cervical ascendente, faríngea ascendente e vertebral",
+  "action": "Flete a cabeça sobre o pescoço e a parte superior da coluna cervical"
+ },
+ "mylohyoid": {
+  "name": "Músculo milo-hióideo",
+  "group": "Músculos supra-hióideos",
+  "origin": "Linha milo-hióidea da mandíbula",
+  "insertion": "Rafe milo-hióidea mediana e corpo do osso hioide",
+  "nerve": "Nervo milo-hióideo (do nervo alveolar inferior, NC V3)",
+  "artery": "Ramo milo-hióideo da artéria alveolar inferior; artéria submentual",
+  "action": "Forma o assoalho da boca; eleva o hioide, o assoalho da boca e a língua na deglutição; abaixa a mandíbula"
+ },
+ "obliquus capitis inferior": {
+  "name": "Músculo oblíquo inferior da cabeça",
+  "group": "Músculos suboccipitais",
+  "origin": "Processo espinhoso do áxis",
+  "insertion": "Processo transverso do atlas",
+  "nerve": "Nervo suboccipital (ramo posterior de C1)",
+  "artery": "Artérias vertebral, occipital e cervical profunda",
+  "action": "Roda o atlas e a cabeça para o mesmo lado na articulação atlantoaxial"
+ },
+ "obliquus capitis superior": {
+  "name": "Músculo oblíquo superior da cabeça",
+  "group": "Músculos suboccipitais",
+  "origin": "Processo transverso do atlas",
+  "insertion": "Osso occipital entre as linhas nucais superior e inferior (parte lateral)",
+  "nerve": "Nervo suboccipital (ramo posterior de C1)",
+  "artery": "Artérias vertebral e occipital",
+  "action": "Estende a cabeça e a flete lateralmente para o mesmo lado na articulação atlantoccipital"
+ },
+ "omohyoid": {
+  "name": "Músculo omo-hióideo",
+  "group": "Músculos infra-hióideos (em fita)",
+  "origin": "Ventre inferior: margem superior da escápula perto da incisura da escápula",
+  "insertion": "Ventre superior: margem inferior do corpo do osso hioide",
+  "nerve": "Alça cervical (C1–C3)",
+  "artery": "Artéria tireóidea superior (ventre superior); artérias cervical transversa e supraescapular (ventre inferior)",
+  "action": "Abaixa e estabiliza o hioide; o tendão intermédio é preso à clavícula por uma alça fascial"
+ },
+ "rectus capitis anterior": {
+  "name": "Músculo reto anterior da cabeça",
+  "group": "Músculos pré-vertebrais (vertebrais anteriores)",
+  "origin": "Face anterior da massa lateral e raiz do processo transverso do atlas",
+  "insertion": "Parte basilar do osso occipital, anterior ao forame magno",
+  "nerve": "Ramos anteriores de C1–C2",
+  "artery": "Artérias vertebral e faríngea ascendente",
+  "action": "Flete a cabeça na articulação atlantoccipital; estabiliza a cabeça"
+ },
+ "rectus capitis posterior major": {
+  "name": "Músculo reto posterior maior da cabeça",
+  "group": "Músculos suboccipitais",
+  "origin": "Processo espinhoso do áxis (C2)",
+  "insertion": "Parte lateral da linha nucal inferior do osso occipital",
+  "nerve": "Nervo suboccipital (ramo posterior de C1)",
+  "artery": "Artérias occipital e vertebral",
+  "action": "Estende a cabeça; roda a face para o mesmo lado"
+ },
+ "rectus capitis posterior minor": {
+  "name": "Músculo reto posterior menor da cabeça",
+  "group": "Músculos suboccipitais",
+  "origin": "Tubérculo posterior do arco posterior do atlas",
+  "insertion": "Parte medial da linha nucal inferior e osso abaixo dela",
+  "nerve": "Nervo suboccipital (ramo posterior de C1)",
+  "artery": "Artérias occipital e vertebral",
+  "action": "Estende a cabeça; rico em proprioceptores (controle postural)"
+ },
+ "rectus capitis lateralis": {
+  "name": "Músculo reto lateral da cabeça",
+  "group": "Músculos pré-vertebrais (vertebrais anteriores)",
+  "origin": "Face superior do processo transverso do atlas",
+  "insertion": "Processo jugular do osso occipital",
+  "nerve": "Ramos anteriores de C1–C2",
+  "artery": "Artérias vertebral, occipital e faríngea ascendente",
+  "action": "Flete lateralmente a cabeça para o mesmo lado; estabiliza a cabeça"
+ },
+ "scalenus anterior": {
+  "name": "Músculo escaleno anterior",
+  "group": "Músculos escalenos (vertebrais laterais)",
+  "origin": "Tubérculos anteriores dos processos transversos de C3–C6",
+  "insertion": "Tubérculo do músculo escaleno anterior na margem interna da primeira costela",
+  "nerve": "Ramos anteriores de C4–C6",
+  "artery": "Artéria cervical ascendente (da artéria tireóidea inferior)",
+  "action": "Eleva a primeira costela (inspiração acessória); flete e flete lateralmente o pescoço"
+ },
+ "scalenus medius": {
+  "name": "Músculo escaleno médio",
+  "group": "Músculos escalenos (vertebrais laterais)",
+  "origin": "Tubérculos posteriores dos processos transversos de C2–C7",
+  "insertion": "Face superior da primeira costela, atrás do sulco da artéria subclávia",
+  "nerve": "Ramos anteriores de C3–C8",
+  "artery": "Artéria cervical ascendente (da artéria tireóidea inferior)",
+  "action": "Eleva a primeira costela (inspiração acessória); flete lateralmente o pescoço"
+ },
+ "scalenus posterior": {
+  "name": "Músculo escaleno posterior",
+  "group": "Músculos escalenos (vertebrais laterais)",
+  "origin": "Tubérculos posteriores dos processos transversos de C4–C6",
+  "insertion": "Face externa da segunda costela",
+  "nerve": "Ramos anteriores de C6–C8",
+  "artery": "Artérias cervical ascendente e cervical superficial",
+  "action": "Eleva a segunda costela (inspiração acessória); flete lateralmente o pescoço"
+ },
+ "sternocleidomastoid": {
+  "name": "Músculo esternocleidomastóideo",
+  "group": "Músculos superficiais laterais do pescoço",
+  "origin": "Cabeça esternal: face anterior do manúbrio; cabeça clavicular: terço medial da clavícula",
+  "insertion": "Face lateral do processo mastoide e metade lateral da linha nucal superior",
+  "nerve": "Nervo acessório (NC XI); propriocepção de C2–C3",
+  "artery": "Artérias occipital e tireóidea superior",
+  "action": "Unilateral: inclina a cabeça para o mesmo lado, gira a face para o lado oposto; bilateral: fletem o pescoço, auxiliam a inspiração"
+ },
+ "sternohyoid": {
+  "name": "Músculo esterno-hióideo",
+  "group": "Músculos infra-hióideos (em fita)",
+  "origin": "Face posterior do manúbrio, extremidade medial da clavícula e ligamento esternoclavicular posterior",
+  "insertion": "Margem inferior do corpo do osso hioide, parte medial",
+  "nerve": "Alça cervical (C1–C3)",
+  "artery": "Artéria tireóidea superior",
+  "action": "Abaixa o hioide depois de ter sido elevado na deglutição"
+ },
+ "sternothyroid": {
+  "name": "Músculo esternotireóideo",
+  "group": "Músculos infra-hióideos (em fita)",
+  "origin": "Face posterior do manúbrio e primeira cartilagem costal",
+  "insertion": "Linha oblíqua da lâmina da cartilagem tireóidea",
+  "nerve": "Alça cervical (C2–C3)",
+  "artery": "Artéria tireóidea superior",
+  "action": "Abaixa a laringe (cartilagem tireóidea) e o hioide"
+ },
+ "stylohyoid": {
+  "name": "Músculo estilo-hióideo",
+  "group": "Músculos supra-hióideos",
+  "origin": "Margem posterior do processo estiloide do osso temporal",
+  "insertion": "Corpo do hioide na junção com o corno maior; divide-se ao redor do tendão do digástrico",
+  "nerve": "Nervo facial (NC VII), ramo estilo-hióideo",
+  "artery": "Artérias facial, occipital e auricular posterior",
+  "action": "Eleva e retrai o hioide, alongando o assoalho da boca na deglutição"
+ },
+ "thyrohyoid": {
+  "name": "Músculo tíreo-hióideo",
+  "group": "Músculos infra-hióideos (em fita)",
+  "origin": "Linha oblíqua da lâmina da cartilagem tireóidea",
+  "insertion": "Margem inferior do corpo e corno maior do osso hioide",
+  "nerve": "Fibras de C1 que acompanham o nervo hipoglosso (nervo tíreo-hióideo)",
+  "artery": "Artéria tireóidea superior (ramo infra-hióideo)",
+  "action": "Abaixa o hioide; eleva a laringe com o hioide fixo"
+ },
+ "lateral papillary muscle of ventricle": {
+  "name": "Músculo papilar anterolateral (ventrículo esquerdo)",
+  "group": "Músculos papilares, ventrículo esquerdo",
+  "origin": "Parede anterolateral (esternocostal) do ventrículo esquerdo",
+  "insertion": "Cordas tendíneas para as cúspides anterior e posterior da valva mitral",
+  "nerve": "Plexo cardíaco (autônomo; modula apenas frequência e força)",
+  "artery": "Dupla irrigação: ramos diagonais da artéria interventricular anterior (DA) e ramos marginais da circunflexa",
+  "action": "Contrai-se na sístole para tensionar as cordas e impedir a eversão das cúspides mitrais para o átrio"
+ },
+ "anterior papillary muscle of ventricle": {
+  "name": "Músculo papilar anterior (ventrículo direito)",
+  "group": "Músculos papilares, ventrículo direito",
+  "origin": "Parede anterior do ventrículo direito; a trabécula septomarginal une-se à sua base",
+  "insertion": "Cordas tendíneas para as cúspides anterior e posterior da valva tricúspide",
+  "nerve": "Plexo cardíaco (autônomo; modula apenas frequência e força)",
+  "artery": "Ramos da artéria interventricular anterior (DA), com contribuição da artéria coronária direita",
+  "action": "Contrai-se na sístole para tensionar as cordas e impedir a eversão das cúspides tricúspides"
+ },
+ "posterior papillary muscle of ventricle": {
+  "name": "Músculo papilar posterior (ventrículo direito)",
+  "group": "Músculos papilares, ventrículo direito",
+  "origin": "Parede inferior (diafragmática) do ventrículo direito",
+  "insertion": "Cordas tendíneas para as cúspides posterior e septal da valva tricúspide",
+  "nerve": "Plexo cardíaco (autônomo; modula apenas frequência e força)",
+  "artery": "Artéria interventricular posterior (geralmente da artéria coronária direita)",
+  "action": "Contrai-se na sístole para tensionar as cordas e impedir a eversão das cúspides tricúspides"
+ },
+ "septal papillary muscle of ventricle": {
+  "name": "Músculo papilar septal (ventrículo direito)",
+  "group": "Músculos papilares, ventrículo direito",
+  "origin": "Septo interventricular do ventrículo direito (muitas vezes pequeno ou ausente)",
+  "insertion": "Cordas tendíneas para as cúspides anterior e septal da valva tricúspide",
+  "nerve": "Plexo cardíaco (autônomo; modula apenas frequência e força)",
+  "artery": "Ramos septais da artéria interventricular anterior (DA)",
+  "action": "Contrai-se na sístole para tensionar as cordas e impedir a eversão das cúspides tricúspides"
+ },
+ "genioglossus": {
+  "name": "Músculo genioglosso",
+  "group": "Músculos extrínsecos da língua",
+  "origin": "Espinha geniana superior (tubérculo geniano) da mandíbula",
+  "insertion": "Todo o dorso da língua; fibras mais inferiores no corpo do osso hioide",
+  "nerve": "Nervo hipoglosso (NC XII)",
+  "artery": "Artéria lingual (ramos sublingual e artéria profunda da língua)",
+  "action": "Protrai a língua e deprime seu centro; unilateralmente desvia a língua para o lado oposto"
+ },
+ "hyoglossus": {
+  "name": "Músculo hioglosso",
+  "group": "Músculos extrínsecos da língua",
+  "origin": "Corpo e corno maior do osso hioide",
+  "insertion": "Face lateral e face inferior da língua",
+  "nerve": "Nervo hipoglosso (NC XII)",
+  "artery": "Artéria lingual (ramos sublingual e dorsais da língua)",
+  "action": "Abaixa e retrai a língua"
+ },
+ "inferior pharyngeal constrictor": {
+  "name": "Músculo constritor inferior da faringe",
+  "group": "Músculos constritores da faringe",
+  "origin": "Parte tireofaríngea: linha oblíqua da cartilagem tireóidea; parte cricofaríngea: face lateral da cartilagem cricóidea",
+  "insertion": "Rafe mediana posterior da faringe; a parte cricofaríngea forma uma alça contínua, sem rafe",
+  "nerve": "Plexo faríngeo (vago, NC X); também nervos laríngeos recorrente e externo",
+  "artery": "Artérias tireóideas inferior e superior; artéria faríngea ascendente",
+  "action": "Contrai a parte inferior da faringe na deglutição; a parte cricofaríngea forma o esfíncter esofágico superior"
+ },
+ "levator veli palatini": {
+  "name": "Músculo levantador do véu palatino",
+  "group": "Músculos do palato mole",
+  "origin": "Parte petrosa do osso temporal e cartilagem da tuba auditiva",
+  "insertion": "Face superior da aponeurose palatina",
+  "nerve": "Plexo faríngeo (vago, NC X)",
+  "artery": "Artéria palatina ascendente (da artéria facial)",
+  "action": "Eleva o palato mole na deglutição e na fala, fechando a parte nasal da faringe"
+ },
+ "middle pharyngeal constrictor": {
+  "name": "Músculo constritor médio da faringe",
+  "group": "Músculos constritores da faringe",
+  "origin": "Ligamento estilo-hióideo e cornos maior e menor do hioide",
+  "insertion": "Rafe mediana posterior da faringe",
+  "nerve": "Plexo faríngeo (vago, NC X)",
+  "artery": "Artéria faríngea ascendente; ramo tonsilar da artéria facial",
+  "action": "Contrai a parte oral da faringe, impelindo o bolo alimentar para baixo na deglutição"
+ },
+ "palatopharyngeus": {
+  "name": "Músculo palatofaríngeo",
+  "group": "Músculos do palato mole / músculos longitudinais da faringe",
+  "origin": "Palato duro (margem posterior) e aponeurose palatina",
+  "insertion": "Parede lateral da faringe e margem posterior da lâmina da cartilagem tireóidea",
+  "nerve": "Plexo faríngeo (vago, NC X)",
+  "artery": "Artérias palatina ascendente (da facial) e palatina maior",
+  "action": "Eleva a faringe e a laringe; aproxima os arcos palatofaríngeos na deglutição"
+ },
+ "salpingopharyngeus": {
+  "name": "Músculo salpingofaríngeo",
+  "group": "Músculos longitudinais da faringe",
+  "origin": "Parte cartilagínea da tuba auditiva (de Eustáquio)",
+  "insertion": "Funde-se com o músculo palatofaríngeo na parede lateral da faringe",
+  "nerve": "Plexo faríngeo (vago, NC X)",
+  "artery": "Artéria faríngea ascendente",
+  "action": "Eleva a faringe e a laringe na deglutição; pode ajudar a abrir a tuba auditiva"
+ },
+ "stylopharyngeus": {
+  "name": "Músculo estilofaríngeo",
+  "group": "Músculos longitudinais da faringe",
+  "origin": "Face medial da base do processo estiloide do osso temporal",
+  "insertion": "Margens posterior e superior da cartilagem tireóidea, com o músculo palatofaríngeo",
+  "nerve": "Nervo glossofaríngeo (NC IX)",
+  "artery": "Artéria faríngea ascendente",
+  "action": "Eleva a faringe e a laringe; alarga a faringe na deglutição"
+ },
+ "superior pharyngeal constrictor": {
+  "name": "Músculo constritor superior da faringe",
+  "group": "Músculos constritores da faringe",
+  "origin": "Hâmulo pterigóideo, rafe pterigomandibular, linha milo-hióidea da mandíbula, lateral da língua",
+  "insertion": "Tubérculo faríngeo do osso occipital e rafe posterior da faringe",
+  "nerve": "Plexo faríngeo (vago, NC X)",
+  "artery": "Artéria faríngea ascendente; ramo tonsilar da artéria facial",
+  "action": "Contrai a parte superior da faringe na deglutição; ajuda a vedar a parte nasal da faringe (prega de Passavant)"
+ },
+ "tensor veli palatini": {
+  "name": "Músculo tensor do véu palatino",
+  "group": "Músculos do palato mole",
+  "origin": "Fossa escafoide, espinha do esfenoide e cartilagem da tuba auditiva",
+  "insertion": "Aponeurose palatina, por um tendão que contorna o hâmulo pterigóideo",
+  "nerve": "Nervo do músculo pterigóideo medial (nervo mandibular, NC V3)",
+  "artery": "Artérias palatina ascendente (da facial) e palatina maior",
+  "action": "Tensiona o palato mole; abre a tuba auditiva durante a deglutição e o bocejo"
+ },
+ "uvular": {
+  "name": "Músculo da úvula",
+  "group": "Músculos do palato mole",
+  "origin": "Espinha nasal posterior dos ossos palatinos e aponeurose palatina",
+  "insertion": "Mucosa da úvula",
+  "nerve": "Plexo faríngeo (vago, NC X)",
+  "artery": "Artérias palatinas menores (da artéria palatina descendente)",
+  "action": "Encurta e eleva a úvula, ajudando a vedar a parte nasal da faringe"
+ },
+ "aryepiglotticus": {
+  "name": "Músculo ariepiglótico",
+  "group": "Músculos intrínsecos da laringe",
+  "origin": "Ápice da cartilagem aritenóidea (continuação do aritenóideo oblíquo)",
+  "insertion": "Margem lateral da epiglote, dentro da prega ariepiglótica",
+  "nerve": "Nervo laríngeo recorrente (NC X)",
+  "artery": "Artéria laríngea superior (da artéria tireóidea superior)",
+  "action": "Estreita o ádito da laringe e puxa a epiglote para trás (ação esfincteriana na deglutição)"
+ },
+ "lateral crico-arytenoid": {
+  "name": "Músculo cricoaritenóideo lateral",
+  "group": "Músculos intrínsecos da laringe",
+  "origin": "Margem superior do arco da cartilagem cricóidea",
+  "insertion": "Processo muscular da cartilagem aritenóidea",
+  "nerve": "Nervo laríngeo recorrente (NC X)",
+  "artery": "Ramos laríngeos das artérias tireóideas superior e inferior",
+  "action": "Aduz as pregas vocais rodando medialmente as cartilagens aritenóideas"
+ },
+ "oblique arytenoid": {
+  "name": "Músculo aritenóideo oblíquo",
+  "group": "Músculos intrínsecos da laringe",
+  "origin": "Face posterior do processo muscular de uma cartilagem aritenóidea",
+  "insertion": "Ápice da cartilagem aritenóidea oposta; algumas fibras continuam como músculo ariepiglótico",
+  "nerve": "Nervo laríngeo recorrente (NC X)",
+  "artery": "Ramos laríngeos das artérias tireóideas superior e inferior",
+  "action": "Aproxima as cartilagens aritenóideas, fechando a parte posterior da glote e estreitando o ádito da laringe"
+ },
+ "cricothyroid": {
+  "name": "Músculo cricotireóideo",
+  "group": "Músculos intrínsecos da laringe",
+  "origin": "Face anterolateral do arco da cartilagem cricóidea",
+  "insertion": "Parte reta: margem inferior da lâmina tireóidea; parte oblíqua: corno inferior",
+  "nerve": "Ramo externo do nervo laríngeo superior (NC X)",
+  "artery": "Ramo cricotireóideo da artéria tireóidea superior",
+  "action": "Inclina a cartilagem tireóidea para a frente sobre a cricóidea, alongando e tensionando as pregas vocais (eleva o tom)"
+ },
+ "posterior crico-arytenoid": {
+  "name": "Músculo cricoaritenóideo posterior",
+  "group": "Músculos intrínsecos da laringe",
+  "origin": "Face posterior da lâmina da cartilagem cricóidea",
+  "insertion": "Processo muscular da cartilagem aritenóidea",
+  "nerve": "Nervo laríngeo recorrente (NC X)",
+  "artery": "Artéria laríngea inferior (da artéria tireóidea inferior)",
+  "action": "Abduz as pregas vocais rodando lateralmente as cartilagens aritenóideas (único abdutor)"
+ },
+ "thyro-arytenoid": {
+  "name": "Músculo tireoaritenóideo",
+  "group": "Músculos intrínsecos da laringe",
+  "origin": "Face interna do ângulo da cartilagem tireóidea e ligamento cricotireóideo mediano",
+  "insertion": "Face anterolateral da cartilagem aritenóidea",
+  "nerve": "Nervo laríngeo recorrente (NC X)",
+  "artery": "Ramos laríngeos das artérias tireóideas superior e inferior",
+  "action": "Traciona as cartilagens aritenóideas para a frente, encurtando e relaxando as pregas vocais (abaixa o tom)"
+ },
+ "vocalis": {
+  "name": "Músculo vocal",
+  "group": "Músculos intrínsecos da laringe",
+  "origin": "Face interna do ângulo da cartilagem tireóidea (parte medial do tireoaritenóideo)",
+  "insertion": "Processo vocal da cartilagem aritenóidea e ligamento vocal adjacente",
+  "nerve": "Nervo laríngeo recorrente (NC X)",
+  "artery": "Ramos laríngeos das artérias tireóideas superior e inferior",
+  "action": "Ajusta finamente a tensão das pregas vocais: relaxa as partes posteriores e tensiona as anteriores na fonação"
+ },
+ "transverse arytenoid": {
+  "name": "Músculo aritenóideo transverso",
+  "group": "Músculos intrínsecos da laringe",
+  "origin": "Face posterior e margem lateral de uma cartilagem aritenóidea",
+  "insertion": "Mesma face da cartilagem aritenóidea oposta",
+  "nerve": "Nervo laríngeo recorrente (NC X)",
+  "artery": "Ramos laríngeos das artérias tireóideas superior e inferior",
+  "action": "Aduz as cartilagens aritenóideas, fechando a parte posterior (intercartilagínea) da glote"
+ },
+ "diaphragm": {
+  "name": "Diafragma",
+  "group": "Músculos da respiração",
+  "origin": "Processo xifoide; face interna das 6 cartilagens costais e costelas inferiores; pilares em L1–L3; ligamentos arqueados",
+  "insertion": "Centro tendíneo",
+  "nerve": "Nervo frênico (C3–C5); periferia sensitiva pelos nervos intercostais inferiores",
+  "artery": "Artérias frênicas inferiores; também musculofrênica, pericardicofrênica e frênicas superiores",
+  "action": "Principal músculo da inspiração: contrai-se e desce, ampliando o tórax; auxilia o esforço abdominal"
+ }
+}

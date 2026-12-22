@@ -168,7 +168,7 @@ FMA16509	Q286437	Nervus musculi piriformis	A14.2.07.029
 FMA16510	Q1761014	Nervus gluteus superior	A14.2.07.031
 FMA16511	Q1978150	Nervus gluteus inferior	A14.2.07.032
 FMA16579	Q1130461	acetabulum	A02.5.01.002
-FMA16580	Q3356933	Os coxae	A02.5.01.001
+FMA16580	Q3356933	Pelvis ossea	A02.5.01.001
 FMA16581	Q2943862	cingulum pelvicum	A01.1.00.032
 FMA16585	Q3356933	Os coxae	A02.5.01.001
 FMA16589	Q728889	Os ilium	A02.5.01.101
@@ -346,7 +346,6 @@ FMA22440	Q1501677	Musculus pectineus	A04.7.02.025
 FMA22441	Q1428231	Musculus adductor longus	A04.7.02.026
 FMA22442	Q1551135	Musculus adductor brevis	A04.7.02.027
 FMA22443	Q478040	Musculus adductor magnus	A04.7.02.028
-FMA22474	Q3216080	Sura	A01.1.00.039
 FMA224850	Q18680	Os praefrontale	
 FMA224854	Q18707	Cortex motorius primus	
 FMA22506	Q707138	Arteria descendens genus	A12.2.16.017
@@ -847,7 +846,7 @@ FMA49034	Q6592857	Musculus orbitalis	A15.2.07.009
 FMA49035	Q1090548	Musculus rectus superior bulbi	A15.2.07.010
 FMA49036	Q1090267	Musculus rectus inferior bulbi	A15.2.07.011
 FMA49037	Q1090541	Musculus rectus medialis bulbi	A15.2.07.012
-FMA49038	Q1051835	Musculus pterygoideus externus\"	A15.2.07.013
+FMA49038	Q1051835	Musculus rectus lateralis bulbi	A15.2.07.013
 FMA49039	Q913366	Musculus obliquus superior bulbi	A15.2.07.016
 FMA49040	Q1051437	Musculus obliquus inferior bulbi	A15.2.07.019
 FMA49041	Q932908	Musculus levator palpebrae superioris	A15.2.07.020
@@ -1052,7 +1051,7 @@ FMA52751	Q499897	Stapes	A15.3.02.033
 FMA52752	Q497385	Incus	A15.3.02.038
 FMA52753	Q319636	Malleus	A15.3.02.043
 FMA52780	Q7362	auris	A01.1.00.005
-FMA52781	Q609753	Musculi auriculares	A15.3.01.001
+FMA52781	Q609753	Auris externa	A15.3.01.001
 FMA52797	Q6967245	Nervus nasopalatinus	A14.2.01.043
 FMA52800	Q613203	Calvaria	A02.1.00.032
 FMA52801	Q1423729	Basis cranii	A02.1.00.044
@@ -1714,7 +1713,7 @@ FMA71691	Q4428834	Arteriae caroticotympanicae ramus caroticotympanicus	A12.2.06.
 FMA7181	Q160695	Truncus	A01.1.00.013
 FMA7182	Q190780	membrum	
 FMA7183	Q841423	membrum superius	A01.1.00.019
-FMA7184	Q6027402	Crus humanum	
+FMA7184	Q6027402	Membrum inferius	
 FMA7190	Q1054094	Systema olfactorium	
 FMA7191	Q558363	systema visuale	
 FMA71925	Q6077718	plana horizontalia	A01.2.00.002

@@ -3,23 +3,18 @@
 import {fileURLToPath} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import {launch} from './lib.mjs';
+import fs from 'node:fs';
 
 const here=p=>fileURLToPath(new URL(p,import.meta.url));
 const r=name=>`renders/${name}`;
+const rl=name=>`renders/${process.argv[2]&&process.argv[2]!=='en'?process.argv[2]+'/':''}${name}`;
 
 // Order matters: the first three show in search results.
-const PANELS=[
- {id:'01-hero',title:'See inside\nthe human body.',sub:'More than 2,000 structures in 3D. Turn it, zoom in, take it apart.'},
- {id:'02-card',shot:'card',title:'Know every\nmuscle.',sub:'Origin, insertion, nerve, blood supply and action, with pins on the model.'},
- {id:'03-review',shot:'review',title:'Quiz yourself\non the body.',sub:'Name the structure, check the card. The ones you miss come back sooner.'},
- {id:'04-studyset',shot:'studyset',title:'A set for\nevery exam.',sub:'Save structures, add your notes, and share a set with classmates.'},
- {id:'05-explode',shot:'explode',title:'Take it\napart.',sub:'Explode the skull, the heart or any region, then tap a piece to learn it.'},
- {id:'06-tap',shot:'heart',title:'Tap any part\nto learn it.',sub:'Names, Latin terms and what each structure does.'},
- {id:'07-layers',shot:'layers',title:'Peel back the body,\nlayer by layer.',sub:'Fade skin, muscle or bone to see what lies beneath.'},
- {id:'08-explore',shot:'liver',title:'From systems\nto single parts.',sub:'Search any structure, then step in and out of the anatomy.'},
- {id:'09-hebrew',shot:'hebrew',title:'English.\nעברית.',sub:"The whole app switches to Hebrew, right to left, and follows your device's language."},
- {id:'10-offline',shot:'vessels',title:'Offline\nand private.',sub:'No account, no ads, nothing collected. Works anywhere.'},
-];
+const LANG=process.argv[2]??'en';
+const CAP=JSON.parse(fs.readFileSync(here(`captions/${LANG}.json`),'utf8')).panels;
+const SHOT={'01-hero':null,'02-daily':'daily','03-card':'card','04-home':'home','05-review':'review','06-explode':'explode','07-tap':'heart','08-layers':'layers','09-languages':'languages','10-offline':'vessels'};
+const PANELS=Object.entries(SHOT).map(([id,shot])=>({id,...(shot?{shot}:{}),...CAP[id]}));
+const DIR=LANG==='en'?'':`${LANG}/`;
 
 const DEVICES={
  'iphone-6.9':{W:1320,H:2868,prefix:'iphone',
@@ -29,7 +24,7 @@ const DEVICES={
   signalY:[2380,1640,2460,1560,2300,1720,2380,2200,2300,1640]},
  'ipad-13':{W:2064,H:2752,prefix:'ipad',
   type:{x:170,y:180,h:190,p:58,pw:1500},
-  device:{w:1640,h:Math.round(1640*1376/1032)+60,top:720,r:84,b:30},
+  device:{w:1640,h:Math.round(1640*1376/1032)+60,top:820,r:84,b:30},
   hero:{src:r('hero.png'),x:330,y:640,w:Math.round(2280*3300/4500),h:2280,brain:[.515,.2]},
   signalY:[2300,1500,2380,1450,2250,1600,2300,2150,2250,1500]},
 };
@@ -41,14 +36,16 @@ for(const [dir,cfg] of Object.entries(DEVICES)){
  const PER=Math.max(1,Math.floor(16000/cfg.W));
  await page.setViewport({width:cfg.W*Math.min(PER,PANELS.length),height:cfg.H,deviceScaleFactor:1});
  await page.goto('file://'+here('compose.html'),{waitUntil:'networkidle0'});
- const panels=PANELS.map(p=>({...p,shot:p.shot&&r(`${cfg.prefix}-${p.shot}.jpg`)}));
+ const panels=PANELS.map(p=>({...p,shot:p.shot&&rl(`${cfg.prefix}-${p.shot}.jpg`)}));
  await page.evaluate(w=>{for(const el of [document.documentElement,document.body])el.style.width=w+'px';},cfg.W*PANELS.length);
+ await page.evaluate(l=>{document.documentElement.lang=l;document.documentElement.classList.toggle('rtl',['ar','he'].includes(l));},LANG);
  await page.evaluate(c=>window.build(c),{...cfg,panels});
  await page.evaluate(()=>Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode())]));
  for(const [i,p] of PANELS.entries()){
   const first=Math.floor(i/PER)*PER;
   await page.evaluate(x=>{document.body.style.transform=`translateX(${-x}px)`;},first*cfg.W);
-  const out=here(`../screenshots/${dir}/${p.id}.png`);
+  fs.mkdirSync(here(`../screenshots/${DIR}${dir}`),{recursive:true});
+  const out=here(`../screenshots/${DIR}${dir}/${p.id}.png`);
   await page.screenshot({path:out,clip:{x:(i-first)*cfg.W,y:0,width:cfg.W,height:cfg.H}});
  }
  await page.close();
@@ -57,4 +54,4 @@ await b.close();
 // App Store Connect rejects screenshots with an alpha channel.
 execFileSync('python3',['-c',`import glob
 from PIL import Image
-for f in glob.glob('${here('../screenshots')}/*/*.png'): Image.open(f).convert('RGB').save(f)`]);
+for f in glob.glob('${here('../screenshots')}/**/*.png',recursive=True): Image.open(f).convert('RGB').save(f)`]);

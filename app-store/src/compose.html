@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Instrument+Serif&family=Frank+Ruhl+Libre:wght@400&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Instrument+Serif&family=Frank+Ruhl+Libre:wght@400&family=Noto+Serif:wght@400&family=Noto+Naskh+Arabic:wght@400&family=Noto+Serif+SC:wght@400&family=Noto+Serif+JP:wght@400&family=Noto+Sans:wght@400;500&family=Noto+Sans+Arabic:wght@400;500&family=Noto+Sans+Hebrew:wght@400;500&family=Noto+Sans+SC:wght@400;500&family=Noto+Sans+JP:wght@400;500&display=block" rel="stylesheet">
 <style>
  /* Body Explorer store art. One wide strip per device; compose.mjs cuts it into panels. */
  :root{
@@ -15,6 +15,12 @@
  }
  *{box-sizing:border-box;margin:0}
  html,body{background:var(--ink)}
+ :lang(ja){--cjk-serif:'Noto Serif JP';--cjk-sans:'Noto Sans JP'}
+ /* The fallback faces for these scripts are much wider than Instrument Serif: smaller headlines, more leading. */
+ :lang(ar) .copy h1,:lang(zh) .copy h1,:lang(ja) .copy h1,:lang(ru) .copy h1{font-size:calc(var(--h)*.7);line-height:1.2}
+ :lang(ar) .copy p,:lang(zh) .copy p,:lang(ja) .copy p,:lang(ru) .copy p{font-size:calc(var(--p)*.92)}
+ /* Only the captions run right to left; the panel strip itself stays in order. */
+ .rtl .copy{direction:rtl}
  body{position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
  .strip{position:absolute;inset:0;background:
    radial-gradient(120% 60% at 50% 115%,#0a1418 0%,transparent 70%),
@@ -23,8 +29,8 @@
  svg.signal{position:absolute;inset:0;overflow:visible}
  .panel{position:absolute;top:0}
  .copy{position:absolute;color:var(--bone)}
- .copy h1{font:400 var(--h)/0.98 'Instrument Serif','Frank Ruhl Libre',serif;letter-spacing:-.012em;white-space:pre-line}
- .copy p{font:400 var(--p)/1.32 'Instrument Sans',sans-serif;color:var(--mist);margin-top:calc(var(--p)*.9);max-width:var(--pw);text-wrap:pretty}
+ .copy h1{font:400 var(--h)/0.98 'Instrument Serif','Frank Ruhl Libre','Noto Serif','Noto Naskh Arabic',var(--cjk-serif,'Noto Serif SC'),serif;letter-spacing:-.012em;white-space:pre-line}
+ .copy p{font:400 var(--p)/1.32 'Instrument Sans','Noto Sans','Noto Sans Hebrew','Noto Sans Arabic',var(--cjk-sans,'Noto Sans SC'),sans-serif;color:var(--mist);margin-top:calc(var(--p)*.9);max-width:var(--pw);text-wrap:pretty}
  .device{position:absolute;background:linear-gradient(145deg,#2a3236 0%,#0d1215 40%,#05080a 100%);
    box-shadow:0 0 0 2px rgba(255,255,255,.13) inset,0 60px 140px rgba(0,0,0,.75),0 0 120px rgba(95,227,240,.10)}
  .device img{position:absolute;display:block;object-fit:cover}

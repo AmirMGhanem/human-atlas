@@ -1,0 +1,1739 @@
+{
+ "inferior oblique": {
+  "name": "下斜肌",
+  "group": "眼外肌",
+  "origin": "上颌骨眶面，鼻泪管沟外侧（眶底前部）",
+  "insertion": "眼球巩膜后外侧部，外直肌深面",
+  "nerve": "动眼神经（III）下支",
+  "artery": "眼动脉肌支；眶下动脉",
+  "action": "使眼球外旋、上转和外展；眼球内收时为单纯上转肌"
+ },
+ "inferior rectus": {
+  "name": "下直肌",
+  "group": "眼外肌",
+  "origin": "视神经管周围的总腱环（Zinn环）",
+  "insertion": "眼球下部巩膜，角膜缘后约6.5 mm",
+  "nerve": "动眼神经（III）下支",
+  "artery": "眼动脉肌支；眶下动脉",
+  "action": "使眼球下转、内收和外旋；眼球外展时为单纯下转肌"
+ },
+ "lateral rectus": {
+  "name": "外直肌",
+  "group": "眼外肌",
+  "origin": "总腱环跨越眶上裂处",
+  "insertion": "眼球外侧巩膜，角膜缘后约7 mm",
+  "nerve": "展神经（VI）",
+  "artery": "眼动脉肌支；泪腺动脉",
+  "action": "使眼球外展"
+ },
+ "levator palpebrae superioris": {
+  "name": "上睑提肌",
+  "group": "眼外肌",
+  "origin": "蝶骨小翼，视神经管的上前方",
+  "insertion": "借其腱膜止于上睑板及上睑皮肤",
+  "nerve": "动眼神经（III）上支；交感纤维支配上睑板肌",
+  "artery": "眼动脉肌支（眶上动脉）",
+  "action": "上提并后牵上睑"
+ },
+ "medial rectus": {
+  "name": "内直肌",
+  "group": "眼外肌",
+  "origin": "视神经管周围的总腱环（Zinn环）",
+  "insertion": "眼球内侧巩膜，角膜缘后约5.5 mm",
+  "nerve": "动眼神经（III）下支",
+  "artery": "眼动脉肌支",
+  "action": "使眼球内收"
+ },
+ "superior oblique": {
+  "name": "上斜肌",
+  "group": "眼外肌",
+  "origin": "蝶骨体，视神经管的内上方",
+  "insertion": "穿过滑车后，止于眼球巩膜后上外侧部，上直肌深面",
+  "nerve": "滑车神经（IV）",
+  "artery": "眼动脉肌支",
+  "action": "使眼球内旋、下转和外展；眼球内收时为单纯下转肌"
+ },
+ "superior rectus": {
+  "name": "上直肌",
+  "group": "眼外肌",
+  "origin": "视神经管周围的总腱环（Zinn环）",
+  "insertion": "眼球上部巩膜，角膜缘后约7.5 mm",
+  "nerve": "动眼神经（III）上支",
+  "artery": "眼动脉肌支（眶上动脉）",
+  "action": "使眼球上转、内收和内旋；眼球外展时为单纯上转肌"
+ },
+ "first lumbrical of foot": {
+  "name": "足第1蚓状肌",
+  "group": "足底肌，第二层",
+  "origin": "至第2趾的趾长屈肌腱内侧",
+  "insertion": "第2趾趾背腱膜内侧及近节趾骨内侧",
+  "nerve": "足底内侧神经（S2、S3）",
+  "artery": "跖足底动脉（发自足底弓）",
+  "action": "屈第2趾跖趾关节，伸其趾骨间关节"
+ },
+ "first plantar interosseous of foot": {
+  "name": "第1骨间足底肌",
+  "group": "足底肌，第四层",
+  "origin": "第3跖骨底及内侧",
+  "insertion": "第3趾近节趾骨底内侧及趾背腱膜",
+  "nerve": "足底外侧神经（S2、S3）深支",
+  "artery": "跖足底动脉（发自足底弓）",
+  "action": "使第3趾向第2趾内收；屈其跖趾关节"
+ },
+ "second lumbrical of foot": {
+  "name": "足第2蚓状肌",
+  "group": "足底肌，第二层",
+  "origin": "至第2、3趾的趾长屈肌腱相对缘",
+  "insertion": "第3趾趾背腱膜内侧及近节趾骨内侧",
+  "nerve": "足底外侧神经（S2、S3）深支",
+  "artery": "跖足底动脉（发自足底弓）",
+  "action": "屈第3趾跖趾关节，伸其趾骨间关节"
+ },
+ "second plantar interosseous of foot": {
+  "name": "第2骨间足底肌",
+  "group": "足底肌，第四层",
+  "origin": "第4跖骨底及内侧",
+  "insertion": "第4趾近节趾骨底内侧及趾背腱膜",
+  "nerve": "足底外侧神经（S2、S3）深支",
+  "artery": "跖足底动脉（发自足底弓）",
+  "action": "使第4趾向第2趾内收；屈其跖趾关节"
+ },
+ "third lumbrical of foot": {
+  "name": "足第3蚓状肌",
+  "group": "足底肌，第二层",
+  "origin": "至第3、4趾的趾长屈肌腱相对缘",
+  "insertion": "第4趾趾背腱膜内侧及近节趾骨内侧",
+  "nerve": "足底外侧神经（S2、S3）深支",
+  "artery": "跖足底动脉（发自足底弓）",
+  "action": "屈第4趾跖趾关节，伸其趾骨间关节"
+ },
+ "third plantar interosseous of foot": {
+  "name": "第3骨间足底肌",
+  "group": "足底肌，第四层",
+  "origin": "第5跖骨底及内侧",
+  "insertion": "小趾近节趾骨底内侧及趾背腱膜",
+  "nerve": "足底外侧神经（S2、S3）",
+  "artery": "跖足底动脉（发自足底弓）",
+  "action": "使小趾向第2趾内收；屈其跖趾关节"
+ },
+ "fourth lumbrical of foot": {
+  "name": "足第4蚓状肌",
+  "group": "足底肌，第二层",
+  "origin": "至第4、5趾的趾长屈肌腱相对缘",
+  "insertion": "小趾趾背腱膜内侧及近节趾骨内侧",
+  "nerve": "足底外侧神经（S2、S3）深支",
+  "artery": "跖足底动脉（发自足底弓）",
+  "action": "屈小趾跖趾关节，伸其趾骨间关节"
+ },
+ "abductor digiti minimi of foot": {
+  "name": "小趾展肌",
+  "group": "足底肌，第一层",
+  "origin": "跟骨结节内侧突和外侧突；足底腱膜",
+  "insertion": "小趾近节趾骨底外侧",
+  "nerve": "足底外侧神经（S2、S3）",
+  "artery": "足底外侧动脉",
+  "action": "外展并屈小趾；维持足外侧纵弓"
+ },
+ "flexor digiti minimi brevis of foot": {
+  "name": "小趾短屈肌",
+  "group": "足底肌，第三层",
+  "origin": "第5跖骨底及腓骨长肌腱鞘",
+  "insertion": "小趾近节趾骨底外侧",
+  "nerve": "足底外侧神经（S2、S3）浅支",
+  "artery": "足底外侧动脉",
+  "action": "屈小趾跖趾关节"
+ },
+ "flexor hallucis brevis": {
+  "name": "姆短屈肌",
+  "group": "足底肌，第三层",
+  "origin": "骰骨和外侧楔骨的足底面；胫骨后肌腱",
+  "insertion": "内侧头和外侧头：经籽骨止于姆趾近节趾骨底两侧",
+  "nerve": "足底内侧神经（S2、S3）",
+  "artery": "足底内侧动脉；第1跖足底动脉",
+  "action": "屈姆趾跖趾关节；维持足内侧纵弓"
+ },
+ "gastrocnemius": {
+  "name": "腓肠肌",
+  "group": "小腿后群，浅层",
+  "origin": "外侧头：股骨外侧髁；内侧头：股骨内侧髁上方的腘面",
+  "insertion": "借跟腱（Achilles腱）止于跟骨后面",
+  "nerve": "胫神经（S1、S2）",
+  "artery": "腘动脉腓肠支",
+  "action": "使足跖屈；屈膝；行走时提起足跟"
+ },
+ "biceps femoris": {
+  "name": "股二头肌",
+  "group": "大腿后群（腘绳肌）",
+  "origin": "长头：坐骨结节；短头：股骨粗线外侧唇",
+  "insertion": "腓骨头外侧；胫骨外侧髁",
+  "nerve": "长头：坐骨神经胫神经部；短头：腓总神经部（L5–S2）",
+  "artery": "股深动脉穿支；臀下动脉",
+  "action": "屈膝，并使屈曲的小腿旋外；长头伸髋"
+ },
+ "adductor hallucis": {
+  "name": "姆收肌",
+  "group": "足底肌，第三层",
+  "origin": "斜头：第2–4跖骨底；横头：第3–5跖趾关节足底韧带",
+  "insertion": "经外侧籽骨止于姆趾近节趾骨底外侧",
+  "nerve": "足底外侧神经（S2、S3）深支",
+  "artery": "足底弓及跖足底动脉",
+  "action": "内收姆趾；协助维持足横弓"
+ },
+ "opponens digiti minimi of foot": {
+  "name": "小趾对跖肌",
+  "group": "足底肌，第三层",
+  "origin": "足底长韧带及腓骨长肌腱鞘",
+  "insertion": "第5跖骨外侧缘",
+  "nerve": "足底外侧神经（S2、S3）浅支",
+  "artery": "足底外侧动脉",
+  "action": "将第5跖骨拉向足底和内侧；维持足外侧弓"
+ },
+ "abductor hallucis": {
+  "name": "姆展肌",
+  "group": "足底肌，第一层",
+  "origin": "跟骨结节内侧突；屈肌支持带；足底腱膜",
+  "insertion": "连同内侧籽骨止于姆趾近节趾骨底内侧",
+  "nerve": "足底内侧神经（S2、S3）",
+  "artery": "足底内侧动脉",
+  "action": "在跖趾关节处外展并屈姆趾；维持足内侧纵弓"
+ },
+ "adductor brevis": {
+  "name": "短收肌",
+  "group": "大腿内侧群（收肌群）",
+  "origin": "耻骨体及耻骨下支",
+  "insertion": "股骨耻骨肌线及粗线上部",
+  "nerve": "闭孔神经（L2–L4）前支",
+  "artery": "股深动脉；闭孔动脉",
+  "action": "在髋关节处内收大腿；微屈髋"
+ },
+ "adductor longus": {
+  "name": "长收肌",
+  "group": "大腿内侧群（收肌群）",
+  "origin": "耻骨体，耻骨嵴下方",
+  "insertion": "股骨粗线中1/3",
+  "nerve": "闭孔神经（L2–L4）前支",
+  "artery": "股深动脉；闭孔动脉",
+  "action": "在髋关节处内收大腿；协助屈髋"
+ },
+ "adductor magnus": {
+  "name": "大收肌",
+  "group": "大腿内侧群（收肌群）",
+  "origin": "收肌部：耻骨下支和坐骨支；腘绳肌部：坐骨结节",
+  "insertion": "收肌部：臀肌粗隆、粗线；腘绳肌部：收肌结节",
+  "nerve": "收肌部：闭孔神经（L2–L4）；腘绳肌部：坐骨神经胫神经部（L4）",
+  "artery": "股深动脉及其穿支；闭孔动脉",
+  "action": "内收大腿；收肌部屈髋，腘绳肌部伸髋"
+ },
+ "adductor minimus": {
+  "name": "小收肌",
+  "group": "大腿内侧群（收肌群）",
+  "origin": "耻骨下支（大收肌最前部的纤维）",
+  "insertion": "粗线上部，臀肌粗隆内侧",
+  "nerve": "闭孔神经（L2–L4）后支",
+  "artery": "旋股内侧动脉；第1穿动脉",
+  "action": "内收并旋外大腿"
+ },
+ "extensor digitorum longus": {
+  "name": "趾长伸肌",
+  "group": "小腿前群",
+  "origin": "胫骨外侧髁；腓骨前面上3/4；骨间膜",
+  "insertion": "经趾背腱膜止于外侧四趾的中节和远节趾骨",
+  "nerve": "腓深神经（L5、S1）",
+  "artery": "胫前动脉",
+  "action": "伸外侧四趾；使足背屈"
+ },
+ "extensor hallucis brevis": {
+  "name": "姆短伸肌",
+  "group": "足背肌",
+  "origin": "跟骨上外侧面（与趾短伸肌共同起始）",
+  "insertion": "姆趾近节趾骨底背面",
+  "nerve": "腓深神经（L5、S1）",
+  "artery": "足背动脉（跗外侧动脉）",
+  "action": "伸姆趾跖趾关节"
+ },
+ "extensor hallucis longus": {
+  "name": "姆长伸肌",
+  "group": "小腿前群",
+  "origin": "腓骨前面中部；骨间膜",
+  "insertion": "姆趾远节趾骨底背面",
+  "nerve": "腓深神经（L5、S1）",
+  "artery": "胫前动脉",
+  "action": "伸姆趾；使足背屈"
+ },
+ "fibularis brevis": {
+  "name": "腓骨短肌",
+  "group": "小腿外侧群",
+  "origin": "腓骨外侧面下2/3",
+  "insertion": "第5跖骨底外侧的粗隆",
+  "nerve": "腓浅神经（L5、S1、S2）",
+  "artery": "腓动脉",
+  "action": "使足外翻；微使足跖屈"
+ },
+ "fibularis longus": {
+  "name": "腓骨长肌",
+  "group": "小腿外侧群",
+  "origin": "腓骨头及腓骨外侧面上2/3；胫骨外侧髁",
+  "insertion": "经骰骨沟止于第1跖骨底和内侧楔骨（足底侧）",
+  "nerve": "腓浅神经（L5、S1、S2）",
+  "artery": "胫前动脉和腓动脉",
+  "action": "使足外翻；微跖屈；维持足横弓和外侧弓"
+ },
+ "fibularis tertius": {
+  "name": "第三腓骨肌",
+  "group": "小腿前群",
+  "origin": "腓骨前面下1/3；骨间膜",
+  "insertion": "第5跖骨底背面",
+  "nerve": "腓深神经（L5、S1）",
+  "artery": "胫前动脉",
+  "action": "使足背屈；使足外翻"
+ },
+ "flexor accessorius": {
+  "name": "足底方肌（副屈肌）",
+  "group": "足底肌，第二层",
+  "origin": "内侧头：跟骨内侧面；外侧头：跟骨足底面外侧",
+  "insertion": "趾长屈肌腱后外侧缘",
+  "nerve": "足底外侧神经（S2、S3）",
+  "artery": "足底外侧动脉和足底内侧动脉",
+  "action": "协助趾长屈肌屈外侧四趾；纠正其斜向牵拉"
+ },
+ "flexor digitorum brevis": {
+  "name": "趾短屈肌",
+  "group": "足底肌，第一层",
+  "origin": "跟骨结节内侧突；足底腱膜；肌间隔",
+  "insertion": "外侧四趾中节趾骨两侧（腱分叉）",
+  "nerve": "足底内侧神经（S2、S3）",
+  "artery": "足底内侧动脉和足底外侧动脉",
+  "action": "屈外侧四趾近侧趾骨间关节"
+ },
+ "flexor digitorum longus": {
+  "name": "趾长屈肌",
+  "group": "小腿后群，深层",
+  "origin": "胫骨后面，比目鱼肌线以下",
+  "insertion": "外侧四趾远节趾骨底足底面",
+  "nerve": "胫神经（S2、S3）",
+  "artery": "胫后动脉",
+  "action": "屈外侧四趾；使足跖屈；维持足纵弓"
+ },
+ "flexor hallucis longus": {
+  "name": "姆长屈肌",
+  "group": "小腿后群，深层",
+  "origin": "腓骨后面下2/3；骨间膜下部",
+  "insertion": "姆趾远节趾骨底足底面",
+  "nerve": "胫神经（S2、S3）",
+  "artery": "腓动脉（胫后动脉的分支）",
+  "action": "屈姆趾；微跖屈；维持足内侧纵弓（蹬离期）"
+ },
+ "gemellus inferior": {
+  "name": "下孖肌",
+  "group": "臀区，深层外旋肌",
+  "origin": "坐骨结节上部",
+  "insertion": "经闭孔内肌腱止于大转子内侧面",
+  "nerve": "股方肌神经（L4、L5、S1）",
+  "artery": "臀下动脉；旋股内侧动脉",
+  "action": "使伸直的大腿旋外；使屈曲的大腿外展；稳定股骨头"
+ },
+ "gemellus superior": {
+  "name": "上孖肌",
+  "group": "臀区，深层外旋肌",
+  "origin": "坐骨棘外面",
+  "insertion": "经闭孔内肌腱止于大转子内侧面",
+  "nerve": "闭孔内肌神经（L5、S1、S2）",
+  "artery": "臀下动脉",
+  "action": "使伸直的大腿旋外；使屈曲的大腿外展；稳定股骨头"
+ },
+ "gluteus maximus": {
+  "name": "臀大肌",
+  "group": "臀区，浅层",
+  "origin": "臀后线以后的髂骨；骶骨和尾骨背面；骶结节韧带",
+  "insertion": "大部分纤维：髂胫束；深层下部纤维：股骨臀肌粗隆",
+  "nerve": "臀下神经（L5、S1、S2）",
+  "artery": "臀下动脉和臀上动脉",
+  "action": "伸并旋外大腿；稳定大腿；上部纤维外展"
+ },
+ "gluteus medius": {
+  "name": "臀中肌",
+  "group": "臀区（外展肌）",
+  "origin": "髂骨臀面，臀前线与臀后线之间；髂嵴",
+  "insertion": "股骨大转子外侧面",
+  "nerve": "臀上神经（L4–S1）",
+  "artery": "臀上动脉",
+  "action": "外展并旋内大腿；单腿站立时保持骨盆水平（肌力弱时Trendelenburg征阳性）"
+ },
+ "gluteus minimus": {
+  "name": "臀小肌",
+  "group": "臀区（外展肌）",
+  "origin": "髂骨臀面，臀前线与臀下线之间",
+  "insertion": "股骨大转子前面",
+  "nerve": "臀上神经（L4–S1）",
+  "artery": "臀上动脉",
+  "action": "外展并旋内大腿；步行时稳定骨盆"
+ },
+ "gracilis": {
+  "name": "股薄肌",
+  "group": "大腿内侧群（收肌群）",
+  "origin": "耻骨体及耻骨下支",
+  "insertion": "胫骨内侧面上部（鹅足）",
+  "nerve": "闭孔神经前支（L2、L3）",
+  "artery": "旋股内侧动脉和股深动脉",
+  "action": "内收大腿；屈膝并使小腿旋内"
+ },
+ "iliacus": {
+  "name": "髂肌",
+  "group": "髂腰肌（屈髋肌）",
+  "origin": "髂窝、髂嵴及骶骨翼",
+  "insertion": "股骨小转子（经髂腰肌腱）",
+  "nerve": "股神经（L2、L3）",
+  "artery": "髂腰动脉髂支",
+  "action": "屈髋（与腰大肌协同）；股骨固定时使躯干在大腿上前屈"
+ },
+ "obturator externus": {
+  "name": "闭孔外肌",
+  "group": "大腿内侧群",
+  "origin": "闭孔膜外面及其周围的耻骨和坐骨",
+  "insertion": "股骨转子窝",
+  "nerve": "闭孔神经后支（L3、L4）",
+  "artery": "闭孔动脉",
+  "action": "使大腿旋外；将股骨头稳定于髋臼内"
+ },
+ "obturator internus": {
+  "name": "闭孔内肌",
+  "group": "臀区深层（外旋肌）",
+  "origin": "闭孔膜盆面及髋骨上闭孔周围骨面",
+  "insertion": "经坐骨小孔止于大转子内侧面",
+  "nerve": "闭孔内肌神经（L5–S2）",
+  "artery": "阴部内动脉和闭孔动脉",
+  "action": "使伸直的大腿旋外；使屈曲的大腿外展；稳定髋关节"
+ },
+ "pectineus": {
+  "name": "耻骨肌",
+  "group": "大腿内侧群（收肌群）",
+  "origin": "耻骨梳（耻骨上支）",
+  "insertion": "股骨耻骨肌线，紧靠小转子下方",
+  "nerve": "股神经（L2、L3）；可接受闭孔神经的分支",
+  "artery": "旋股内侧动脉和闭孔动脉",
+  "action": "内收并屈大腿；协助旋内"
+ },
+ "piriformis": {
+  "name": "梨状肌",
+  "group": "臀区深层（外旋肌）",
+  "origin": "骶骨前面（S2–S4）；骶结节韧带",
+  "insertion": "股骨大转子上缘",
+  "nerve": "梨状肌神经（S1、S2）",
+  "artery": "臀上动脉和臀下动脉",
+  "action": "使伸直的大腿旋外；使屈曲的大腿外展；稳定髋关节"
+ },
+ "plantaris": {
+  "name": "跖肌",
+  "group": "小腿后群（浅层）",
+  "origin": "股骨外上髁线；腘斜韧带",
+  "insertion": "跟骨后面，跟腱内侧或与跟腱一同止",
+  "nerve": "胫神经（S1、S2）",
+  "artery": "腘动脉（腓肠支）",
+  "action": "微弱协助腓肠肌使足跖屈和屈膝"
+ },
+ "popliteus": {
+  "name": "腘肌",
+  "group": "小腿后群（深层）",
+  "origin": "股骨外侧髁外侧面（腘肌沟）；外侧半月板",
+  "insertion": "胫骨后面，比目鱼肌线以上",
+  "nerve": "胫神经（L4–S1）",
+  "artery": "膝下内侧动脉和膝下外侧动脉",
+  "action": "解锁伸直的膝关节（胫骨固定时使股骨旋外）；微屈膝"
+ },
+ "psoas major": {
+  "name": "腰大肌",
+  "group": "髂腰肌（屈髋肌）",
+  "origin": "T12–L5椎体及椎间盘；L1–L5横突",
+  "insertion": "股骨小转子（经髂腰肌腱）",
+  "nerve": "腰神经前支（L1–L3）",
+  "artery": "腰动脉",
+  "action": "屈髋（与髂肌协同）；使腰椎侧屈；大腿固定时使躯干前屈"
+ },
+ "quadratus femoris": {
+  "name": "股方肌",
+  "group": "臀区深层（外旋肌）",
+  "origin": "坐骨结节外侧缘",
+  "insertion": "股骨转子间嵴上的股方肌结节",
+  "nerve": "股方肌神经（L4–S1）",
+  "artery": "旋股内侧动脉",
+  "action": "使大腿旋外；将股骨头稳定于髋臼内"
+ },
+ "rectus femoris": {
+  "name": "股直肌",
+  "group": "大腿前群（股四头肌）",
+  "origin": "直头：髂前下棘；反折头：髋臼上方的髂骨",
+  "insertion": "髌底；经髌韧带止于胫骨粗隆",
+  "nerve": "股神经（L2–L4）",
+  "artery": "旋股外侧动脉（降支）",
+  "action": "伸膝；屈髋（股四头肌中唯一跨越髋关节的头）"
+ },
+ "sartorius": {
+  "name": "缝匠肌",
+  "group": "大腿前群",
+  "origin": "髂前上棘及其下方的切迹",
+  "insertion": "胫骨内侧面上部（鹅足）",
+  "nerve": "股神经（L2、L3）",
+  "artery": "股动脉（肌支）",
+  "action": "屈髋、外展并旋外髋关节；屈膝"
+ },
+ "semimembranosus": {
+  "name": "半膜肌",
+  "group": "大腿后群（腘绳肌）",
+  "origin": "坐骨结节上外侧压迹",
+  "insertion": "胫骨内侧髁后部；反折纤维形成腘斜韧带",
+  "nerve": "坐骨神经胫神经部（L5–S2）",
+  "artery": "股深动脉穿支",
+  "action": "伸髋；屈膝；屈膝时使小腿旋内"
+ },
+ "semitendinosus": {
+  "name": "半腱肌",
+  "group": "大腿后群（腘绳肌）",
+  "origin": "坐骨结节（与股二头肌长头共腱）",
+  "insertion": "胫骨内侧面上部（鹅足）",
+  "nerve": "坐骨神经胫神经部（L5–S2）",
+  "artery": "股深动脉穿支",
+  "action": "伸髋；屈膝；屈膝时使小腿旋内"
+ },
+ "soleus": {
+  "name": "比目鱼肌",
+  "group": "小腿后群（浅层；小腿三头肌）",
+  "origin": "腓骨头后面及腓骨上部；胫骨比目鱼肌线及内侧缘",
+  "insertion": "借跟腱止于跟骨后面",
+  "nerve": "胫神经（S1、S2）",
+  "artery": "胫后动脉、腓动脉及腓肠动脉（发自腘动脉）",
+  "action": "使足跖屈；姿势肌，站立时将小腿稳定于足上"
+ },
+ "tensor fasciae latae": {
+  "name": "阔筋膜张肌",
+  "group": "臀区",
+  "origin": "髂前上棘；髂嵴外唇前部",
+  "insertion": "髂胫束，后者止于胫骨外侧髁（Gerdy结节）",
+  "nerve": "臀上神经（L4–S1）",
+  "artery": "臀上动脉；旋股外侧动脉升支",
+  "action": "外展、旋内并屈大腿；紧张髂胫束以稳定伸直的膝关节"
+ },
+ "tibialis anterior": {
+  "name": "胫骨前肌",
+  "group": "小腿前群",
+  "origin": "胫骨外侧髁及胫骨外侧面上半；骨间膜",
+  "insertion": "内侧楔骨内侧面和下面；第1跖骨底",
+  "nerve": "腓深神经（L4、L5）",
+  "artery": "胫前动脉",
+  "action": "使足背屈和内翻；维持足内侧纵弓"
+ },
+ "tibialis posterior": {
+  "name": "胫骨后肌",
+  "group": "小腿后群（深层）",
+  "origin": "骨间膜；比目鱼肌线以下的胫骨后面；腓骨后面",
+  "insertion": "足舟骨粗隆；楔骨、骰骨、载距突及第2–4跖骨底",
+  "nerve": "胫神经（L4、L5）",
+  "artery": "胫后动脉和腓动脉",
+  "action": "使足跖屈和内翻；维持足内侧纵弓"
+ },
+ "vastus intermedius": {
+  "name": "股中间肌",
+  "group": "大腿前群（股四头肌）",
+  "origin": "股骨体上2/3的前面和外侧面",
+  "insertion": "髌底（股四头肌腱）；经髌韧带止于胫骨粗隆",
+  "nerve": "股神经（L2–L4）",
+  "artery": "旋股外侧动脉和股深动脉",
+  "action": "伸膝"
+ },
+ "vastus lateralis": {
+  "name": "股外侧肌",
+  "group": "大腿前群（股四头肌）",
+  "origin": "大转子、转子间线上部及粗线外侧唇",
+  "insertion": "髌底外侧部及髌骨外侧缘；经髌韧带止于胫骨粗隆",
+  "nerve": "股神经（L2–L4）",
+  "artery": "旋股外侧动脉（降支）",
+  "action": "伸膝"
+ },
+ "vastus medialis": {
+  "name": "股内侧肌",
+  "group": "大腿前群（股四头肌）",
+  "origin": "转子间线下部、螺旋线、粗线内侧唇、内上髁线",
+  "insertion": "髌底内侧部及髌骨内侧缘；经髌韧带止于胫骨粗隆",
+  "nerve": "股神经（L2–L4）",
+  "artery": "股动脉（肌支及膝降动脉）；股深动脉",
+  "action": "伸膝；下部斜行纤维（股内侧斜肌，VMO）协助维持髌骨居中滑动"
+ },
+ "pectoralis major": {
+  "name": "胸大肌",
+  "group": "胸前区（中轴-上肢前群肌）",
+  "origin": "锁骨部：锁骨内侧半；胸肋部：胸骨、第1–6肋软骨；腹部：腹外斜肌腱膜",
+  "insertion": "肱骨结节间沟外侧唇（大结节嵴）",
+  "nerve": "胸外侧神经和胸内侧神经（C5–T1）",
+  "artery": "胸肩峰动脉胸肌支",
+  "action": "内收并旋内上臂；锁骨部屈上臂，胸肋部伸已屈的上臂"
+ },
+ "coccygeus": {
+  "name": "尾骨肌（坐骨尾骨肌）",
+  "group": "盆膈",
+  "origin": "坐骨棘及骶棘韧带",
+  "insertion": "骶骨下部及尾骨的外侧缘",
+  "nerve": "S4、S5前支的分支",
+  "artery": "臀下动脉",
+  "action": "与肛提肌共同承托盆腔脏器；屈尾骨"
+ },
+ "superficial perineal": {
+  "name": "会阴浅横肌",
+  "group": "会阴浅隙",
+  "origin": "坐骨支内面，近坐骨结节处",
+  "insertion": "会阴中心腱",
+  "nerve": "阴部神经会阴支（S2–S4）",
+  "artery": "会阴动脉（发自阴部内动脉）",
+  "action": "固定并承托会阴中心腱，协助承托盆底"
+ },
+ "external anal sphincter": {
+  "name": "肛门外括约肌",
+  "group": "会阴肛区",
+  "origin": "环绕肛管；后方附着于肛尾体（肛尾韧带）及尾骨",
+  "insertion": "前方附着于会阴中心腱",
+  "nerve": "肛神经（直肠下神经），发自阴部神经（S2–S4）",
+  "artery": "肛动脉（直肠下动脉）",
+  "action": "随意关闭肛管（控制排便）"
+ },
+ "external intercostal": {
+  "name": "肋间外肌",
+  "group": "胸壁肌",
+  "origin": "上位肋下缘（自肋结节至肋软骨连接处）",
+  "insertion": "下位肋上缘；肌纤维斜向前下",
+  "nerve": "肋间神经（T1–T11）",
+  "artery": "肋间后动脉和肋间前动脉",
+  "action": "吸气时提肋；防止肋间隙膨出或凹陷"
+ },
+ "external oblique": {
+  "name": "腹外斜肌",
+  "group": "腹前外侧壁",
+  "origin": "第5–12肋外面",
+  "insertion": "白线、耻骨结节及髂嵴前半",
+  "nerve": "胸腹神经（T7–T11）及肋下神经（T12）",
+  "artery": "下位肋间后动脉和肋下动脉；腹壁上动脉和腹壁下动脉",
+  "action": "压缩腹腔；使躯干前屈；单侧收缩使躯干向同侧侧屈、向对侧旋转"
+ },
+ "iliococcygeus": {
+  "name": "髂尾肌",
+  "group": "盆膈（肛提肌）",
+  "origin": "肛提肌腱弓后部及坐骨棘",
+  "insertion": "肛尾体（肛尾韧带）及尾骨",
+  "nerve": "肛提肌神经（S4）及阴部神经的分支",
+  "artery": "臀下动脉和阴部内动脉",
+  "action": "承托盆腔脏器并上提盆底；对抗腹内压升高"
+ },
+ "innermost intercostal": {
+  "name": "肋间最内肌",
+  "group": "胸壁肌",
+  "origin": "上位肋内面，肋间隙外侧部",
+  "insertion": "下位肋内面；位于肋间血管神经深面",
+  "nerve": "肋间神经",
+  "artery": "肋间后动脉和肋间前动脉",
+  "action": "可能与肋间内肌协同作用（用力呼气时降肋）"
+ },
+ "internal intercostal": {
+  "name": "肋间内肌",
+  "group": "胸壁肌",
+  "origin": "上位肋的肋沟底及肋软骨",
+  "insertion": "下位肋上缘；肌纤维斜向后下",
+  "nerve": "肋间神经（T1–T11）",
+  "artery": "肋间后动脉和肋间前动脉",
+  "action": "用力呼气时降肋；软骨间部吸气时协助提肋"
+ },
+ "pectoralis minor": {
+  "name": "胸小肌",
+  "group": "胸前区（中轴-上肢前群肌）",
+  "origin": "第3–5肋，近肋软骨处",
+  "insertion": "肩胛骨喙突内侧缘及上面",
+  "nerve": "胸内侧神经（C8、T1）",
+  "artery": "胸肩峰动脉胸肌支",
+  "action": "将肩胛骨拉向前下并贴紧胸壁以稳定之；用力吸气时提肋"
+ },
+ "pubococcygeus": {
+  "name": "耻尾肌",
+  "group": "盆膈（肛提肌）",
+  "origin": "耻骨体后面；肛提肌腱弓前部",
+  "insertion": "肛尾体（肛尾韧带）及尾骨；部分纤维至会阴中心腱和盆腔器官",
+  "nerve": "肛提肌神经（S4）及阴部神经的分支",
+  "artery": "臀下动脉和阴部内动脉",
+  "action": "承托盆腔脏器；协助控制排尿和排便"
+ },
+ "puborectalis": {
+  "name": "耻骨直肠肌",
+  "group": "盆膈（肛提肌）",
+  "origin": "两侧耻骨体后面",
+  "insertion": "与对侧肌在肛管直肠连接处后方形成U形袢",
+  "nerve": "肛提肌神经（S3、S4）及肛神经",
+  "artery": "臀下动脉、阴部内动脉及肛动脉（直肠下动脉）",
+  "action": "维持肛直肠角，是控制排便的关键；排便时松弛"
+ },
+ "serratus anterior": {
+  "name": "前锯肌",
+  "group": "中轴-上肢前群肌（肩带）",
+  "origin": "第1–8（或9）肋外侧部的外面",
+  "insertion": "肩胛骨内侧缘的前面（肋面）",
+  "nerve": "胸长神经（C5–C7）",
+  "artery": "胸外侧动脉和胸背动脉",
+  "action": "使肩胛骨前伸并上旋；使其贴紧胸壁（麻痹时出现翼状肩）"
+ },
+ "subclavius": {
+  "name": "锁骨下肌",
+  "group": "中轴-上肢前群肌（胸前区）",
+  "origin": "第1肋与其肋软骨的连接处",
+  "insertion": "锁骨中1/3下面（锁骨下肌沟）",
+  "nerve": "锁骨下肌神经（C5、C6）",
+  "artery": "胸肩峰动脉（锁骨支）",
+  "action": "固定并下拉锁骨"
+ },
+ "transversus thoracis": {
+  "name": "胸横肌",
+  "group": "胸壁肌",
+  "origin": "胸骨下部及剑突的后面",
+  "insertion": "第2–6肋软骨内面",
+  "nerve": "肋间神经（T2–T6）",
+  "artery": "胸廓内动脉（肋间前支）",
+  "action": "微降肋及肋软骨（呼气）"
+ },
+ "levatores costarum breves": {
+  "name": "肋短提肌",
+  "group": "胸壁肌（背深肌）",
+  "origin": "C7及T1–T11横突尖",
+  "insertion": "紧邻的下位肋，肋结节与肋角之间",
+  "nerve": "C8–T11脊神经后支",
+  "artery": "肋间后动脉",
+  "action": "提肋；对脊柱侧屈和旋转作用很小"
+ },
+ "levatores costarum longi": {
+  "name": "肋长提肌",
+  "group": "胸壁肌（背深肌）",
+  "origin": "下位胸椎横突尖（约T7–T10）",
+  "insertion": "下方第二肋外面，肋结节与肋角之间",
+  "nerve": "C8–T11脊神经后支",
+  "artery": "肋间后动脉背侧支",
+  "action": "提肋（作用很小）；使胸椎后伸、侧屈和旋转"
+ },
+ "abductor digiti minimi of hand": {
+  "name": "小指展肌（手）",
+  "group": "小鱼际肌",
+  "origin": "豌豆骨、尺侧腕屈肌腱及豆钩韧带",
+  "insertion": "小指近节指骨底内侧；指背腱膜",
+  "nerve": "尺神经深支（C8、T1）",
+  "artery": "尺动脉掌深支",
+  "action": "外展小指；协助屈其掌指关节"
+ },
+ "deltoid": {
+  "name": "三角肌",
+  "group": "肩肌（肩胛肱骨肌）",
+  "origin": "锁骨部：锁骨外侧1/3；肩峰部：肩峰；肩胛冈部：肩胛冈",
+  "insertion": "肱骨三角肌粗隆",
+  "nerve": "腋神经（C5、C6）",
+  "artery": "旋肱后动脉；胸肩峰动脉三角肌支",
+  "action": "肩峰部使上臂外展超过约15°；锁骨部使上臂前屈并旋内；肩胛冈部使上臂后伸并旋外"
+ },
+ "flexor pollicis brevis": {
+  "name": "拇短屈肌",
+  "group": "鱼际肌",
+  "origin": "浅头：屈肌支持带、大多角骨结节；深头：小多角骨、头状骨",
+  "insertion": "拇指近节指骨底外侧（经桡侧籽骨）",
+  "nerve": "浅头：正中神经返支（C8、T1）；深头：尺神经深支",
+  "artery": "桡动脉掌浅支",
+  "action": "屈拇指掌指关节；协助对掌"
+ },
+ "flexor digiti minimi brevis of hand": {
+  "name": "小指短屈肌（手）",
+  "group": "小鱼际肌",
+  "origin": "钩骨钩及屈肌支持带",
+  "insertion": "小指近节指骨底内侧",
+  "nerve": "尺神经深支（C8、T1）",
+  "artery": "尺动脉掌深支",
+  "action": "屈小指掌指关节"
+ },
+ "extensor carpi ulnaris": {
+  "name": "尺侧腕伸肌",
+  "group": "前臂后群，浅层",
+  "origin": "肱骨外上髁（伸肌总起点）及尺骨后缘",
+  "insertion": "第5掌骨底内侧的结节",
+  "nerve": "骨间后神经，发自桡神经（C7、C8）",
+  "artery": "骨间后动脉",
+  "action": "伸腕并使腕内收（尺偏）"
+ },
+ "flexor carpi ulnaris": {
+  "name": "尺侧腕屈肌",
+  "group": "前臂前群，浅层",
+  "origin": "肱头：肱骨内上髁；尺头：鹰嘴及尺骨后缘",
+  "insertion": "豌豆骨；经韧带止于钩骨钩及第5掌骨底",
+  "nerve": "尺神经（C7、C8、T1）",
+  "artery": "尺动脉（含尺侧返动脉后支）",
+  "action": "屈腕并使腕内收（尺偏）"
+ },
+ "pronator teres": {
+  "name": "旋前圆肌",
+  "group": "前臂前群，浅层",
+  "origin": "肱头：肱骨内上髁；尺头：尺骨冠突",
+  "insertion": "桡骨外侧面中部（旋前圆肌粗隆）",
+  "nerve": "正中神经（C6、C7）",
+  "artery": "尺侧返动脉前支；桡动脉和尺动脉的肌支",
+  "action": "使前臂旋前；协助屈肘"
+ },
+ "flexor digitorum superficialis": {
+  "name": "指浅屈肌",
+  "group": "前臂前群，中层",
+  "origin": "肱尺头：肱骨内上髁、尺骨冠突；桡头：桡骨前缘",
+  "insertion": "内侧四指中节指骨两侧",
+  "nerve": "正中神经（C7、C8、T1）",
+  "artery": "尺动脉和桡动脉（肌支）",
+  "action": "屈内侧四指近侧指骨间关节；协助屈掌指关节和屈腕"
+ },
+ "triceps brachii": {
+  "name": "肱三头肌",
+  "group": "臂后群",
+  "origin": "长头：盂下结节；外侧头/内侧头：桡神经沟上方/下方的肱骨后面",
+  "insertion": "尺骨鹰嘴近侧面",
+  "nerve": "桡神经（C6–C8）",
+  "artery": "肱深动脉",
+  "action": "主要的伸肘肌；长头还在肩关节处伸并内收上臂"
+ },
+ "biceps brachii": {
+  "name": "肱二头肌",
+  "group": "臂前群",
+  "origin": "短头：喙突尖；长头：肩胛骨盂上结节",
+  "insertion": "桡骨粗隆；经肱二头肌腱膜至前臂深筋膜",
+  "nerve": "肌皮神经（C5、C6）",
+  "artery": "肱动脉肌支",
+  "action": "使前臂旋后并屈肘；在肩关节处微屈上臂"
+ },
+ "adductor pollicis": {
+  "name": "拇收肌",
+  "group": "鱼际区（拇收肌间隙）",
+  "origin": "斜头：头状骨、小多角骨、第2–3掌骨底；横头：第3掌骨体",
+  "insertion": "拇指近节指骨底内侧（经尺侧籽骨）",
+  "nerve": "尺神经深支（C8、T1）",
+  "artery": "掌深弓",
+  "action": "使拇指向手掌内收；增强握力"
+ },
+ "opponens digiti minimi of hand": {
+  "name": "小指对掌肌",
+  "group": "小鱼际肌",
+  "origin": "钩骨钩及屈肌支持带",
+  "insertion": "第5掌骨内侧缘",
+  "nerve": "尺神经深支（C8、T1）",
+  "artery": "尺动脉掌深支",
+  "action": "将第5掌骨拉向前并使之旋外，使手掌呈杯状（对掌）"
+ },
+ "abductor pollicis brevis": {
+  "name": "拇短展肌",
+  "group": "鱼际肌",
+  "origin": "屈肌支持带及手舟骨结节、大多角骨结节",
+  "insertion": "拇指近节指骨底外侧",
+  "nerve": "正中神经返支（C8、T1）",
+  "artery": "桡动脉掌浅支",
+  "action": "外展拇指（腕掌关节及掌指关节）；协助对掌"
+ },
+ "abductor pollicis longus": {
+  "name": "拇长展肌",
+  "group": "前臂后群，深层",
+  "origin": "尺骨、桡骨后面及骨间膜",
+  "insertion": "第1掌骨底外侧",
+  "nerve": "骨间后神经，发自桡神经（C7、C8）",
+  "artery": "骨间后动脉",
+  "action": "外展拇指并在腕掌关节处伸拇指；协助腕桡偏"
+ },
+ "anconeus": {
+  "name": "肘肌",
+  "group": "前臂后群，浅层",
+  "origin": "肱骨外上髁后面",
+  "insertion": "鹰嘴外侧面及尺骨后面上部",
+  "nerve": "桡神经（C7、C8、T1），经肱三头肌内侧头肌支",
+  "artery": "肱深动脉中副动脉；骨间返动脉",
+  "action": "协助肱三头肌伸肘；稳定肘关节；旋前时使尺骨外展"
+ },
+ "brachialis": {
+  "name": "肱肌",
+  "group": "臂前群",
+  "origin": "肱骨前面下半",
+  "insertion": "尺骨冠突及尺骨粗隆",
+  "nerve": "肌皮神经（C5、C6）；外侧小部分由桡神经（C7）支配",
+  "artery": "肱动脉肌支；桡侧返动脉",
+  "action": "前臂任何位置下的主要屈肘肌"
+ },
+ "brachioradialis": {
+  "name": "肱桡肌",
+  "group": "前臂后群，浅层（外侧群）",
+  "origin": "肱骨外上髁嵴上2/3",
+  "insertion": "桡骨远端外侧面，茎突稍近侧",
+  "nerve": "桡神经（C5、C6）",
+  "artery": "桡侧返动脉",
+  "action": "屈肘，前臂处于半旋前位时最强；使前臂回到半旋前位"
+ },
+ "coracobrachialis": {
+  "name": "喙肱肌",
+  "group": "臂前群",
+  "origin": "肩胛骨喙突尖",
+  "insertion": "肱骨内侧面中1/3",
+  "nerve": "肌皮神经（C5–C7）",
+  "artery": "肱动脉肌支",
+  "action": "在肩关节处屈并内收上臂"
+ },
+ "extensor carpi radialis brevis": {
+  "name": "桡侧腕短伸肌",
+  "group": "前臂后群，浅层",
+  "origin": "肱骨外上髁（伸肌总起点）",
+  "insertion": "第3掌骨底背面",
+  "nerve": "桡神经深支（C7、C8）",
+  "artery": "桡动脉（含桡侧返动脉）",
+  "action": "伸腕并使腕外展（桡偏）"
+ },
+ "extensor carpi radialis longus": {
+  "name": "桡侧腕长伸肌",
+  "group": "前臂后群，浅层",
+  "origin": "肱骨外上髁嵴下1/3",
+  "insertion": "第2掌骨底背面",
+  "nerve": "桡神经（C6、C7）",
+  "artery": "桡动脉（含桡侧返动脉）",
+  "action": "伸腕并使腕外展（桡偏）；微屈肘"
+ },
+ "extensor digiti minimi": {
+  "name": "小指伸肌",
+  "group": "前臂后群，浅层",
+  "origin": "肱骨外上髁（伸肌总起点）",
+  "insertion": "小指指背腱膜，至中节和远节指骨",
+  "nerve": "骨间后神经，发自桡神经（C7、C8）",
+  "artery": "骨间后动脉",
+  "action": "伸小指掌指关节和指骨间关节；协助伸腕"
+ },
+ "extensor digitorum": {
+  "name": "指伸肌",
+  "group": "前臂后群，浅层",
+  "origin": "肱骨外上髁（伸肌总起点）",
+  "insertion": "内侧四指指背腱膜，至中节和远节指骨",
+  "nerve": "骨间后神经，发自桡神经（C7、C8）",
+  "artery": "骨间后动脉",
+  "action": "伸内侧四指，主要在掌指关节；协助伸腕"
+ },
+ "extensor indicis": {
+  "name": "示指伸肌",
+  "group": "前臂后群，深层",
+  "origin": "尺骨下1/3后面及骨间膜",
+  "insertion": "示指指背腱膜",
+  "nerve": "骨间后神经，发自桡神经（C7、C8）",
+  "artery": "骨间后动脉",
+  "action": "单独伸示指；协助伸腕"
+ },
+ "extensor pollicis brevis": {
+  "name": "拇短伸肌",
+  "group": "前臂后群，深层",
+  "origin": "桡骨下1/3后面及骨间膜",
+  "insertion": "拇指近节指骨底背面",
+  "nerve": "骨间后神经，发自桡神经（C7、C8）",
+  "artery": "骨间后动脉",
+  "action": "在掌指关节和腕掌关节处伸拇指"
+ },
+ "extensor pollicis longus": {
+  "name": "拇长伸肌",
+  "group": "前臂后群，深层",
+  "origin": "尺骨中1/3后面及骨间膜",
+  "insertion": "拇指远节指骨底背面",
+  "nerve": "骨间后神经，发自桡神经（C7、C8）",
+  "artery": "骨间后动脉",
+  "action": "在拇指各关节（指骨间、掌指、腕掌关节）处伸拇指"
+ },
+ "flexor carpi radialis": {
+  "name": "桡侧腕屈肌",
+  "group": "前臂前群，浅层",
+  "origin": "肱骨内上髁（屈肌总起点）",
+  "insertion": "第2掌骨底（小束至第3掌骨）",
+  "nerve": "正中神经（C6、C7）",
+  "artery": "桡动脉肌支",
+  "action": "屈腕并使腕外展（桡偏）"
+ },
+ "flexor digitorum profundus": {
+  "name": "指深屈肌",
+  "group": "前臂前群，深层",
+  "origin": "尺骨内侧面和前面上3/4；骨间膜",
+  "insertion": "内侧四指远节指骨底掌面",
+  "nerve": "内侧部：尺神经（C8、T1）；外侧部：骨间前神经，发自正中神经（C8、T1）",
+  "artery": "骨间前动脉；尺动脉",
+  "action": "屈内侧四指远侧指骨间关节；协助屈近侧指骨间关节、掌指关节和腕"
+ },
+ "flexor pollicis longus": {
+  "name": "拇长屈肌",
+  "group": "前臂前群，深层",
+  "origin": "桡骨前面及邻近骨间膜",
+  "insertion": "拇指远节指骨底掌面",
+  "nerve": "骨间前神经，发自正中神经（C7、C8）",
+  "artery": "骨间前动脉",
+  "action": "屈拇指，主要在指骨间关节"
+ },
+ "infraspinatus": {
+  "name": "冈下肌",
+  "group": "肩袖",
+  "origin": "肩胛骨冈下窝",
+  "insertion": "肱骨大结节（中部小面）",
+  "nerve": "肩胛上神经（C5、C6）",
+  "artery": "肩胛上动脉；旋肩胛动脉",
+  "action": "使上臂旋外；将肱骨头稳定于关节盂内"
+ },
+ "opponens pollicis": {
+  "name": "拇对掌肌",
+  "group": "鱼际肌",
+  "origin": "屈肌支持带及大多角骨结节",
+  "insertion": "第1掌骨外侧缘",
+  "nerve": "正中神经返支（C8、T1）",
+  "artery": "桡动脉掌浅支",
+  "action": "使拇指对掌：在腕掌关节处屈并旋内第1掌骨"
+ },
+ "palmaris longus": {
+  "name": "掌长肌",
+  "group": "前臂前群，浅层",
+  "origin": "肱骨内上髁（屈肌总起点）",
+  "insertion": "屈肌支持带远侧半及掌腱膜尖",
+  "nerve": "正中神经（C7、C8）",
+  "artery": "尺动脉肌支（尺侧返动脉前支）",
+  "action": "屈腕；紧张掌腱膜"
+ },
+ "pronator quadratus": {
+  "name": "旋前方肌",
+  "group": "前臂前群，深层",
+  "origin": "尺骨前面远侧1/4",
+  "insertion": "桡骨前面远侧1/4",
+  "nerve": "骨间前神经，发自正中神经（C8、T1）",
+  "artery": "骨间前动脉",
+  "action": "前臂的主要旋前肌；使桡、尺骨远端相互贴紧"
+ },
+ "subscapularis": {
+  "name": "肩胛下肌",
+  "group": "肩袖",
+  "origin": "肩胛骨肩胛下窝",
+  "insertion": "肱骨小结节",
+  "nerve": "肩胛下神经上支和下支（C5–C7）",
+  "artery": "肩胛下动脉",
+  "action": "使上臂旋内并内收；将肱骨头稳定于关节盂内"
+ },
+ "supinator": {
+  "name": "旋后肌",
+  "group": "前臂后群，深层",
+  "origin": "肱骨外上髁、桡侧副韧带和桡骨环状韧带、尺骨旋后肌嵴",
+  "insertion": "桡骨上1/3的外侧面、后面和前面",
+  "nerve": "桡神经深支（C5、C6）",
+  "artery": "桡侧返动脉；骨间返动脉",
+  "action": "使前臂旋后（伸肘时的主要旋后肌）"
+ },
+ "supraspinatus": {
+  "name": "冈上肌",
+  "group": "肩袖",
+  "origin": "肩胛骨冈上窝",
+  "insertion": "肱骨大结节（上部小面）",
+  "nerve": "肩胛上神经（C5、C6）",
+  "artery": "肩胛上动脉",
+  "action": "启动上臂外展（最初约15°）；将肱骨头稳定于关节盂内"
+ },
+ "teres major": {
+  "name": "大圆肌",
+  "group": "肩肌（肩胛肱骨肌）",
+  "origin": "肩胛骨下角后面",
+  "insertion": "肱骨结节间沟内侧唇（小结节嵴）",
+  "nerve": "肩胛下神经下支（C5、C6）",
+  "artery": "胸背动脉和旋肩胛动脉",
+  "action": "使上臂内收、旋内和后伸"
+ },
+ "teres minor": {
+  "name": "小圆肌",
+  "group": "肩袖",
+  "origin": "肩胛骨外侧缘中部",
+  "insertion": "肱骨大结节（下部小面）",
+  "nerve": "腋神经（C5、C6）",
+  "artery": "旋肩胛动脉；旋肱后动脉",
+  "action": "使上臂旋外；将肱骨头稳定于关节盂内"
+ },
+ "dorsal interossei of hand": {
+  "name": "骨间背侧肌（手）",
+  "group": "手骨间肌（4块）",
+  "origin": "各以两头起自第1–5掌骨的相对面",
+  "insertion": "示指、中指（两侧）、环指的近节指骨底及指背腱膜",
+  "nerve": "尺神经深支（C8、T1）",
+  "artery": "掌背动脉和掌心动脉（掌深弓）",
+  "action": "以中指为轴外展示指、中指和环指（DAB）；屈掌指关节，伸指骨间关节"
+ },
+ "lumbricals of hand": {
+  "name": "手蚓状肌",
+  "group": "手肌（手固有肌）",
+  "origin": "手掌内的指深屈肌腱（第1–2块为单羽状，第3–4块为双羽状）",
+  "insertion": "第2–5指指背腱膜的外侧（桡侧）",
+  "nerve": "第1、2块：正中神经；第3、4块：尺神经深支（C8、T1）",
+  "artery": "掌浅弓和掌深弓（指掌侧总动脉/指掌侧固有动脉及掌心动脉）",
+  "action": "屈第2–5指的掌指关节，伸其指骨间关节"
+ },
+ "palmar interossei of hand": {
+  "name": "骨间掌侧肌",
+  "group": "手肌（手固有肌）",
+  "origin": "第2、4、5掌骨掌面（朝向中指的一侧）",
+  "insertion": "第2、4、5指的指背腱膜及近节指骨底",
+  "nerve": "尺神经深支（C8、T1）",
+  "artery": "掌心动脉，发自掌深弓",
+  "action": "使第2、4、5指向中指内收（PAD）；协助蚓状肌屈掌指关节、伸指骨间关节"
+ },
+ "trapezius": {
+  "name": "斜方肌",
+  "group": "背浅层肌（肩胛肌）",
+  "origin": "上项线、枕外隆凸、项韧带、C7–T12棘突",
+  "insertion": "锁骨外侧1/3、肩峰及肩胛冈",
+  "nerve": "副神经（XI）；C3、C4（本体感觉）",
+  "artery": "颈横动脉（浅支）；另有肩胛背动脉和肋间后动脉",
+  "action": "降部：上提肩胛骨；横部：后缩；升部：下降；共同收缩使关节盂上旋"
+ },
+ "lumbar rotator": {
+  "name": "腰回旋肌",
+  "group": "横突棘肌（背深肌）",
+  "origin": "腰椎乳头突/横突",
+  "insertion": "上方第1–2个椎骨的椎弓板/棘突根部",
+  "nerve": "脊神经后支的内侧支",
+  "artery": "腰动脉",
+  "action": "稳定椎骨；协助脊柱后伸及向对侧旋转；本体感觉"
+ },
+ "cervical rotator": {
+  "name": "颈回旋肌",
+  "group": "横突棘肌（背深肌）",
+  "origin": "颈椎横突",
+  "insertion": "上方第1–2个椎骨的椎弓板/棘突根部",
+  "nerve": "脊神经后支的内侧支",
+  "artery": "椎动脉和颈深动脉",
+  "action": "稳定椎骨；协助脊柱后伸及向对侧旋转；本体感觉"
+ },
+ "thoracic rotator": {
+  "name": "胸回旋肌",
+  "group": "横突棘肌（背深肌）",
+  "origin": "胸椎横突",
+  "insertion": "上方第1–2个椎骨的椎弓板/棘突根部",
+  "nerve": "脊神经后支的内侧支",
+  "artery": "肋间后动脉",
+  "action": "稳定椎骨；协助脊柱后伸及向对侧旋转；本体感觉"
+ },
+ "iliocostalis cervicis": {
+  "name": "颈髂肋肌",
+  "group": "竖脊肌（背深肌）",
+  "origin": "第3–6肋的肋角",
+  "insertion": "C4–C6横突后结节",
+  "nerve": "脊神经后支的外侧支（下颈段、上胸段）",
+  "artery": "颈深动脉和肋间后动脉",
+  "action": "使颈椎后伸和侧屈"
+ },
+ "iliocostalis lumborum": {
+  "name": "腰髂肋肌",
+  "group": "竖脊肌（背深肌）",
+  "origin": "竖脊肌总腱：髂嵴、骶骨后面、腰椎棘突",
+  "insertion": "下6肋肋角的下缘",
+  "nerve": "脊神经后支的外侧支（下胸段、腰段）",
+  "artery": "腰动脉、肋下动脉和下位肋间后动脉",
+  "action": "使腰椎后伸和侧屈；降下位肋"
+ },
+ "iliocostalis thoracis": {
+  "name": "胸髂肋肌",
+  "group": "竖脊肌（背深肌）",
+  "origin": "下6肋肋角的上缘",
+  "insertion": "上6肋的肋角及C7横突",
+  "nerve": "脊神经后支的外侧支（胸段）",
+  "artery": "肋间后动脉",
+  "action": "使胸椎后伸和侧屈"
+ },
+ "levator scapulae": {
+  "name": "肩胛提肌",
+  "group": "背浅层肌（肩胛肌）",
+  "origin": "C1–C4横突后结节",
+  "insertion": "肩胛骨内侧缘，自上角至肩胛冈根部",
+  "nerve": "肩胛背神经（C5）及颈神经（C3、C4）",
+  "artery": "肩胛背动脉和颈横动脉",
+  "action": "上提肩胛骨并使关节盂下旋；肩胛骨固定时使颈侧屈"
+ },
+ "longissimus capitis": {
+  "name": "头最长肌",
+  "group": "竖脊肌（背深肌）",
+  "origin": "T1–T5横突及C4–C7关节突",
+  "insertion": "乳突后缘",
+  "nerve": "脊神经后支的外侧支（中、下颈段）",
+  "artery": "枕动脉和颈深动脉",
+  "action": "使头后仰；使头侧屈并使面部转向同侧"
+ },
+ "longissimus cervicis": {
+  "name": "颈最长肌",
+  "group": "竖脊肌（背深肌）",
+  "origin": "T1–T5横突",
+  "insertion": "C2–C6横突后结节",
+  "nerve": "脊神经后支的外侧支（下颈段、上胸段）",
+  "artery": "颈深动脉和上位肋间后动脉",
+  "action": "使颈椎后伸和侧屈"
+ },
+ "longissimus thoracis": {
+  "name": "胸最长肌",
+  "group": "竖脊肌（背深肌）",
+  "origin": "竖脊肌总腱（骶骨、髂嵴、腰椎棘突）；腰椎横突",
+  "insertion": "全部胸椎横突及下9–10肋（肋结节至肋角之间）",
+  "nerve": "脊神经后支的外侧支（胸段、腰段）",
+  "artery": "肋间后动脉、肋下动脉和腰动脉",
+  "action": "使脊柱后伸和侧屈；降肋"
+ },
+ "rhomboid major": {
+  "name": "大菱形肌",
+  "group": "背浅层肌（肩胛肌）",
+  "origin": "T2–T5棘突",
+  "insertion": "肩胛骨内侧缘，自肩胛冈根部至下角",
+  "nerve": "肩胛背神经（C4、C5）",
+  "artery": "肩胛背动脉",
+  "action": "使肩胛骨后缩并使关节盂下旋；将肩胛骨固定于胸壁"
+ },
+ "rhomboid minor": {
+  "name": "小菱形肌",
+  "group": "背浅层肌（肩胛肌）",
+  "origin": "项韧带及C7–T1棘突",
+  "insertion": "肩胛骨内侧缘，平肩胛冈根部",
+  "nerve": "肩胛背神经（C4、C5）",
+  "artery": "肩胛背动脉",
+  "action": "使肩胛骨后缩并使关节盂下旋；将肩胛骨固定于胸壁"
+ },
+ "semispinalis capitis": {
+  "name": "头半棘肌",
+  "group": "横突棘肌（背深肌）",
+  "origin": "C7–T6横突及C4–C6关节突",
+  "insertion": "枕骨上、下项线之间（内侧部）",
+  "nerve": "颈神经后支（含枕大神经）",
+  "artery": "枕动脉和颈深动脉",
+  "action": "使头后仰；使面部略转向对侧"
+ },
+ "semispinalis cervicis": {
+  "name": "颈半棘肌",
+  "group": "横突棘肌（背深肌）",
+  "origin": "T1–T6横突",
+  "insertion": "C2–C5棘突（主要为枢椎）",
+  "nerve": "颈神经和胸神经后支的内侧支",
+  "artery": "颈深动脉和椎动脉",
+  "action": "使颈椎后伸并向对侧旋转"
+ },
+ "semispinalis thoracis": {
+  "name": "胸半棘肌",
+  "group": "横突棘肌（背深肌）",
+  "origin": "T6–T10横突",
+  "insertion": "C6–T4棘突",
+  "nerve": "胸神经后支的内侧支",
+  "artery": "肋间后动脉",
+  "action": "使胸椎后伸并向对侧旋转"
+ },
+ "serratus posterior inferior": {
+  "name": "下后锯肌",
+  "group": "背中层肌",
+  "origin": "T11–L2棘突（经胸腰筋膜）",
+  "insertion": "第9–12肋下缘，肋角外侧",
+  "nerve": "T9–T12前支（下位肋间神经和肋下神经）",
+  "artery": "下位肋间后动脉和肋下动脉",
+  "action": "降下位肋（传统上认为协助用力呼气）；可能主要起本体感觉作用"
+ },
+ "serratus posterior superior": {
+  "name": "上后锯肌",
+  "group": "背中层肌",
+  "origin": "项韧带及C7–T3棘突",
+  "insertion": "第2–5肋上缘，肋角外侧",
+  "nerve": "T2–T5前支（第2–5肋间神经）",
+  "artery": "上位肋间后动脉",
+  "action": "提上位肋（传统上认为协助吸气）；可能主要起本体感觉作用"
+ },
+ "spinalis": {
+  "name": "棘肌",
+  "group": "竖脊肌（背深肌）",
+  "origin": "T11–L2棘突（胸棘肌）；项韧带及C7–T2（颈棘肌）",
+  "insertion": "上位胸椎棘突及枢椎；头部止于枕骨",
+  "nerve": "脊神经后支",
+  "artery": "肋间后动脉、颈深动脉和腰动脉",
+  "action": "使脊柱（及头）后伸；微侧屈"
+ },
+ "spinalis thoracis": {
+  "name": "胸棘肌",
+  "group": "竖脊肌（背深肌）",
+  "origin": "T11–L2棘突",
+  "insertion": "上位胸椎棘突（T1–T8）",
+  "nerve": "胸神经后支",
+  "artery": "肋间后动脉",
+  "action": "使胸椎后伸"
+ },
+ "splenius capitis": {
+  "name": "头夹肌",
+  "group": "夹肌（背深肌，浅层）",
+  "origin": "项韧带下半及C7–T3棘突",
+  "insertion": "乳突及上项线外侧1/3",
+  "nerve": "中颈段脊神经后支的外侧支",
+  "artery": "枕动脉（主要）；颈深动脉",
+  "action": "双侧收缩使头颈后伸；单侧收缩使头侧屈并使面部转向同侧"
+ },
+ "splenius cervicis": {
+  "name": "颈夹肌",
+  "group": "夹肌（背深肌，浅层）",
+  "origin": "T3–T6棘突",
+  "insertion": "C1–C3横突后结节",
+  "nerve": "下颈段脊神经后支的外侧支",
+  "artery": "颈深动脉和枕动脉",
+  "action": "双侧收缩使颈后伸；单侧收缩使颈侧屈并转向同侧"
+ },
+ "lateral lumbar intertransversarius": {
+  "name": "腰横突间外侧肌",
+  "group": "背深层节段肌",
+  "origin": "腰椎横突",
+  "insertion": "上位椎骨横突",
+  "nerve": "腰神经前支",
+  "artery": "腰动脉",
+  "action": "使腰椎侧屈；稳定相邻椎骨"
+ },
+ "medial lumbar intertransversarius": {
+  "name": "腰横突间内侧肌",
+  "group": "背深层节段肌",
+  "origin": "腰椎乳头突",
+  "insertion": "上位椎骨副突",
+  "nerve": "脊神经后支的内侧支",
+  "artery": "腰动脉",
+  "action": "使腰椎侧屈；稳定相邻椎骨"
+ },
+ "anterior cervical intertransversarii": {
+  "name": "颈横突间前肌",
+  "group": "背深层节段肌",
+  "origin": "颈椎横突前结节",
+  "insertion": "上位横突的前结节",
+  "nerve": "颈神经前支",
+  "artery": "椎动脉（及颈升动脉）",
+  "action": "使颈椎侧屈；稳定相邻椎骨"
+ },
+ "interspinales lumborum": {
+  "name": "腰棘间肌",
+  "group": "背深层节段肌",
+  "origin": "腰椎棘突上面",
+  "insertion": "上位椎骨棘突下面",
+  "nerve": "脊神经后支的内侧支",
+  "artery": "腰动脉",
+  "action": "使腰椎后伸；稳定椎骨并提供本体感觉反馈"
+ },
+ "interspinalis thoracis": {
+  "name": "胸棘间肌",
+  "group": "背深层节段肌",
+  "origin": "上位（T2）和下位（T12）胸椎棘突",
+  "insertion": "上位椎骨棘突（T1；T11）",
+  "nerve": "脊神经后支的内侧支",
+  "artery": "肋间后动脉",
+  "action": "使胸椎后伸；稳定椎骨并提供本体感觉反馈"
+ },
+ "interspinales cervicis": {
+  "name": "颈棘间肌",
+  "group": "背深层节段肌",
+  "origin": "C3–T1棘突",
+  "insertion": "上位椎骨棘突（枢椎至C7）",
+  "nerve": "脊神经后支的内侧支",
+  "artery": "颈深动脉和椎动脉",
+  "action": "使颈椎后伸；稳定椎骨并提供本体感觉反馈"
+ },
+ "posterior cervical intertransversarii": {
+  "name": "颈横突间后肌",
+  "group": "背深层节段肌",
+  "origin": "颈椎横突后结节",
+  "insertion": "上位横突的后结节",
+  "nerve": "颈神经后支（外侧部分部分由前支支配）",
+  "artery": "椎动脉和颈深动脉",
+  "action": "使颈椎侧屈；稳定相邻椎骨"
+ },
+ "digastric": {
+  "name": "二腹肌",
+  "group": "舌骨上肌群",
+  "origin": "后腹：颞骨乳突切迹；前腹：下颌骨二腹肌窝",
+  "insertion": "中间腱，借纤维袢连于舌骨体和舌骨大角",
+  "nerve": "前腹：下颌舌骨肌神经（V3）；后腹：面神经（VII）",
+  "artery": "前腹：颏下动脉；后腹：枕动脉和耳后动脉",
+  "action": "降下颌骨（张口）；吞咽和说话时上提并稳定舌骨"
+ },
+ "longus colli": {
+  "name": "颈长肌",
+  "group": "椎前肌",
+  "origin": "C5–T3椎体及C3–C5横突前结节（分三部）",
+  "insertion": "寰椎前结节、C2–C4椎体、C5–C6横突",
+  "nerve": "C2–C6前支",
+  "artery": "椎动脉、甲状腺下动脉和颈升动脉",
+  "action": "使颈椎前屈；斜部协助侧屈和旋转"
+ },
+ "platysma": {
+  "name": "颈阔肌",
+  "group": "面肌（表情肌，颈部）",
+  "origin": "胸大肌和三角肌上部表面的浅筋膜",
+  "insertion": "下颌骨下缘、面下部皮肤及口角（蜗轴）",
+  "nerve": "面神经（VII）颈支",
+  "artery": "面动脉颏下支及肩胛上动脉",
+  "action": "紧张颈部皮肤；牵口角向下；协助降下颌骨"
+ },
+ "geniohyoid": {
+  "name": "颏舌骨肌",
+  "group": "舌骨上肌群",
+  "origin": "下颌骨颏下棘（颏结节）",
+  "insertion": "舌骨体前面",
+  "nerve": "经舌下神经（XII）走行的C1纤维",
+  "artery": "舌动脉（舌下支）",
+  "action": "牵舌骨向前上，缩短口底；舌骨固定时降下颌骨"
+ },
+ "longus capitis": {
+  "name": "头长肌",
+  "group": "椎前肌",
+  "origin": "C3–C6横突前结节",
+  "insertion": "枕骨基底部",
+  "nerve": "C1–C3前支",
+  "artery": "颈升动脉、咽升动脉和椎动脉",
+  "action": "使头在颈上前屈，并使上颈椎前屈"
+ },
+ "mylohyoid": {
+  "name": "下颌舌骨肌",
+  "group": "舌骨上肌群",
+  "origin": "下颌骨下颌舌骨肌线",
+  "insertion": "下颌舌骨肌正中缝及舌骨体",
+  "nerve": "下颌舌骨肌神经（发自下牙槽神经，V3）",
+  "artery": "下牙槽动脉下颌舌骨肌支；颏下动脉",
+  "action": "构成口底；吞咽时上提舌骨、口底和舌；降下颌骨"
+ },
+ "obliquus capitis inferior": {
+  "name": "头下斜肌",
+  "group": "枕下肌",
+  "origin": "枢椎棘突",
+  "insertion": "寰椎横突",
+  "nerve": "枕下神经（C1后支）",
+  "artery": "椎动脉、枕动脉和颈深动脉",
+  "action": "在寰枢关节处使寰椎和头转向同侧"
+ },
+ "obliquus capitis superior": {
+  "name": "头上斜肌",
+  "group": "枕下肌",
+  "origin": "寰椎横突",
+  "insertion": "枕骨上、下项线之间（外侧部）",
+  "nerve": "枕下神经（C1后支）",
+  "artery": "椎动脉和枕动脉",
+  "action": "在寰枕关节处使头后仰并向同侧侧屈"
+ },
+ "omohyoid": {
+  "name": "肩胛舌骨肌",
+  "group": "舌骨下肌群（带状肌）",
+  "origin": "下腹：肩胛骨上缘，近肩胛切迹处",
+  "insertion": "上腹：舌骨体下缘",
+  "nerve": "颈袢（C1–C3）",
+  "artery": "甲状腺上动脉（上腹）；颈横动脉和肩胛上动脉（下腹）",
+  "action": "降并稳定舌骨；中间腱借筋膜袢连于锁骨"
+ },
+ "rectus capitis anterior": {
+  "name": "头前直肌",
+  "group": "椎前肌（颈椎前肌）",
+  "origin": "寰椎侧块前面及横突根部",
+  "insertion": "枕骨基底部，枕骨大孔前方",
+  "nerve": "C1–C2前支",
+  "artery": "椎动脉和咽升动脉",
+  "action": "在寰枕关节处使头前屈；稳定头部"
+ },
+ "rectus capitis posterior major": {
+  "name": "头后大直肌",
+  "group": "枕下肌",
+  "origin": "枢椎（C2）棘突",
+  "insertion": "枕骨下项线外侧部",
+  "nerve": "枕下神经（C1后支）",
+  "artery": "枕动脉和椎动脉",
+  "action": "使头后仰；使面部转向同侧"
+ },
+ "rectus capitis posterior minor": {
+  "name": "头后小直肌",
+  "group": "枕下肌",
+  "origin": "寰椎后弓的后结节",
+  "insertion": "下项线内侧部及其下方骨面",
+  "nerve": "枕下神经（C1后支）",
+  "artery": "枕动脉和椎动脉",
+  "action": "使头后仰；富含本体感受器（姿势控制）"
+ },
+ "rectus capitis lateralis": {
+  "name": "头外侧直肌",
+  "group": "椎前肌（颈椎前肌）",
+  "origin": "寰椎横突上面",
+  "insertion": "枕骨颈静脉突",
+  "nerve": "C1–C2前支",
+  "artery": "椎动脉、枕动脉和咽升动脉",
+  "action": "使头向同侧侧屈；稳定头部"
+ },
+ "scalenus anterior": {
+  "name": "前斜角肌",
+  "group": "斜角肌（颈椎外侧肌）",
+  "origin": "C3–C6横突前结节",
+  "insertion": "第1肋内缘的斜角肌结节",
+  "nerve": "C4–C6前支",
+  "artery": "颈升动脉（发自甲状腺下动脉）",
+  "action": "上提第1肋（辅助吸气）；使颈前屈和侧屈"
+ },
+ "scalenus medius": {
+  "name": "中斜角肌",
+  "group": "斜角肌（颈椎外侧肌）",
+  "origin": "C2–C7横突后结节",
+  "insertion": "第1肋上面，锁骨下动脉沟后方",
+  "nerve": "C3–C8前支",
+  "artery": "颈升动脉（发自甲状腺下动脉）",
+  "action": "上提第1肋（辅助吸气）；使颈侧屈"
+ },
+ "scalenus posterior": {
+  "name": "后斜角肌",
+  "group": "斜角肌（颈椎外侧肌）",
+  "origin": "C4–C6横突后结节",
+  "insertion": "第2肋外面",
+  "nerve": "C6–C8前支",
+  "artery": "颈升动脉和颈浅动脉",
+  "action": "上提第2肋（辅助吸气）；使颈侧屈"
+ },
+ "sternocleidomastoid": {
+  "name": "胸锁乳突肌",
+  "group": "颈浅外侧肌",
+  "origin": "胸骨头：胸骨柄前面；锁骨头：锁骨内侧1/3",
+  "insertion": "乳突外侧面及上项线外侧半",
+  "nerve": "副神经（XI）；本体感觉来自C2–C3",
+  "artery": "枕动脉和甲状腺上动脉",
+  "action": "单侧：使头向同侧倾斜，面部转向对侧；双侧：使颈前屈，辅助吸气"
+ },
+ "sternohyoid": {
+  "name": "胸骨舌骨肌",
+  "group": "舌骨下肌群（带状肌）",
+  "origin": "胸骨柄后面、锁骨内侧端及胸锁后韧带",
+  "insertion": "舌骨体下缘内侧部",
+  "nerve": "颈袢（C1–C3）",
+  "artery": "甲状腺上动脉",
+  "action": "吞咽时舌骨上提后使之下降"
+ },
+ "sternothyroid": {
+  "name": "胸骨甲状肌",
+  "group": "舌骨下肌群（带状肌）",
+  "origin": "胸骨柄后面及第1肋软骨",
+  "insertion": "甲状软骨板斜线",
+  "nerve": "颈袢（C2–C3）",
+  "artery": "甲状腺上动脉",
+  "action": "降喉（甲状软骨）和舌骨"
+ },
+ "stylohyoid": {
+  "name": "茎突舌骨肌",
+  "group": "舌骨上肌群",
+  "origin": "颞骨茎突后缘",
+  "insertion": "舌骨体与大角连接处；分两束夹持二腹肌中间腱",
+  "nerve": "面神经（VII）茎突舌骨肌支",
+  "artery": "面动脉、枕动脉和耳后动脉",
+  "action": "吞咽时上提并后拉舌骨，使口底延长"
+ },
+ "thyrohyoid": {
+  "name": "甲状舌骨肌",
+  "group": "舌骨下肌群（带状肌）",
+  "origin": "甲状软骨板斜线",
+  "insertion": "舌骨体及舌骨大角下缘",
+  "nerve": "随舌下神经走行的C1纤维（甲状舌骨肌支）",
+  "artery": "甲状腺上动脉（舌骨下支）",
+  "action": "降舌骨；舌骨固定时上提喉"
+ },
+ "lateral papillary muscle of ventricle": {
+  "name": "前外侧乳头肌（左心室）",
+  "group": "左心室乳头肌",
+  "origin": "左心室前外侧壁（胸肋面）",
+  "insertion": "经腱索连于二尖瓣前尖和后尖",
+  "nerve": "心丛（自主神经；仅调节心率和收缩力）",
+  "artery": "双重供血：前室间支（LAD）的对角支及旋支的缘支",
+  "action": "收缩期收缩，紧张腱索，防止二尖瓣尖翻入心房"
+ },
+ "anterior papillary muscle of ventricle": {
+  "name": "前乳头肌（右心室）",
+  "group": "右心室乳头肌",
+  "origin": "右心室前壁；隔缘肉柱连于其基部",
+  "insertion": "经腱索连于三尖瓣前尖和后尖",
+  "nerve": "心丛（自主神经；仅调节心率和收缩力）",
+  "artery": "前室间支（LAD）的分支，右冠状动脉亦参与供血",
+  "action": "收缩期收缩，紧张腱索，防止三尖瓣尖翻转"
+ },
+ "posterior papillary muscle of ventricle": {
+  "name": "后乳头肌（右心室）",
+  "group": "右心室乳头肌",
+  "origin": "右心室下壁（膈面）",
+  "insertion": "经腱索连于三尖瓣后尖和隔侧尖",
+  "nerve": "心丛（自主神经；仅调节心率和收缩力）",
+  "artery": "后室间支（通常发自右冠状动脉）",
+  "action": "收缩期收缩，紧张腱索，防止三尖瓣尖翻转"
+ },
+ "septal papillary muscle of ventricle": {
+  "name": "隔侧乳头肌（右心室）",
+  "group": "右心室乳头肌",
+  "origin": "右心室的室间隔（常细小或缺如）",
+  "insertion": "经腱索连于三尖瓣前尖和隔侧尖",
+  "nerve": "心丛（自主神经；仅调节心率和收缩力）",
+  "artery": "前室间支（LAD）的室间隔支",
+  "action": "收缩期收缩，紧张腱索，防止三尖瓣尖翻转"
+ },
+ "genioglossus": {
+  "name": "颏舌肌",
+  "group": "舌外肌",
+  "origin": "下颌骨颏上棘（颏结节）",
+  "insertion": "整个舌背；最下部纤维止于舌骨体",
+  "nerve": "舌下神经（XII）",
+  "artery": "舌动脉（舌下动脉和舌深动脉）",
+  "action": "伸舌并使舌中部下陷；单侧收缩使舌尖偏向对侧"
+ },
+ "hyoglossus": {
+  "name": "舌骨舌肌",
+  "group": "舌外肌",
+  "origin": "舌骨体及舌骨大角",
+  "insertion": "舌侧部及舌下面",
+  "nerve": "舌下神经（XII）",
+  "artery": "舌动脉（舌下动脉和舌背支）",
+  "action": "降舌并后缩舌"
+ },
+ "inferior pharyngeal constrictor": {
+  "name": "咽下缩肌",
+  "group": "咽缩肌",
+  "origin": "甲咽部：甲状软骨斜线；环咽部：环状软骨侧面",
+  "insertion": "咽后正中缝；环咽部呈环形绕行，无缝",
+  "nerve": "咽丛（迷走神经，X）；另有喉返神经和喉上神经外支",
+  "artery": "甲状腺下动脉和甲状腺上动脉；咽升动脉",
+  "action": "吞咽时缩窄咽下部；环咽部构成食管上括约肌"
+ },
+ "levator veli palatini": {
+  "name": "腭帆提肌",
+  "group": "软腭肌",
+  "origin": "颞骨岩部及咽鼓管软骨",
+  "insertion": "腭腱膜上面",
+  "nerve": "咽丛（迷走神经，X）",
+  "artery": "腭升动脉（发自面动脉）",
+  "action": "吞咽和发音时上提软腭，封闭鼻咽"
+ },
+ "middle pharyngeal constrictor": {
+  "name": "咽中缩肌",
+  "group": "咽缩肌",
+  "origin": "茎突舌骨韧带及舌骨大角、小角",
+  "insertion": "咽后正中缝",
+  "nerve": "咽丛（迷走神经，X）",
+  "artery": "咽升动脉；面动脉扁桃体支",
+  "action": "吞咽时缩窄口咽，推送食团向下"
+ },
+ "palatopharyngeus": {
+  "name": "腭咽肌",
+  "group": "软腭肌／咽纵肌",
+  "origin": "硬腭（后缘）及腭腱膜",
+  "insertion": "咽侧壁及甲状软骨板后缘",
+  "nerve": "咽丛（迷走神经，X）",
+  "artery": "腭升动脉（发自面动脉）和腭大动脉",
+  "action": "上提咽和喉；吞咽时使两侧腭咽弓相互靠拢"
+ },
+ "salpingopharyngeus": {
+  "name": "咽鼓管咽肌",
+  "group": "咽纵肌",
+  "origin": "咽鼓管（Eustachian管）软骨部",
+  "insertion": "在咽侧壁与腭咽肌融合",
+  "nerve": "咽丛（迷走神经，X）",
+  "artery": "咽升动脉",
+  "action": "吞咽时上提咽和喉；可能协助开放咽鼓管"
+ },
+ "stylopharyngeus": {
+  "name": "茎突咽肌",
+  "group": "咽纵肌",
+  "origin": "颞骨茎突根部内侧",
+  "insertion": "与腭咽肌一同止于甲状软骨后缘和上缘",
+  "nerve": "舌咽神经（IX）",
+  "artery": "咽升动脉",
+  "action": "上提咽和喉；吞咽时扩大咽腔"
+ },
+ "superior pharyngeal constrictor": {
+  "name": "咽上缩肌",
+  "group": "咽缩肌",
+  "origin": "翼钩、翼突下颌缝、下颌骨下颌舌骨肌线、舌侧缘",
+  "insertion": "枕骨咽结节及咽后正中缝",
+  "nerve": "咽丛（迷走神经，X）",
+  "artery": "咽升动脉；面动脉扁桃体支",
+  "action": "吞咽时缩窄咽上部；协助封闭鼻咽（Passavant嵴）"
+ },
+ "tensor veli palatini": {
+  "name": "腭帆张肌",
+  "group": "软腭肌",
+  "origin": "舟状窝、蝶骨棘及咽鼓管软骨",
+  "insertion": "借绕过翼钩的肌腱止于腭腱膜",
+  "nerve": "翼内肌神经（下颌神经，V3）",
+  "artery": "腭升动脉（发自面动脉）和腭大动脉",
+  "action": "紧张软腭；吞咽和打哈欠时开放咽鼓管"
+ },
+ "uvular": {
+  "name": "悬雍垂肌",
+  "group": "软腭肌",
+  "origin": "腭骨鼻后棘及腭腱膜",
+  "insertion": "腭垂黏膜",
+  "nerve": "咽丛（迷走神经，X）",
+  "artery": "腭小动脉（发自腭降动脉）",
+  "action": "缩短并上提腭垂，协助封闭鼻咽"
+ },
+ "aryepiglotticus": {
+  "name": "杓会厌肌",
+  "group": "喉肌（喉内肌）",
+  "origin": "杓状软骨尖（杓斜肌的延续）",
+  "insertion": "会厌外侧缘，位于杓会厌襞内",
+  "nerve": "喉返神经（X）",
+  "artery": "喉上动脉（发自甲状腺上动脉）",
+  "action": "缩小喉口并牵会厌向后（吞咽时的括约作用）"
+ },
+ "lateral crico-arytenoid": {
+  "name": "环杓侧肌",
+  "group": "喉肌（喉内肌）",
+  "origin": "环状软骨弓上缘",
+  "insertion": "杓状软骨肌突",
+  "nerve": "喉返神经（X）",
+  "artery": "甲状腺上、下动脉的喉支",
+  "action": "使杓状软骨向内旋转，从而内收声带"
+ },
+ "oblique arytenoid": {
+  "name": "杓斜肌",
+  "group": "喉肌（喉内肌）",
+  "origin": "一侧杓状软骨肌突的后面",
+  "insertion": "对侧杓状软骨尖；部分纤维延续为杓会厌肌",
+  "nerve": "喉返神经（X）",
+  "artery": "甲状腺上、下动脉的喉支",
+  "action": "使两侧杓状软骨靠拢，关闭声门后部并缩小喉口"
+ },
+ "cricothyroid": {
+  "name": "环甲肌",
+  "group": "喉肌（喉内肌）",
+  "origin": "环状软骨弓前外侧面",
+  "insertion": "直部：甲状软骨板下缘；斜部：甲状软骨下角",
+  "nerve": "喉上神经外支（X）",
+  "artery": "甲状腺上动脉环甲支",
+  "action": "使甲状软骨在环状软骨上前倾，拉长并紧张声带（升高音调）"
+ },
+ "posterior crico-arytenoid": {
+  "name": "环杓后肌",
+  "group": "喉肌（喉内肌）",
+  "origin": "环状软骨板后面",
+  "insertion": "杓状软骨肌突",
+  "nerve": "喉返神经（X）",
+  "artery": "喉下动脉（发自甲状腺下动脉）",
+  "action": "使杓状软骨向外旋转，从而外展声带（唯一的声带外展肌）"
+ },
+ "thyro-arytenoid": {
+  "name": "甲杓肌",
+  "group": "喉肌（喉内肌）",
+  "origin": "甲状软骨前角内面及环甲正中韧带",
+  "insertion": "杓状软骨前外侧面",
+  "nerve": "喉返神经（X）",
+  "artery": "甲状腺上、下动脉的喉支",
+  "action": "牵杓状软骨向前，缩短并松弛声带（降低音调）"
+ },
+ "vocalis": {
+  "name": "声带肌",
+  "group": "喉肌（喉内肌）",
+  "origin": "甲状软骨前角内面（甲杓肌内侧部）",
+  "insertion": "杓状软骨声带突及邻近的声韧带",
+  "nerve": "喉返神经（X）",
+  "artery": "甲状腺上、下动脉的喉支",
+  "action": "精细调节声带张力：发声时松弛声带后部、紧张其前部"
+ },
+ "transverse arytenoid": {
+  "name": "杓横肌",
+  "group": "喉肌（喉内肌）",
+  "origin": "一侧杓状软骨后面及外侧缘",
+  "insertion": "对侧杓状软骨的相同部位",
+  "nerve": "喉返神经（X）",
+  "artery": "甲状腺上、下动脉的喉支",
+  "action": "使两侧杓状软骨靠拢，关闭声门后部（软骨间部）"
+ },
+ "diaphragm": {
+  "name": "膈",
+  "group": "呼吸肌",
+  "origin": "剑突；下6对肋软骨及肋的内面；膈脚起自L1–L3；弓状韧带",
+  "insertion": "中心腱",
+  "nerve": "膈神经（C3–C5）；周边部感觉来自下位肋间神经",
+  "artery": "膈下动脉；另有肌膈动脉、心包膈动脉和膈上动脉",
+  "action": "主要吸气肌：收缩下降，扩大胸腔；协助增加腹压（屏气用力）"
+ }
+}

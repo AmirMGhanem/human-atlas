@@ -129,7 +129,9 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
   from `app/ui/splash.css` itself, so the hand-off to the web splash (`app/ui/Splash.tsx`) is pixel-identical. The web splash sweeps a
   scan band down the body as systems load (min 1.3 s), then fades while the 3D view settles in. Re-run `node app-store/src/splash.mjs`
   (from `app-store/src`) after changing the splash look. Web view and launch background are `#010203`.
-- **Search** (`app/search.ts`, `app/ui/SearchSheet.tsx`): English, Hebrew and Latin names, diacritics and niqqud ignored. Ranking: exact →
+- **Search** (`app/search.ts`, `app/ui/SearchSheet.tsx`): English, the current language and Latin names, plus muscle attachments.
+  `norm` folds case, width, accents, Hebrew points and Arabic harakat/letter variants; in Chinese and Japanese any position is a word
+  start. Ranking: exact →
   whole first word → prefix → word start → substring, shorter names first. Synthetic system concepts are excluded (the layer panel covers
   them). A concept that sits on no part's path (e.g. "skull") is reached under the deepest ancestor all its parts share.
 - **Top bar**: search, plus a reset-view button that appears once the camera rests away from home (`onAway`) or something is selected.
@@ -154,6 +156,22 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
   taps on the model are ignored.
 - **Sharing** (`app/study/share.ts`): `BE1-` + base64url JSON of the set's name, FMA ids and (optionally) notes, inside a plain message
   with the App Store link. No server; import finds the code anywhere in pasted text and skips ids this version doesn't know.
+- **Ready-made sets** (`data/study/ready-sets.json` → `scripts/build-study.mjs` → `public/atlas/male/study.json`): 26 curated sets
+  in six categories, names and descriptions in all 12 languages. Opening one shows its structures; reviewing, showing or adding it
+  copies it into the student's own sets (found again by its structures, so a language change doesn't duplicate it).
+- **Study home** (`app/ui/StudyHome.tsx`, the list view of `StudySheet`): streak (`app/study/streak.ts`: consecutive active days
+  ending today or yesterday), cards due, today's challenge, "Find it" scene chips, your sets, ready-made sets. The main screen's
+  dock (`app/ui/Dock.tsx`) has "Daily challenge" and "Study"; it shows only with nothing selected, no sheet open and tips done.
+- **Find it** (`app/study/game.ts`, `app/ui/GamePanel.tsx`, `app/ui/gameStart.ts`, game actions in `store.ts`): a structure is named,
+  the player taps it on the model. Three tries; a wrong tap says what was hit (other side / close / wrong) and flashes it; "Show me"
+  reveals and frames it. `build-study` measures each candidate's visible size from fixed views (`data/study/findable.json`) so only
+  structures you can actually see and tap are asked, with an easy/medium/hard level. Practice rounds are 8 structures (random, a scene,
+  a set or a ready-made set; left and right count once). The **daily** is 5 structures (easy, easy, medium, medium, hard) picked from
+  the day number with English names, so everyone gets the same five; progress (answers and the current question's wrong taps) is saved
+  after every tap, so closing the app resumes exactly there. Results share a spoiler-free 🟩🟨🟥 grid. A double tap during a round
+  doesn't reset the view (its first tap already answered); the header has a reset button.
+- **Rating** (`app/rating.ts`, `RatingPlugin` in `ios/App/App/SceneDelegate.swift`): Apple's prompt after a good round or a review of
+  8+ cards, only on device, from the third day of use, after 3 active days, at most once per 120 days (Apple also caps it).
 - **Pro readiness**: `app/entitlements.ts` lists the features a future Pro unlock could cover; `entitled()` always returns true today.
 
 ## Camera (`app/camera-rig.ts`)
@@ -216,11 +234,16 @@ Replaces OrbitControls. Pose = target + yaw/pitch/distance.
 
 ## Languages
 
-- `settings.language` 'en' | 'he'. `app/i18n.ts` holds a typed dictionary (Hebrew must define every English key), system and
-  group names, and Hebrew system descriptions and structure explanations. `useConceptName` names the synthetic roots ('body', 'system:*').
-- Hebrew structure names: Wikidata `he` labels by FMA (male) / UBERON+FMA (female) → `concept.he`. A sided structure inheriting an
-  unsided term gets " (שמאל)" or " (ימין)". Coverage is 559/2236 male and 328/1570 female parts; English is the fallback.
-- RTL: `<html dir="rtl" lang="he">`, logical CSS properties, layer panel on the right, side drawer on the left (reports
+- 12 languages (`app/languages.ts`): en, es, pt (Brazil), fr, de, it, ru, tr, ar, he, zh (Simplified), ja. First launch follows the
+  device language; Settings has a grid of all twelve, each named in its own language. ar and he are right-to-left.
+- **Interface**: `app/locales/<L>.ts`, each a complete typed `Locale` (`app/i18n.test.ts` checks every key and placeholder). Plurals
+  use `Intl.PluralRules` objects; digits stay Western. In RTL, "#n" is wrapped in a direction isolate.
+- **Structure names and muscle cards**: `data/i18n/names/<L>.json` (all 3,432 concepts) and `data/i18n/cards/<L>.json` (every card
+  fact) → `scripts/build-i18n.mjs` → `public/atlas/male/i18n/<L>.json`, loaded when the language is chosen (`app/names.ts`); the build
+  fails if any name or fact is missing. English stays the fallback while a pack loads.
+- **Quality**: these translations were made and cross-checked by AI translators, not yet by native-speaking anatomists. Each
+  translator's doubtful items are listed in `data/i18n/review/<L>.json` for human review.
+- RTL: `<html dir>` from the language, logical CSS properties, layer panel on the right, side drawer on the left (reports
   `insets.left`), and mirrored chevrons and breadcrumb separators. Latin, licences and credits stay LTR and untranslated.
 
 ## Stats overlay (dev builds)

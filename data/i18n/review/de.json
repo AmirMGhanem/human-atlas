@@ -1,0 +1,378 @@
+{
+ "names": [
+  {
+   "id": "FMA13374",
+   "en": "left pectoralis major",
+   "chosen": "Linker Musculus pectoralis major",
+   "note": "Brief cites \"großer Brustmuskel\"; I used the Latin TA name for ALL named muscles (Prometheus/Sobotta style). Swap to German vernacular only if the app wants lay names. Applies to every muscle."
+  },
+  {
+   "id": "FMA3789",
+   "en": "abdominal aorta",
+   "chosen": "Bauchaorta",
+   "note": "German \"Bauchaorta\" chosen over Latin \"Aorta abdominalis\"; Aorta ascendens/descendens kept Latin, Aortenbogen German, Brustaorta mapped to \"Aorta thoracica\". Mixed by common usage."
+  },
+  {
+   "id": "FMA24496",
+   "en": "calcaneus",
+   "chosen": "Calcaneus",
+   "note": "Policy: bones and cartilages in Latin (Calcaneus, Os capitatum, Clavicula, Cartilago cricoidea...) as taught in German osteology; Wikidata gives German (Fersenbein, Kopfbein). Organs/regions kept German."
+  },
+  {
+   "id": "FMA16580",
+   "en": "bony pelvis",
+   "chosen": "Knöchernes Becken",
+   "note": "Wikidata \"Dammbein\" and Latin \"Os coxae\" both wrong for bony pelvis; chose \"Knöchernes Becken\"."
+  },
+  {
+   "id": "FMA16585",
+   "en": "hip bone",
+   "chosen": "Os coxae",
+   "note": "Wikidata \"Dammbein\" is wrong (would be Darmbein = ilium, and still a part); chose Os coxae."
+  },
+  {
+   "id": "FMA9578",
+   "en": "pelvis",
+   "chosen": "Becken",
+   "note": "Wikidata \"menschliche Hüfte\" wrong; chose \"Becken\"."
+  },
+  {
+   "id": "FMA24981",
+   "en": "left leg",
+   "chosen": "Linker Unterschenkel",
+   "note": "FMA leg = crus; Wikidata \"Bein\" is the whole limb. Chose \"Unterschenkel\"."
+  },
+  {
+   "id": "FMA24896",
+   "en": "left arm",
+   "chosen": "Linker Oberarm",
+   "note": "FMA arm = brachium; chose \"Oberarm\"."
+  },
+  {
+   "id": "FMA7480",
+   "en": "rib cage",
+   "chosen": "Brustkorb",
+   "note": "Wikidata \"Rippenbogen\" (costal arch) wrong; chose \"Brustkorb\"."
+  },
+  {
+   "id": "FMA49038",
+   "en": "lateral rectus",
+   "chosen": "Musculus rectus lateralis bulbi",
+   "note": "Input Latin field is wrong (Musculus pterygoideus externus); chose Musculus rectus lateralis bulbi."
+  },
+  {
+   "id": "FMA22474",
+   "en": "muscle of posterior compartment of leg",
+   "chosen": "Muskel der hinteren Unterschenkelloge",
+   "note": "Latin/Wikidata (Sura/Wade) name the calf region, not the muscle class; chose literal."
+  },
+  {
+   "id": "FMA7184",
+   "en": "lower limb",
+   "chosen": "Untere Extremität",
+   "note": "Input Latin \"Crus humanum\" wrong (crus = leg); chose \"untere Extremität\"."
+  },
+  {
+   "id": "FMA7159",
+   "en": "urinary system",
+   "chosen": "Harnsystem",
+   "note": "Wikidata \"Ableitende Harnwege\" is narrower; chose \"Harnsystem\"."
+  },
+  {
+   "id": "FMA26100",
+   "en": "eighth thoracic intervertebral symphysis",
+   "chosen": "Symphysis intervertebralis des achten Brustwirbels",
+   "note": "Rendered literally as \"Symphysis intervertebralis des achten Brustwirbels\" (i.e. below T8, by FMA numbering: \"of axis\" exists, \"second cervical\" does not). Same pattern for all numbered symphyses and \"intervertebral disk of N-th vertebra\" (Bandscheibe des ...). Reviewer may prefer segment notation (Th8/Th9)."
+  },
+  {
+   "id": "FMA8707",
+   "en": "apical segmental artery",
+   "chosen": "Apikale Segmentarterie",
+   "note": "Pulmonary segmental arteries/veins and liver/lung segmental branches have no exact TA entry (TA uses Ramus apicalis etc.); built compositionally in German (\"apikale Segmentarterie\", \"Segmentbronchialbaum\"). Applies to all *segmental artery/vein/bronchial tree* names of lung and liver."
+  },
+  {
+   "id": "FMA15421",
+   "en": "anterior inferior segmental branch of right portal vein",
+   "chosen": "Vorderer unterer Segmentast des rechten Pfortaderasts",
+   "note": "Liver segment branches/tributaries (Couinaud) built compositionally in German (Segmentast, Segmentzufluss, Gallengangsbaum); not TA terms."
+  },
+  {
+   "id": "FMA86347",
+   "en": "inferior segmental branch of left renal artery",
+   "chosen": "Arteria segmenti inferioris der linken Arteria renalis",
+   "note": "Kidney segmental arteries use TA Latin (Arteria segmenti inferioris etc.), unlike lung/liver."
+  },
+  {
+   "id": "FMA15419",
+   "en": "anterior branch of right portal vein",
+   "chosen": "Ramus anterior des rechten Pfortaderasts",
+   "note": "Left/right portal vein rendered as \"linker/rechter Pfortaderast\" (TA: Ramus sinister/dexter venae portae hepatis)."
+  },
+  {
+   "id": "FMA14769",
+   "en": "hepatic artery",
+   "chosen": "Arteria hepatica",
+   "note": "Left/right hepatic artery rendered \"Arteria hepatica sinistra/dextra\" (clinical usage); TA98 names them Ramus sinister/dexter arteriae hepaticae propriae."
+  },
+  {
+   "id": "FMA15750",
+   "en": "anterior sector of left liver",
+   "chosen": "Vorderer Sektor der linken Leberhälfte",
+   "note": "\"left/right liver\" rendered as linke/rechte Leberhälfte."
+  },
+  {
+   "id": "FMA7253",
+   "en": "anterior cusp of aortic valve",
+   "chosen": "Vordere Taschenklappe der Aortenklappe",
+   "note": "FMA uses old cusp naming (anterior, left/right posterior); TA uses dextra/sinistra/posterior. Translated literally as Taschenklappe; mapping to TA not verified."
+  },
+  {
+   "id": "FMA7247",
+   "en": "left anterior cusp of pulmonary valve",
+   "chosen": "Linke vordere Taschenklappe der Pulmonalklappe",
+   "note": "Old naming \"left/right anterior cusp\"; translated literally (\"linke vordere Taschenklappe der Pulmonalklappe\")."
+  },
+  {
+   "id": "FMA7254",
+   "en": "left posterior cusp of aortic valve",
+   "chosen": "Linke hintere Taschenklappe der Aortenklappe",
+   "note": "Old naming \"left/right posterior cusp\"; literal translation, reviewer check."
+  },
+  {
+   "id": "FMA49143",
+   "en": "check ligament of lateral rectus",
+   "chosen": "Halteband des Musculus rectus lateralis",
+   "note": "No standard German/TA term; built as \"Halteband des ... Musculus rectus lateralis\"."
+  },
+  {
+   "id": "FMA68734",
+   "en": "accessory subsuperior branch of posterior basal segmental artery",
+   "chosen": "Akzessorischer subsuperiorer Ast der hinteren basalen Segmentarterie",
+   "note": "Compositional; no established German term."
+  },
+  {
+   "id": "FMA9348",
+   "en": "subaortic curtain of left ventricle",
+   "chosen": "Subaortaler Vorhang des linken Ventrikels",
+   "note": "No established German term; literal \"Subaortaler Vorhang\"."
+  },
+  {
+   "id": "FMA83738",
+   "en": "subarachnoid incisure",
+   "chosen": "Subarachnoidale Inzisur",
+   "note": "Unclear FMA concept; literal \"Subarachnoidale Inzisur\"."
+  },
+  {
+   "id": "FMA50652",
+   "en": "splenial artery",
+   "chosen": "Arteria splenialis",
+   "note": "Not a TA term; rendered \"Arteria splenialis\" (artery to splenium corporis callosi)."
+  },
+  {
+   "id": "FMA70491",
+   "en": "ureteric segment of renal artery",
+   "chosen": "Ureterabschnitt der Arteria renalis",
+   "note": "Unclear FMA concept; literal \"Ureterabschnitt der Arteria renalis\"."
+  },
+  {
+   "id": "FMA44197",
+   "en": "tarsal ligament",
+   "chosen": "Fußwurzelband",
+   "note": "Ambiguous (foot tarsus vs eyelid); chose foot (\"Fußwurzelband\")."
+  },
+  {
+   "id": "FMA70352",
+   "en": "left costocervical artery",
+   "chosen": "Linker Truncus costocervicalis",
+   "note": "FMA has both \"costocervical artery\" and \"costocervical trunk\"; both rendered Truncus costocervicalis (same for thyrocervical). Duplicate names for different IDs."
+  },
+  {
+   "id": "FMA50737",
+   "en": "celiac artery",
+   "chosen": "Truncus coeliacus",
+   "note": "Duplicate concept with \"celiac trunk\"; both \"Truncus coeliacus\"."
+  },
+  {
+   "id": "FMA66645",
+   "en": "portal vein",
+   "chosen": "Pfortader",
+   "note": "Same German as \"hepatic portal vein\" (Pfortader); duplicate names."
+  },
+  {
+   "id": "FMA32515",
+   "en": "postvertebral muscle",
+   "chosen": "Autochthoner Rückenmuskel",
+   "note": "\"postvertebral\" rendered as autochthoner Rückenmuskel (tief/mittlerer/oberflächlicher); FMA grouping not identical to the German autochthonous concept."
+  },
+  {
+   "id": "FMA23119",
+   "en": "medial collateral artery",
+   "chosen": "Arteria collateralis media",
+   "note": "Input Latin says Arteria collateralis media (TA's middle collateral artery); followed Latin."
+  },
+  {
+   "id": "FMA22800",
+   "en": "anterior ulnar recurrent artery",
+   "chosen": "Ramus anterior der Arteria recurrens ulnaris",
+   "note": "Followed Latin anchor: Ramus anterior der Arteria recurrens ulnaris (older texts: A. recurrens ulnaris anterior)."
+  },
+  {
+   "id": "FMA22299",
+   "en": "obturator externus",
+   "chosen": "Musculus obturatorius externus",
+   "note": "Used input Latin \"obturatorius\"; TA98 also has \"Musculus obturator externus\"."
+  },
+  {
+   "id": "FMA4707",
+   "en": "great cardiac vein",
+   "chosen": "Vena cardiaca magna",
+   "note": "Used \"Vena cardiaca magna\" (TA98) instead of input Latin \"Vena cordis magna\"."
+  },
+  {
+   "id": "FMA58298",
+   "en": "choroid",
+   "chosen": "Aderhaut",
+   "note": "Eye layers kept German (Aderhaut, Hornhaut, Lederhaut, Linse, Glaskörper) while bones are Latin; alternative Choroidea/Cornea/Sclera."
+  },
+  {
+   "id": "FMA58576",
+   "en": "investing fascia of left forearm",
+   "chosen": "Fascia investiens des linken Unterarms",
+   "note": "\"investing fascia\" rendered \"Fascia investiens\" (TA2); the forearm one is classically Fascia antebrachii."
+  },
+  {
+   "id": "FMA61841",
+   "en": "amygdala",
+   "chosen": "Corpus amygdaloideum",
+   "note": "Chose \"Corpus amygdaloideum\" over Wikidata \"Amygdala\" (both used)."
+  },
+  {
+   "id": "FMA23082",
+   "en": "cervical rotator",
+   "chosen": "Musculus rotator cervicis",
+   "note": "TA has plural Musculi rotatores cervicis; singular used per FMA."
+  },
+  {
+   "id": "FMA55723",
+   "en": "lower central secondary incisor tooth",
+   "chosen": "Bleibender unterer mittlerer Schneidezahn",
+   "note": "\"secondary\" = permanent tooth, rendered \"bleibender\"; all teeth follow this pattern."
+  },
+  {
+   "id": "FMA72063",
+   "en": "set of cervical vertebrae",
+   "chosen": "Gesamtheit der Halswirbel",
+   "note": "Wikidata \"Halswirbelsäule\" is a separate FMA concept here (cervical vertebral column); used \"Gesamtheit der Halswirbel\"."
+  },
+  {
+   "id": "FMA50376",
+   "en": "anterolateral central branch of middle cerebral artery",
+   "chosen": "Ramus centralis anterolateralis der Arteria cerebri media",
+   "note": "TA uses plural Arteriae centrales anterolaterales; rendered as single Ramus centralis anterolateralis."
+  },
+  {
+   "id": "FMA3870",
+   "en": "right anterior branch of anterior interventricular branch of left coronary artery",
+   "chosen": "Rechter Ramus anterior des Ramus interventricularis anterior der Arteria coronaria sinistra",
+   "note": "Mixed-side name: \"right\" is the branch direction, \"left\" the coronary artery. Rendered \"Rechter Ramus anterior ... der Arteria coronaria sinistra\"."
+  },
+  {
+   "id": "FMA46282",
+   "en": "vertical intermediate part of longus colli",
+   "chosen": "Vertikaler mittlerer Teil des Musculus longus colli",
+   "note": "No TA term; literal."
+  }
+ ],
+ "cards": [
+  {
+   "key": "*",
+   "field": "all",
+   "note": "Terminology policy matches names-out/de: Latin TA terms for bones, muscles, nerves, arteries and cartilages (Humerus, Os hyoideum, Cartilago thyroidea, Nervus radialis, Arteria femoralis), German for regions, joints, actions and a few organ terms the names file keeps German (Zwerchfell, Lederhaut, Zunge, weicher Gaumen, Mitralklappe, Achillessehne). Cranial nerves written as 'Hirnnerv III' etc. (English 'CN III')."
+  },
+  {
+   "key": "*",
+   "field": "action",
+   "note": "Actions written in German revision-card noun style (Abduktion, Beugung im Kniegelenk, Plantarflexion im oberen Sprunggelenk). Arm flexion/extension at the shoulder = Anteversion/Retroversion; wrist flexion = Palmarflexion; ankle dorsiflexion = Dorsalextension; radial/ulnar deviation = Radial-/Ulnarabduktion, as in German teaching."
+  },
+  {
+   "key": "*",
+   "field": "action",
+   "note": "Foot eversion/inversion rendered 'Pronation (Eversion)' / 'Supination (Inversion)': German textbooks use Pronation/Supination for the foot; English term kept in brackets."
+  },
+  {
+   "key": "*",
+   "field": "origin",
+   "note": "Lumbar 'transverse processes' rendered 'Processus costales' (German teaching convention for lumbar vertebrae) in psoas major, longissimus thoracis, rotatores lumborum and the lateral lumbar intertransversarii; cervical/thoracic ones stay 'Querfortsätze'."
+  },
+  {
+   "key": "*",
+   "field": "action",
+   "note": "Joint abbreviations replaced by German joint names: MTP/MCP = Grundgelenk, PIP = Mittelgelenk, DIP = Endgelenk, thumb CMC = Sattelgelenk, IP = Interphalangealgelenk."
+  },
+  {
+   "key": "omohyoid",
+   "field": "nerve",
+   "note": "'Ansa cervicalis' rendered 'Ansa cervicalis profunda' (German teaching distinguishes profunda/superficialis); same in sternohyoid and sternothyroid. Not a new fact, only the German name."
+  },
+  {
+   "key": "lumbar rotator",
+   "field": "name",
+   "note": "Card names follow the plural English card (Musculi rotatores lumborum/cervicis/thoracis, Musculi intertransversarii laterales/mediales lumborum, Musculi interspinales thoracis), while names-out uses FMA singular (Musculus rotator lumborum etc.). Same mismatch exists in English (card 'Rotatores lumborum' vs structure 'lumbar rotator')."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "name",
+   "note": "Card says 'Anterolateraler Papillarmuskel (linker Ventrikel)' following the English card; names-out has the FMA term 'Lateraler Papillarmuskel des linken Ventrikels'. German teaching usually calls it Musculus papillaris anterior (left ventricle)."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "artery",
+   "note": "'LAD' rendered as RIVA (Ramus interventricularis anterior), the German clinical abbreviation; same in the right-ventricle papillary cards."
+  },
+  {
+   "key": "pectoralis major",
+   "field": "action",
+   "note": "'Flexes'/'extends the flexed arm' rendered Anteversion/Retroversion of the arm (German convention)."
+  },
+  {
+   "key": "serratus anterior",
+   "field": "action",
+   "note": "'Upwardly rotates the scapula' rendered as 'Drehung der Cavitas glenoidalis nach oben' (German texts describe scapular rotation by the glenoid/Angulus inferior, not 'Aufwärtsrotation')."
+  },
+  {
+   "key": "superficial perineal",
+   "field": "group",
+   "note": "Card marked 'disputed' in the source; translated as given (Spatium superficiale perinei)."
+  },
+  {
+   "key": "levatores costarum longi",
+   "field": "nerve",
+   "note": "English says 'thoracic spinal nerves (C8–T11)': C8 is not thoracic. Translated as given; source should say 'C8–T11 spinal nerves' as on the breves card."
+  },
+  {
+   "key": "tibialis posterior",
+   "field": "group",
+   "note": "English groups are inconsistent: 'Posterior compartment of leg, deep' vs '(deep)', 'superficial' vs '(superficial)'; 'Gluteal region, deep lateral rotators' vs 'Deep gluteal region (lateral rotators)'. Mirrored in German; worth unifying in the source."
+  },
+  {
+   "key": "palmar interossei of hand",
+   "field": "group",
+   "note": "Palmar interossei and lumbricals are 'Intrinsic hand muscles' while dorsal interossei are 'Interossei of the hand (4 muscles)'; inconsistent grouping in the source, translated as given."
+  },
+  {
+   "key": "uvular",
+   "field": "name",
+   "note": "English card name is already Latin ('Musculus uvulae') unlike every other English card name; German uses the same."
+  },
+  {
+   "key": "posterior crico-arytenoid",
+   "field": "action",
+   "note": "'(only abductor)' rendered 'einziger Öffner der Stimmritze'."
+  },
+  {
+   "key": "flexor accessorius",
+   "field": "name",
+   "note": "Card keeps the alias in brackets as the English does: 'Musculus quadratus plantae (Musculus flexor accessorius)'; names-out has only 'Musculus quadratus plantae'. Same for coccygeus (ischiococcygeus)."
+  }
+ ]
+}

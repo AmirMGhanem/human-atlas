@@ -54,5 +54,15 @@ export class Picker {
   }
   return best;
  }
+ /** Analysis: the pick id of every pixel of a w×h frame (meshId+1, 0 = nothing), as the current view state shows it. */
+ frame(renderer:T.WebGLRenderer,camera:T.PerspectiveCamera,w:number,h:number):Uint16Array{
+  const target=new T.WebGLRenderTarget(w,h,{type:T.UnsignedByteType,format:T.RGBAFormat,depthBuffer:true,generateMipmaps:false,minFilter:T.NearestFilter,magFilter:T.NearestFilter,colorSpace:T.NoColorSpace});
+  const prevTarget=renderer.getRenderTarget(),clear=renderer.getClearColor(new T.Color()),clearAlpha=renderer.getClearAlpha();
+  renderer.setRenderTarget(target);renderer.setClearColor(0x000000,0);renderer.clear();renderer.render(this.scene,camera);
+  const px=new Uint8Array(w*h*4);renderer.readRenderTargetPixels(target,0,0,w,h,px);
+  renderer.setRenderTarget(prevTarget);renderer.setClearColor(clear,clearAlpha);target.dispose();
+  const ids=new Uint16Array(w*h);for(let i=0;i<w*h;i++)ids[i]=px[i*4]+px[i*4+1]*256;
+  return ids;
+ }
  dispose(){this.target.dispose();this.material.dispose();}
 }

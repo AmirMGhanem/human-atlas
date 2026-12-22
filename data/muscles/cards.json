@@ -3898,8 +3898,8 @@
    "he": "שרירי מרימי הצלעות הארוכים"
   },
   "group": {
-   "en": "Deep back muscles (segmental)",
-   "he": "שרירי הגב העמוקים (סגמנטליים)"
+   "en": "Thoracic wall (deep back)",
+   "he": "דופן בית החזה (גב עמוק)"
   },
   "origin": {
    "en": "Tips of transverse processes of lower thoracic vertebrae (about T7–T10)",
@@ -3922,8 +3922,8 @@
    ]
   },
   "nerve": {
-   "en": "Posterior (dorsal) rami of thoracic spinal nerves (C8–T11)",
-   "he": "הענפים האחוריים של עצבי החזה השדרתיים (C8–T11)",
+   "en": "Posterior rami of C8–T11 spinal nerves",
+   "he": "הענפים האחוריים של העצבים השדרתיים C8–T11",
    "model": []
   },
   "artery": {

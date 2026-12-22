@@ -1,0 +1,1739 @@
+{
+ "inferior oblique": {
+  "name": "Musculus obliquus inferior bulbi",
+  "group": "Äußere Augenmuskeln",
+  "origin": "Facies orbitalis der Maxilla, lateral des Sulcus nasolacrimalis (vorderer Orbitaboden)",
+  "insertion": "Posterolaterale Lederhaut, unter dem Musculus rectus lateralis",
+  "nerve": "Nervus oculomotorius (Hirnnerv III), Ramus inferior",
+  "artery": "Rami musculares der Arteria ophthalmica; Arteria infraorbitalis",
+  "action": "Extorsion (Außenrotation), Hebung und Abduktion des Auges; reiner Heber bei adduziertem Auge"
+ },
+ "inferior rectus": {
+  "name": "Musculus rectus inferior bulbi",
+  "group": "Äußere Augenmuskeln",
+  "origin": "Anulus tendineus communis (Zinn-Sehnenring) um den Canalis opticus",
+  "insertion": "Untere Lederhaut, etwa 6,5 mm hinter dem Limbus corneae",
+  "nerve": "Nervus oculomotorius (Hirnnerv III), Ramus inferior",
+  "artery": "Rami musculares der Arteria ophthalmica; Arteria infraorbitalis",
+  "action": "Senkung, Adduktion und Extorsion (Außenrotation) des Auges; reiner Senker bei abduziertem Auge"
+ },
+ "lateral rectus": {
+  "name": "Musculus rectus lateralis bulbi",
+  "group": "Äußere Augenmuskeln",
+  "origin": "Anulus tendineus communis, wo er die Fissura orbitalis superior überbrückt",
+  "insertion": "Laterale Lederhaut, etwa 7 mm hinter dem Limbus corneae",
+  "nerve": "Nervus abducens (Hirnnerv VI)",
+  "artery": "Rami musculares der Arteria ophthalmica; Arteria lacrimalis",
+  "action": "Abduktion des Auges"
+ },
+ "levator palpebrae superioris": {
+  "name": "Musculus levator palpebrae superioris",
+  "group": "Äußere Augenmuskeln",
+  "origin": "Ala minor des Os sphenoidale, oberhalb und vor dem Canalis opticus",
+  "insertion": "Tarsus superior und Haut des Oberlids, über seine Aponeurose",
+  "nerve": "Nervus oculomotorius (Hirnnerv III), Ramus superior; sympathische Fasern zum Musculus tarsalis superior",
+  "artery": "Rami musculares der Arteria ophthalmica (Arteria supraorbitalis)",
+  "action": "Hebt und retrahiert das Oberlid"
+ },
+ "medial rectus": {
+  "name": "Musculus rectus medialis bulbi",
+  "group": "Äußere Augenmuskeln",
+  "origin": "Anulus tendineus communis (Zinn-Sehnenring) um den Canalis opticus",
+  "insertion": "Mediale Lederhaut, etwa 5,5 mm hinter dem Limbus corneae",
+  "nerve": "Nervus oculomotorius (Hirnnerv III), Ramus inferior",
+  "artery": "Rami musculares der Arteria ophthalmica",
+  "action": "Adduktion des Auges"
+ },
+ "superior oblique": {
+  "name": "Musculus obliquus superior bulbi",
+  "group": "Äußere Augenmuskeln",
+  "origin": "Corpus des Os sphenoidale, superomedial des Canalis opticus",
+  "insertion": "Posterosuperolaterale Lederhaut, unter dem Musculus rectus superior, nach Umlenkung an der Trochlea",
+  "nerve": "Nervus trochlearis (Hirnnerv IV)",
+  "artery": "Rami musculares der Arteria ophthalmica",
+  "action": "Intorsion (Innenrotation), Senkung und Abduktion des Auges; reiner Senker bei adduziertem Auge"
+ },
+ "superior rectus": {
+  "name": "Musculus rectus superior bulbi",
+  "group": "Äußere Augenmuskeln",
+  "origin": "Anulus tendineus communis (Zinn-Sehnenring) um den Canalis opticus",
+  "insertion": "Obere Lederhaut, etwa 7,5 mm hinter dem Limbus corneae",
+  "nerve": "Nervus oculomotorius (Hirnnerv III), Ramus superior",
+  "artery": "Rami musculares der Arteria ophthalmica (Arteria supraorbitalis)",
+  "action": "Hebung, Adduktion und Intorsion (Innenrotation) des Auges; reiner Heber bei abduziertem Auge"
+ },
+ "first lumbrical of foot": {
+  "name": "Erster Musculus lumbricalis pedis",
+  "group": "Fußsohle, zweite Schicht",
+  "origin": "Mediale Seite der Sehne des Musculus flexor digitorum longus zur zweiten Zehe",
+  "insertion": "Mediale Seite der Dorsalaponeurose und der Phalanx proximalis der zweiten Zehe",
+  "nerve": "Nervus plantaris medialis (S2, S3)",
+  "artery": "Arteria metatarsalis plantaris (aus dem Arcus plantaris profundus)",
+  "action": "Beugung im Grundgelenk und Streckung in den Interphalangealgelenken der zweiten Zehe"
+ },
+ "first plantar interosseous of foot": {
+  "name": "Erster Musculus interosseus plantaris",
+  "group": "Fußsohle, vierte Schicht",
+  "origin": "Basis und mediale Seite des Os metatarsi III",
+  "insertion": "Mediale Seite der Basis der Phalanx proximalis der dritten Zehe und Dorsalaponeurose",
+  "nerve": "Nervus plantaris lateralis (S2, S3), Ramus profundus",
+  "artery": "Arteriae metatarsales plantares (aus dem Arcus plantaris profundus)",
+  "action": "Adduktion der dritten Zehe zur zweiten Zehe hin; Beugung in ihrem Grundgelenk"
+ },
+ "second lumbrical of foot": {
+  "name": "Zweiter Musculus lumbricalis pedis",
+  "group": "Fußsohle, zweite Schicht",
+  "origin": "Einander zugewandte Seiten der Sehnen des Musculus flexor digitorum longus zur zweiten und dritten Zehe",
+  "insertion": "Mediale Seite der Dorsalaponeurose und der Phalanx proximalis der dritten Zehe",
+  "nerve": "Nervus plantaris lateralis (S2, S3), Ramus profundus",
+  "artery": "Arteria metatarsalis plantaris (aus dem Arcus plantaris profundus)",
+  "action": "Beugung im Grundgelenk und Streckung in den Interphalangealgelenken der dritten Zehe"
+ },
+ "second plantar interosseous of foot": {
+  "name": "Zweiter Musculus interosseus plantaris",
+  "group": "Fußsohle, vierte Schicht",
+  "origin": "Basis und mediale Seite des Os metatarsi IV",
+  "insertion": "Mediale Seite der Basis der Phalanx proximalis der vierten Zehe und Dorsalaponeurose",
+  "nerve": "Nervus plantaris lateralis (S2, S3), Ramus profundus",
+  "artery": "Arteriae metatarsales plantares (aus dem Arcus plantaris profundus)",
+  "action": "Adduktion der vierten Zehe zur zweiten Zehe hin; Beugung in ihrem Grundgelenk"
+ },
+ "third lumbrical of foot": {
+  "name": "Dritter Musculus lumbricalis pedis",
+  "group": "Fußsohle, zweite Schicht",
+  "origin": "Einander zugewandte Seiten der Sehnen des Musculus flexor digitorum longus zur dritten und vierten Zehe",
+  "insertion": "Mediale Seite der Dorsalaponeurose und der Phalanx proximalis der vierten Zehe",
+  "nerve": "Nervus plantaris lateralis (S2, S3), Ramus profundus",
+  "artery": "Arteria metatarsalis plantaris (aus dem Arcus plantaris profundus)",
+  "action": "Beugung im Grundgelenk und Streckung in den Interphalangealgelenken der vierten Zehe"
+ },
+ "third plantar interosseous of foot": {
+  "name": "Dritter Musculus interosseus plantaris",
+  "group": "Fußsohle, vierte Schicht",
+  "origin": "Basis und mediale Seite des Os metatarsi V",
+  "insertion": "Mediale Seite der Basis der Phalanx proximalis der Kleinzehe und Dorsalaponeurose",
+  "nerve": "Nervus plantaris lateralis (S2, S3)",
+  "artery": "Arteriae metatarsales plantares (aus dem Arcus plantaris profundus)",
+  "action": "Adduktion der Kleinzehe zur zweiten Zehe hin; Beugung in ihrem Grundgelenk"
+ },
+ "fourth lumbrical of foot": {
+  "name": "Vierter Musculus lumbricalis pedis",
+  "group": "Fußsohle, zweite Schicht",
+  "origin": "Einander zugewandte Seiten der Sehnen des Musculus flexor digitorum longus zur vierten und fünften Zehe",
+  "insertion": "Mediale Seite der Dorsalaponeurose und der Phalanx proximalis der Kleinzehe",
+  "nerve": "Nervus plantaris lateralis (S2, S3), Ramus profundus",
+  "artery": "Arteria metatarsalis plantaris (aus dem Arcus plantaris profundus)",
+  "action": "Beugung im Grundgelenk und Streckung in den Interphalangealgelenken der Kleinzehe"
+ },
+ "abductor digiti minimi of foot": {
+  "name": "Musculus abductor digiti minimi pedis",
+  "group": "Fußsohle, erste Schicht",
+  "origin": "Processus medialis und lateralis des Tuber calcanei; Aponeurosis plantaris",
+  "insertion": "Laterale Seite der Basis der Phalanx proximalis der Kleinzehe",
+  "nerve": "Nervus plantaris lateralis (S2, S3)",
+  "artery": "Arteria plantaris lateralis",
+  "action": "Abduktion und Beugung der Kleinzehe; Verspannung des lateralen Längsgewölbes"
+ },
+ "flexor digiti minimi brevis of foot": {
+  "name": "Musculus flexor digiti minimi brevis pedis",
+  "group": "Fußsohle, dritte Schicht",
+  "origin": "Basis des Os metatarsi V und Sehnenscheide des Musculus fibularis longus",
+  "insertion": "Laterale Seite der Basis der Phalanx proximalis der Kleinzehe",
+  "nerve": "Nervus plantaris lateralis (S2, S3), Ramus superficialis",
+  "artery": "Arteria plantaris lateralis",
+  "action": "Beugung der Kleinzehe im Grundgelenk"
+ },
+ "flexor hallucis brevis": {
+  "name": "Musculus flexor hallucis brevis",
+  "group": "Fußsohle, dritte Schicht",
+  "origin": "Plantarflächen des Os cuboideum und des Os cuneiforme laterale; Sehne des Musculus tibialis posterior",
+  "insertion": "Caput mediale und laterale: beide Seiten der Basis der Phalanx proximalis der Großzehe, über die Sesambeine",
+  "nerve": "Nervus plantaris medialis (S2, S3)",
+  "artery": "Arteria plantaris medialis; erste Arteria metatarsalis plantaris",
+  "action": "Beugung der Großzehe im Grundgelenk; Verspannung des medialen Längsgewölbes"
+ },
+ "gastrocnemius": {
+  "name": "Musculus gastrocnemius",
+  "group": "Hintere Unterschenkelloge, oberflächliche Schicht",
+  "origin": "Caput laterale: Condylus lateralis femoris; Caput mediale: Facies poplitea oberhalb des Condylus medialis",
+  "insertion": "Hinterfläche des Calcaneus über die Achillessehne (Tendo calcaneus)",
+  "nerve": "Nervus tibialis (S1, S2)",
+  "artery": "Arteriae surales aus der Arteria poplitea",
+  "action": "Plantarflexion im oberen Sprunggelenk; Beugung im Kniegelenk; hebt beim Gehen die Ferse"
+ },
+ "biceps femoris": {
+  "name": "Musculus biceps femoris",
+  "group": "Hintere Oberschenkelloge (ischiokrurale Muskeln)",
+  "origin": "Caput longum: Tuber ischiadicum; Caput breve: Labium laterale der Linea aspera des Femurs",
+  "insertion": "Laterale Seite des Caput fibulae; Condylus lateralis tibiae",
+  "nerve": "Caput longum: tibialer Anteil des Nervus ischiadicus; Caput breve: fibularer Anteil (L5–S2)",
+  "artery": "Arteriae perforantes der Arteria profunda femoris; Arteria glutea inferior",
+  "action": "Beugung im Kniegelenk und Außenrotation des gebeugten Unterschenkels; Caput longum streckt im Hüftgelenk"
+ },
+ "adductor hallucis": {
+  "name": "Musculus adductor hallucis",
+  "group": "Fußsohle, dritte Schicht",
+  "origin": "Caput obliquum: Basen der Ossa metatarsi II–IV; Caput transversum: plantare Bänder der Grundgelenke III–V",
+  "insertion": "Laterale Seite der Basis der Phalanx proximalis der Großzehe, über das laterale Sesambein",
+  "nerve": "Nervus plantaris lateralis (S2, S3), Ramus profundus",
+  "artery": "Arcus plantaris profundus und Arteriae metatarsales plantares",
+  "action": "Adduktion der Großzehe; hilft, das Quergewölbe des Fußes zu erhalten"
+ },
+ "opponens digiti minimi of foot": {
+  "name": "Musculus opponens digiti minimi pedis",
+  "group": "Fußsohle, dritte Schicht",
+  "origin": "Ligamentum plantare longum und Sehnenscheide des Musculus fibularis longus",
+  "insertion": "Lateraler Rand des Os metatarsi V",
+  "nerve": "Nervus plantaris lateralis (S2, S3), Ramus superficialis",
+  "artery": "Arteria plantaris lateralis",
+  "action": "Zieht das Os metatarsi V nach plantar und medial; Verspannung des lateralen Gewölbes"
+ },
+ "abductor hallucis": {
+  "name": "Musculus abductor hallucis",
+  "group": "Fußsohle, erste Schicht",
+  "origin": "Processus medialis des Tuber calcanei; Retinaculum musculorum flexorum; Aponeurosis plantaris",
+  "insertion": "Mediale Seite der Basis der Phalanx proximalis der Großzehe, mit dem medialen Sesambein",
+  "nerve": "Nervus plantaris medialis (S2, S3)",
+  "artery": "Arteria plantaris medialis",
+  "action": "Abduktion und Beugung der Großzehe im Grundgelenk; Verspannung des medialen Längsgewölbes"
+ },
+ "adductor brevis": {
+  "name": "Musculus adductor brevis",
+  "group": "Mediale Oberschenkelloge (Adduktoren)",
+  "origin": "Corpus und Ramus inferior des Os pubis",
+  "insertion": "Linea pectinea und proximaler Teil der Linea aspera des Femurs",
+  "nerve": "Nervus obturatorius (L2–L4), Ramus anterior",
+  "artery": "Arteria profunda femoris; Arteria obturatoria",
+  "action": "Adduktion im Hüftgelenk; schwache Beugung im Hüftgelenk"
+ },
+ "adductor longus": {
+  "name": "Musculus adductor longus",
+  "group": "Mediale Oberschenkelloge (Adduktoren)",
+  "origin": "Corpus des Os pubis, unterhalb der Crista pubica",
+  "insertion": "Mittleres Drittel der Linea aspera des Femurs",
+  "nerve": "Nervus obturatorius (L2–L4), Ramus anterior",
+  "artery": "Arteria profunda femoris; Arteria obturatoria",
+  "action": "Adduktion im Hüftgelenk; unterstützt die Beugung"
+ },
+ "adductor magnus": {
+  "name": "Musculus adductor magnus",
+  "group": "Mediale Oberschenkelloge (Adduktoren)",
+  "origin": "Adduktorischer Anteil: Ramus inferior ossis pubis und Ramus ossis ischii; ischiokruraler Anteil: Tuber ischiadicum",
+  "insertion": "Adduktorischer Anteil: Tuberositas glutea, Linea aspera; ischiokruraler Anteil: Tuberculum adductorium",
+  "nerve": "Adduktorischer Anteil: Nervus obturatorius (L2–L4); ischiokruraler Anteil: tibialer Anteil des Nervus ischiadicus (L4)",
+  "artery": "Arteria profunda femoris und ihre Arteriae perforantes; Arteria obturatoria",
+  "action": "Adduktion des Oberschenkels; adduktorischer Anteil beugt, ischiokruraler Anteil streckt im Hüftgelenk"
+ },
+ "adductor minimus": {
+  "name": "Musculus adductor minimus",
+  "group": "Mediale Oberschenkelloge (Adduktoren)",
+  "origin": "Ramus inferior ossis pubis (vorderste Fasern des Musculus adductor magnus)",
+  "insertion": "Proximale Linea aspera, medial der Tuberositas glutea",
+  "nerve": "Nervus obturatorius (L2–L4), Ramus posterior",
+  "artery": "Arteria circumflexa femoris medialis; erste Arteria perforans",
+  "action": "Adduktion und Außenrotation des Oberschenkels"
+ },
+ "extensor digitorum longus": {
+  "name": "Musculus extensor digitorum longus",
+  "group": "Vordere Unterschenkelloge (Extensorenloge)",
+  "origin": "Condylus lateralis tibiae; obere drei Viertel der vorderen Fibula; Membrana interossea cruris",
+  "insertion": "Phalanges mediae und distales der lateralen vier Zehen, über die Dorsalaponeurosen",
+  "nerve": "Nervus fibularis profundus (L5, S1)",
+  "artery": "Arteria tibialis anterior",
+  "action": "Streckung der lateralen vier Zehen; Dorsalextension im oberen Sprunggelenk"
+ },
+ "extensor hallucis brevis": {
+  "name": "Musculus extensor hallucis brevis",
+  "group": "Fußrücken",
+  "origin": "Superolaterale Fläche des Calcaneus (mit dem Musculus extensor digitorum brevis)",
+  "insertion": "Dorsalfläche der Basis der Phalanx proximalis der Großzehe",
+  "nerve": "Nervus fibularis profundus (L5, S1)",
+  "artery": "Arteria dorsalis pedis (Arteria tarsalis lateralis)",
+  "action": "Streckung der Großzehe im Grundgelenk"
+ },
+ "extensor hallucis longus": {
+  "name": "Musculus extensor hallucis longus",
+  "group": "Vordere Unterschenkelloge (Extensorenloge)",
+  "origin": "Mittlerer Teil der Vorderfläche der Fibula; Membrana interossea cruris",
+  "insertion": "Dorsalfläche der Basis der Phalanx distalis der Großzehe",
+  "nerve": "Nervus fibularis profundus (L5, S1)",
+  "artery": "Arteria tibialis anterior",
+  "action": "Streckung der Großzehe; Dorsalextension im oberen Sprunggelenk"
+ },
+ "fibularis brevis": {
+  "name": "Musculus fibularis brevis",
+  "group": "Laterale Unterschenkelloge (Fibularisloge)",
+  "origin": "Untere zwei Drittel der Facies lateralis der Fibula",
+  "insertion": "Tuberositas ossis metatarsi quinti (laterale Seite der Basis des Os metatarsi V)",
+  "nerve": "Nervus fibularis superficialis (L5, S1, S2)",
+  "artery": "Arteria fibularis",
+  "action": "Pronation (Eversion) des Fußes; schwache Plantarflexion im oberen Sprunggelenk"
+ },
+ "fibularis longus": {
+  "name": "Musculus fibularis longus",
+  "group": "Laterale Unterschenkelloge (Fibularisloge)",
+  "origin": "Caput und obere zwei Drittel der lateralen Fibula; Condylus lateralis tibiae",
+  "insertion": "Basis des Os metatarsi I und Os cuneiforme mediale (plantar), über den Sulcus des Os cuboideum",
+  "nerve": "Nervus fibularis superficialis (L5, S1, S2)",
+  "artery": "Arteria tibialis anterior und Arteria fibularis",
+  "action": "Pronation (Eversion) des Fußes; schwache Plantarflexion; Verspannung des Quer- und lateralen Längsgewölbes"
+ },
+ "fibularis tertius": {
+  "name": "Musculus fibularis tertius",
+  "group": "Vordere Unterschenkelloge (Extensorenloge)",
+  "origin": "Unteres Drittel der Vorderfläche der Fibula; Membrana interossea cruris",
+  "insertion": "Dorsalseite der Basis des Os metatarsi V",
+  "nerve": "Nervus fibularis profundus (L5, S1)",
+  "artery": "Arteria tibialis anterior",
+  "action": "Dorsalextension im oberen Sprunggelenk; Pronation (Eversion) des Fußes"
+ },
+ "flexor accessorius": {
+  "name": "Musculus quadratus plantae (Musculus flexor accessorius)",
+  "group": "Fußsohle, zweite Schicht",
+  "origin": "Caput mediale: mediale Fläche des Calcaneus; Caput laterale: laterale Plantarfläche des Calcaneus",
+  "insertion": "Posterolateraler Rand der Sehne des Musculus flexor digitorum longus",
+  "nerve": "Nervus plantaris lateralis (S2, S3)",
+  "artery": "Arteria plantaris lateralis und medialis",
+  "action": "Unterstützt den Musculus flexor digitorum longus bei der Beugung der lateralen vier Zehen; korrigiert dessen schrägen Zug"
+ },
+ "flexor digitorum brevis": {
+  "name": "Musculus flexor digitorum brevis",
+  "group": "Fußsohle, erste Schicht",
+  "origin": "Processus medialis des Tuber calcanei; Aponeurosis plantaris; Septa intermuscularia",
+  "insertion": "Beide Seiten der Phalanges mediae der lateralen vier Zehen (gespaltene Sehnen)",
+  "nerve": "Nervus plantaris medialis (S2, S3)",
+  "artery": "Arteria plantaris medialis und lateralis",
+  "action": "Beugung der lateralen vier Zehen in den proximalen Interphalangealgelenken"
+ },
+ "flexor digitorum longus": {
+  "name": "Musculus flexor digitorum longus",
+  "group": "Hintere Unterschenkelloge, tiefe Schicht",
+  "origin": "Hinterfläche der Tibia, unterhalb der Linea musculi solei",
+  "insertion": "Plantare Basen der Phalanges distales der lateralen vier Zehen",
+  "nerve": "Nervus tibialis (S2, S3)",
+  "artery": "Arteria tibialis posterior",
+  "action": "Beugung der lateralen vier Zehen; Plantarflexion im oberen Sprunggelenk; Verspannung des Längsgewölbes"
+ },
+ "flexor hallucis longus": {
+  "name": "Musculus flexor hallucis longus",
+  "group": "Hintere Unterschenkelloge, tiefe Schicht",
+  "origin": "Untere zwei Drittel der hinteren Fibula; untere Membrana interossea cruris",
+  "insertion": "Plantare Basis der Phalanx distalis der Großzehe",
+  "nerve": "Nervus tibialis (S2, S3)",
+  "artery": "Arteria fibularis (Ast der Arteria tibialis posterior)",
+  "action": "Beugung der Großzehe; schwache Plantarflexion; Verspannung des medialen Längsgewölbes (Abstoßen)"
+ },
+ "gemellus inferior": {
+  "name": "Musculus gemellus inferior",
+  "group": "Gesäßregion, tiefe Außenrotatoren",
+  "origin": "Oberer Teil des Tuber ischiadicum",
+  "insertion": "Mediale Fläche des Trochanter major, über die Sehne des Musculus obturatorius internus",
+  "nerve": "Nervus musculi quadrati femoris (L4, L5, S1)",
+  "artery": "Arteria glutea inferior; Arteria circumflexa femoris medialis",
+  "action": "Außenrotation des gestreckten Oberschenkels; Abduktion des gebeugten Oberschenkels; stabilisiert den Femurkopf"
+ },
+ "gemellus superior": {
+  "name": "Musculus gemellus superior",
+  "group": "Gesäßregion, tiefe Außenrotatoren",
+  "origin": "Außenfläche der Spina ischiadica",
+  "insertion": "Mediale Fläche des Trochanter major, über die Sehne des Musculus obturatorius internus",
+  "nerve": "Nervus musculi obturatorii interni (L5, S1, S2)",
+  "artery": "Arteria glutea inferior",
+  "action": "Außenrotation des gestreckten Oberschenkels; Abduktion des gebeugten Oberschenkels; stabilisiert den Femurkopf"
+ },
+ "gluteus maximus": {
+  "name": "Musculus gluteus maximus",
+  "group": "Gesäßregion, oberflächliche Schicht",
+  "origin": "Os ilium hinter der Linea glutea posterior; dorsales Os sacrum und Os coccygis; Ligamentum sacrotuberale",
+  "insertion": "Meiste Fasern: Tractus iliotibialis; tiefe untere Fasern: Tuberositas glutea des Femurs",
+  "nerve": "Nervus gluteus inferior (L5, S1, S2)",
+  "artery": "Arteria glutea inferior und superior",
+  "action": "Streckung und Außenrotation des Oberschenkels; stabilisiert den Oberschenkel; obere Fasern abduzieren"
+ },
+ "gluteus medius": {
+  "name": "Musculus gluteus medius",
+  "group": "Gesäßregion (Abduktoren)",
+  "origin": "Facies glutea des Os ilium zwischen Linea glutea anterior und posterior; Crista iliaca",
+  "insertion": "Laterale Fläche des Trochanter major des Femurs",
+  "nerve": "Nervus gluteus superior (L4–S1)",
+  "artery": "Arteria glutea superior",
+  "action": "Abduktion und Innenrotation des Oberschenkels; hält das Becken im Einbeinstand waagerecht (bei Schwäche Trendelenburg-Zeichen)"
+ },
+ "gluteus minimus": {
+  "name": "Musculus gluteus minimus",
+  "group": "Gesäßregion (Abduktoren)",
+  "origin": "Facies glutea des Os ilium zwischen Linea glutea anterior und inferior",
+  "insertion": "Vorderfläche des Trochanter major des Femurs",
+  "nerve": "Nervus gluteus superior (L4–S1)",
+  "artery": "Arteria glutea superior",
+  "action": "Abduktion und Innenrotation des Oberschenkels; stabilisiert das Becken beim Gehen"
+ },
+ "gracilis": {
+  "name": "Musculus gracilis",
+  "group": "Mediale Oberschenkelloge (Adduktoren)",
+  "origin": "Corpus des Os pubis und Ramus inferior ossis pubis",
+  "insertion": "Oberer Teil der medialen Fläche der Tibia (Pes anserinus)",
+  "nerve": "Nervus obturatorius, Ramus anterior (L2, L3)",
+  "artery": "Arteria circumflexa femoris medialis und Arteria profunda femoris",
+  "action": "Adduktion des Oberschenkels; Beugung im Kniegelenk und Innenrotation des Unterschenkels"
+ },
+ "iliacus": {
+  "name": "Musculus iliacus",
+  "group": "Iliopsoas (Hüftbeuger)",
+  "origin": "Fossa iliaca, Crista iliaca und Ala ossis sacri",
+  "insertion": "Trochanter minor des Femurs (über die Iliopsoassehne)",
+  "nerve": "Nervus femoralis (L2, L3)",
+  "artery": "Ramus iliacus der Arteria iliolumbalis",
+  "action": "Beugung im Hüftgelenk (mit dem Musculus psoas major); beugt bei fixiertem Femur den Rumpf zum Oberschenkel"
+ },
+ "obturator externus": {
+  "name": "Musculus obturatorius externus",
+  "group": "Mediale Oberschenkelloge",
+  "origin": "Außenfläche der Membrana obturatoria und umgebendes Os pubis und Os ischii",
+  "insertion": "Fossa trochanterica des Femurs",
+  "nerve": "Nervus obturatorius, Ramus posterior (L3, L4)",
+  "artery": "Arteria obturatoria",
+  "action": "Außenrotation des Oberschenkels; stabilisiert den Femurkopf im Acetabulum"
+ },
+ "obturator internus": {
+  "name": "Musculus obturatorius internus",
+  "group": "Tiefe Gesäßregion (Außenrotatoren)",
+  "origin": "Beckenseitige Fläche der Membrana obturatoria und umgebender Knochen des Os coxae",
+  "insertion": "Mediale Fläche des Trochanter major (durch das Foramen ischiadicum minus)",
+  "nerve": "Nervus musculi obturatorii interni (L5–S2)",
+  "artery": "Arteria pudenda interna und Arteria obturatoria",
+  "action": "Außenrotation des gestreckten Oberschenkels; Abduktion des gebeugten Oberschenkels; stabilisiert das Hüftgelenk"
+ },
+ "pectineus": {
+  "name": "Musculus pectineus",
+  "group": "Mediale Oberschenkelloge (Adduktoren)",
+  "origin": "Pecten ossis pubis (Ramus superior ossis pubis)",
+  "insertion": "Linea pectinea des Femurs, knapp unterhalb des Trochanter minor",
+  "nerve": "Nervus femoralis (L2, L3); evtl. ein Ast des Nervus obturatorius",
+  "artery": "Arteria circumflexa femoris medialis und Arteria obturatoria",
+  "action": "Adduktion und Beugung des Oberschenkels; unterstützt die Innenrotation"
+ },
+ "piriformis": {
+  "name": "Musculus piriformis",
+  "group": "Tiefe Gesäßregion (Außenrotatoren)",
+  "origin": "Vorderfläche des Os sacrum (S2–S4); Ligamentum sacrotuberale",
+  "insertion": "Oberer Rand des Trochanter major des Femurs",
+  "nerve": "Nervus musculi piriformis (S1, S2)",
+  "artery": "Arteria glutea superior und inferior",
+  "action": "Außenrotation des gestreckten Oberschenkels; Abduktion des gebeugten Oberschenkels; stabilisiert das Hüftgelenk"
+ },
+ "plantaris": {
+  "name": "Musculus plantaris",
+  "group": "Hintere Unterschenkelloge (oberflächlich)",
+  "origin": "Linea supracondylaris lateralis des Femurs; Ligamentum popliteum obliquum",
+  "insertion": "Hinterfläche des Calcaneus, medial der Achillessehne oder mit ihr",
+  "nerve": "Nervus tibialis (S1, S2)",
+  "artery": "Arteria poplitea (Arteriae surales)",
+  "action": "Unterstützt schwach den Musculus gastrocnemius bei Plantarflexion im oberen Sprunggelenk und Beugung im Kniegelenk"
+ },
+ "popliteus": {
+  "name": "Musculus popliteus",
+  "group": "Hintere Unterschenkelloge (tief)",
+  "origin": "Laterale Fläche des Condylus lateralis femoris (Sulcus popliteus); Meniscus lateralis",
+  "insertion": "Hinterfläche der Tibia, oberhalb der Linea musculi solei",
+  "nerve": "Nervus tibialis (L4–S1)",
+  "artery": "Arteria inferior medialis genus und Arteria inferior lateralis genus",
+  "action": "Entriegelt das gestreckte Knie (Außenrotation des Femurs auf fixierter Tibia); schwache Beugung im Kniegelenk"
+ },
+ "psoas major": {
+  "name": "Musculus psoas major",
+  "group": "Iliopsoas (Hüftbeuger)",
+  "origin": "Wirbelkörper und Bandscheiben von T12–L5; Processus costales von L1–L5",
+  "insertion": "Trochanter minor des Femurs (über die Iliopsoassehne)",
+  "nerve": "Rami anteriores der Lumbalnerven (L1–L3)",
+  "artery": "Arteriae lumbales",
+  "action": "Beugung im Hüftgelenk (mit dem Musculus iliacus); Lateralflexion der Lendenwirbelsäule; beugt bei fixiertem Oberschenkel den Rumpf"
+ },
+ "quadratus femoris": {
+  "name": "Musculus quadratus femoris",
+  "group": "Tiefe Gesäßregion (Außenrotatoren)",
+  "origin": "Lateraler Rand des Tuber ischiadicum",
+  "insertion": "Tuberculum quadratum an der Crista intertrochanterica des Femurs",
+  "nerve": "Nervus musculi quadrati femoris (L4–S1)",
+  "artery": "Arteria circumflexa femoris medialis",
+  "action": "Außenrotation des Oberschenkels; stabilisiert den Femurkopf im Acetabulum"
+ },
+ "rectus femoris": {
+  "name": "Musculus rectus femoris",
+  "group": "Vordere Oberschenkelloge (Quadrizeps)",
+  "origin": "Caput rectum: Spina iliaca anterior inferior; Caput reflexum: Os ilium oberhalb des Acetabulums",
+  "insertion": "Basis patellae; über das Ligamentum patellae zur Tuberositas tibiae",
+  "nerve": "Nervus femoralis (L2–L4)",
+  "artery": "Arteria circumflexa femoris lateralis (Ramus descendens)",
+  "action": "Streckung im Kniegelenk; Beugung im Hüftgelenk (einziger Quadrizepskopf, der das Hüftgelenk überquert)"
+ },
+ "sartorius": {
+  "name": "Musculus sartorius",
+  "group": "Vordere Oberschenkelloge",
+  "origin": "Spina iliaca anterior superior und die Einkerbung direkt darunter",
+  "insertion": "Oberer Teil der medialen Fläche der Tibia (Pes anserinus)",
+  "nerve": "Nervus femoralis (L2, L3)",
+  "artery": "Arteria femoralis (Rami musculares)",
+  "action": "Beugung, Abduktion und Außenrotation im Hüftgelenk; Beugung im Kniegelenk"
+ },
+ "semimembranosus": {
+  "name": "Musculus semimembranosus",
+  "group": "Hintere Oberschenkelloge (ischiokrurale Muskeln)",
+  "origin": "Superolaterale Impression am Tuber ischiadicum",
+  "insertion": "Hinterer Condylus medialis tibiae; umgelenkte Fasern bilden das Ligamentum popliteum obliquum",
+  "nerve": "Tibialer Anteil des Nervus ischiadicus (L5–S2)",
+  "artery": "Arteriae perforantes der Arteria profunda femoris",
+  "action": "Streckung im Hüftgelenk; Beugung im Kniegelenk; Innenrotation des Unterschenkels bei gebeugtem Knie"
+ },
+ "semitendinosus": {
+  "name": "Musculus semitendinosus",
+  "group": "Hintere Oberschenkelloge (ischiokrurale Muskeln)",
+  "origin": "Tuber ischiadicum (gemeinsame Sehne mit dem Caput longum des Musculus biceps femoris)",
+  "insertion": "Oberer Teil der medialen Fläche der Tibia (Pes anserinus)",
+  "nerve": "Tibialer Anteil des Nervus ischiadicus (L5–S2)",
+  "artery": "Arteriae perforantes der Arteria profunda femoris",
+  "action": "Streckung im Hüftgelenk; Beugung im Kniegelenk; Innenrotation des Unterschenkels bei gebeugtem Knie"
+ },
+ "soleus": {
+  "name": "Musculus soleus",
+  "group": "Hintere Unterschenkelloge (oberflächlich; Triceps surae)",
+  "origin": "Hinteres Caput fibulae und obere Fibula; Linea musculi solei und Margo medialis der Tibia",
+  "insertion": "Hinterfläche des Calcaneus über die Achillessehne",
+  "nerve": "Nervus tibialis (S1, S2)",
+  "artery": "Arteria tibialis posterior, Arteria fibularis und Arteriae surales (aus der Arteria poplitea)",
+  "action": "Plantarflexion im oberen Sprunggelenk; Haltemuskel, der im Stand den Unterschenkel auf dem Fuß stabilisiert"
+ },
+ "tensor fasciae latae": {
+  "name": "Musculus tensor fasciae latae",
+  "group": "Gesäßregion",
+  "origin": "Spina iliaca anterior superior; vorderer Teil des Labium externum der Crista iliaca",
+  "insertion": "Tractus iliotibialis, der am Condylus lateralis tibiae ansetzt (Tuberculum Gerdy)",
+  "nerve": "Nervus gluteus superior (L4–S1)",
+  "artery": "Arteria glutea superior; Ramus ascendens der Arteria circumflexa femoris lateralis",
+  "action": "Abduktion, Innenrotation und Beugung des Oberschenkels; spannt den Tractus iliotibialis und stabilisiert so das gestreckte Knie"
+ },
+ "tibialis anterior": {
+  "name": "Musculus tibialis anterior",
+  "group": "Vordere Unterschenkelloge (Extensorenloge)",
+  "origin": "Condylus lateralis und obere Hälfte der Facies lateralis der Tibia; Membrana interossea cruris",
+  "insertion": "Mediale und untere Fläche des Os cuneiforme mediale; Basis des Os metatarsi I",
+  "nerve": "Nervus fibularis (peroneus) profundus (L4, L5)",
+  "artery": "Arteria tibialis anterior",
+  "action": "Dorsalextension im oberen Sprunggelenk und Supination (Inversion) des Fußes; Verspannung des medialen Längsgewölbes"
+ },
+ "tibialis posterior": {
+  "name": "Musculus tibialis posterior",
+  "group": "Hintere Unterschenkelloge (tief)",
+  "origin": "Membrana interossea cruris; hintere Tibia unterhalb der Linea musculi solei; hintere Fibula",
+  "insertion": "Tuberositas ossis navicularis; Ossa cuneiformia, Os cuboideum, Sustentaculum tali und Basen der Ossa metatarsi II–IV",
+  "nerve": "Nervus tibialis (L4, L5)",
+  "artery": "Arteria tibialis posterior und Arteria fibularis",
+  "action": "Plantarflexion im oberen Sprunggelenk und Supination (Inversion) des Fußes; Verspannung des medialen Längsgewölbes"
+ },
+ "vastus intermedius": {
+  "name": "Musculus vastus intermedius",
+  "group": "Vordere Oberschenkelloge (Quadrizeps)",
+  "origin": "Vorder- und Seitenfläche der oberen zwei Drittel des Femurschafts",
+  "insertion": "Basis patellae (Quadrizepssehne); über das Ligamentum patellae zur Tuberositas tibiae",
+  "nerve": "Nervus femoralis (L2–L4)",
+  "artery": "Arteria circumflexa femoris lateralis und Arteria profunda femoris",
+  "action": "Streckung im Kniegelenk"
+ },
+ "vastus lateralis": {
+  "name": "Musculus vastus lateralis",
+  "group": "Vordere Oberschenkelloge (Quadrizeps)",
+  "origin": "Trochanter major, obere Linea intertrochanterica und Labium laterale der Linea aspera",
+  "insertion": "Laterale Basis und lateraler Rand der Patella; über das Ligamentum patellae zur Tuberositas tibiae",
+  "nerve": "Nervus femoralis (L2–L4)",
+  "artery": "Arteria circumflexa femoris lateralis (Ramus descendens)",
+  "action": "Streckung im Kniegelenk"
+ },
+ "vastus medialis": {
+  "name": "Musculus vastus medialis",
+  "group": "Vordere Oberschenkelloge (Quadrizeps)",
+  "origin": "Untere Linea intertrochanterica, Linea spiralis, mediale Linea aspera, Linea supracondylaris medialis",
+  "insertion": "Mediale Basis und medialer Rand der Patella; über das Ligamentum patellae zur Tuberositas tibiae",
+  "nerve": "Nervus femoralis (L2–L4)",
+  "artery": "Arteria femoralis (Rami musculares und Arteria descendens genus); Arteria profunda femoris",
+  "action": "Streckung im Kniegelenk; untere schräge Fasern (VMO) halten die Patella in zentraler Führung"
+ },
+ "pectoralis major": {
+  "name": "Musculus pectoralis major",
+  "group": "Brustregion (vordere axioappendikuläre Muskeln)",
+  "origin": "Pars clavicularis: mediale Clavicula; Pars sternocostalis: Sternum, Rippenknorpel 1–6; Pars abdominalis: Aponeurose des Musculus obliquus externus",
+  "insertion": "Crista tuberculi majoris (lateraler Rand des Sulcus intertubercularis) des Humerus",
+  "nerve": "Nervus pectoralis lateralis und medialis (C5–T1)",
+  "artery": "Ramus pectoralis der Arteria thoracoacromialis",
+  "action": "Adduktion und Innenrotation des Arms; Pars clavicularis anteversiert, Pars sternocostalis retrovertiert den anteversierten Arm"
+ },
+ "coccygeus": {
+  "name": "Musculus coccygeus (Musculus ischiococcygeus)",
+  "group": "Diaphragma pelvis",
+  "origin": "Spina ischiadica und Ligamentum sacrospinale",
+  "insertion": "Seitenränder des unteren Os sacrum und des Os coccygis",
+  "nerve": "Äste der Rami anteriores von S4 und S5",
+  "artery": "Arteria glutea inferior",
+  "action": "Trägt mit dem Musculus levator ani die Beckeneingeweide; beugt das Os coccygis"
+ },
+ "superficial perineal": {
+  "name": "Musculus transversus perinei superficialis",
+  "group": "Spatium superficiale perinei",
+  "origin": "Innenfläche des Ramus ossis ischii, nahe dem Tuber ischiadicum",
+  "insertion": "Centrum tendineum perinei",
+  "nerve": "Rami perineales des Nervus pudendus (S2–S4)",
+  "artery": "Arteria perinealis (aus der Arteria pudenda interna)",
+  "action": "Fixiert und stützt das Centrum tendineum perinei und trägt so zur Stütze des Beckenbodens bei"
+ },
+ "external anal sphincter": {
+  "name": "Musculus sphincter ani externus",
+  "group": "Regio analis des Damms",
+  "origin": "Umgreift den Canalis analis; hinten am Ligamentum anococcygeum und Os coccygis befestigt",
+  "insertion": "Vorn am Centrum tendineum perinei",
+  "nerve": "Nervi anales (rectales) inferiores aus dem Nervus pudendus (S2–S4)",
+  "artery": "Arteria rectalis inferior",
+  "action": "Willkürlicher Verschluss des Analkanals (Stuhlkontinenz)"
+ },
+ "external intercostal": {
+  "name": "Musculi intercostales externi",
+  "group": "Brustwand",
+  "origin": "Unterrand der darüberliegenden Rippe (vom Tuberculum bis zur Knorpel-Knochen-Grenze)",
+  "insertion": "Oberrand der darunterliegenden Rippe; Fasern verlaufen nach vorn unten",
+  "nerve": "Nervi intercostales (T1–T11)",
+  "artery": "Arteriae intercostales posteriores und anteriores",
+  "action": "Heben die Rippen bei der Inspiration; verhindern ein Vorwölben oder Einsinken der Interkostalräume"
+ },
+ "external oblique": {
+  "name": "Musculus obliquus externus abdominis",
+  "group": "Vordere und seitliche Bauchwand",
+  "origin": "Außenflächen der 5.–12. Rippe",
+  "insertion": "Linea alba, Tuberculum pubicum und vordere Hälfte der Crista iliaca",
+  "nerve": "Nervi thoracoabdominales (T7–T11) und Nervus subcostalis (T12)",
+  "artery": "Untere Arteriae intercostales posteriores und Arteria subcostalis; Arteria epigastrica superior und inferior",
+  "action": "Bauchpresse; Rumpfbeugung; einseitig Lateralflexion zur gleichen und Rotation zur Gegenseite"
+ },
+ "iliococcygeus": {
+  "name": "Musculus iliococcygeus",
+  "group": "Diaphragma pelvis (Musculus levator ani)",
+  "origin": "Hinterer Teil des Arcus tendineus musculi levatoris ani und Spina ischiadica",
+  "insertion": "Ligamentum anococcygeum und Os coccygis",
+  "nerve": "Nervus musculi levatoris ani (S4) und Äste des Nervus pudendus",
+  "artery": "Arteria glutea inferior und Arteria pudenda interna",
+  "action": "Trägt die Beckeneingeweide und hebt den Beckenboden; widersteht Anstiegen des intraabdominellen Drucks"
+ },
+ "innermost intercostal": {
+  "name": "Musculi intercostales intimi",
+  "group": "Brustwand",
+  "origin": "Innenfläche der darüberliegenden Rippe, lateraler Teil des Interkostalraums",
+  "insertion": "Innenfläche der darunterliegenden Rippe; liegen tief (innen) zu den Interkostalgefäßen und -nerven",
+  "nerve": "Nervi intercostales",
+  "artery": "Arteriae intercostales posteriores und anteriores",
+  "action": "Wirken vermutlich mit den Musculi intercostales interni (Senkung der Rippen bei forcierter Exspiration)"
+ },
+ "internal intercostal": {
+  "name": "Musculi intercostales interni",
+  "group": "Brustwand",
+  "origin": "Boden des Sulcus costae und Rippenknorpel der darüberliegenden Rippe",
+  "insertion": "Oberrand der darunterliegenden Rippe; Fasern verlaufen nach hinten unten",
+  "nerve": "Nervi intercostales (T1–T11)",
+  "artery": "Arteriae intercostales posteriores und anteriores",
+  "action": "Senken die Rippen bei forcierter Exspiration; interchondrale Anteile helfen bei der Inspiration, die Rippen zu heben"
+ },
+ "pectoralis minor": {
+  "name": "Musculus pectoralis minor",
+  "group": "Brustregion (vordere axioappendikuläre Muskeln)",
+  "origin": "3.–5. Rippe nahe ihren Rippenknorpeln",
+  "insertion": "Medialer Rand und Oberseite des Processus coracoideus der Scapula",
+  "nerve": "Nervus pectoralis medialis (C8, T1)",
+  "artery": "Ramus pectoralis der Arteria thoracoacromialis",
+  "action": "Stabilisiert die Scapula, indem er sie nach vorn unten gegen die Brustwand zieht; hebt bei forcierter Inspiration die Rippen"
+ },
+ "pubococcygeus": {
+  "name": "Musculus pubococcygeus",
+  "group": "Diaphragma pelvis (Musculus levator ani)",
+  "origin": "Hinterfläche des Corpus ossis pubis; vorderer Teil des Arcus tendineus musculi levatoris ani",
+  "insertion": "Ligamentum anococcygeum und Os coccygis; einige Fasern zum Centrum tendineum perinei und zu Beckenorganen",
+  "nerve": "Nervus musculi levatoris ani (S4) und Äste des Nervus pudendus",
+  "artery": "Arteria glutea inferior und Arteria pudenda interna",
+  "action": "Trägt die Beckeneingeweide; trägt zur Harn- und Stuhlkontinenz bei"
+ },
+ "puborectalis": {
+  "name": "Musculus puborectalis",
+  "group": "Diaphragma pelvis (Musculus levator ani)",
+  "origin": "Hinterfläche der Corpora der Ossa pubis",
+  "insertion": "Bildet mit dem Partner der Gegenseite eine U-förmige Schlinge hinter dem anorektalen Übergang",
+  "nerve": "Nervus musculi levatoris ani (S3, S4) und Nervus analis inferior",
+  "artery": "Arteria glutea inferior, Arteria pudenda interna und Arteria rectalis inferior",
+  "action": "Erhält den anorektalen Winkel, entscheidend für die Stuhlkontinenz; erschlafft bei der Defäkation"
+ },
+ "serratus anterior": {
+  "name": "Musculus serratus anterior",
+  "group": "Vordere axioappendikuläre Muskeln (Schultergürtel)",
+  "origin": "Außenflächen der seitlichen Abschnitte der 1.–8. (oder 9.) Rippe",
+  "insertion": "Vordere (costale) Fläche des Margo medialis der Scapula",
+  "nerve": "Nervus thoracicus longus (C5–C7)",
+  "artery": "Arteria thoracica lateralis und Arteria thoracodorsalis",
+  "action": "Protraktion der Scapula und Drehung der Cavitas glenoidalis nach oben; hält sie an der Brustwand (Scapula alata bei Lähmung)"
+ },
+ "subclavius": {
+  "name": "Musculus subclavius",
+  "group": "Vordere axioappendikuläre Muskeln (Brustregion)",
+  "origin": "Knorpel-Knochen-Grenze der 1. Rippe",
+  "insertion": "Unterfläche des mittleren Drittels der Clavicula (Sulcus musculi subclavii)",
+  "nerve": "Nervus subclavius (C5, C6)",
+  "artery": "Arteria thoracoacromialis (Ramus clavicularis)",
+  "action": "Verankert und senkt die Clavicula"
+ },
+ "transversus thoracis": {
+  "name": "Musculus transversus thoracis",
+  "group": "Brustwand",
+  "origin": "Hinterfläche des unteren Sternums und Processus xiphoideus",
+  "insertion": "Innenflächen der Rippenknorpel 2–6",
+  "nerve": "Nervi intercostales (T2–T6)",
+  "artery": "Arteria thoracica interna (Rami intercostales anteriores)",
+  "action": "Schwache Senkung der Rippen und Rippenknorpel (Exspiration)"
+ },
+ "levatores costarum breves": {
+  "name": "Musculi levatores costarum breves",
+  "group": "Brustwand (tiefe Rückenmuskeln)",
+  "origin": "Spitzen der Querfortsätze von C7 und T1–T11",
+  "insertion": "Nächsttiefere Rippe, zwischen Tuberculum und Angulus costae",
+  "nerve": "Rami posteriores der Spinalnerven C8–T11",
+  "artery": "Arteriae intercostales posteriores",
+  "action": "Heben die Rippen; geringe Rolle bei Lateralflexion und Rotation der Wirbelsäule"
+ },
+ "levatores costarum longi": {
+  "name": "Musculi levatores costarum longi",
+  "group": "Brustwand (tiefe Rückenmuskeln)",
+  "origin": "Spitzen der Querfortsätze der unteren Brustwirbel (etwa T7–T10)",
+  "insertion": "Außenfläche der übernächsten Rippe, zwischen Tuberculum und Angulus costae",
+  "nerve": "Rami posteriores der Spinalnerven C8–T11",
+  "artery": "Rami dorsales der Arteriae intercostales posteriores",
+  "action": "Heben die Rippen (geringe Rolle); Streckung, Lateralflexion und Rotation der Brustwirbelsäule"
+ },
+ "abductor digiti minimi of hand": {
+  "name": "Musculus abductor digiti minimi manus",
+  "group": "Hypothenarmuskeln",
+  "origin": "Os pisiforme, Sehne des Musculus flexor carpi ulnaris und Ligamentum pisohamatum",
+  "insertion": "Ulnare Seite der Basis der Phalanx proximalis des Kleinfingers; Dorsalaponeurose",
+  "nerve": "Ramus profundus des Nervus ulnaris (C8, T1)",
+  "artery": "Ramus palmaris profundus der Arteria ulnaris",
+  "action": "Abduktion des Kleinfingers; unterstützt die Beugung in seinem Grundgelenk"
+ },
+ "deltoid": {
+  "name": "Musculus deltoideus",
+  "group": "Skapulohumerale Muskeln (Schultermuskeln)",
+  "origin": "Pars clavicularis: laterales Drittel der Clavicula; Pars acromialis: Acromion; Pars spinalis: Spina scapulae",
+  "insertion": "Tuberositas deltoidea des Humerus",
+  "nerve": "Nervus axillaris (C5, C6)",
+  "artery": "Arteria circumflexa humeri posterior; Ramus deltoideus der Arteria thoracoacromialis",
+  "action": "Pars acromialis abduziert den Arm über ~15° hinaus; Pars clavicularis anteversiert und innenrotiert; Pars spinalis retrovertiert und außenrotiert"
+ },
+ "flexor pollicis brevis": {
+  "name": "Musculus flexor pollicis brevis",
+  "group": "Thenarmuskeln",
+  "origin": "Caput superficiale: Retinaculum musculorum flexorum, Tuberculum ossis trapezii; Caput profundum: Os trapezoideum, Os capitatum",
+  "insertion": "Radiale Seite der Basis der Phalanx proximalis des Daumens (über das radiale Sesambein)",
+  "nerve": "Caput superficiale: Ramus thenaris des Nervus medianus (C8, T1); Caput profundum: Ramus profundus des Nervus ulnaris",
+  "artery": "Ramus palmaris superficialis der Arteria radialis",
+  "action": "Beugung im Daumengrundgelenk; unterstützt die Opposition"
+ },
+ "flexor digiti minimi brevis of hand": {
+  "name": "Musculus flexor digiti minimi brevis manus",
+  "group": "Hypothenarmuskeln",
+  "origin": "Hamulus ossis hamati und Retinaculum musculorum flexorum",
+  "insertion": "Ulnare Seite der Basis der Phalanx proximalis des Kleinfingers",
+  "nerve": "Ramus profundus des Nervus ulnaris (C8, T1)",
+  "artery": "Ramus palmaris profundus der Arteria ulnaris",
+  "action": "Beugung im Grundgelenk des Kleinfingers"
+ },
+ "extensor carpi ulnaris": {
+  "name": "Musculus extensor carpi ulnaris",
+  "group": "Hinterer Unterarm, oberflächliche Schicht",
+  "origin": "Epicondylus lateralis (gemeinsamer Extensorenursprung) und Margo posterior der Ulna",
+  "insertion": "Höcker an der ulnaren Seite der Basis des Os metacarpi V",
+  "nerve": "Nervus interosseus antebrachii posterior aus dem Nervus radialis (C7, C8)",
+  "artery": "Arteria interossea posterior",
+  "action": "Dorsalextension und Ulnarabduktion im Handgelenk"
+ },
+ "flexor carpi ulnaris": {
+  "name": "Musculus flexor carpi ulnaris",
+  "group": "Vorderer Unterarm, oberflächliche Schicht",
+  "origin": "Caput humerale: Epicondylus medialis; Caput ulnare: Olecranon und Margo posterior der Ulna",
+  "insertion": "Os pisiforme; über Bänder zum Hamulus ossis hamati und zur Basis des Os metacarpi V",
+  "nerve": "Nervus ulnaris (C7, C8, T1)",
+  "artery": "Arteria ulnaris (inkl. Ramus posterior der Arteria recurrens ulnaris)",
+  "action": "Palmarflexion und Ulnarabduktion im Handgelenk"
+ },
+ "pronator teres": {
+  "name": "Musculus pronator teres",
+  "group": "Vorderer Unterarm, oberflächliche Schicht",
+  "origin": "Caput humerale: Epicondylus medialis; Caput ulnare: Processus coronoideus der Ulna",
+  "insertion": "Mitte der Facies lateralis des Radius (Tuberositas pronatoria)",
+  "nerve": "Nervus medianus (C6, C7)",
+  "artery": "Ramus anterior der Arteria recurrens ulnaris; Rami musculares der Arteria radialis und ulnaris",
+  "action": "Pronation des Unterarms; unterstützt die Beugung im Ellenbogengelenk"
+ },
+ "flexor digitorum superficialis": {
+  "name": "Musculus flexor digitorum superficialis",
+  "group": "Vorderer Unterarm, mittlere Schicht",
+  "origin": "Caput humeroulnare: Epicondylus medialis, Processus coronoideus; Caput radiale: Vorderrand des Radius",
+  "insertion": "Seiten der Phalanges mediae des 2.–5. Fingers",
+  "nerve": "Nervus medianus (C7, C8, T1)",
+  "artery": "Arteria ulnaris und Arteria radialis (Rami musculares)",
+  "action": "Beugung in den Mittelgelenken des 2.–5. Fingers; unterstützt die Beugung in Grund- und Handgelenk"
+ },
+ "triceps brachii": {
+  "name": "Musculus triceps brachii",
+  "group": "Hintere Oberarmloge",
+  "origin": "Caput longum: Tuberculum infraglenoidale; Caput laterale/mediale: hinterer Humerus oberhalb/unterhalb des Sulcus nervi radialis",
+  "insertion": "Proximale Fläche des Olecranons der Ulna",
+  "nerve": "Nervus radialis (C6–C8)",
+  "artery": "Arteria profunda brachii",
+  "action": "Hauptstrecker im Ellenbogengelenk; Caput longum retrovertiert und adduziert zudem den Arm im Schultergelenk"
+ },
+ "biceps brachii": {
+  "name": "Musculus biceps brachii",
+  "group": "Vordere Oberarmloge",
+  "origin": "Caput breve: Spitze des Processus coracoideus; Caput longum: Tuberculum supraglenoidale der Scapula",
+  "insertion": "Tuberositas radii; Aponeurosis musculi bicipitis brachii zur Fascia antebrachii",
+  "nerve": "Nervus musculocutaneus (C5, C6)",
+  "artery": "Rami musculares der Arteria brachialis",
+  "action": "Supination des Unterarms und Beugung im Ellenbogengelenk; schwache Anteversion des Arms im Schultergelenk"
+ },
+ "adductor pollicis": {
+  "name": "Musculus adductor pollicis",
+  "group": "Thenarregion (Adduktorenloge)",
+  "origin": "Caput obliquum: Os capitatum, Os trapezoideum, Basen der Ossa metacarpi II–III; Caput transversum: Schaft des Os metacarpi III",
+  "insertion": "Ulnare Seite der Basis der Phalanx proximalis des Daumens (über das ulnare Sesambein)",
+  "nerve": "Ramus profundus des Nervus ulnaris (C8, T1)",
+  "artery": "Arcus palmaris profundus",
+  "action": "Adduktion des Daumens zur Handfläche hin; verleiht dem Griff Kraft"
+ },
+ "opponens digiti minimi of hand": {
+  "name": "Musculus opponens digiti minimi manus",
+  "group": "Hypothenarmuskeln",
+  "origin": "Hamulus ossis hamati und Retinaculum musculorum flexorum",
+  "insertion": "Ulnarer Rand des Os metacarpi V",
+  "nerve": "Ramus profundus des Nervus ulnaris (C8, T1)",
+  "artery": "Ramus palmaris profundus der Arteria ulnaris",
+  "action": "Zieht das Os metacarpi V nach palmar und rotiert es nach lateral, höhlt die Hand (Opposition)"
+ },
+ "abductor pollicis brevis": {
+  "name": "Musculus abductor pollicis brevis",
+  "group": "Thenarmuskeln",
+  "origin": "Retinaculum musculorum flexorum sowie Tuberculum ossis scaphoidei und Tuberculum ossis trapezii",
+  "insertion": "Radiale Seite der Basis der Phalanx proximalis des Daumens",
+  "nerve": "Ramus thenaris des Nervus medianus (C8, T1)",
+  "artery": "Ramus palmaris superficialis der Arteria radialis",
+  "action": "Abduktion des Daumens (im Sattel- und Grundgelenk); unterstützt die Opposition"
+ },
+ "abductor pollicis longus": {
+  "name": "Musculus abductor pollicis longus",
+  "group": "Hinterer Unterarm, tiefe Schicht",
+  "origin": "Hinterflächen von Ulna und Radius und Membrana interossea antebrachii",
+  "insertion": "Radiale Seite der Basis des Os metacarpi I",
+  "nerve": "Nervus interosseus antebrachii posterior aus dem Nervus radialis (C7, C8)",
+  "artery": "Arteria interossea posterior",
+  "action": "Abduktion und Extension des Daumens im Sattelgelenk; unterstützt die Radialabduktion im Handgelenk"
+ },
+ "anconeus": {
+  "name": "Musculus anconeus",
+  "group": "Hinterer Unterarm, oberflächliche Schicht",
+  "origin": "Hinterfläche des Epicondylus lateralis des Humerus",
+  "insertion": "Laterale Fläche des Olecranons und obere hintere Ulna",
+  "nerve": "Nervus radialis (C7, C8, T1), über den Ast zum Caput mediale des Musculus triceps brachii",
+  "artery": "Arteria collateralis media aus der Arteria profunda brachii; Arteria interossea recurrens",
+  "action": "Unterstützt den Musculus triceps brachii bei der Streckung im Ellenbogengelenk; stabilisiert das Ellenbogengelenk; abduziert die Ulna bei Pronation"
+ },
+ "brachialis": {
+  "name": "Musculus brachialis",
+  "group": "Vordere Oberarmloge",
+  "origin": "Distale Hälfte der Vorderfläche des Humerus",
+  "insertion": "Processus coronoideus und Tuberositas ulnae",
+  "nerve": "Nervus musculocutaneus (C5, C6); kleiner lateraler Anteil vom Nervus radialis (C7)",
+  "artery": "Rami musculares der Arteria brachialis; Arteria recurrens radialis",
+  "action": "Hauptbeuger im Ellenbogengelenk in jeder Unterarmstellung"
+ },
+ "brachioradialis": {
+  "name": "Musculus brachioradialis",
+  "group": "Hinterer Unterarm, oberflächliche (radiale) Gruppe",
+  "origin": "Proximale zwei Drittel der Crista supracondylaris lateralis des Humerus",
+  "insertion": "Laterale Fläche des distalen Radius, knapp proximal des Processus styloideus",
+  "nerve": "Nervus radialis (C5, C6)",
+  "artery": "Arteria recurrens radialis",
+  "action": "Beugung im Ellenbogengelenk, am stärksten in Mittelstellung; führt den Unterarm in Mittelstellung zwischen Pro- und Supination"
+ },
+ "coracobrachialis": {
+  "name": "Musculus coracobrachialis",
+  "group": "Vordere Oberarmloge",
+  "origin": "Spitze des Processus coracoideus der Scapula",
+  "insertion": "Mittleres Drittel der medialen Fläche des Humerus",
+  "nerve": "Nervus musculocutaneus (C5–C7)",
+  "artery": "Rami musculares der Arteria brachialis",
+  "action": "Anteversion und Adduktion des Arms im Schultergelenk"
+ },
+ "extensor carpi radialis brevis": {
+  "name": "Musculus extensor carpi radialis brevis",
+  "group": "Hinterer Unterarm, oberflächliche Schicht",
+  "origin": "Epicondylus lateralis des Humerus (gemeinsamer Extensorenursprung)",
+  "insertion": "Dorsalfläche der Basis des Os metacarpi III",
+  "nerve": "Ramus profundus des Nervus radialis (C7, C8)",
+  "artery": "Arteria radialis (inkl. Arteria recurrens radialis)",
+  "action": "Dorsalextension und Radialabduktion im Handgelenk"
+ },
+ "extensor carpi radialis longus": {
+  "name": "Musculus extensor carpi radialis longus",
+  "group": "Hinterer Unterarm, oberflächliche Schicht",
+  "origin": "Distales Drittel der Crista supracondylaris lateralis des Humerus",
+  "insertion": "Dorsalfläche der Basis des Os metacarpi II",
+  "nerve": "Nervus radialis (C6, C7)",
+  "artery": "Arteria radialis (inkl. Arteria recurrens radialis)",
+  "action": "Dorsalextension und Radialabduktion im Handgelenk; schwacher Beuger im Ellenbogengelenk"
+ },
+ "extensor digiti minimi": {
+  "name": "Musculus extensor digiti minimi",
+  "group": "Hinterer Unterarm, oberflächliche Schicht",
+  "origin": "Epicondylus lateralis des Humerus (gemeinsamer Extensorenursprung)",
+  "insertion": "Dorsalaponeurose des Kleinfingers, zur Phalanx media und distalis",
+  "nerve": "Nervus interosseus antebrachii posterior aus dem Nervus radialis (C7, C8)",
+  "artery": "Arteria interossea posterior",
+  "action": "Streckung des Kleinfingers im Grund- und in den Interphalangealgelenken; unterstützt die Dorsalextension im Handgelenk"
+ },
+ "extensor digitorum": {
+  "name": "Musculus extensor digitorum",
+  "group": "Hinterer Unterarm, oberflächliche Schicht",
+  "origin": "Epicondylus lateralis des Humerus (gemeinsamer Extensorenursprung)",
+  "insertion": "Dorsalaponeurosen des 2.–5. Fingers, zur Phalanx media und distalis",
+  "nerve": "Nervus interosseus antebrachii posterior aus dem Nervus radialis (C7, C8)",
+  "artery": "Arteria interossea posterior",
+  "action": "Streckung des 2.–5. Fingers v. a. in den Grundgelenken; unterstützt die Dorsalextension im Handgelenk"
+ },
+ "extensor indicis": {
+  "name": "Musculus extensor indicis",
+  "group": "Hinterer Unterarm, tiefe Schicht",
+  "origin": "Hinterfläche des distalen Drittels der Ulna und Membrana interossea antebrachii",
+  "insertion": "Dorsalaponeurose des Zeigefingers",
+  "nerve": "Nervus interosseus antebrachii posterior aus dem Nervus radialis (C7, C8)",
+  "artery": "Arteria interossea posterior",
+  "action": "Unabhängige Streckung des Zeigefingers; unterstützt die Dorsalextension im Handgelenk"
+ },
+ "extensor pollicis brevis": {
+  "name": "Musculus extensor pollicis brevis",
+  "group": "Hinterer Unterarm, tiefe Schicht",
+  "origin": "Hinterfläche des distalen Drittels des Radius und Membrana interossea antebrachii",
+  "insertion": "Dorsalfläche der Basis der Phalanx proximalis des Daumens",
+  "nerve": "Nervus interosseus antebrachii posterior aus dem Nervus radialis (C7, C8)",
+  "artery": "Arteria interossea posterior",
+  "action": "Streckung des Daumens im Grund- und Sattelgelenk"
+ },
+ "extensor pollicis longus": {
+  "name": "Musculus extensor pollicis longus",
+  "group": "Hinterer Unterarm, tiefe Schicht",
+  "origin": "Hinterfläche des mittleren Drittels der Ulna und Membrana interossea antebrachii",
+  "insertion": "Dorsalfläche der Basis der Phalanx distalis des Daumens",
+  "nerve": "Nervus interosseus antebrachii posterior aus dem Nervus radialis (C7, C8)",
+  "artery": "Arteria interossea posterior",
+  "action": "Streckung des Daumens in allen seinen Gelenken (End-, Grund- und Sattelgelenk)"
+ },
+ "flexor carpi radialis": {
+  "name": "Musculus flexor carpi radialis",
+  "group": "Vorderer Unterarm, oberflächliche Schicht",
+  "origin": "Epicondylus medialis des Humerus (gemeinsamer Flexorenursprung)",
+  "insertion": "Basis des Os metacarpi II (kleiner Zipfel zum Os metacarpi III)",
+  "nerve": "Nervus medianus (C6, C7)",
+  "artery": "Rami musculares der Arteria radialis",
+  "action": "Palmarflexion und Radialabduktion im Handgelenk"
+ },
+ "flexor digitorum profundus": {
+  "name": "Musculus flexor digitorum profundus",
+  "group": "Vorderer Unterarm, tiefe Schicht",
+  "origin": "Proximale drei Viertel der medialen und vorderen Ulna; Membrana interossea antebrachii",
+  "insertion": "Palmare Basen der Phalanges distales des 2.–5. Fingers",
+  "nerve": "Ulnarer Teil: Nervus ulnaris (C8, T1); radialer Teil: Nervus interosseus antebrachii anterior aus dem Nervus medianus (C8, T1)",
+  "artery": "Arteria interossea anterior; Arteria ulnaris",
+  "action": "Beugung in den Endgelenken des 2.–5. Fingers; unterstützt die Beugung in Mittel-, Grund- und Handgelenk"
+ },
+ "flexor pollicis longus": {
+  "name": "Musculus flexor pollicis longus",
+  "group": "Vorderer Unterarm, tiefe Schicht",
+  "origin": "Vorderfläche des Radius und angrenzende Membrana interossea antebrachii",
+  "insertion": "Palmare Basis der Phalanx distalis des Daumens",
+  "nerve": "Nervus interosseus antebrachii anterior aus dem Nervus medianus (C7, C8)",
+  "artery": "Arteria interossea anterior",
+  "action": "Beugung des Daumens, v. a. im Interphalangealgelenk"
+ },
+ "infraspinatus": {
+  "name": "Musculus infraspinatus",
+  "group": "Rotatorenmanschette",
+  "origin": "Fossa infraspinata der Scapula",
+  "insertion": "Tuberculum majus des Humerus (mittlere Facette)",
+  "nerve": "Nervus suprascapularis (C5, C6)",
+  "artery": "Arteria suprascapularis; Arteria circumflexa scapulae",
+  "action": "Außenrotation des Arms; stabilisiert den Humeruskopf in der Cavitas glenoidalis"
+ },
+ "opponens pollicis": {
+  "name": "Musculus opponens pollicis",
+  "group": "Thenarmuskeln",
+  "origin": "Retinaculum musculorum flexorum und Tuberculum ossis trapezii",
+  "insertion": "Radialer Rand des Os metacarpi I",
+  "nerve": "Ramus thenaris des Nervus medianus (C8, T1)",
+  "artery": "Ramus palmaris superficialis der Arteria radialis",
+  "action": "Opposition des Daumens: Beugung und Innenrotation des Os metacarpi I im Sattelgelenk"
+ },
+ "palmaris longus": {
+  "name": "Musculus palmaris longus",
+  "group": "Vorderer Unterarm, oberflächliche Schicht",
+  "origin": "Epicondylus medialis des Humerus (gemeinsamer Flexorenursprung)",
+  "insertion": "Distale Hälfte des Retinaculum musculorum flexorum und Spitze der Aponeurosis palmaris",
+  "nerve": "Nervus medianus (C7, C8)",
+  "artery": "Rami musculares der Arteria ulnaris (Ramus anterior der Arteria recurrens ulnaris)",
+  "action": "Palmarflexion im Handgelenk; spannt die Aponeurosis palmaris"
+ },
+ "pronator quadratus": {
+  "name": "Musculus pronator quadratus",
+  "group": "Vorderer Unterarm, tiefe Schicht",
+  "origin": "Distales Viertel der Vorderfläche der Ulna",
+  "insertion": "Distales Viertel der Vorderfläche des Radius",
+  "nerve": "Nervus interosseus antebrachii anterior aus dem Nervus medianus (C8, T1)",
+  "artery": "Arteria interossea anterior",
+  "action": "Hauptpronator des Unterarms; hält distalen Radius und distale Ulna zusammen"
+ },
+ "subscapularis": {
+  "name": "Musculus subscapularis",
+  "group": "Rotatorenmanschette",
+  "origin": "Fossa subscapularis der Scapula",
+  "insertion": "Tuberculum minus des Humerus",
+  "nerve": "Nervus subscapularis superior und inferior (C5–C7)",
+  "artery": "Arteria subscapularis",
+  "action": "Innenrotation und Adduktion des Arms; stabilisiert den Humeruskopf in der Cavitas glenoidalis"
+ },
+ "supinator": {
+  "name": "Musculus supinator",
+  "group": "Hinterer Unterarm, tiefe Schicht",
+  "origin": "Epicondylus lateralis, Ligamentum collaterale radiale und Ligamentum anulare radii, Crista musculi supinatoris der Ulna",
+  "insertion": "Laterale, hintere und vordere Fläche des proximalen Drittels des Radius",
+  "nerve": "Ramus profundus des Nervus radialis (C5, C6)",
+  "artery": "Arteria recurrens radialis; Arteria interossea recurrens",
+  "action": "Supination des Unterarms (Hauptsupinator bei gestrecktem Ellenbogen)"
+ },
+ "supraspinatus": {
+  "name": "Musculus supraspinatus",
+  "group": "Rotatorenmanschette",
+  "origin": "Fossa supraspinata der Scapula",
+  "insertion": "Tuberculum majus des Humerus (obere Facette)",
+  "nerve": "Nervus suprascapularis (C5, C6)",
+  "artery": "Arteria suprascapularis",
+  "action": "Leitet die Abduktion des Arms ein (erste ~15°); stabilisiert den Humeruskopf in der Cavitas glenoidalis"
+ },
+ "teres major": {
+  "name": "Musculus teres major",
+  "group": "Skapulohumerale Muskeln (Schultermuskeln)",
+  "origin": "Hinterfläche des Angulus inferior der Scapula",
+  "insertion": "Crista tuberculi minoris (medialer Rand des Sulcus intertubercularis) des Humerus",
+  "nerve": "Nervus subscapularis inferior (C5, C6)",
+  "artery": "Arteria thoracodorsalis und Arteria circumflexa scapulae",
+  "action": "Adduktion, Innenrotation und Retroversion des Arms"
+ },
+ "teres minor": {
+  "name": "Musculus teres minor",
+  "group": "Rotatorenmanschette",
+  "origin": "Mittlerer Teil des Margo lateralis der Scapula",
+  "insertion": "Tuberculum majus des Humerus (untere Facette)",
+  "nerve": "Nervus axillaris (C5, C6)",
+  "artery": "Arteria circumflexa scapulae; Arteria circumflexa humeri posterior",
+  "action": "Außenrotation des Arms; stabilisiert den Humeruskopf in der Cavitas glenoidalis"
+ },
+ "dorsal interossei of hand": {
+  "name": "Musculi interossei dorsales manus",
+  "group": "Musculi interossei der Hand (4 Muskeln)",
+  "origin": "Je zwei Köpfe, von einander zugewandten Seiten der Ossa metacarpi I–V",
+  "insertion": "Basen der Phalanges proximales und Dorsalaponeurosen von Zeige-, Mittel- (beidseits) und Ringfinger",
+  "nerve": "Ramus profundus des Nervus ulnaris (C8, T1)",
+  "artery": "Arteriae metacarpales dorsales und palmares (Arcus palmaris profundus)",
+  "action": "Abduktion von Zeige-, Mittel- und Ringfinger von der Mittelfingerachse; Beugung in den Grund-, Streckung in den Interphalangealgelenken"
+ },
+ "lumbricals of hand": {
+  "name": "Musculi lumbricales manus",
+  "group": "Kurze Handmuskeln",
+  "origin": "Sehnen des Musculus flexor digitorum profundus in der Hohlhand (1.–2. einfach, 3.–4. doppelt gefiedert)",
+  "insertion": "Radiale Seite der Dorsalaponeurosen des 2.–5. Fingers",
+  "nerve": "1. und 2.: Nervus medianus; 3. und 4.: Ramus profundus des Nervus ulnaris (C8, T1)",
+  "artery": "Arcus palmaris superficialis und profundus (Arteriae digitales palmares communes/propriae und Arteriae metacarpales palmares)",
+  "action": "Beugung in den Fingergrundgelenken und Streckung in den Interphalangealgelenken des 2.–5. Fingers"
+ },
+ "palmar interossei of hand": {
+  "name": "Musculi interossei palmares",
+  "group": "Kurze Handmuskeln",
+  "origin": "Palmarflächen der Ossa metacarpi II, IV und V (dem Mittelfinger zugewandte Seite)",
+  "insertion": "Dorsalaponeurosen und Basen der Phalanges proximales des 2., 4. und 5. Fingers",
+  "nerve": "Ramus profundus des Nervus ulnaris (C8, T1)",
+  "artery": "Arteriae metacarpales palmares aus dem Arcus palmaris profundus",
+  "action": "Adduktion des 2., 4. und 5. Fingers zum Mittelfinger hin; unterstützen die Musculi lumbricales bei Beugung in den Grund- und Streckung in den Interphalangealgelenken"
+ },
+ "trapezius": {
+  "name": "Musculus trapezius",
+  "group": "Oberflächliche Rückenmuskeln (Schulterblattmuskeln)",
+  "origin": "Linea nuchae superior, Protuberantia occipitalis externa, Ligamentum nuchae, Dornfortsätze C7–T12",
+  "insertion": "Laterales Drittel der Clavicula, Acromion und Spina scapulae",
+  "nerve": "Nervus accessorius (Hirnnerv XI); C3, C4 (Propriozeption)",
+  "artery": "Arteria transversa cervicis (Ramus superficialis); auch Arteria dorsalis scapulae und Arteriae intercostales posteriores",
+  "action": "Pars descendens hebt die Scapula; Pars transversa retrahiert; Pars ascendens senkt; gemeinsam drehen sie die Cavitas glenoidalis nach oben"
+ },
+ "lumbar rotator": {
+  "name": "Musculi rotatores lumborum",
+  "group": "Transversospinales System (tiefe Rückenmuskeln)",
+  "origin": "Processus mammillares/costales der Lendenwirbel",
+  "insertion": "Lamina/Basis des Dornfortsatzes des 1–2 Segmente höher gelegenen Wirbels",
+  "nerve": "Rami mediales der Rami posteriores der Spinalnerven",
+  "artery": "Arteriae lumbales",
+  "action": "Stabilisieren die Wirbel; unterstützen Streckung und Rotation zur Gegenseite; Propriozeption"
+ },
+ "cervical rotator": {
+  "name": "Musculi rotatores cervicis",
+  "group": "Transversospinales System (tiefe Rückenmuskeln)",
+  "origin": "Querfortsätze der Halswirbel",
+  "insertion": "Lamina/Basis des Dornfortsatzes des 1–2 Segmente höher gelegenen Wirbels",
+  "nerve": "Rami mediales der Rami posteriores der Spinalnerven",
+  "artery": "Arteria vertebralis und Arteria cervicalis profunda",
+  "action": "Stabilisieren die Wirbel; unterstützen Streckung und Rotation zur Gegenseite; Propriozeption"
+ },
+ "thoracic rotator": {
+  "name": "Musculi rotatores thoracis",
+  "group": "Transversospinales System (tiefe Rückenmuskeln)",
+  "origin": "Querfortsätze der Brustwirbel",
+  "insertion": "Lamina/Basis des Dornfortsatzes des 1–2 Segmente höher gelegenen Wirbels",
+  "nerve": "Rami mediales der Rami posteriores der Spinalnerven",
+  "artery": "Arteriae intercostales posteriores",
+  "action": "Stabilisieren die Wirbel; unterstützen Streckung und Rotation zur Gegenseite; Propriozeption"
+ },
+ "iliocostalis cervicis": {
+  "name": "Musculus iliocostalis cervicis",
+  "group": "Musculus erector spinae (tiefe Rückenmuskeln)",
+  "origin": "Anguli costae der 3.–6. Rippe",
+  "insertion": "Tubercula posteriora der Querfortsätze von C4–C6",
+  "nerve": "Rami laterales der Rami posteriores der Spinalnerven (untere zervikale, obere thorakale)",
+  "artery": "Arteria cervicalis profunda und Arteriae intercostales posteriores",
+  "action": "Streckung und Lateralflexion der Halswirbelsäule"
+ },
+ "iliocostalis lumborum": {
+  "name": "Musculus iliocostalis lumborum",
+  "group": "Musculus erector spinae (tiefe Rückenmuskeln)",
+  "origin": "Gemeinsame Ursprungssehne des Musculus erector spinae: Crista iliaca, hinteres Os sacrum, lumbale Dornfortsätze",
+  "insertion": "Unterränder der Anguli costae der unteren 6 Rippen",
+  "nerve": "Rami laterales der Rami posteriores der Spinalnerven (untere thorakale, lumbale)",
+  "artery": "Arteriae lumbales, Arteria subcostalis und untere Arteriae intercostales posteriores",
+  "action": "Streckung und Lateralflexion der Lendenwirbelsäule; senkt die unteren Rippen"
+ },
+ "iliocostalis thoracis": {
+  "name": "Musculus iliocostalis thoracis",
+  "group": "Musculus erector spinae (tiefe Rückenmuskeln)",
+  "origin": "Oberränder der Anguli costae der unteren 6 Rippen",
+  "insertion": "Anguli costae der oberen 6 Rippen und Querfortsatz von C7",
+  "nerve": "Rami laterales der Rami posteriores der Spinalnerven (thorakal)",
+  "artery": "Arteriae intercostales posteriores",
+  "action": "Streckung und Lateralflexion der Brustwirbelsäule"
+ },
+ "levator scapulae": {
+  "name": "Musculus levator scapulae",
+  "group": "Oberflächliche Rückenmuskeln (Schulterblattmuskeln)",
+  "origin": "Tubercula posteriora der Querfortsätze von C1–C4",
+  "insertion": "Margo medialis der Scapula, vom Angulus superior bis zur Wurzel der Spina scapulae",
+  "nerve": "Nervus dorsalis scapulae (C5) und Zervikalnerven (C3, C4)",
+  "artery": "Arteria dorsalis scapulae und Arteria transversa cervicis",
+  "action": "Hebt die Scapula und dreht die Cavitas glenoidalis nach unten; bei fixierter Scapula Lateralflexion des Halses"
+ },
+ "longissimus capitis": {
+  "name": "Musculus longissimus capitis",
+  "group": "Musculus erector spinae (tiefe Rückenmuskeln)",
+  "origin": "Querfortsätze von T1–T5 und Gelenkfortsätze von C4–C7",
+  "insertion": "Hinterrand des Processus mastoideus",
+  "nerve": "Rami laterales der Rami posteriores der Spinalnerven (mittlere und untere zervikale)",
+  "artery": "Arteria occipitalis und Arteria cervicalis profunda",
+  "action": "Streckung des Kopfes; Lateralflexion und Drehung des Gesichts zur gleichen Seite"
+ },
+ "longissimus cervicis": {
+  "name": "Musculus longissimus cervicis",
+  "group": "Musculus erector spinae (tiefe Rückenmuskeln)",
+  "origin": "Querfortsätze von T1–T5",
+  "insertion": "Tubercula posteriora der Querfortsätze von C2–C6",
+  "nerve": "Rami laterales der Rami posteriores der Spinalnerven (untere zervikale, obere thorakale)",
+  "artery": "Arteria cervicalis profunda und obere Arteriae intercostales posteriores",
+  "action": "Streckung und Lateralflexion der Halswirbelsäule"
+ },
+ "longissimus thoracis": {
+  "name": "Musculus longissimus thoracis",
+  "group": "Musculus erector spinae (tiefe Rückenmuskeln)",
+  "origin": "Gemeinsame Ursprungssehne des Musculus erector spinae (Os sacrum, Crista iliaca, lumbale Dornfortsätze); Processus costales der Lendenwirbel",
+  "insertion": "Querfortsätze aller Brustwirbel und untere 9–10 Rippen (zwischen Tuberculum und Angulus costae)",
+  "nerve": "Rami laterales der Rami posteriores der Spinalnerven (thorakal, lumbal)",
+  "artery": "Arteriae intercostales posteriores, Arteria subcostalis und Arteriae lumbales",
+  "action": "Streckung und Lateralflexion der Wirbelsäule; senkt die Rippen"
+ },
+ "rhomboid major": {
+  "name": "Musculus rhomboideus major",
+  "group": "Oberflächliche Rückenmuskeln (Schulterblattmuskeln)",
+  "origin": "Dornfortsätze von T2–T5",
+  "insertion": "Margo medialis der Scapula, von der Wurzel der Spina scapulae bis zum Angulus inferior",
+  "nerve": "Nervus dorsalis scapulae (C4, C5)",
+  "artery": "Arteria dorsalis scapulae",
+  "action": "Retraktion der Scapula und Drehung der Cavitas glenoidalis nach unten; fixiert die Scapula an der Brustwand"
+ },
+ "rhomboid minor": {
+  "name": "Musculus rhomboideus minor",
+  "group": "Oberflächliche Rückenmuskeln (Schulterblattmuskeln)",
+  "origin": "Ligamentum nuchae und Dornfortsätze von C7–T1",
+  "insertion": "Margo medialis der Scapula in Höhe der Wurzel der Spina scapulae",
+  "nerve": "Nervus dorsalis scapulae (C4, C5)",
+  "artery": "Arteria dorsalis scapulae",
+  "action": "Retraktion der Scapula und Drehung der Cavitas glenoidalis nach unten; fixiert die Scapula an der Brustwand"
+ },
+ "semispinalis capitis": {
+  "name": "Musculus semispinalis capitis",
+  "group": "Transversospinales System (tiefe Rückenmuskeln)",
+  "origin": "Querfortsätze von C7–T6 und Gelenkfortsätze von C4–C6",
+  "insertion": "Os occipitale zwischen Linea nuchae superior und inferior (medialer Teil)",
+  "nerve": "Rami posteriores der zervikalen Spinalnerven (inkl. Nervus occipitalis major)",
+  "artery": "Arteria occipitalis und Arteria cervicalis profunda",
+  "action": "Streckung des Kopfes; dreht das Gesicht leicht zur Gegenseite"
+ },
+ "semispinalis cervicis": {
+  "name": "Musculus semispinalis cervicis",
+  "group": "Transversospinales System (tiefe Rückenmuskeln)",
+  "origin": "Querfortsätze von T1–T6",
+  "insertion": "Dornfortsätze von C2–C5 (v. a. Axis)",
+  "nerve": "Rami mediales der Rami posteriores der zervikalen und thorakalen Spinalnerven",
+  "artery": "Arteria cervicalis profunda und Arteria vertebralis",
+  "action": "Streckung der Halswirbelsäule und Rotation zur Gegenseite"
+ },
+ "semispinalis thoracis": {
+  "name": "Musculus semispinalis thoracis",
+  "group": "Transversospinales System (tiefe Rückenmuskeln)",
+  "origin": "Querfortsätze von T6–T10",
+  "insertion": "Dornfortsätze von C6–T4",
+  "nerve": "Rami mediales der Rami posteriores der thorakalen Spinalnerven",
+  "artery": "Arteriae intercostales posteriores",
+  "action": "Streckung der Brustwirbelsäule und Rotation zur Gegenseite"
+ },
+ "serratus posterior inferior": {
+  "name": "Musculus serratus posterior inferior",
+  "group": "Intermediäre Rückenmuskeln",
+  "origin": "Dornfortsätze von T11–L2 (über die Fascia thoracolumbalis)",
+  "insertion": "Unterränder der 9.–12. Rippe, lateral ihrer Anguli costae",
+  "nerve": "Rami anteriores von T9–T12 (untere Nervi intercostales und Nervus subcostalis)",
+  "artery": "Untere Arteriae intercostales posteriores und Arteria subcostalis",
+  "action": "Senkt die unteren Rippen (klassisch Hilfe bei forcierter Exspiration); evtl. v. a. propriozeptiv"
+ },
+ "serratus posterior superior": {
+  "name": "Musculus serratus posterior superior",
+  "group": "Intermediäre Rückenmuskeln",
+  "origin": "Ligamentum nuchae und Dornfortsätze von C7–T3",
+  "insertion": "Oberränder der 2.–5. Rippe, lateral ihrer Anguli costae",
+  "nerve": "Rami anteriores von T2–T5 (2.–5. Nervus intercostalis)",
+  "artery": "Obere Arteriae intercostales posteriores",
+  "action": "Hebt die oberen Rippen (klassisch Hilfe bei der Inspiration); evtl. v. a. propriozeptiv"
+ },
+ "spinalis": {
+  "name": "Musculus spinalis",
+  "group": "Musculus erector spinae (tiefe Rückenmuskeln)",
+  "origin": "Dornfortsätze von T11–L2 (thoracis); Ligamentum nuchae und C7–T2 (cervicis)",
+  "insertion": "Dornfortsätze der oberen Brustwirbel und des Axis; Pars capitis zum Os occipitale",
+  "nerve": "Rami posteriores der Spinalnerven",
+  "artery": "Arteriae intercostales posteriores, Arteria cervicalis profunda und Arteriae lumbales",
+  "action": "Streckung der Wirbelsäule (und des Kopfes); schwache Lateralflexion"
+ },
+ "spinalis thoracis": {
+  "name": "Musculus spinalis thoracis",
+  "group": "Musculus erector spinae (tiefe Rückenmuskeln)",
+  "origin": "Dornfortsätze von T11–L2",
+  "insertion": "Dornfortsätze der oberen Brustwirbel (T1–T8)",
+  "nerve": "Rami posteriores der thorakalen Spinalnerven",
+  "artery": "Arteriae intercostales posteriores",
+  "action": "Streckung der Brustwirbelsäule"
+ },
+ "splenius capitis": {
+  "name": "Musculus splenius capitis",
+  "group": "Spinotransversales System (tiefe Rückenmuskeln, oberflächliche Schicht)",
+  "origin": "Untere Hälfte des Ligamentum nuchae und Dornfortsätze von C7–T3",
+  "insertion": "Processus mastoideus und laterales Drittel der Linea nuchae superior",
+  "nerve": "Rami laterales der Rami posteriores der mittleren zervikalen Spinalnerven",
+  "artery": "Arteria occipitalis (Hauptversorgung); Arteria cervicalis profunda",
+  "action": "Beidseitig Streckung von Kopf und Hals; einseitig Lateralflexion und Drehung des Gesichts zur gleichen Seite"
+ },
+ "splenius cervicis": {
+  "name": "Musculus splenius cervicis",
+  "group": "Spinotransversales System (tiefe Rückenmuskeln, oberflächliche Schicht)",
+  "origin": "Dornfortsätze von T3–T6",
+  "insertion": "Tubercula posteriora der Querfortsätze von C1–C3",
+  "nerve": "Rami laterales der Rami posteriores der unteren zervikalen Spinalnerven",
+  "artery": "Arteria cervicalis profunda und Arteria occipitalis",
+  "action": "Beidseitig Streckung des Halses; einseitig Lateralflexion und Rotation des Halses zur gleichen Seite"
+ },
+ "lateral lumbar intertransversarius": {
+  "name": "Musculi intertransversarii laterales lumborum",
+  "group": "Tiefe segmentale Rückenmuskeln",
+  "origin": "Processus costalis eines Lendenwirbels",
+  "insertion": "Processus costalis des darüberliegenden Wirbels",
+  "nerve": "Rami anteriores der lumbalen Spinalnerven",
+  "artery": "Arteriae lumbales",
+  "action": "Lateralflexion der Lendenwirbelsäule; stabilisieren benachbarte Wirbel"
+ },
+ "medial lumbar intertransversarius": {
+  "name": "Musculi intertransversarii mediales lumborum",
+  "group": "Tiefe segmentale Rückenmuskeln",
+  "origin": "Processus mammillaris eines Lendenwirbels",
+  "insertion": "Processus accessorius des darüberliegenden Wirbels",
+  "nerve": "Rami mediales der Rami posteriores der Spinalnerven",
+  "artery": "Arteriae lumbales",
+  "action": "Lateralflexion der Lendenwirbelsäule; stabilisieren benachbarte Wirbel"
+ },
+ "anterior cervical intertransversarii": {
+  "name": "Musculi intertransversarii anteriores cervicis",
+  "group": "Tiefe segmentale Rückenmuskeln",
+  "origin": "Tuberculum anterius eines zervikalen Querfortsatzes",
+  "insertion": "Tuberculum anterius des darüberliegenden Querfortsatzes",
+  "nerve": "Rami anteriores der zervikalen Spinalnerven",
+  "artery": "Arteria vertebralis (und Arteria cervicalis ascendens)",
+  "action": "Lateralflexion der Halswirbelsäule; stabilisieren benachbarte Wirbel"
+ },
+ "interspinales lumborum": {
+  "name": "Musculi interspinales lumborum",
+  "group": "Tiefe segmentale Rückenmuskeln",
+  "origin": "Oberseite des Dornfortsatzes eines Lendenwirbels",
+  "insertion": "Unterseite des Dornfortsatzes des darüberliegenden Wirbels",
+  "nerve": "Rami mediales der Rami posteriores der Spinalnerven",
+  "artery": "Arteriae lumbales",
+  "action": "Streckung der Lendenwirbelsäule; stabilisieren und liefern propriozeptive Rückmeldung"
+ },
+ "interspinalis thoracis": {
+  "name": "Musculi interspinales thoracis",
+  "group": "Tiefe segmentale Rückenmuskeln",
+  "origin": "Dornfortsätze oberer (T2) und unterer (T12) Brustwirbel",
+  "insertion": "Dornfortsatz des darüberliegenden Wirbels (T1; T11)",
+  "nerve": "Rami mediales der Rami posteriores der Spinalnerven",
+  "artery": "Arteriae intercostales posteriores",
+  "action": "Streckung der Brustwirbelsäule; stabilisieren und liefern propriozeptive Rückmeldung"
+ },
+ "interspinales cervicis": {
+  "name": "Musculi interspinales cervicis",
+  "group": "Tiefe segmentale Rückenmuskeln",
+  "origin": "Dornfortsätze von C3–T1",
+  "insertion": "Dornfortsatz des darüberliegenden Wirbels (Axis bis C7)",
+  "nerve": "Rami mediales der Rami posteriores der Spinalnerven",
+  "artery": "Arteria cervicalis profunda und Arteria vertebralis",
+  "action": "Streckung der Halswirbelsäule; stabilisieren und liefern propriozeptive Rückmeldung"
+ },
+ "posterior cervical intertransversarii": {
+  "name": "Musculi intertransversarii posteriores cervicis",
+  "group": "Tiefe segmentale Rückenmuskeln",
+  "origin": "Tuberculum posterius eines zervikalen Querfortsatzes",
+  "insertion": "Tuberculum posterius des darüberliegenden Querfortsatzes",
+  "nerve": "Rami posteriores der zervikalen Spinalnerven (laterale Anteile teils von Rami anteriores)",
+  "artery": "Arteria vertebralis und Arteria cervicalis profunda",
+  "action": "Lateralflexion der Halswirbelsäule; stabilisieren benachbarte Wirbel"
+ },
+ "digastric": {
+  "name": "Musculus digastricus",
+  "group": "Suprahyale Muskeln",
+  "origin": "Venter posterior: Incisura mastoidea des Os temporale; Venter anterior: Fossa digastrica der Mandibula",
+  "insertion": "Zwischensehne, durch eine Bindegewebsschlinge an Corpus und Cornu majus des Os hyoideum fixiert",
+  "nerve": "Venter anterior: Nervus mylohyoideus (Hirnnerv V3); Venter posterior: Nervus facialis (Hirnnerv VII)",
+  "artery": "Venter anterior: Arteria submentalis; Venter posterior: Arteria occipitalis und Arteria auricularis posterior",
+  "action": "Senkt die Mandibula (Mundöffnung); hebt und stabilisiert das Os hyoideum beim Schlucken und Sprechen"
+ },
+ "longus colli": {
+  "name": "Musculus longus colli",
+  "group": "Prävertebrale Muskeln",
+  "origin": "Wirbelkörper von C5–T3 und Tubercula anteriora der Querfortsätze von C3–C5 (drei Anteile)",
+  "insertion": "Tuberculum anterius atlantis, Wirbelkörper von C2–C4, Querfortsätze von C5–C6",
+  "nerve": "Rami anteriores von C2–C6",
+  "artery": "Arteria vertebralis, Arteria thyroidea inferior und Arteria cervicalis ascendens",
+  "action": "Beugung der Halswirbelsäule; schräge Anteile unterstützen Lateralflexion und Rotation"
+ },
+ "platysma": {
+  "name": "Platysma",
+  "group": "Mimische Muskulatur (Hals)",
+  "origin": "Oberflächliche Faszie über dem oberen Musculus pectoralis major und dem Musculus deltoideus",
+  "insertion": "Unterrand der Mandibula, Haut des unteren Gesichts und Mundwinkel (Modiolus)",
+  "nerve": "Ramus colli des Nervus facialis (Hirnnerv VII)",
+  "artery": "Arteria submentalis aus der Arteria facialis und Arteria suprascapularis",
+  "action": "Spannt die Halshaut; zieht die Mundwinkel nach unten; hilft, die Mandibula zu senken"
+ },
+ "geniohyoid": {
+  "name": "Musculus geniohyoideus",
+  "group": "Suprahyale Muskeln",
+  "origin": "Spina mentalis inferior (Spina geni inferior) der Mandibula",
+  "insertion": "Vorderfläche des Corpus ossis hyoidei",
+  "nerve": "C1-Fasern, die mit dem Nervus hypoglossus (Hirnnerv XII) verlaufen",
+  "artery": "Arteria lingualis (Arteria sublingualis)",
+  "action": "Zieht das Os hyoideum nach vorn oben und verkürzt den Mundboden; senkt bei fixiertem Os hyoideum die Mandibula"
+ },
+ "longus capitis": {
+  "name": "Musculus longus capitis",
+  "group": "Prävertebrale Muskeln",
+  "origin": "Tubercula anteriora der Querfortsätze von C3–C6",
+  "insertion": "Pars basilaris des Os occipitale",
+  "nerve": "Rami anteriores von C1–C3",
+  "artery": "Arteria cervicalis ascendens, Arteria pharyngea ascendens und Arteria vertebralis",
+  "action": "Beugung des Kopfes gegen den Hals und der oberen Halswirbelsäule"
+ },
+ "mylohyoid": {
+  "name": "Musculus mylohyoideus",
+  "group": "Suprahyale Muskeln",
+  "origin": "Linea mylohyoidea der Mandibula",
+  "insertion": "Mediane Raphe mylohyoidea und Corpus ossis hyoidei",
+  "nerve": "Nervus mylohyoideus (aus dem Nervus alveolaris inferior, Hirnnerv V3)",
+  "artery": "Ramus mylohyoideus der Arteria alveolaris inferior; Arteria submentalis",
+  "action": "Bildet den Mundboden; hebt beim Schlucken Os hyoideum, Mundboden und Zunge; senkt die Mandibula"
+ },
+ "obliquus capitis inferior": {
+  "name": "Musculus obliquus capitis inferior",
+  "group": "Subokzipitale Muskeln (kurze Nackenmuskeln)",
+  "origin": "Dornfortsatz des Axis",
+  "insertion": "Querfortsatz des Atlas",
+  "nerve": "Nervus suboccipitalis (Ramus posterior von C1)",
+  "artery": "Arteria vertebralis, Arteria occipitalis und Arteria cervicalis profunda",
+  "action": "Dreht Atlas und Kopf im Atlantoaxialgelenk zur gleichen Seite"
+ },
+ "obliquus capitis superior": {
+  "name": "Musculus obliquus capitis superior",
+  "group": "Subokzipitale Muskeln (kurze Nackenmuskeln)",
+  "origin": "Querfortsatz des Atlas",
+  "insertion": "Os occipitale zwischen Linea nuchae superior und inferior (lateraler Teil)",
+  "nerve": "Nervus suboccipitalis (Ramus posterior von C1)",
+  "artery": "Arteria vertebralis und Arteria occipitalis",
+  "action": "Streckung des Kopfes und Lateralflexion zur gleichen Seite im Atlantookzipitalgelenk"
+ },
+ "omohyoid": {
+  "name": "Musculus omohyoideus",
+  "group": "Infrahyale Muskeln",
+  "origin": "Venter inferior: Margo superior der Scapula nahe der Incisura scapulae",
+  "insertion": "Venter superior: Unterrand des Corpus ossis hyoidei",
+  "nerve": "Ansa cervicalis profunda (C1–C3)",
+  "artery": "Arteria thyroidea superior (Venter superior); Arteria transversa cervicis und Arteria suprascapularis (Venter inferior)",
+  "action": "Senkt und stabilisiert das Os hyoideum; die Zwischensehne wird durch eine Faszienschlinge an der Clavicula gehalten"
+ },
+ "rectus capitis anterior": {
+  "name": "Musculus rectus capitis anterior",
+  "group": "Prävertebrale Muskeln (vordere Wirbelsäulenmuskeln)",
+  "origin": "Vorderfläche der Massa lateralis und Wurzel des Querfortsatzes des Atlas",
+  "insertion": "Pars basilaris des Os occipitale, vor dem Foramen magnum",
+  "nerve": "Rami anteriores von C1–C2",
+  "artery": "Arteria vertebralis und Arteria pharyngea ascendens",
+  "action": "Beugung des Kopfes im Atlantookzipitalgelenk; stabilisiert den Kopf"
+ },
+ "rectus capitis posterior major": {
+  "name": "Musculus rectus capitis posterior major",
+  "group": "Subokzipitale Muskeln (kurze Nackenmuskeln)",
+  "origin": "Dornfortsatz des Axis (C2)",
+  "insertion": "Lateraler Teil der Linea nuchae inferior des Os occipitale",
+  "nerve": "Nervus suboccipitalis (Ramus posterior von C1)",
+  "artery": "Arteria occipitalis und Arteria vertebralis",
+  "action": "Streckung des Kopfes; dreht das Gesicht zur gleichen Seite"
+ },
+ "rectus capitis posterior minor": {
+  "name": "Musculus rectus capitis posterior minor",
+  "group": "Subokzipitale Muskeln (kurze Nackenmuskeln)",
+  "origin": "Tuberculum posterius des Arcus posterior atlantis",
+  "insertion": "Medialer Teil der Linea nuchae inferior und der Knochen darunter",
+  "nerve": "Nervus suboccipitalis (Ramus posterior von C1)",
+  "artery": "Arteria occipitalis und Arteria vertebralis",
+  "action": "Streckung des Kopfes; reich an Propriozeptoren (Haltungskontrolle)"
+ },
+ "rectus capitis lateralis": {
+  "name": "Musculus rectus capitis lateralis",
+  "group": "Prävertebrale Muskeln (vordere Wirbelsäulenmuskeln)",
+  "origin": "Oberseite des Querfortsatzes des Atlas",
+  "insertion": "Processus jugularis des Os occipitale",
+  "nerve": "Rami anteriores von C1–C2",
+  "artery": "Arteria vertebralis, Arteria occipitalis und Arteria pharyngea ascendens",
+  "action": "Lateralflexion des Kopfes zur gleichen Seite; stabilisiert den Kopf"
+ },
+ "scalenus anterior": {
+  "name": "Musculus scalenus anterior",
+  "group": "Skalenusmuskeln (seitliche Wirbelsäulenmuskeln)",
+  "origin": "Tubercula anteriora der Querfortsätze von C3–C6",
+  "insertion": "Tuberculum musculi scaleni anterioris am Innenrand der 1. Rippe",
+  "nerve": "Rami anteriores von C4–C6",
+  "artery": "Arteria cervicalis ascendens (aus der Arteria thyroidea inferior)",
+  "action": "Hebt die 1. Rippe (Atemhilfsmuskel der Inspiration); Beugung und Lateralflexion des Halses"
+ },
+ "scalenus medius": {
+  "name": "Musculus scalenus medius",
+  "group": "Skalenusmuskeln (seitliche Wirbelsäulenmuskeln)",
+  "origin": "Tubercula posteriora der Querfortsätze von C2–C7",
+  "insertion": "Oberseite der 1. Rippe, hinter dem Sulcus arteriae subclaviae",
+  "nerve": "Rami anteriores von C3–C8",
+  "artery": "Arteria cervicalis ascendens (aus der Arteria thyroidea inferior)",
+  "action": "Hebt die 1. Rippe (Atemhilfsmuskel der Inspiration); Lateralflexion des Halses"
+ },
+ "scalenus posterior": {
+  "name": "Musculus scalenus posterior",
+  "group": "Skalenusmuskeln (seitliche Wirbelsäulenmuskeln)",
+  "origin": "Tubercula posteriora der Querfortsätze von C4–C6",
+  "insertion": "Außenfläche der 2. Rippe",
+  "nerve": "Rami anteriores von C6–C8",
+  "artery": "Arteria cervicalis ascendens und Arteria cervicalis superficialis",
+  "action": "Hebt die 2. Rippe (Atemhilfsmuskel der Inspiration); Lateralflexion des Halses"
+ },
+ "sternocleidomastoid": {
+  "name": "Musculus sternocleidomastoideus",
+  "group": "Oberflächliche seitliche Halsmuskeln",
+  "origin": "Caput sternale: Vorderfläche des Manubrium sterni; Caput claviculare: mediales Drittel der Clavicula",
+  "insertion": "Laterale Fläche des Processus mastoideus und laterale Hälfte der Linea nuchae superior",
+  "nerve": "Nervus accessorius (Hirnnerv XI); Propriozeption über C2–C3",
+  "artery": "Arteria occipitalis und Arteria thyroidea superior",
+  "action": "Einseitig: neigt den Kopf zur gleichen Seite, dreht das Gesicht zur Gegenseite; beidseitig: Beugung des Halses, Atemhilfe bei Inspiration"
+ },
+ "sternohyoid": {
+  "name": "Musculus sternohyoideus",
+  "group": "Infrahyale Muskeln",
+  "origin": "Rückseite des Manubrium sterni, mediales Ende der Clavicula und Ligamentum sternoclaviculare posterius",
+  "insertion": "Unterrand des Corpus ossis hyoidei, medialer Teil",
+  "nerve": "Ansa cervicalis profunda (C1–C3)",
+  "artery": "Arteria thyroidea superior",
+  "action": "Senkt das Os hyoideum, nachdem es beim Schlucken gehoben wurde"
+ },
+ "sternothyroid": {
+  "name": "Musculus sternothyroideus",
+  "group": "Infrahyale Muskeln",
+  "origin": "Hinterfläche des Manubrium sterni und des 1. Rippenknorpels",
+  "insertion": "Linea obliqua der Lamina der Cartilago thyroidea",
+  "nerve": "Ansa cervicalis profunda (C2–C3)",
+  "artery": "Arteria thyroidea superior",
+  "action": "Senkt den Kehlkopf (Cartilago thyroidea) und das Os hyoideum"
+ },
+ "stylohyoid": {
+  "name": "Musculus stylohyoideus",
+  "group": "Suprahyale Muskeln",
+  "origin": "Hinterrand des Processus styloideus des Os temporale",
+  "insertion": "Corpus ossis hyoidei am Übergang zum Cornu majus; spaltet sich um die Digastrikussehne",
+  "nerve": "Nervus facialis (Hirnnerv VII), Ramus stylohyoideus",
+  "artery": "Arteria facialis, Arteria occipitalis und Arteria auricularis posterior",
+  "action": "Hebt und retrahiert das Os hyoideum und verlängert so beim Schlucken den Mundboden"
+ },
+ "thyrohyoid": {
+  "name": "Musculus thyrohyoideus",
+  "group": "Infrahyale Muskeln",
+  "origin": "Linea obliqua der Lamina der Cartilago thyroidea",
+  "insertion": "Unterrand von Corpus und Cornu majus des Os hyoideum",
+  "nerve": "C1-Fasern, die mit dem Nervus hypoglossus verlaufen (Ramus thyrohyoideus)",
+  "artery": "Arteria thyroidea superior (Ramus infrahyoideus)",
+  "action": "Senkt das Os hyoideum; hebt bei fixiertem Os hyoideum den Kehlkopf"
+ },
+ "lateral papillary muscle of ventricle": {
+  "name": "Anterolateraler Papillarmuskel (linker Ventrikel)",
+  "group": "Papillarmuskeln, linker Ventrikel",
+  "origin": "Anterolaterale (sternokostale) Wand des linken Ventrikels",
+  "insertion": "Chordae tendineae zum vorderen und hinteren Segel der Mitralklappe",
+  "nerve": "Plexus cardiacus (vegetativ; moduliert nur Frequenz und Kraft)",
+  "artery": "Doppelte Versorgung: Rami diagonales des RIVA und Rami marginales des Ramus circumflexus",
+  "action": "Kontrahiert in der Systole, spannt die Chordae und verhindert das Durchschlagen der Mitralsegel in den Vorhof"
+ },
+ "anterior papillary muscle of ventricle": {
+  "name": "Musculus papillaris anterior (rechter Ventrikel)",
+  "group": "Papillarmuskeln, rechter Ventrikel",
+  "origin": "Vorderwand des rechten Ventrikels; die Trabecula septomarginalis zieht zu seiner Basis",
+  "insertion": "Chordae tendineae zum vorderen und hinteren Segel der Trikuspidalklappe",
+  "nerve": "Plexus cardiacus (vegetativ; moduliert nur Frequenz und Kraft)",
+  "artery": "Äste des Ramus interventricularis anterior (RIVA), mit Beitrag der Arteria coronaria dextra",
+  "action": "Kontrahiert in der Systole, spannt die Chordae und verhindert das Durchschlagen der Trikuspidalsegel"
+ },
+ "posterior papillary muscle of ventricle": {
+  "name": "Musculus papillaris posterior (rechter Ventrikel)",
+  "group": "Papillarmuskeln, rechter Ventrikel",
+  "origin": "Untere (diaphragmale) Wand des rechten Ventrikels",
+  "insertion": "Chordae tendineae zum hinteren und septalen Segel der Trikuspidalklappe",
+  "nerve": "Plexus cardiacus (vegetativ; moduliert nur Frequenz und Kraft)",
+  "artery": "Ramus interventricularis posterior (meist aus der Arteria coronaria dextra)",
+  "action": "Kontrahiert in der Systole, spannt die Chordae und verhindert das Durchschlagen der Trikuspidalsegel"
+ },
+ "septal papillary muscle of ventricle": {
+  "name": "Musculus papillaris septalis (rechter Ventrikel)",
+  "group": "Papillarmuskeln, rechter Ventrikel",
+  "origin": "Septum interventriculare des rechten Ventrikels (oft klein oder fehlend)",
+  "insertion": "Chordae tendineae zum vorderen und septalen Segel der Trikuspidalklappe",
+  "nerve": "Plexus cardiacus (vegetativ; moduliert nur Frequenz und Kraft)",
+  "artery": "Rami interventriculares septales des Ramus interventricularis anterior (RIVA)",
+  "action": "Kontrahiert in der Systole, spannt die Chordae und verhindert das Durchschlagen der Trikuspidalsegel"
+ },
+ "genioglossus": {
+  "name": "Musculus genioglossus",
+  "group": "Äußere Zungenmuskeln",
+  "origin": "Spina mentalis superior (Spina geni superior) der Mandibula",
+  "insertion": "Gesamter Zungenrücken; unterste Fasern zum Corpus ossis hyoidei",
+  "nerve": "Nervus hypoglossus (Hirnnerv XII)",
+  "artery": "Arteria lingualis (Arteria sublingualis und Arteria profunda linguae)",
+  "action": "Herausstrecken der Zunge und Senkung ihrer Mitte; einseitig weicht die Zunge zur Gegenseite ab"
+ },
+ "hyoglossus": {
+  "name": "Musculus hyoglossus",
+  "group": "Äußere Zungenmuskeln",
+  "origin": "Corpus und Cornu majus des Os hyoideum",
+  "insertion": "Seitenrand und Unterfläche der Zunge",
+  "nerve": "Nervus hypoglossus (Hirnnerv XII)",
+  "artery": "Arteria lingualis (Arteria sublingualis und Rami dorsales linguae)",
+  "action": "Senkt und retrahiert die Zunge"
+ },
+ "inferior pharyngeal constrictor": {
+  "name": "Musculus constrictor pharyngis inferior",
+  "group": "Schlundschnürer",
+  "origin": "Pars thyropharyngea: Linea obliqua der Cartilago thyroidea; Pars cricopharyngea: Seitenfläche der Cartilago cricoidea",
+  "insertion": "Hintere mediane Raphe pharyngis; Pars cricopharyngea zieht ohne Raphe schlingenförmig herum",
+  "nerve": "Plexus pharyngeus (Nervus vagus, Hirnnerv X); auch Nervus laryngeus recurrens und Ramus externus des Nervus laryngeus superior",
+  "artery": "Arteria thyroidea inferior und superior; Arteria pharyngea ascendens",
+  "action": "Verengt beim Schlucken den unteren Pharynx; Pars cricopharyngea bildet den oberen Ösophagussphinkter"
+ },
+ "levator veli palatini": {
+  "name": "Musculus levator veli palatini",
+  "group": "Muskeln des weichen Gaumens",
+  "origin": "Pars petrosa des Os temporale und Knorpel der Tuba auditiva",
+  "insertion": "Oberseite der Aponeurosis palatina",
+  "nerve": "Plexus pharyngeus (Nervus vagus, Hirnnerv X)",
+  "artery": "Arteria palatina ascendens (aus der Arteria facialis)",
+  "action": "Hebt den weichen Gaumen beim Schlucken und Sprechen und verschließt so den Nasopharynx"
+ },
+ "middle pharyngeal constrictor": {
+  "name": "Musculus constrictor pharyngis medius",
+  "group": "Schlundschnürer",
+  "origin": "Ligamentum stylohyoideum sowie Cornu majus und minus des Os hyoideum",
+  "insertion": "Hintere mediane Raphe pharyngis",
+  "nerve": "Plexus pharyngeus (Nervus vagus, Hirnnerv X)",
+  "artery": "Arteria pharyngea ascendens; Ramus tonsillaris der Arteria facialis",
+  "action": "Verengt den Oropharynx und treibt den Bissen beim Schlucken nach unten"
+ },
+ "palatopharyngeus": {
+  "name": "Musculus palatopharyngeus",
+  "group": "Muskeln des weichen Gaumens / Schlundheber",
+  "origin": "Harter Gaumen (Hinterrand) und Aponeurosis palatina",
+  "insertion": "Seitliche Pharynxwand und Hinterrand der Lamina der Cartilago thyroidea",
+  "nerve": "Plexus pharyngeus (Nervus vagus, Hirnnerv X)",
+  "artery": "Arteria palatina ascendens (aus der Arteria facialis) und Arteria palatina major",
+  "action": "Hebt Pharynx und Larynx; nähert beim Schlucken die Arcus palatopharyngei einander an"
+ },
+ "salpingopharyngeus": {
+  "name": "Musculus salpingopharyngeus",
+  "group": "Schlundheber",
+  "origin": "Knorpeliger Teil der Tuba auditiva (Eustachi-Röhre)",
+  "insertion": "Strahlt in der seitlichen Pharynxwand in den Musculus palatopharyngeus ein",
+  "nerve": "Plexus pharyngeus (Nervus vagus, Hirnnerv X)",
+  "artery": "Arteria pharyngea ascendens",
+  "action": "Hebt Pharynx und Larynx beim Schlucken; hilft evtl., die Tuba auditiva zu öffnen"
+ },
+ "stylopharyngeus": {
+  "name": "Musculus stylopharyngeus",
+  "group": "Schlundheber",
+  "origin": "Mediale Seite der Basis des Processus styloideus des Os temporale",
+  "insertion": "Hinter- und Oberrand der Cartilago thyroidea, mit dem Musculus palatopharyngeus",
+  "nerve": "Nervus glossopharyngeus (Hirnnerv IX)",
+  "artery": "Arteria pharyngea ascendens",
+  "action": "Hebt Pharynx und Larynx; erweitert den Pharynx beim Schlucken"
+ },
+ "superior pharyngeal constrictor": {
+  "name": "Musculus constrictor pharyngis superior",
+  "group": "Schlundschnürer",
+  "origin": "Hamulus pterygoideus, Raphe pterygomandibularis, Linea mylohyoidea der Mandibula, Zungenrand",
+  "insertion": "Tuberculum pharyngeum des Os occipitale und hintere Raphe pharyngis",
+  "nerve": "Plexus pharyngeus (Nervus vagus, Hirnnerv X)",
+  "artery": "Arteria pharyngea ascendens; Ramus tonsillaris der Arteria facialis",
+  "action": "Verengt beim Schlucken den oberen Pharynx; hilft, den Nasopharynx abzudichten (Passavant-Wulst)"
+ },
+ "tensor veli palatini": {
+  "name": "Musculus tensor veli palatini",
+  "group": "Muskeln des weichen Gaumens",
+  "origin": "Fossa scaphoidea, Spina ossis sphenoidalis und Knorpel der Tuba auditiva",
+  "insertion": "Aponeurosis palatina, über eine Sehne, die um den Hamulus pterygoideus umgelenkt wird",
+  "nerve": "Nervus musculi pterygoidei medialis (Nervus mandibularis, Hirnnerv V3)",
+  "artery": "Arteria palatina ascendens (aus der Arteria facialis) und Arteria palatina major",
+  "action": "Spannt den weichen Gaumen; öffnet die Tuba auditiva beim Schlucken und Gähnen"
+ },
+ "uvular": {
+  "name": "Musculus uvulae",
+  "group": "Muskeln des weichen Gaumens",
+  "origin": "Spina nasalis posterior der Ossa palatina und Aponeurosis palatina",
+  "insertion": "Schleimhaut der Uvula",
+  "nerve": "Plexus pharyngeus (Nervus vagus, Hirnnerv X)",
+  "artery": "Arteriae palatinae minores (aus der Arteria palatina descendens)",
+  "action": "Verkürzt und hebt die Uvula und hilft so, den Nasopharynx abzudichten"
+ },
+ "aryepiglotticus": {
+  "name": "Musculus aryepiglotticus",
+  "group": "Innere Kehlkopfmuskeln",
+  "origin": "Spitze der Cartilago arytenoidea (Fortsetzung des Musculus arytenoideus obliquus)",
+  "insertion": "Seitenrand der Epiglottis, in der Plica aryepiglottica",
+  "nerve": "Nervus laryngeus recurrens (Hirnnerv X)",
+  "artery": "Arteria laryngea superior (aus der Arteria thyroidea superior)",
+  "action": "Verengt den Kehlkopfeingang und zieht die Epiglottis nach hinten (Sphinkterwirkung beim Schlucken)"
+ },
+ "lateral crico-arytenoid": {
+  "name": "Musculus cricoarytenoideus lateralis",
+  "group": "Innere Kehlkopfmuskeln",
+  "origin": "Oberrand des Arcus der Cartilago cricoidea",
+  "insertion": "Processus muscularis der Cartilago arytenoidea",
+  "nerve": "Nervus laryngeus recurrens (Hirnnerv X)",
+  "artery": "Rami laryngei der Arteria thyroidea superior und inferior",
+  "action": "Adduktion der Stimmlippen durch Innenrotation der Cartilagines arytenoideae"
+ },
+ "oblique arytenoid": {
+  "name": "Musculus arytenoideus obliquus",
+  "group": "Innere Kehlkopfmuskeln",
+  "origin": "Rückseite des Processus muscularis einer Cartilago arytenoidea",
+  "insertion": "Spitze der gegenseitigen Cartilago arytenoidea; einige Fasern setzen sich als Musculus aryepiglotticus fort",
+  "nerve": "Nervus laryngeus recurrens (Hirnnerv X)",
+  "artery": "Rami laryngei der Arteria thyroidea superior und inferior",
+  "action": "Nähert die Cartilagines arytenoideae einander an, schließt die hintere Glottis und verengt den Kehlkopfeingang"
+ },
+ "cricothyroid": {
+  "name": "Musculus cricothyroideus",
+  "group": "Innere Kehlkopfmuskeln",
+  "origin": "Anterolaterale Fläche des Arcus der Cartilago cricoidea",
+  "insertion": "Pars recta: Unterrand der Lamina der Cartilago thyroidea; Pars obliqua: Cornu inferius",
+  "nerve": "Ramus externus des Nervus laryngeus superior (Hirnnerv X)",
+  "artery": "Ramus cricothyroideus der Arteria thyroidea superior",
+  "action": "Kippt die Cartilago thyroidea gegen die Cartilago cricoidea nach vorn, verlängert und spannt die Stimmlippen (erhöht die Tonhöhe)"
+ },
+ "posterior crico-arytenoid": {
+  "name": "Musculus cricoarytenoideus posterior",
+  "group": "Innere Kehlkopfmuskeln",
+  "origin": "Hinterfläche der Lamina der Cartilago cricoidea",
+  "insertion": "Processus muscularis der Cartilago arytenoidea",
+  "nerve": "Nervus laryngeus recurrens (Hirnnerv X)",
+  "artery": "Arteria laryngea inferior (aus der Arteria thyroidea inferior)",
+  "action": "Abduktion der Stimmlippen durch Außenrotation der Cartilagines arytenoideae (einziger Öffner der Stimmritze)"
+ },
+ "thyro-arytenoid": {
+  "name": "Musculus thyroarytenoideus",
+  "group": "Innere Kehlkopfmuskeln",
+  "origin": "Innenfläche des Winkels der Cartilago thyroidea und Ligamentum cricothyroideum medianum",
+  "insertion": "Anterolaterale Fläche der Cartilago arytenoidea",
+  "nerve": "Nervus laryngeus recurrens (Hirnnerv X)",
+  "artery": "Rami laryngei der Arteria thyroidea superior und inferior",
+  "action": "Zieht die Cartilagines arytenoideae nach vorn, verkürzt und entspannt die Stimmlippen (senkt die Tonhöhe)"
+ },
+ "vocalis": {
+  "name": "Musculus vocalis",
+  "group": "Innere Kehlkopfmuskeln",
+  "origin": "Innenfläche des Winkels der Cartilago thyroidea (medialer Teil des Musculus thyroarytenoideus)",
+  "insertion": "Processus vocalis der Cartilago arytenoidea und angrenzendes Ligamentum vocale",
+  "nerve": "Nervus laryngeus recurrens (Hirnnerv X)",
+  "artery": "Rami laryngei der Arteria thyroidea superior und inferior",
+  "action": "Feinabstimmung der Stimmlippenspannung: entspannt hintere und spannt vordere Anteile bei der Phonation"
+ },
+ "transverse arytenoid": {
+  "name": "Musculus arytenoideus transversus",
+  "group": "Innere Kehlkopfmuskeln",
+  "origin": "Hinterfläche und Seitenrand einer Cartilago arytenoidea",
+  "insertion": "Gleiche Fläche der gegenseitigen Cartilago arytenoidea",
+  "nerve": "Nervus laryngeus recurrens (Hirnnerv X)",
+  "artery": "Rami laryngei der Arteria thyroidea superior und inferior",
+  "action": "Adduktion der Cartilagines arytenoideae, schließt die hintere (interkartilaginäre) Glottis"
+ },
+ "diaphragm": {
+  "name": "Zwerchfell",
+  "group": "Atemmuskeln",
+  "origin": "Processus xiphoideus; Innenseite der unteren 6 Rippenknorpel und Rippen; Crura an L1–L3; Ligamenta arcuata",
+  "insertion": "Centrum tendineum",
+  "nerve": "Nervus phrenicus (C3–C5); Peripherie sensibel über untere Nervi intercostales",
+  "artery": "Arteriae phrenicae inferiores; auch Arteria musculophrenica, Arteria pericardiacophrenica und Arteriae phrenicae superiores",
+  "action": "Wichtigster Inspirationsmuskel: kontrahiert und senkt sich, erweitert den Thorax; unterstützt die Bauchpresse"
+ }
+}

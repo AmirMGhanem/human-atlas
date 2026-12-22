@@ -261,6 +261,13 @@ export class Viewer {
  private homePose(){return this.rig.fitUpright(this.body,.3,.05,1.12);}
  resetView(dur=this.motionMs){this.rig.home=this.homePose();this.rig.goHome(dur);}
  setInsets(i:Insets){this.rig.setInsets(i);this.dirty=true;}
+ /** Analysis (build scripts): pick ids of a w×h frame seen from a pose, with the current view state. */
+ idFrame(pose:{target:[number,number,number];yaw:number;pitch:number;distance:number},w:number,h:number):Uint16Array{
+  const c=new T.PerspectiveCamera(this.camera.fov,w/h,.01,50),cp=Math.cos(pose.pitch),[x,y,z]=pose.target;
+  c.position.set(x+pose.distance*cp*Math.sin(pose.yaw),y+pose.distance*Math.sin(pose.pitch),z+pose.distance*cp*Math.cos(pose.yaw));
+  c.lookAt(x,y,z);c.near=Math.max(.002,pose.distance*.02);c.far=pose.distance+6;c.updateProjectionMatrix();c.updateMatrixWorld();
+  return this.picker.frame(this.renderer,c,w,h);
+ }
  setLod(lod:'full'|'low'|'auto'){this.lod=lod;this.applyVisibility();}
  set spin(v:boolean){this.rig.spin=v;}
  /** Camera animation length; 0 when the user prefers reduced motion (also disables orbit momentum). */

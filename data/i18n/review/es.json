@@ -1,0 +1,500 @@
+{
+ "names": [
+  {
+   "id": "FMA7097",
+   "en": "left atrium",
+   "chosen": "Aurícula izquierda",
+   "note": "Competing terms: traditional 'aurícula' (Rouvière, Spain) chosen over TA 'atrio'. Applied to every atrium name; the auricular appendage would be 'orejuela'."
+  },
+  {
+   "id": "FMA23466",
+   "en": "ulna",
+   "chosen": "Cúbito",
+   "note": "Competing terms: traditional 'cúbito/cubital' chosen over TA 'ulna/ulnar', used for all ulnar arteries, veins and muscles (e.g. extensor cubital del carpo)."
+  },
+  {
+   "id": "FMA22796",
+   "en": "ulnar artery",
+   "chosen": "Arteria cubital",
+   "note": "Same policy: 'arteria cubital' (traditional), TA 'arteria ulnar'; Wikidata says 'ulnar'."
+  },
+  {
+   "id": "FMA24479",
+   "en": "fibula",
+   "chosen": "Peroné",
+   "note": "Competing terms: traditional 'peroné' chosen over TA 'fíbula'. Fibularis muscles are 'peroneo' and the fibular vein is 'vena peronea'."
+  },
+  {
+   "id": "FMA22540",
+   "en": "fibularis brevis",
+   "chosen": "Músculo peroneo corto",
+   "note": "Same policy: 'músculo peroneo corto' (TA 'fibular corto')."
+  },
+  {
+   "id": "FMA24485",
+   "en": "patella",
+   "chosen": "Rótula",
+   "note": "Traditional 'rótula' chosen over TA 'patela'."
+  },
+  {
+   "id": "FMA9708",
+   "en": "talus",
+   "chosen": "Astrágalo",
+   "note": "Traditional 'astrágalo' chosen over TA 'talus'."
+  },
+  {
+   "id": "FMA23727",
+   "en": "capitate",
+   "chosen": "Hueso grande",
+   "note": "Traditional 'hueso grande' (also TA es), with 'hueso capitado' as the alternative."
+  },
+  {
+   "id": "FMA15414",
+   "en": "right portal vein",
+   "chosen": "Rama derecha de la vena porta",
+   "note": "FMA 'right portal vein' rendered as TA 'rama derecha de la vena porta'; children follow the same pattern. Same for the left."
+  },
+  {
+   "id": "FMA15415",
+   "en": "left portal vein",
+   "chosen": "Rama izquierda de la vena porta",
+   "note": "See right portal vein: 'rama izquierda de la vena porta'."
+  },
+  {
+   "id": "FMA15750",
+   "en": "anterior sector of left liver",
+   "chosen": "Sector anterior del hígado izquierdo",
+   "note": "FMA 'left/right liver' (Couinaud) rendered 'hígado izquierdo/derecho', as in Spanish hepatobiliary surgery; TA would say 'porción izquierda del hígado'."
+  },
+  {
+   "id": "FMA15810",
+   "en": "left hemiliver",
+   "chosen": "Hemihígado izquierdo",
+   "note": "'hemihígado' is surgical usage, not TA."
+  },
+  {
+   "id": "FMA5011",
+   "en": "accessory hemiazygos vein",
+   "chosen": "Vena hemiácigos accesoria",
+   "note": "Disagrees with Wikidata 'vena ácigos accesoria': the Latin is hemiazygos accessoria."
+  },
+  {
+   "id": "FMA9706",
+   "en": "bile duct",
+   "chosen": "Conducto colédoco",
+   "note": "FMA 'bile duct' is the common bile duct, so 'conducto colédoco'. Wikidata 'vía biliar' is broader."
+  },
+  {
+   "id": "FMA50801",
+   "en": "brain",
+   "chosen": "Encéfalo",
+   "note": "'encéfalo', not Wikidata 'cerebro humano'. In Spanish 'cerebro' strictly means the cerebrum."
+  },
+  {
+   "id": "FMA16580",
+   "en": "bony pelvis",
+   "chosen": "Pelvis ósea",
+   "note": "'pelvis ósea'. The Latin 'Os coxae' and the Wikidata 'hueso coxal' are wrong: that is the hip bone."
+  },
+  {
+   "id": "FMA49038",
+   "en": "lateral rectus",
+   "chosen": "Músculo recto lateral",
+   "note": "Input Latin is wrong ('Musculus pterygoideus externus'). Translated as the lateral rectus of the eye."
+  },
+  {
+   "id": "FMA52781",
+   "en": "external ear",
+   "chosen": "Oído externo",
+   "note": "Input Latin is wrong ('Musculi auriculares'). Translated as the external ear."
+  },
+  {
+   "id": "FMA7184",
+   "en": "lower limb",
+   "chosen": "Miembro inferior",
+   "note": "Input Latin is wrong ('Crus humanum' means the leg). Translated as the lower limb."
+  },
+  {
+   "id": "FMA23119",
+   "en": "medial collateral artery",
+   "chosen": "Arteria colateral media",
+   "note": "FMA 'medial collateral artery', but the Latin is 'Arteria collateralis media', so 'arteria colateral media' (middle) per TA."
+  },
+  {
+   "id": "FMA51061",
+   "en": "calcaneal tendon",
+   "chosen": "Tendón calcáneo",
+   "note": "'tendón calcáneo' (TA). The eponym 'tendón de Aquiles' (Wikidata) is very common in teaching."
+  },
+  {
+   "id": "FMA62004",
+   "en": "medulla oblongata",
+   "chosen": "Bulbo raquídeo",
+   "note": "Traditional 'bulbo raquídeo' chosen over TA 'médula oblongada'."
+  },
+  {
+   "id": "FMA62046",
+   "en": "optic tract",
+   "chosen": "Tracto óptico",
+   "note": "'tracto óptico' (TA). Traditional: 'cintilla óptica' (Wikidata)."
+  },
+  {
+   "id": "FMA21376",
+   "en": "great saphenous vein",
+   "chosen": "Vena safena mayor",
+   "note": "'vena safena mayor' (common usage). TA/Wikidata: 'safena magna'. The small one is 'vena safena menor'."
+  },
+  {
+   "id": "FMA14796",
+   "en": "left gastro-epiploic artery",
+   "chosen": "Arteria gastroepiploica izquierda",
+   "note": "Traditional 'gastroepiploica' chosen over TA 'gastroomental' (Wikidata), for the arteries and veins."
+  },
+  {
+   "id": "FMA3862",
+   "en": "anterior interventricular branch of left coronary artery",
+   "chosen": "Rama interventricular anterior de la arteria coronaria izquierda",
+   "note": "TA form. Wikidata 'arteria descendente anterior' is the clinical name."
+  },
+  {
+   "id": "FMA15399",
+   "en": "left gastric vein",
+   "chosen": "Vena gástrica izquierda",
+   "note": "Wikidata 'vena coronaria estomáquica' is obsolete. Chose the TA 'vena gástrica izquierda'."
+  },
+  {
+   "id": "FMA37451",
+   "en": "abductor digiti minimi of foot",
+   "chosen": "Músculo abductor del dedo pequeño del pie",
+   "note": "digiti minimi: hand = 'dedo meñique', foot = 'dedo pequeño del pie' (TA es), used consistently. Some texts say 'quinto dedo'."
+  },
+  {
+   "id": "FMA61898",
+   "en": "angular gyrus",
+   "chosen": "Giro angular",
+   "note": "Gyri are 'giro' (TA) throughout. Traditional: 'circunvolución'."
+  },
+  {
+   "id": "FMA59992",
+   "en": "faucial part of mouth",
+   "chosen": "Porción faucial de la boca",
+   "note": "Built from parts. 'faucial' is rare in Spanish; 'porción de las fauces' is an alternative."
+  },
+  {
+   "id": "FMA49143",
+   "en": "check ligament of lateral rectus",
+   "chosen": "Ligamento de contención del músculo recto lateral",
+   "note": "Built from parts. Check ligament: 'ligamento de contención' (also called 'aleta')."
+  },
+  {
+   "id": "FMA50652",
+   "en": "splenial artery",
+   "chosen": "Arteria esplenial",
+   "note": "Built from parts: artery to the splenium of the corpus callosum. There is no standard Spanish term."
+  },
+  {
+   "id": "FMA15757",
+   "en": "region of anterior sector of left liver (in-vivo)",
+   "chosen": "Región del sector anterior del hígado izquierdo in vivo",
+   "note": "Dropped the parentheses of '(in-vivo)' (rule 7): 'in vivo' is kept as plain words."
+  },
+  {
+   "id": "FMA23876",
+   "en": "skeleton (in vivo)",
+   "chosen": "Esqueleto in vivo",
+   "note": "'skeleton (in vivo)' rendered as 'esqueleto in vivo' without parentheses."
+  },
+  {
+   "id": "FMA65551",
+   "en": "subdivisionof autonomic nervous system",
+   "chosen": "Subdivisión del sistema nervioso autónomo",
+   "note": "Input typo 'subdivisionof'. Translated as 'subdivisión del sistema nervioso autónomo'."
+  },
+  {
+   "id": "FMA50737",
+   "en": "celiac artery",
+   "chosen": "Arteria celíaca",
+   "note": "FMA has both 'celiac artery' and 'celiac trunk'. To keep them apart: 'arteria celíaca' here and 'tronco celíaco' for FMA14812."
+  },
+  {
+   "id": "FMA54398",
+   "en": "lower jaw",
+   "chosen": "Maxilar inferior",
+   "note": "'lower jaw' rendered 'maxilar inferior' so it differs from 'mandible' = 'mandíbula'. 'upper jaw' = 'maxilar superior'."
+  },
+  {
+   "id": "FMA87543",
+   "en": "anterior chest wall",
+   "chosen": "Pared anterior del pecho",
+   "note": "'anterior chest wall' = 'pared anterior del pecho', kept distinct from 'anterior thoracic wall' = 'pared torácica anterior'."
+  },
+  {
+   "id": "FMA7253",
+   "en": "anterior cusp of aortic valve",
+   "chosen": "Valva semilunar anterior de la válvula aórtica",
+   "note": "TA aortic valve cusps are right, left and posterior. FMA 'anterior cusp' translated literally ('valva semilunar anterior')."
+  },
+  {
+   "id": "FMA7254",
+   "en": "left posterior cusp of aortic valve",
+   "chosen": "Valva semilunar posterior izquierda de la válvula aórtica",
+   "note": "FMA 'left posterior cusp of aortic valve' translated literally. The left/right here is the cusp name, not the body side."
+  },
+  {
+   "id": "FMA7247",
+   "en": "left anterior cusp of pulmonary valve",
+   "chosen": "Valva semilunar anterior izquierda de la válvula pulmonar",
+   "note": "Pulmonary valve cusp named 'left anterior' in FMA. Translated literally."
+  },
+  {
+   "id": "FMA55723",
+   "en": "lower central secondary incisor tooth",
+   "chosen": "Incisivo central inferior permanente",
+   "note": "'secondary' tooth = 'permanente'. Teeth are named in dental style ('incisivo central inferior permanente'), without 'diente'."
+  },
+  {
+   "id": "FMA3807",
+   "en": "right conus artery",
+   "chosen": "Arteria del cono derecha",
+   "note": "FMA 'right conus artery' = conus branch of the RCA: 'arteria del cono derecha'."
+  },
+  {
+   "id": "FMA3870",
+   "en": "right anterior branch of anterior interventricular branch of left coronary artery",
+   "chosen": "Rama anterior derecha de la rama interventricular anterior de la arteria coronaria izquierda",
+   "note": "In 'right anterior branch' (and first/second/third), 'right' is part of the branch name, not a body side. Literal."
+  },
+  {
+   "id": "FMA4088",
+   "en": "left superior intercostal artery",
+   "chosen": "Arteria intercostal superior izquierda",
+   "note": "FMA 'superior intercostal artery' kept literal, distinct from 'supreme intercostal artery' (FMA76998 = 'arteria intercostal suprema')."
+  },
+  {
+   "id": "FMA24499",
+   "en": "navicular bone of foot",
+   "chosen": "Hueso navicular",
+   "note": "TA 'hueso navicular'. Traditional: 'escafoides del pie'."
+  },
+  {
+   "id": "FMA22963",
+   "en": "median cubital vein",
+   "chosen": "Vena mediana del codo",
+   "note": "TA es 'vena mediana del codo'. Wikidata: 'vena mediana cubital'."
+  },
+  {
+   "id": "FMA62514",
+   "en": "basal ganglion of telencephalon",
+   "chosen": "Núcleo basal del telencéfalo",
+   "note": "FMA 'basal ganglion' rendered as the modern 'núcleo basal'. Alternative: 'ganglio basal'."
+  },
+  {
+   "id": "FMA13341",
+   "en": "sternohyoid",
+   "chosen": "Músculo esternohioideo",
+   "note": "Wikidata 'esternocleidohioideo' is an old name. Chose the TA 'esternohioideo'."
+  },
+  {
+   "id": "FMA32528",
+   "en": "obliquus capitis inferior",
+   "chosen": "Músculo oblicuo inferior de la cabeza",
+   "note": "Wikidata 'oblicuo mayor de la cabeza' is an old name. Chose the TA 'oblicuo inferior de la cabeza' (same for the superior)."
+  },
+  {
+   "id": "FMA38512",
+   "en": "supinator",
+   "chosen": "Músculo supinador",
+   "note": "Wikidata 'supinador corto' is an old name. Chose 'músculo supinador'."
+  },
+  {
+   "id": "FMA22474",
+   "en": "muscle of posterior compartment of leg",
+   "chosen": "Músculo del compartimento posterior de la pierna",
+   "note": "Input Latin 'Sura' and Wikidata 'pantorrilla' are for a region, not a muscle. Translated literally."
+  },
+  {
+   "id": "FMA12525",
+   "en": "seventh cervical vertebra",
+   "chosen": "Séptima vértebra cervical",
+   "note": "Wikidata 'vértebra prominente' is a synonym. Chose 'séptima vértebra cervical' to match the series."
+  },
+  {
+   "id": "FMA9576",
+   "en": "thorax",
+   "chosen": "Tórax",
+   "note": "Wikidata 'torso' and Latin 'Pectus' are loose. Chose 'tórax'."
+  },
+  {
+   "id": "FMA46582",
+   "en": "transverse arytenoid",
+   "chosen": "Músculo aritenoideo transverso",
+   "note": "Input Latin 'Musculus arytenoideus' is incomplete. Chose 'músculo aritenoideo transverso'."
+  },
+  {
+   "id": "FMA58838",
+   "en": "suspensory ligament of lens",
+   "chosen": "Ligamento suspensorio del cristalino",
+   "note": "TA calls this the 'zónula ciliar'. Kept the FMA literal 'ligamento suspensorio del cristalino'."
+  },
+  {
+   "id": "FMA51048",
+   "en": "iliotibial tract",
+   "chosen": "Tracto iliotibial",
+   "note": "TA 'tracto iliotibial'. Traditional: 'cintilla iliotibial' (Wikidata)."
+  },
+  {
+   "id": "FMA54736",
+   "en": "inferior nasal concha",
+   "chosen": "Cornete nasal inferior",
+   "note": "Traditional 'cornete nasal inferior' chosen over TA 'concha nasal inferior'."
+  },
+  {
+   "id": "FMA58269",
+   "en": "sclera",
+   "chosen": "Esclerótica",
+   "note": "Traditional 'esclerótica' chosen over TA 'esclera'."
+  },
+  {
+   "id": "FMA7488",
+   "en": "xiphoid process",
+   "chosen": "Apófisis xifoides",
+   "note": "Traditional 'apófisis xifoides' chosen over TA 'proceso xifoides'."
+  },
+  {
+   "id": "FMA62033",
+   "en": "pineal body",
+   "chosen": "Glándula pineal",
+   "note": "FMA 'pineal body' rendered with the usual 'glándula pineal'. Alternative: 'cuerpo pineal'."
+  },
+  {
+   "id": "FMA20570",
+   "en": "peritoneal mesentery",
+   "chosen": "Mesenterio peritoneal",
+   "note": "FMA 'peritoneal mesentery' (any peritoneal fold) rendered literally. 'meso' is an alternative."
+  },
+  {
+   "id": "FMA7216",
+   "en": "outflow part of right ventricle",
+   "chosen": "Porción de salida del ventrículo derecho",
+   "note": "Literal 'porción de salida del ventrículo derecho'. Its TA name is 'cono arterioso' (Wikidata)."
+  },
+  {
+   "id": "FMA22838",
+   "en": "deep palmar arterial arch",
+   "chosen": "Arco arterial palmar profundo",
+   "note": "FMA has both 'deep palmar arch' (sided rows) and 'deep palmar arterial arch'. The latter is 'arco arterial palmar profundo', the sided ones 'arco palmar profundo'."
+  },
+  {
+   "id": "FMA82472",
+   "en": "cardinal organ part",
+   "chosen": "Parte cardinal de órgano",
+   "note": "FMA abstract 'cardinal' nodes rendered literally as 'cardinal' (= principal)."
+  },
+  {
+   "id": "FMA55677",
+   "en": "hollow tree organ",
+   "chosen": "Órgano arborescente hueco",
+   "note": "FMA abstract 'tree organ' rendered as 'órgano arborescente'. Built from parts."
+  },
+  {
+   "id": "FMA9758",
+   "en": "innermost intercostal muscle",
+   "chosen": "Músculo intercostal íntimo",
+   "note": "'músculo intercostal íntimo' (TA es)."
+  },
+  {
+   "id": "FMA242611",
+   "en": "left archicortex",
+   "chosen": "Arquicorteza izquierda",
+   "note": "'arquicorteza' (alternative: 'arquicórtex')."
+  },
+  {
+   "id": "FMA7037",
+   "en": "branch of ciliary ganglion",
+   "chosen": "Ramo del ganglio ciliar",
+   "note": "Policy: nerve branches use 'ramo' and vascular branches use 'rama' (Spanish TA convention)."
+  },
+  {
+   "id": "FMA32548",
+   "en": "left infraspinatus muscle",
+   "chosen": "Músculo infraespinoso izquierdo",
+   "note": "'left infraspinatus muscle' rendered the same as the derived pattern 'músculo infraespinoso izquierdo'."
+  },
+  {
+   "id": "FMA74078",
+   "en": "set of left levatores costarum breves",
+   "chosen": "Conjunto de músculos elevadores cortos izquierdos de las costillas",
+   "note": "Side placed after the muscle name ('elevadores cortos izquierdos de las costillas') to avoid 'costillas izquierdas'."
+  },
+  {
+   "id": "FMA46448",
+   "en": "frontal part of head",
+   "chosen": "Parte frontal de la cabeza",
+   "note": "'frontal/occipital/parietal part of head' rendered 'parte frontal de la cabeza' etc. Wikidata 'sincipucio/occipucio' are rarer."
+  },
+  {
+   "id": "FMA14812",
+   "en": "celiac trunk",
+   "chosen": "Tronco celíaco",
+   "note": "See FMA50737: 'tronco celíaco'."
+  },
+  {
+   "id": "FMA70352",
+   "en": "left costocervical artery",
+   "chosen": "Arteria costocervical izquierda",
+   "note": "FMA 'costocervical artery' (sided) kept as 'arteria costocervical', distinct from 'tronco costocervical'."
+  }
+ ],
+ "cards": [
+  {
+   "key": "*",
+   "field": "*",
+   "note": "Terminology follows the app's Spanish names policy: traditional 'peroné/peroneo' (nervio peroneo profundo/superficial, arteria peronea) instead of TA 'fíbula/fibular'; 'cúbito/cubital' (nervio y arteria cubital) instead of 'ulna/ulnar'; 'rótula' (ligamento rotuliano), 'astrágalo' (sustentáculo del astrágalo), 'hueso grande', 'hueso ganchoso', 'apófisis' rather than 'proceso'. Genicular arteries follow the names file: 'arteria inferior medial/lateral de la rodilla', 'arteria descendente de la rodilla'."
+  },
+  {
+   "key": "*",
+   "field": "nerve",
+   "note": "Cranial nerves written 'NC III', 'NC XI' etc. (Spanish 'nervio craneal', as in Spanish editions of Moore/Gray). Many Spanish curricula say 'III par craneal'; the Roman numeral is kept either way. Nerve branches are 'ramo' and artery branches 'rama', per TA in Spanish."
+  },
+  {
+   "key": "*",
+   "field": "*",
+   "note": "Joint abbreviations rendered in Spanish: MTP→MTF, MCP→MCF, PIP→IFP, DIP→IFD, IP→IF; CMC kept. LAD rendered 'DA' (arteria descendente anterior), the usual Spanish clinical abbreviation."
+  },
+  {
+   "key": "inferior oblique",
+   "field": "action",
+   "note": "'Extorts/intorts' rendered 'produce extorsión/intorsión' because the verb 'extorsionar' means 'to extort' in Spanish. Same in superior oblique, superior rectus, inferior rectus."
+  },
+  {
+   "key": "lumbar rotator",
+   "field": "name",
+   "note": "English card names are plural for these sets (Rotatores lumborum etc.), so the card uses the plural 'Músculos rotadores lumbares'; the app's structure name is singular ('Músculo rotador lumbar'). Same for cervical/thoracic rotators, lumbar intertransversarii and interspinalis thoracis."
+  },
+  {
+   "key": "flexor accessorius",
+   "field": "name",
+   "note": "Card keeps the English alias in brackets: 'Músculo cuadrado plantar (flexor accesorio)'; app name is 'Músculo cuadrado plantar'. Likewise coccygeus '(isquiococcígeo)'."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "name",
+   "note": "Card (following English) says 'anterolateral'; the app's structure name is 'Músculo papilar lateral del ventrículo izquierdo'."
+  },
+  {
+   "key": "superficial perineal",
+   "field": "name",
+   "note": "Source card is marked 'disputed'. The key is 'superficial perineal' but the card describes the superficial transverse perineal muscle; translated as written ('Músculo transverso superficial del periné')."
+  },
+  {
+   "key": "levatores costarum longi",
+   "field": "origin",
+   "note": "English source: origin limited to 'lower thoracic vertebrae (about T7–T10)' while the nerve says C8–T11 and the breves card says C7–T11; the group also differs from the breves card ('Deep back muscles (segmental)' vs 'Thoracic wall (deep back)'). Translated as written; worth a source check."
+  },
+  {
+   "key": "omohyoid",
+   "field": "action",
+   "note": "English action includes an anatomical fact (intermediate tendon held to the clavicle by a fascial sling) rather than an action; kept as written."
+  }
+ ]
+}

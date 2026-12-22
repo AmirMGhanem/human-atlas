@@ -4,7 +4,8 @@ import type {Language} from '../store';
 // Muscle cards: origin, insertion, nerve, blood supply and action for each muscle, written by scripts/build-cards.mjs
 // into public/atlas/<body>/cards.json. Loaded once, after the anatomy, so it never slows the first frame.
 
-export interface Fact {en:string;he:string}
+/** A card fact: English always; other languages are merged in from the language pack (names.ts). */
+export type Fact={en:string}&Partial<Record<Language,string>>;
 export type Pin=[number,number,number];
 export interface Attachment {/** Bone (or cartilage, tendon) parts the attachment touches. */bones:number[];/** Point on the contact surface, world space. */pin:Pin|null}
 export interface CardSide {side:'R'|'L'|'M';parts:number[];origin:Attachment;insertion:Attachment;nerve:number[];artery:number[]}
@@ -35,7 +36,7 @@ export function cardFor(cards:CardIndex|null,index:AtlasIndex|null,concept:strin
  return card?{card,sides:[...sides]}:null;
 }
 
-export const factText=(f:Fact|undefined,lang:Language)=>f?(lang==='he'&&f.he?f.he:f.en):'';
+export const factText=(f:Fact|undefined,lang:Language)=>f?(f[lang]||f.en):'';
 
 /** Lower-cased text of a card's attachments, for search ("greater tubercle" → muscles inserting there). */
-export const attachmentText=(c:MuscleCard)=>`${c.origin.en} ${c.insertion.en} ${c.origin.he} ${c.insertion.he}`.toLowerCase();
+export const attachmentText=(c:MuscleCard,lang:Language='en')=>`${c.origin.en} ${c.insertion.en} ${c.origin[lang]??''} ${c.insertion[lang]??''}`.toLowerCase();

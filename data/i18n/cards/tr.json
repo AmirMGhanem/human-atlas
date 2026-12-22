@@ -1,0 +1,1739 @@
+{
+ "inferior oblique": {
+  "name": "Obliquus inferior kası",
+  "group": "Göz dışı (ekstraoküler) kaslar",
+  "origin": "Maksillanın orbital yüzü, nazolakrimal oluğun lateralinde (orbita tabanının ön kısmı)",
+  "insertion": "Skleranın arka-lateral kısmı, rectus lateralis kasının derininde",
+  "nerve": "Okülomotor sinir (KS III), alt dal",
+  "artery": "Oftalmik arterin kas dalları; infraorbital arter",
+  "action": "Gözü dışa döndürür (ekstorsiyon), yukarı kaldırır ve abdüksiyon yaptırır; göz addüksiyondayken saf elevatördür"
+ },
+ "inferior rectus": {
+  "name": "Rectus inferior kası",
+  "group": "Göz dışı (ekstraoküler) kaslar",
+  "origin": "Ortak tendon halkası (Zinn halkası), optik kanalın çevresinde",
+  "insertion": "Skleranın alt kısmı, korneal limbusun yaklaşık 6,5 mm gerisinde",
+  "nerve": "Okülomotor sinir (KS III), alt dal",
+  "artery": "Oftalmik arterin kas dalları; infraorbital arter",
+  "action": "Gözü aşağı indirir, addüksiyon yaptırır ve dışa döndürür (ekstorsiyon); göz abdüksiyondayken saf depresördür"
+ },
+ "lateral rectus": {
+  "name": "Rectus lateralis kası",
+  "group": "Göz dışı (ekstraoküler) kaslar",
+  "origin": "Ortak tendon halkası, üst orbital fissürün üzerinden geçtiği kısım",
+  "insertion": "Skleranın lateral kısmı, korneal limbusun yaklaşık 7 mm gerisinde",
+  "nerve": "Abdusens sinir (KS VI)",
+  "artery": "Oftalmik arterin kas dalları; lakrimal arter",
+  "action": "Göze abdüksiyon yaptırır"
+ },
+ "levator palpebrae superioris": {
+  "name": "Levator palpebrae superioris kası",
+  "group": "Göz dışı (ekstraoküler) kaslar",
+  "origin": "Sfenoid kemiğin küçük kanadı, optik kanalın üstünde ve önünde",
+  "insertion": "Üst göz kapağının tarsal plağı ve derisi, aponevrozu aracılığıyla",
+  "nerve": "Okülomotor sinir (KS III), üst dal; üst tarsal kasa sempatik lifler",
+  "artery": "Oftalmik arterin kas dalları (supraorbital arter)",
+  "action": "Üst göz kapağını kaldırır ve geriye çeker"
+ },
+ "medial rectus": {
+  "name": "Rectus medialis kası",
+  "group": "Göz dışı (ekstraoküler) kaslar",
+  "origin": "Ortak tendon halkası (Zinn halkası), optik kanalın çevresinde",
+  "insertion": "Skleranın medial kısmı, korneal limbusun yaklaşık 5,5 mm gerisinde",
+  "nerve": "Okülomotor sinir (KS III), alt dal",
+  "artery": "Oftalmik arterin kas dalları",
+  "action": "Göze addüksiyon yaptırır"
+ },
+ "superior oblique": {
+  "name": "Obliquus superior kası",
+  "group": "Göz dışı (ekstraoküler) kaslar",
+  "origin": "Sfenoid kemiğin gövdesi, optik kanalın üst-medialinde",
+  "insertion": "Skleranın arka-üst-lateral kısmı, rectus superior kasının derininde; troklea içinden geçtikten sonra",
+  "nerve": "Troklear sinir (KS IV)",
+  "artery": "Oftalmik arterin kas dalları",
+  "action": "Gözü içe döndürür (intorsiyon), aşağı indirir ve abdüksiyon yaptırır; göz addüksiyondayken saf depresördür"
+ },
+ "superior rectus": {
+  "name": "Rectus superior kası",
+  "group": "Göz dışı (ekstraoküler) kaslar",
+  "origin": "Ortak tendon halkası (Zinn halkası), optik kanalın çevresinde",
+  "insertion": "Skleranın üst kısmı, korneal limbusun yaklaşık 7,5 mm gerisinde",
+  "nerve": "Okülomotor sinir (KS III), üst dal",
+  "artery": "Oftalmik arterin kas dalları (supraorbital arter)",
+  "action": "Gözü yukarı kaldırır, addüksiyon yaptırır ve içe döndürür (intorsiyon); göz abdüksiyondayken saf elevatördür"
+ },
+ "first lumbrical of foot": {
+  "name": "Ayağın birinci lumbrical kası",
+  "group": "Ayak tabanı, 2. tabaka",
+  "origin": "Flexor digitorum longus kasının 2. parmağa giden tendonunun medial kenarı",
+  "insertion": "2. ayak parmağının ekstansör yayılımının ve proksimal falanksının medial kenarı",
+  "nerve": "Medial plantar sinir (S2, S3)",
+  "artery": "Plantar metatarsal arter (plantar arktan)",
+  "action": "2. ayak parmağının MTF eklemine fleksiyon, interfalangeal eklemlerine ekstansiyon yaptırır"
+ },
+ "first plantar interosseous of foot": {
+  "name": "Ayağın birinci plantar interosseöz kası",
+  "group": "Ayak tabanı, 4. tabaka",
+  "origin": "3. metatarsal kemiğin tabanı ve medial kenarı",
+  "insertion": "3. ayak parmağının proksimal falanks tabanının medial kenarı ve ekstansör yayılımı",
+  "nerve": "Lateral plantar sinir (S2, S3), derin dal",
+  "artery": "Plantar metatarsal arterler (plantar arktan)",
+  "action": "3. ayak parmağını 2. parmağa doğru addüksiyona getirir; MTF eklemine fleksiyon yaptırır"
+ },
+ "second lumbrical of foot": {
+  "name": "Ayağın ikinci lumbrical kası",
+  "group": "Ayak tabanı, 2. tabaka",
+  "origin": "Flexor digitorum longus kasının 2. ve 3. parmaklara giden tendonlarının birbirine bakan kenarları",
+  "insertion": "3. ayak parmağının ekstansör yayılımının ve proksimal falanksının medial kenarı",
+  "nerve": "Lateral plantar sinir (S2, S3), derin dal",
+  "artery": "Plantar metatarsal arter (plantar arktan)",
+  "action": "3. ayak parmağının MTF eklemine fleksiyon, interfalangeal eklemlerine ekstansiyon yaptırır"
+ },
+ "second plantar interosseous of foot": {
+  "name": "Ayağın ikinci plantar interosseöz kası",
+  "group": "Ayak tabanı, 4. tabaka",
+  "origin": "4. metatarsal kemiğin tabanı ve medial kenarı",
+  "insertion": "4. ayak parmağının proksimal falanks tabanının medial kenarı ve ekstansör yayılımı",
+  "nerve": "Lateral plantar sinir (S2, S3), derin dal",
+  "artery": "Plantar metatarsal arterler (plantar arktan)",
+  "action": "4. ayak parmağını 2. parmağa doğru addüksiyona getirir; MTF eklemine fleksiyon yaptırır"
+ },
+ "third lumbrical of foot": {
+  "name": "Ayağın üçüncü lumbrical kası",
+  "group": "Ayak tabanı, 2. tabaka",
+  "origin": "Flexor digitorum longus kasının 3. ve 4. parmaklara giden tendonlarının birbirine bakan kenarları",
+  "insertion": "4. ayak parmağının ekstansör yayılımının ve proksimal falanksının medial kenarı",
+  "nerve": "Lateral plantar sinir (S2, S3), derin dal",
+  "artery": "Plantar metatarsal arter (plantar arktan)",
+  "action": "4. ayak parmağının MTF eklemine fleksiyon, interfalangeal eklemlerine ekstansiyon yaptırır"
+ },
+ "third plantar interosseous of foot": {
+  "name": "Ayağın üçüncü plantar interosseöz kası",
+  "group": "Ayak tabanı, 4. tabaka",
+  "origin": "5. metatarsal kemiğin tabanı ve medial kenarı",
+  "insertion": "Küçük ayak parmağının proksimal falanks tabanının medial kenarı ve ekstansör yayılımı",
+  "nerve": "Lateral plantar sinir (S2, S3)",
+  "artery": "Plantar metatarsal arterler (plantar arktan)",
+  "action": "Küçük ayak parmağını 2. parmağa doğru addüksiyona getirir; MTF eklemine fleksiyon yaptırır"
+ },
+ "fourth lumbrical of foot": {
+  "name": "Ayağın dördüncü lumbrical kası",
+  "group": "Ayak tabanı, 2. tabaka",
+  "origin": "Flexor digitorum longus kasının 4. ve 5. parmaklara giden tendonlarının birbirine bakan kenarları",
+  "insertion": "Küçük ayak parmağının ekstansör yayılımının ve proksimal falanksının medial kenarı",
+  "nerve": "Lateral plantar sinir (S2, S3), derin dal",
+  "artery": "Plantar metatarsal arter (plantar arktan)",
+  "action": "Küçük ayak parmağının MTF eklemine fleksiyon, interfalangeal eklemlerine ekstansiyon yaptırır"
+ },
+ "abductor digiti minimi of foot": {
+  "name": "Ayağın abductor digiti minimi kası",
+  "group": "Ayak tabanı, 1. tabaka",
+  "origin": "Kalkaneal tüberozitenin medial ve lateral çıkıntıları; plantar aponevroz",
+  "insertion": "Küçük ayak parmağının proksimal falanks tabanının lateral kenarı",
+  "nerve": "Lateral plantar sinir (S2, S3)",
+  "artery": "Lateral plantar arter",
+  "action": "Küçük ayak parmağına abdüksiyon ve fleksiyon yaptırır; lateral longitudinal arkı destekler"
+ },
+ "flexor digiti minimi brevis of foot": {
+  "name": "Ayağın flexor digiti minimi brevis kası",
+  "group": "Ayak tabanı, 3. tabaka",
+  "origin": "5. metatarsal kemiğin tabanı ve fibularis longus tendonunun kılıfı",
+  "insertion": "Küçük ayak parmağının proksimal falanks tabanının lateral kenarı",
+  "nerve": "Lateral plantar sinir (S2, S3), yüzeysel dal",
+  "artery": "Lateral plantar arter",
+  "action": "Küçük ayak parmağına MTF ekleminde fleksiyon yaptırır"
+ },
+ "flexor hallucis brevis": {
+  "name": "Flexor hallucis brevis kası",
+  "group": "Ayak tabanı, 3. tabaka",
+  "origin": "Küboid ve lateral kuneiform kemiklerin plantar yüzleri; tibialis posterior tendonu",
+  "insertion": "Medial ve lateral başlar: başparmak proksimal falanks tabanının iki yanı, sesamoid kemikler aracılığıyla",
+  "nerve": "Medial plantar sinir (S2, S3)",
+  "artery": "Medial plantar arter; 1. plantar metatarsal arter",
+  "action": "Ayak başparmağına MTF ekleminde fleksiyon yaptırır; medial longitudinal arkı destekler"
+ },
+ "gastrocnemius": {
+  "name": "Gastrocnemius kası",
+  "group": "Bacağın arka kompartmanı, yüzeysel",
+  "origin": "Lateral baş: femurun lateral kondili; medial baş: medial kondilin üstündeki popliteal yüz",
+  "insertion": "Kalkaneusun arka yüzü, kalkaneal (Aşil) tendon aracılığıyla",
+  "nerve": "Tibial sinir (S1, S2)",
+  "artery": "Popliteal arterin sural dalları",
+  "action": "Ayak bileğine plantar fleksiyon yaptırır; dizi büker; yürürken topuğu kaldırır"
+ },
+ "biceps femoris": {
+  "name": "Biceps femoris kası",
+  "group": "Uyluğun arka kompartmanı (hamstring kasları)",
+  "origin": "Uzun baş: iskiyal tüberozite; kısa baş: femurdaki linea asperanın lateral dudağı",
+  "insertion": "Fibula başının lateral yanı; tibianın lateral kondili",
+  "nerve": "Uzun baş: siyatik sinirin tibial kısmı; kısa baş: ortak fibular kısmı (L5–S2)",
+  "artery": "Derin femoral arterin perforan dalları; inferior gluteal arter",
+  "action": "Dizi büker ve fleksiyondaki bacağa dış rotasyon yaptırır; uzun baş kalçaya ekstansiyon yaptırır"
+ },
+ "adductor hallucis": {
+  "name": "Adductor hallucis kası",
+  "group": "Ayak tabanı, 3. tabaka",
+  "origin": "Oblik baş: 2.–4. metatarsal kemiklerin tabanları; transvers baş: 3.–5. MTF eklemlerinin plantar bağları",
+  "insertion": "Ayak başparmağı proksimal falanks tabanının lateral kenarı, lateral sesamoid kemik aracılığıyla",
+  "nerve": "Lateral plantar sinir (S2, S3), derin dal",
+  "artery": "Plantar ark ve plantar metatarsal arterler",
+  "action": "Ayak başparmağına addüksiyon yaptırır; ayağın transvers arkının korunmasına yardım eder"
+ },
+ "opponens digiti minimi of foot": {
+  "name": "Ayağın opponens digiti minimi kası",
+  "group": "Ayak tabanı, 3. tabaka",
+  "origin": "Uzun plantar bağ ve fibularis longus tendonunun kılıfı",
+  "insertion": "5. metatarsal kemiğin lateral kenarı",
+  "nerve": "Lateral plantar sinir (S2, S3), yüzeysel dal",
+  "artery": "Lateral plantar arter",
+  "action": "5. metatarsal kemiği plantara ve mediale çeker; lateral arkı destekler"
+ },
+ "abductor hallucis": {
+  "name": "Abductor hallucis kası",
+  "group": "Ayak tabanı, 1. tabaka",
+  "origin": "Kalkaneal tüberozitenin medial çıkıntısı; fleksör retinakulum; plantar aponevroz",
+  "insertion": "Ayak başparmağı proksimal falanks tabanının medial kenarı, medial sesamoid kemikle birlikte",
+  "nerve": "Medial plantar sinir (S2, S3)",
+  "artery": "Medial plantar arter",
+  "action": "Ayak başparmağına MTF ekleminde abdüksiyon ve fleksiyon yaptırır; medial longitudinal arkı destekler"
+ },
+ "adductor brevis": {
+  "name": "Adductor brevis kası",
+  "group": "Uyluğun medial kompartmanı (adduktorlar)",
+  "origin": "Pubisin gövdesi ve alt ramusu",
+  "insertion": "Femurun pektineal çizgisi ve linea asperanın proksimal kısmı",
+  "nerve": "Obturator sinir (L2–L4), ön dal",
+  "artery": "Derin femoral arter; obturator arter",
+  "action": "Kalça ekleminde uyluğa addüksiyon yaptırır; zayıf kalça fleksiyonu"
+ },
+ "adductor longus": {
+  "name": "Adductor longus kası",
+  "group": "Uyluğun medial kompartmanı (adduktorlar)",
+  "origin": "Pubisin gövdesi, pubik kristanın altında",
+  "insertion": "Femurdaki linea asperanın orta üçte biri",
+  "nerve": "Obturator sinir (L2–L4), ön dal",
+  "artery": "Derin femoral arter; obturator arter",
+  "action": "Kalça ekleminde uyluğa addüksiyon yaptırır; fleksiyona yardım eder"
+ },
+ "adductor magnus": {
+  "name": "Adductor magnus kası",
+  "group": "Uyluğun medial kompartmanı (adduktorlar)",
+  "origin": "Adduktor kısım: pubis alt ramusu ve iskiyal ramus; hamstring kısmı: iskiyal tüberozite",
+  "insertion": "Adduktor kısım: gluteal tüberozite, linea aspera; hamstring kısmı: adduktor tüberkülü",
+  "nerve": "Adduktor kısım: obturator sinir (L2–L4); hamstring kısmı: siyatik sinirin tibial kısmı (L4)",
+  "artery": "Derin femoral arter ve perforan dalları; obturator arter",
+  "action": "Uyluğa addüksiyon yaptırır; adduktor kısım kalçaya fleksiyon, hamstring kısmı ekstansiyon yaptırır"
+ },
+ "adductor minimus": {
+  "name": "Adductor minimus kası",
+  "group": "Uyluğun medial kompartmanı (adduktorlar)",
+  "origin": "Pubis alt ramusu (adductor magnus kasının en ön lifleri)",
+  "insertion": "Linea asperanın proksimal kısmı, gluteal tüberozitenin medialinde",
+  "nerve": "Obturator sinir (L2–L4), arka dal",
+  "artery": "Medial sirkumfleks femoral arter; 1. perforan arter",
+  "action": "Uyluğa addüksiyon ve dış rotasyon yaptırır"
+ },
+ "extensor digitorum longus": {
+  "name": "Extensor digitorum longus kası",
+  "group": "Bacağın ön kompartmanı",
+  "origin": "Tibianın lateral kondili; fibula ön yüzünün üst dörtte üçü; interosseöz membran",
+  "insertion": "Lateral dört ayak parmağının orta ve distal falanksları, ekstansör yayılımlar aracılığıyla",
+  "nerve": "Derin fibular sinir (L5, S1)",
+  "artery": "Anterior tibial arter",
+  "action": "Lateral dört ayak parmağına ekstansiyon yaptırır; ayak bileğine dorsifleksiyon yaptırır"
+ },
+ "extensor hallucis brevis": {
+  "name": "Extensor hallucis brevis kası",
+  "group": "Ayak sırtı",
+  "origin": "Kalkaneusun üst-lateral yüzü (extensor digitorum brevis kasıyla birlikte)",
+  "insertion": "Ayak başparmağı proksimal falanks tabanının dorsal yüzü",
+  "nerve": "Derin fibular sinir (L5, S1)",
+  "artery": "Dorsalis pedis arteri (lateral tarsal dal)",
+  "action": "Ayak başparmağına MTF ekleminde ekstansiyon yaptırır"
+ },
+ "extensor hallucis longus": {
+  "name": "Extensor hallucis longus kası",
+  "group": "Bacağın ön kompartmanı",
+  "origin": "Fibula ön yüzünün orta kısmı; interosseöz membran",
+  "insertion": "Ayak başparmağı distal falanks tabanının dorsal yüzü",
+  "nerve": "Derin fibular sinir (L5, S1)",
+  "artery": "Anterior tibial arter",
+  "action": "Ayak başparmağına ekstansiyon yaptırır; ayak bileğine dorsifleksiyon yaptırır"
+ },
+ "fibularis brevis": {
+  "name": "Fibularis brevis kası",
+  "group": "Bacağın lateral kompartmanı",
+  "origin": "Fibula lateral yüzünün alt üçte ikisi",
+  "insertion": "5. metatarsal kemik tabanının lateral yanındaki tüberozite",
+  "nerve": "Yüzeysel fibular sinir (L5, S1, S2)",
+  "artery": "Fibular arter",
+  "action": "Ayağa eversiyon yaptırır; ayak bileğinde zayıf plantar fleksiyon"
+ },
+ "fibularis longus": {
+  "name": "Fibularis longus kası",
+  "group": "Bacağın lateral kompartmanı",
+  "origin": "Fibula başı ve lateral yüzünün üst üçte ikisi; tibianın lateral kondili",
+  "insertion": "1. metatarsal kemiğin tabanı ve medial kuneiform (plantar yüz), küboid oluğu üzerinden",
+  "nerve": "Yüzeysel fibular sinir (L5, S1, S2)",
+  "artery": "Anterior tibial ve fibular arterler",
+  "action": "Ayağa eversiyon yaptırır; zayıf plantar fleksiyon; transvers ve lateral arkları destekler"
+ },
+ "fibularis tertius": {
+  "name": "Fibularis tertius kası",
+  "group": "Bacağın ön kompartmanı",
+  "origin": "Fibula ön yüzünün alt üçte biri; interosseöz membran",
+  "insertion": "5. metatarsal kemik tabanının dorsal yüzü",
+  "nerve": "Derin fibular sinir (L5, S1)",
+  "artery": "Anterior tibial arter",
+  "action": "Ayak bileğine dorsifleksiyon yaptırır; ayağa eversiyon yaptırır"
+ },
+ "flexor accessorius": {
+  "name": "Quadratus plantae kası (flexor accessorius)",
+  "group": "Ayak tabanı, 2. tabaka",
+  "origin": "Medial baş: kalkaneusun medial yüzü; lateral baş: kalkaneusun plantar yüzünün lateral kısmı",
+  "insertion": "Flexor digitorum longus tendonunun arka-lateral kenarı",
+  "nerve": "Lateral plantar sinir (S2, S3)",
+  "artery": "Lateral ve medial plantar arterler",
+  "action": "Lateral dört ayak parmağının fleksiyonunda flexor digitorum longus kasına yardım eder; onun oblik çekişini düzeltir"
+ },
+ "flexor digitorum brevis": {
+  "name": "Flexor digitorum brevis kası",
+  "group": "Ayak tabanı, 1. tabaka",
+  "origin": "Kalkaneal tüberozitenin medial çıkıntısı; plantar aponevroz; intermusküler septumlar",
+  "insertion": "Lateral dört ayak parmağının orta falankslarının iki yanı (ikiye ayrılan tendonlar)",
+  "nerve": "Medial plantar sinir (S2, S3)",
+  "artery": "Medial ve lateral plantar arterler",
+  "action": "Lateral dört ayak parmağına proksimal interfalangeal eklemlerde fleksiyon yaptırır"
+ },
+ "flexor digitorum longus": {
+  "name": "Flexor digitorum longus kası",
+  "group": "Bacağın arka kompartmanı, derin",
+  "origin": "Tibianın arka yüzü, soleus çizgisinin altında",
+  "insertion": "Lateral dört ayak parmağının distal falanks tabanlarının plantar yüzü",
+  "nerve": "Tibial sinir (S2, S3)",
+  "artery": "Posterior tibial arter",
+  "action": "Lateral dört ayak parmağına fleksiyon yaptırır; ayak bileğine plantar fleksiyon yaptırır; longitudinal arkı destekler"
+ },
+ "flexor hallucis longus": {
+  "name": "Flexor hallucis longus kası",
+  "group": "Bacağın arka kompartmanı, derin",
+  "origin": "Fibula arka yüzünün alt üçte ikisi; interosseöz membranın alt kısmı",
+  "insertion": "Ayak başparmağı distal falanks tabanının plantar yüzü",
+  "nerve": "Tibial sinir (S2, S3)",
+  "artery": "Fibular arter (posterior tibial arterin dalı)",
+  "action": "Ayak başparmağına fleksiyon yaptırır; zayıf plantar fleksiyon; medial longitudinal arkı destekler (itme fazı)"
+ },
+ "gemellus inferior": {
+  "name": "Gemellus inferior kası",
+  "group": "Gluteal bölge, derin dış rotatorlar",
+  "origin": "İskiyal tüberozitenin üst kısmı",
+  "insertion": "Büyük trokanterin medial yüzü, obturator internus tendonu aracılığıyla",
+  "nerve": "Quadratus femoris kasının siniri (L4, L5, S1)",
+  "artery": "İnferior gluteal arter; medial sirkumfleks femoral arter",
+  "action": "Ekstansiyondaki uyluğa dış rotasyon, fleksiyondaki uyluğa abdüksiyon yaptırır; femur başını sabitler"
+ },
+ "gemellus superior": {
+  "name": "Gemellus superior kası",
+  "group": "Gluteal bölge, derin dış rotatorlar",
+  "origin": "İskiyal dikenin dış yüzü",
+  "insertion": "Büyük trokanterin medial yüzü, obturator internus tendonu aracılığıyla",
+  "nerve": "Obturator internus kasının siniri (L5, S1, S2)",
+  "artery": "İnferior gluteal arter",
+  "action": "Ekstansiyondaki uyluğa dış rotasyon, fleksiyondaki uyluğa abdüksiyon yaptırır; femur başını sabitler"
+ },
+ "gluteus maximus": {
+  "name": "Gluteus maximus kası",
+  "group": "Gluteal bölge, yüzeysel",
+  "origin": "İliumda arka gluteal çizginin gerisi; sakrum ve koksiksin dorsal yüzü; sakrotuberal bağ",
+  "insertion": "Liflerin çoğu: iliotibial bant; derin alt lifler: femurun gluteal tüberozitesi",
+  "nerve": "İnferior gluteal sinir (L5, S1, S2)",
+  "artery": "İnferior ve süperior gluteal arterler",
+  "action": "Uyluğa ekstansiyon ve dış rotasyon yaptırır; uyluğu sabitler; üst lifler abdüksiyon yaptırır"
+ },
+ "gluteus medius": {
+  "name": "Gluteus medius kası",
+  "group": "Gluteal bölge (abduktorlar)",
+  "origin": "İliumun gluteal yüzü, ön ve arka gluteal çizgiler arası; iliak krista",
+  "insertion": "Femurda büyük trokanterin lateral yüzü",
+  "nerve": "Süperior gluteal sinir (L4–S1)",
+  "artery": "Süperior gluteal arter",
+  "action": "Uyluğa abdüksiyon ve iç rotasyon yaptırır; tek ayak üzerinde dururken pelvisi düz tutar (zayıflığında Trendelenburg belirtisi)"
+ },
+ "gluteus minimus": {
+  "name": "Gluteus minimus kası",
+  "group": "Gluteal bölge (abduktorlar)",
+  "origin": "İliumun gluteal yüzü, ön ve inferior gluteal çizgiler arası",
+  "insertion": "Femurda büyük trokanterin ön yüzü",
+  "nerve": "Süperior gluteal sinir (L4–S1)",
+  "artery": "Süperior gluteal arter",
+  "action": "Uyluğa abdüksiyon ve iç rotasyon yaptırır; yürüme sırasında pelvisi stabilize eder"
+ },
+ "gracilis": {
+  "name": "Gracilis kası",
+  "group": "Uyluğun medial kompartmanı (adduktorlar)",
+  "origin": "Pubisin gövdesi ve pubis alt ramusu",
+  "insertion": "Tibia medial yüzünün üst kısmı (pes anserinus)",
+  "nerve": "Obturator sinir, ön dal (L2, L3)",
+  "artery": "Medial sirkumfleks femoral ve derin femoral arterler",
+  "action": "Uyluğa addüksiyon yaptırır; dizi büker ve bacağa iç rotasyon yaptırır"
+ },
+ "iliacus": {
+  "name": "İliacus kası",
+  "group": "İliopsoas (kalça fleksörleri)",
+  "origin": "İliak fossa, iliak krista ve sakrumun kanadı (ala)",
+  "insertion": "Femurun küçük trokanteri (iliopsoas tendonu aracılığıyla)",
+  "nerve": "Femoral sinir (L2, L3)",
+  "artery": "İliolomber arterin iliak dalı",
+  "action": "Kalçaya fleksiyon yaptırır (psoas major ile); femur sabitken gövdeyi uyluk üzerine büker"
+ },
+ "obturator externus": {
+  "name": "Obturator externus kası",
+  "group": "Uyluğun medial kompartmanı",
+  "origin": "Obturator membranın dış yüzü ve çevresindeki pubis ile iskium",
+  "insertion": "Femurun trokanterik çukuru (fossa trochanterica)",
+  "nerve": "Obturator sinir, arka dal (L3, L4)",
+  "artery": "Obturator arter",
+  "action": "Uyluğa dış rotasyon yaptırır; femur başını asetabulumda sabitler"
+ },
+ "obturator internus": {
+  "name": "Obturator internus kası",
+  "group": "Derin gluteal bölge (dış rotatorlar)",
+  "origin": "Obturator membranın pelvik yüzü ve kalça kemiğinin çevreleyen kısmı",
+  "insertion": "Büyük trokanterin medial yüzü (küçük siyatik delik üzerinden)",
+  "nerve": "Obturator internus kasının siniri (L5–S2)",
+  "artery": "İnternal pudendal ve obturator arterler",
+  "action": "Ekstansiyondaki uyluğa dış rotasyon, fleksiyondaki uyluğa abdüksiyon yaptırır; kalçayı stabilize eder"
+ },
+ "pectineus": {
+  "name": "Pectineus kası",
+  "group": "Uyluğun medial kompartmanı (adduktorlar)",
+  "origin": "Pubis pekteni (pubis üst ramusu)",
+  "insertion": "Femurun pektineal çizgisi, küçük trokanterin hemen altında",
+  "nerve": "Femoral sinir (L2, L3); obturator sinirden de dal alabilir",
+  "artery": "Medial sirkumfleks femoral ve obturator arterler",
+  "action": "Uyluğa addüksiyon ve fleksiyon yaptırır; iç rotasyona yardım eder"
+ },
+ "piriformis": {
+  "name": "Piriformis kası",
+  "group": "Derin gluteal bölge (dış rotatorlar)",
+  "origin": "Sakrumun ön yüzü (S2–S4); sakrotuberal bağ",
+  "insertion": "Femurda büyük trokanterin üst kenarı",
+  "nerve": "Piriformis kasının siniri (S1, S2)",
+  "artery": "Süperior ve inferior gluteal arterler",
+  "action": "Ekstansiyondaki uyluğa dış rotasyon, fleksiyondaki uyluğa abdüksiyon yaptırır; kalçayı stabilize eder"
+ },
+ "plantaris": {
+  "name": "Plantaris kası",
+  "group": "Bacağın arka kompartmanı (yüzeysel)",
+  "origin": "Femurun lateral suprakondiler çizgisi; oblik popliteal bağ",
+  "insertion": "Kalkaneusun arka yüzü, kalkaneal tendonun medialinde ya da onunla birlikte",
+  "nerve": "Tibial sinir (S1, S2)",
+  "artery": "Popliteal arter (sural dallar)",
+  "action": "Ayak bileğinin plantar fleksiyonunda ve diz fleksiyonunda gastrocnemius kasına zayıfça yardım eder"
+ },
+ "popliteus": {
+  "name": "Popliteus kası",
+  "group": "Bacağın arka kompartmanı (derin)",
+  "origin": "Femur lateral kondilinin lateral yüzü (popliteal oluk); lateral menisküs",
+  "insertion": "Tibianın arka yüzü, soleus çizgisinin üstünde",
+  "nerve": "Tibial sinir (L4–S1)",
+  "artery": "İnferior medial ve inferior lateral genikülar arterler",
+  "action": "Ekstansiyonda kilitli dizin kilidini açar (sabit tibia üzerinde femura dış rotasyon); dizi zayıfça büker"
+ },
+ "psoas major": {
+  "name": "Psoas major kası",
+  "group": "İliopsoas (kalça fleksörleri)",
+  "origin": "T12–L5 omur gövdeleri ve diskleri; L1–L5 transvers çıkıntıları",
+  "insertion": "Femurun küçük trokanteri (iliopsoas tendonu aracılığıyla)",
+  "nerve": "Lomber sinirlerin ön dalları (L1–L3)",
+  "artery": "Lomber arterler",
+  "action": "Kalçaya fleksiyon yaptırır (iliacus ile); lomber omurgaya lateral fleksiyon yaptırır; uyluk sabitken gövdeyi büker"
+ },
+ "quadratus femoris": {
+  "name": "Quadratus femoris kası",
+  "group": "Derin gluteal bölge (dış rotatorlar)",
+  "origin": "İskiyal tüberozitenin lateral kenarı",
+  "insertion": "Femurun intertrokanterik kristası üzerindeki kuadrat tüberkül",
+  "nerve": "Quadratus femoris kasının siniri (L4–S1)",
+  "artery": "Medial sirkumfleks femoral arter",
+  "action": "Uyluğa dış rotasyon yaptırır; femur başını asetabulumda stabilize eder"
+ },
+ "rectus femoris": {
+  "name": "Rectus femoris kası",
+  "group": "Uyluğun ön kompartmanı (kuadriseps)",
+  "origin": "Düz baş: spina iliaca anterior inferior; yansıyan baş: asetabulumun üstündeki ilium",
+  "insertion": "Patellanın tabanı; patellar bağ aracılığıyla tibial tüberoziteye",
+  "nerve": "Femoral sinir (L2–L4)",
+  "artery": "Lateral sirkumfleks femoral arter (inen dal)",
+  "action": "Dize ekstansiyon yaptırır; kalçaya fleksiyon yaptırır (kalça eklemini çaprazlayan tek kuadriseps başı)"
+ },
+ "sartorius": {
+  "name": "Sartorius kası",
+  "group": "Uyluğun ön kompartmanı",
+  "origin": "Spina iliaca anterior superior ve hemen altındaki çentik",
+  "insertion": "Tibia medial yüzünün üst kısmı (pes anserinus)",
+  "nerve": "Femoral sinir (L2, L3)",
+  "artery": "Femoral arter (kas dalları)",
+  "action": "Kalçaya fleksiyon, abdüksiyon ve dış rotasyon yaptırır; dizi büker"
+ },
+ "semimembranosus": {
+  "name": "Semimembranosus kası",
+  "group": "Uyluğun arka kompartmanı (hamstring kasları)",
+  "origin": "İskiyal tüberozitedeki üst-lateral iz",
+  "insertion": "Tibia medial kondilinin arka yüzü; yansıyan lifleri oblik popliteal bağı oluşturur",
+  "nerve": "Siyatik sinirin tibial bölümü (L5–S2)",
+  "artery": "Derin femoral arterin perforan dalları",
+  "action": "Kalçaya ekstansiyon yaptırır; dizi büker; diz fleksiyondayken bacağa iç rotasyon yaptırır"
+ },
+ "semitendinosus": {
+  "name": "Semitendinosus kası",
+  "group": "Uyluğun arka kompartmanı (hamstring kasları)",
+  "origin": "İskiyal tüberozite (biceps femoris uzun başı ile ortak tendon)",
+  "insertion": "Tibia medial yüzünün üst kısmı (pes anserinus)",
+  "nerve": "Siyatik sinirin tibial bölümü (L5–S2)",
+  "artery": "Derin femoral arterin perforan dalları",
+  "action": "Kalçaya ekstansiyon yaptırır; dizi büker; diz fleksiyondayken bacağa iç rotasyon yaptırır"
+ },
+ "soleus": {
+  "name": "Soleus kası",
+  "group": "Bacağın arka kompartmanı (yüzeysel; triceps surae)",
+  "origin": "Fibula başının arka yüzü ve fibulanın üst kısmı; soleus çizgisi ve tibianın medial kenarı",
+  "insertion": "Kalkaneusun arka yüzü, kalkaneal tendon aracılığıyla",
+  "nerve": "Tibial sinir (S1, S2)",
+  "artery": "Posterior tibial, fibular ve sural (popliteal) arterler",
+  "action": "Ayak bileğine plantar fleksiyon yaptırır; ayakta dururken bacağı ayak üzerinde sabitleyen postüral kas"
+ },
+ "tensor fasciae latae": {
+  "name": "Tensor fasciae latae kası",
+  "group": "Gluteal bölge",
+  "origin": "Spina iliaca anterior superior; iliak kristanın dış dudağının ön kısmı",
+  "insertion": "İliotibial trakt; bu da tibianın lateral kondiline (Gerdy tüberkülü) tutunur",
+  "nerve": "Süperior gluteal sinir (L4–S1)",
+  "artery": "Süperior gluteal arter; lateral sirkumfleks femoral arterin çıkan dalı",
+  "action": "Uyluğa abdüksiyon, iç rotasyon ve fleksiyon yaptırır; iliotibial traktı gererek ekstansiyondaki dizi sabitler"
+ },
+ "tibialis anterior": {
+  "name": "Tibialis anterior kası",
+  "group": "Bacağın ön kompartmanı",
+  "origin": "Tibianın lateral kondili ve lateral yüzünün üst yarısı; interosseöz membran",
+  "insertion": "Medial kuneiformun medial ve alt yüzleri; 1. metatarsal kemiğin tabanı",
+  "nerve": "Derin fibular (peroneal) sinir (L4, L5)",
+  "artery": "Anterior tibial arter",
+  "action": "Ayak bileğine dorsifleksiyon, ayağa inversiyon yaptırır; medial longitudinal arkı destekler"
+ },
+ "tibialis posterior": {
+  "name": "Tibialis posterior kası",
+  "group": "Bacağın arka kompartmanı (derin)",
+  "origin": "İnterosseöz membran; soleus çizgisinin altında tibianın arka yüzü; fibulanın arka yüzü",
+  "insertion": "Naviküler tüberozite; kuneiformlar, küboid, sustentaculum tali ve 2.–4. metatarsal tabanları",
+  "nerve": "Tibial sinir (L4, L5)",
+  "artery": "Posterior tibial ve fibular arterler",
+  "action": "Ayak bileğine plantar fleksiyon, ayağa inversiyon yaptırır; medial longitudinal arkı destekler"
+ },
+ "vastus intermedius": {
+  "name": "Vastus intermedius kası",
+  "group": "Uyluğun ön kompartmanı (kuadriseps)",
+  "origin": "Femur cisminin üst üçte ikisinin ön ve lateral yüzleri",
+  "insertion": "Patellanın tabanı (kuadriseps tendonu); patellar bağ aracılığıyla tibial tüberoziteye",
+  "nerve": "Femoral sinir (L2–L4)",
+  "artery": "Lateral sirkumfleks femoral ve derin femoral arterler",
+  "action": "Dize ekstansiyon yaptırır"
+ },
+ "vastus lateralis": {
+  "name": "Vastus lateralis kası",
+  "group": "Uyluğun ön kompartmanı (kuadriseps)",
+  "origin": "Büyük trokanter, intertrokanterik çizginin üst kısmı ve linea asperanın lateral dudağı",
+  "insertion": "Patellanın tabanının ve kenarının lateral kısmı; patellar bağ aracılığıyla tibial tüberoziteye",
+  "nerve": "Femoral sinir (L2–L4)",
+  "artery": "Lateral sirkumfleks femoral arter (inen dal)",
+  "action": "Dize ekstansiyon yaptırır"
+ },
+ "vastus medialis": {
+  "name": "Vastus medialis kası",
+  "group": "Uyluğun ön kompartmanı (kuadriseps)",
+  "origin": "İntertrokanterik çizginin alt kısmı, spiral çizgi, linea asperanın medial dudağı, medial suprakondiler çizgi",
+  "insertion": "Patellanın tabanının ve kenarının medial kısmı; patellar bağ aracılığıyla tibial tüberoziteye",
+  "nerve": "Femoral sinir (L2–L4)",
+  "artery": "Femoral arter (kas dalları ve inen genikülar arter); derin femoral arter",
+  "action": "Dize ekstansiyon yaptırır; alt oblik lifler (VMO) patellanın ortada kaymasına yardım eder"
+ },
+ "pectoralis major": {
+  "name": "Pectoralis major kası",
+  "group": "Pektoral bölge (ön aksiyoapendiküler)",
+  "origin": "Klavikular: klavikulanın medial kısmı; sternokostal: sternum, 1.–6. kaburga kıkırdakları; abdominal: obliquus externus abdominis aponevrozu",
+  "insertion": "Humerustaki intertüberküler oluğun lateral dudağı",
+  "nerve": "Lateral ve medial pektoral sinirler (C5–T1)",
+  "artery": "Torakoakromiyal arterin pektoral dalı",
+  "action": "Kola addüksiyon ve iç rotasyon yaptırır; klavikular kısım fleksiyon, sternokostal kısım fleksiyondaki kola ekstansiyon yaptırır"
+ },
+ "coccygeus": {
+  "name": "Coccygeus kası (ischiococcygeus)",
+  "group": "Pelvik diyafram",
+  "origin": "İskiyal diken ve sakrospinal bağ",
+  "insertion": "Sakrumun alt kısmının ve koksiksin lateral kenarları",
+  "nerve": "S4 ve S5 ön dallarının dalları",
+  "artery": "İnferior gluteal arter",
+  "action": "Levator ani ile birlikte pelvik organları destekler; koksikse fleksiyon yaptırır"
+ },
+ "superficial perineal": {
+  "name": "Yüzeysel transvers perineal kas",
+  "group": "Yüzeysel perineal boşluk",
+  "origin": "İskiyal ramusun iç yüzü, iskiyal tüberozitenin yakınında",
+  "insertion": "Perineal cisim",
+  "nerve": "Pudendal sinirin perineal dalı (S2–S4)",
+  "artery": "Perineal arter (internal pudendal arterden)",
+  "action": "Perineal cismi sabitler ve destekler; pelvik tabanın desteğine yardım eder"
+ },
+ "external anal sphincter": {
+  "name": "Dış anal sfinkter kası",
+  "group": "Perinenin anal üçgeni",
+  "origin": "Anal kanalı çepeçevre sarar; arkada anokoksigeal cisme ve koksikse tutunur",
+  "insertion": "Önde perineal cisim",
+  "nerve": "İnferior anal (rektal) sinir, pudendal sinirden (S2–S4)",
+  "artery": "İnferior rektal arter",
+  "action": "Anal kanalı istemli olarak kapatır (fekal kontinans)"
+ },
+ "external intercostal": {
+  "name": "Dış interkostal kaslar",
+  "group": "Göğüs duvarı",
+  "origin": "Üstteki kaburganın alt kenarı (tüberkülden kostokondral bileşkeye kadar)",
+  "insertion": "Alttaki kaburganın üst kenarı; lifler aşağı ve öne doğru uzanır",
+  "nerve": "İnterkostal sinirler (T1–T11)",
+  "artery": "Posterior ve anterior interkostal arterler",
+  "action": "İnspirasyonda kaburgaları kaldırır; interkostal aralıkların dışa şişmesini veya içe çökmesini önler"
+ },
+ "external oblique": {
+  "name": "Obliquus externus abdominis kası",
+  "group": "Ön-lateral karın duvarı",
+  "origin": "5.–12. kaburgaların dış yüzleri",
+  "insertion": "Linea alba, pubik tüberkül ve iliak kristanın ön yarısı",
+  "nerve": "Torakoabdominal sinirler (T7–T11) ve subkostal sinir (T12)",
+  "artery": "Alt posterior interkostal ve subkostal arterler; süperior ve inferior epigastrik arterler",
+  "action": "Karnı sıkıştırır; gövdeyi öne büker; tek taraflı kasıldığında gövdeyi aynı tarafa büker ve karşı tarafa döndürür"
+ },
+ "iliococcygeus": {
+  "name": "İliococcygeus kası",
+  "group": "Pelvik diyafram (levator ani)",
+  "origin": "Levator ani tendinöz arkının arka kısmı ve iskiyal diken",
+  "insertion": "Anokoksigeal cisim ve koksiks",
+  "nerve": "Levator ani kasının siniri (S4) ve pudendal sinirin dalları",
+  "artery": "İnferior gluteal ve internal pudendal arterler",
+  "action": "Pelvik organları destekler ve pelvik tabanı yükseltir; karın içi basınç artışlarına karşı koyar"
+ },
+ "innermost intercostal": {
+  "name": "En iç interkostal kaslar",
+  "group": "Göğüs duvarı",
+  "origin": "Üstteki kaburganın iç yüzü, interkostal aralığın lateral kısmı",
+  "insertion": "Alttaki kaburganın iç yüzü; interkostal damar ve sinirin derininde yer alır",
+  "nerve": "İnterkostal sinirler",
+  "artery": "Posterior ve anterior interkostal arterler",
+  "action": "Muhtemelen iç interkostal kaslarla birlikte çalışır (zorlu ekspirasyonda kaburgaları indirir)"
+ },
+ "internal intercostal": {
+  "name": "İç interkostal kaslar",
+  "group": "Göğüs duvarı",
+  "origin": "Üstteki kaburganın kostal oluğunun tabanı ve kaburga kıkırdağı",
+  "insertion": "Alttaki kaburganın üst kenarı; lifler aşağı ve arkaya doğru uzanır",
+  "nerve": "İnterkostal sinirler (T1–T11)",
+  "artery": "Posterior ve anterior interkostal arterler",
+  "action": "Zorlu ekspirasyonda kaburgaları indirir; interkondral kısımlar inspirasyonda kaburgaları kaldırmaya yardım eder"
+ },
+ "pectoralis minor": {
+  "name": "Pectoralis minor kası",
+  "group": "Pektoral bölge (ön aksiyoapendiküler)",
+  "origin": "3.–5. kaburgalar, kaburga kıkırdaklarının yakınında",
+  "insertion": "Skapulanın korakoid çıkıntısının medial kenarı ve üst yüzü",
+  "nerve": "Medial pektoral sinir (C8, T1)",
+  "artery": "Torakoakromiyal arterin pektoral dalı",
+  "action": "Skapulayı öne-aşağı çekip göğüs duvarına bastırarak stabilize eder; zorlu inspirasyonda kaburgaları kaldırır"
+ },
+ "pubococcygeus": {
+  "name": "Pubococcygeus kası",
+  "group": "Pelvik diyafram (levator ani)",
+  "origin": "Pubis gövdesinin arka yüzü; levator ani tendinöz arkının ön kısmı",
+  "insertion": "Anokoksigeal cisim ve koksiks; bazı lifler perineal cisme ve pelvik organlara",
+  "nerve": "Levator ani kasının siniri (S4) ve pudendal sinirin dalları",
+  "artery": "İnferior gluteal ve internal pudendal arterler",
+  "action": "Pelvik organları destekler; idrar ve fekal kontinansın sürdürülmesine yardım eder"
+ },
+ "puborectalis": {
+  "name": "Puborectalis kası",
+  "group": "Pelvik diyafram (levator ani)",
+  "origin": "Pubis kemiklerinin gövdelerinin arka yüzü",
+  "insertion": "Karşı taraftaki eşiyle anorektal bileşkenin arkasında U biçimli bir askı oluşturur",
+  "nerve": "Levator ani kasının siniri (S3, S4) ve inferior anal sinir",
+  "artery": "İnferior gluteal, internal pudendal ve inferior rektal arterler",
+  "action": "Fekal kontinansın anahtarı olan anorektal açıyı korur; defekasyon sırasında gevşer"
+ },
+ "serratus anterior": {
+  "name": "Serratus anterior kası",
+  "group": "Ön aksiyoapendiküler (omuz kuşağı)",
+  "origin": "1.–8. (veya 9.) kaburgaların lateral kısımlarının dış yüzleri",
+  "insertion": "Skapula medial kenarının ön (kostal) yüzü",
+  "nerve": "Uzun torasik sinir (C5–C7)",
+  "artery": "Lateral torasik ve torakodorsal arterler",
+  "action": "Skapulaya protraksiyon ve yukarı rotasyon yaptırır; onu göğüs duvarına bastırır (felcinde kanatlı skapula)"
+ },
+ "subclavius": {
+  "name": "Subclavius kası",
+  "group": "Ön aksiyoapendiküler (pektoral bölge)",
+  "origin": "1. kaburga ile kaburga kıkırdağının birleşim yeri",
+  "insertion": "Klavikula orta üçte birinin alt yüzü (subklavyen oluk)",
+  "nerve": "Subclavius kasının siniri (C5, C6)",
+  "artery": "Torakoakromiyal arter (klavikular dal)",
+  "action": "Klavikulayı sabitler ve aşağı çeker"
+ },
+ "transversus thoracis": {
+  "name": "Transversus thoracis kası",
+  "group": "Göğüs duvarı",
+  "origin": "Sternumun alt kısmının ve ksifoid çıkıntının arka yüzü",
+  "insertion": "2.–6. kaburga kıkırdaklarının iç yüzleri",
+  "nerve": "İnterkostal sinirler (T2–T6)",
+  "artery": "İnternal torasik arter (anterior interkostal dallar)",
+  "action": "Kaburgaları ve kaburga kıkırdaklarını zayıfça indirir (ekspirasyon)"
+ },
+ "levatores costarum breves": {
+  "name": "Levatores costarum breves kasları",
+  "group": "Göğüs duvarı (derin sırt)",
+  "origin": "C7 ve T1–T11 transvers çıkıntılarının uçları",
+  "insertion": "Hemen alttaki kaburga, tüberkülü ile açısı arasında",
+  "nerve": "C8–T11 spinal sinirlerinin arka dalları",
+  "artery": "Posterior interkostal arterler",
+  "action": "Kaburgaları kaldırır; omurganın lateral fleksiyonunda ve rotasyonunda küçük rol oynar"
+ },
+ "levatores costarum longi": {
+  "name": "Levatores costarum longi kasları",
+  "group": "Göğüs duvarı (derin sırt)",
+  "origin": "Alt torakal omurların transvers çıkıntılarının uçları (yaklaşık T7–T10)",
+  "insertion": "İki seviye alttaki kaburganın dış yüzü, tüberkül ile açı arasında",
+  "nerve": "C8–T11 spinal sinirlerinin arka dalları",
+  "artery": "Posterior interkostal arterlerin dorsal dalları",
+  "action": "Kaburgaları kaldırır (küçük rol); torakal omurgaya ekstansiyon, lateral fleksiyon ve rotasyon yaptırır"
+ },
+ "abductor digiti minimi of hand": {
+  "name": "Elin abductor digiti minimi kası",
+  "group": "Hipotenar kaslar",
+  "origin": "Pisiform kemik, flexor carpi ulnaris tendonu ve pisohamat bağ",
+  "insertion": "Serçe parmak proksimal falanks tabanının medial kenarı; ekstansör yayılım",
+  "nerve": "Ulnar sinirin derin dalı (C8, T1)",
+  "artery": "Ulnar arterin derin palmar dalı",
+  "action": "Serçe parmağa abdüksiyon yaptırır; MKF ekleminin fleksiyonuna yardım eder"
+ },
+ "deltoid": {
+  "name": "Deltoid kas",
+  "group": "Skapulohumeral (omuz) kaslar",
+  "origin": "Klavikular: klavikulanın lateral üçte biri; akromiyal: akromiyon; spinal: spina scapulae",
+  "insertion": "Humerusun deltoid tüberozitesi",
+  "nerve": "Aksiller sinir (C5, C6)",
+  "artery": "Posterior sirkumfleks humeral arter; torakoakromiyal arterin deltoid dalı",
+  "action": "Akromiyal kısım kola ~15°'den sonra abdüksiyon yaptırır; klavikular kısım fleksiyon ve iç rotasyon, spinal kısım ekstansiyon ve dış rotasyon"
+ },
+ "flexor pollicis brevis": {
+  "name": "Flexor pollicis brevis kası",
+  "group": "Tenar kaslar",
+  "origin": "Yüzeysel baş: fleksör retinakulum, trapezium tüberkülü; derin baş: trapezoid, kapitat kemik",
+  "insertion": "Başparmak proksimal falanks tabanının lateral kenarı (radial sesamoid aracılığıyla)",
+  "nerve": "Yüzeysel baş: median sinirin rekürren dalı (C8, T1); derin baş: ulnar sinirin derin dalı",
+  "artery": "Radial arterin yüzeysel palmar dalı",
+  "action": "Başparmağın MKF eklemine fleksiyon yaptırır; opozisyona yardım eder"
+ },
+ "flexor digiti minimi brevis of hand": {
+  "name": "Elin flexor digiti minimi brevis kası",
+  "group": "Hipotenar kaslar",
+  "origin": "Hamat kemiğin çengeli ve fleksör retinakulum",
+  "insertion": "Serçe parmak proksimal falanks tabanının medial kenarı",
+  "nerve": "Ulnar sinirin derin dalı (C8, T1)",
+  "artery": "Ulnar arterin derin palmar dalı",
+  "action": "Serçe parmağın MKF eklemine fleksiyon yaptırır"
+ },
+ "extensor carpi ulnaris": {
+  "name": "Extensor carpi ulnaris kası",
+  "group": "Ön kolun arka yüzü, yüzeysel tabaka",
+  "origin": "Lateral epikondil (ortak ekstansör başlangıç) ve ulnanın arka kenarı",
+  "insertion": "5. metakarpal taban medial yanındaki tüberkül",
+  "nerve": "Posterior interosseöz sinir, radial sinirden (C7, C8)",
+  "artery": "Posterior interosseöz arter",
+  "action": "El bileğine ekstansiyon ve addüksiyon (ulnar deviasyon) yaptırır"
+ },
+ "flexor carpi ulnaris": {
+  "name": "Flexor carpi ulnaris kası",
+  "group": "Ön kolun ön yüzü, yüzeysel tabaka",
+  "origin": "Humeral baş: medial epikondil; ulnar baş: olekranon ve ulnanın arka kenarı",
+  "insertion": "Pisiform kemik; bağlar aracılığıyla hamat kemiğin çengeline ve 5. metakarpal tabanına",
+  "nerve": "Ulnar sinir (C7, C8, T1)",
+  "artery": "Ulnar arter (posterior ulnar rekürren arter dahil)",
+  "action": "El bileğine fleksiyon ve addüksiyon (ulnar deviasyon) yaptırır"
+ },
+ "pronator teres": {
+  "name": "Pronator teres kası",
+  "group": "Ön kolun ön yüzü, yüzeysel tabaka",
+  "origin": "Humeral baş: medial epikondil; ulnar baş: ulnanın koronoid çıkıntısı",
+  "insertion": "Radius lateral yüzünün ortası (pronator tüberozitesi)",
+  "nerve": "Median sinir (C6, C7)",
+  "artery": "Anterior ulnar rekürren arter; radial ve ulnar arterlerin kas dalları",
+  "action": "Ön kola pronasyon yaptırır; dirsek fleksiyonuna yardım eder"
+ },
+ "flexor digitorum superficialis": {
+  "name": "Flexor digitorum superficialis kası",
+  "group": "Ön kolun ön yüzü, orta tabaka",
+  "origin": "Humeroulnar baş: medial epikondil, koronoid çıkıntı; radial baş: radiusun ön kenarı",
+  "insertion": "Medial dört parmağın orta falankslarının yanları",
+  "nerve": "Median sinir (C7, C8, T1)",
+  "artery": "Ulnar ve radial arterler (kas dalları)",
+  "action": "Medial dört parmağın PİF eklemlerine fleksiyon yaptırır; MKF ve el bileği fleksiyonuna yardım eder"
+ },
+ "triceps brachii": {
+  "name": "Triceps brachii kası",
+  "group": "Kolun arka kompartmanı",
+  "origin": "Uzun baş: infraglenoid tüberkül; lateral/medial baş: radial oluğun üstünde/altında humerusun arka yüzü",
+  "insertion": "Ulnadaki olekranonun proksimal yüzü",
+  "nerve": "Radial sinir (C6–C8)",
+  "artery": "Derin brakiyal arter (a. profunda brachii)",
+  "action": "Dirseğin ana ekstansörüdür; uzun baş ayrıca omuzda kola ekstansiyon ve addüksiyon yaptırır"
+ },
+ "biceps brachii": {
+  "name": "Biceps brachii kası",
+  "group": "Kolun ön kompartmanı",
+  "origin": "Kısa baş: korakoid çıkıntının ucu; uzun baş: skapulanın supraglenoid tüberkülü",
+  "insertion": "Radial tüberozite; bisipital aponevroz ile ön kolun derin fasyasına",
+  "nerve": "Muskulokutan sinir (C5, C6)",
+  "artery": "Brakiyal arterin kas dalları",
+  "action": "Ön kola supinasyon, dirseğe fleksiyon yaptırır; omuzda kola zayıf fleksiyon yaptırır"
+ },
+ "adductor pollicis": {
+  "name": "Adductor pollicis kası",
+  "group": "Tenar bölge (adduktor kompartmanı)",
+  "origin": "Oblik baş: kapitat kemik, trapezoid, 2.–3. metakarpal tabanları; transvers baş: 3. metakarpal cismi",
+  "insertion": "Başparmak proksimal falanks tabanının medial kenarı (ulnar sesamoid aracılığıyla)",
+  "nerve": "Ulnar sinirin derin dalı (C8, T1)",
+  "artery": "Derin palmar ark",
+  "action": "Başparmağı avuç içine doğru addüksiyona getirir; kavramaya güç verir"
+ },
+ "opponens digiti minimi of hand": {
+  "name": "Elin opponens digiti minimi kası",
+  "group": "Hipotenar kaslar",
+  "origin": "Hamat kemiğin çengeli ve fleksör retinakulum",
+  "insertion": "5. metakarpal kemiğin medial kenarı",
+  "nerve": "Ulnar sinirin derin dalı (C8, T1)",
+  "artery": "Ulnar arterin derin palmar dalı",
+  "action": "5. metakarpı öne çeker ve dışa döndürür, avucu çukurlaştırır (opozisyon)"
+ },
+ "abductor pollicis brevis": {
+  "name": "Abductor pollicis brevis kası",
+  "group": "Tenar kaslar",
+  "origin": "Fleksör retinakulum ile skafoid ve trapezium tüberkülleri",
+  "insertion": "Başparmak proksimal falanks tabanının lateral kenarı",
+  "nerve": "Median sinirin rekürren dalı (C8, T1)",
+  "artery": "Radial arterin yüzeysel palmar dalı",
+  "action": "Başparmağa abdüksiyon yaptırır (KMK ve MKF eklemlerinde); opozisyona yardım eder"
+ },
+ "abductor pollicis longus": {
+  "name": "Abductor pollicis longus kası",
+  "group": "Ön kolun arka yüzü, derin tabaka",
+  "origin": "Ulna ve radiusun arka yüzleri ile interosseöz membran",
+  "insertion": "1. metakarpal taban lateral kenarı",
+  "nerve": "Posterior interosseöz sinir, radial sinirden (C7, C8)",
+  "artery": "Posterior interosseöz arter",
+  "action": "Başparmağa abdüksiyon ve KMK ekleminde ekstansiyon yaptırır; el bileğinin radial deviasyonuna yardım eder"
+ },
+ "anconeus": {
+  "name": "Anconeus kası",
+  "group": "Ön kolun arka yüzü, yüzeysel tabaka",
+  "origin": "Humerus lateral epikondilinin arka yüzü",
+  "insertion": "Olekranonun lateral yüzü ve ulna arka yüzünün üst kısmı",
+  "nerve": "Radial sinir (C7, C8, T1), triceps medial başının siniri aracılığıyla",
+  "artery": "Derin brakiyal arterin orta kollateral dalı; rekürren interosseöz arter",
+  "action": "Dirsek ekstansiyonunda triceps brachii kasına yardım eder; dirseği stabilize eder; pronasyonda ulnaya abdüksiyon yaptırır"
+ },
+ "brachialis": {
+  "name": "Brachialis kası",
+  "group": "Kolun ön kompartmanı",
+  "origin": "Humerus ön yüzünün distal yarısı",
+  "insertion": "Ulnanın koronoid çıkıntısı ve tüberozitesi",
+  "nerve": "Muskulokutan sinir (C5, C6); küçük lateral kısmı radial sinir (C7)",
+  "artery": "Brakiyal arterin kas dalları; radial rekürren arter",
+  "action": "Ön kolun her pozisyonunda dirseğin ana fleksörüdür"
+ },
+ "brachioradialis": {
+  "name": "Brachioradialis kası",
+  "group": "Ön kolun arka yüzü, yüzeysel (lateral) grup",
+  "origin": "Humerus lateral suprakondiler kenarının proksimal üçte ikisi",
+  "insertion": "Distal radiusun lateral yüzü, stiloid çıkıntının hemen proksimali",
+  "nerve": "Radial sinir (C5, C6)",
+  "artery": "Radial rekürren arter",
+  "action": "Dirseğe fleksiyon yaptırır, en güçlüsü ön kol yarı pronasyondayken; ön kolu yarı pronasyon konumuna getirir"
+ },
+ "coracobrachialis": {
+  "name": "Coracobrachialis kası",
+  "group": "Kolun ön kompartmanı",
+  "origin": "Skapulanın korakoid çıkıntısının ucu",
+  "insertion": "Humerus medial yüzünün orta üçte biri",
+  "nerve": "Muskulokutan sinir (C5–C7)",
+  "artery": "Brakiyal arterin kas dalları",
+  "action": "Omuzda kola fleksiyon ve addüksiyon yaptırır"
+ },
+ "extensor carpi radialis brevis": {
+  "name": "Extensor carpi radialis brevis kası",
+  "group": "Ön kolun arka yüzü, yüzeysel tabaka",
+  "origin": "Humerusun lateral epikondili (ortak ekstansör başlangıç)",
+  "insertion": "3. metakarpal tabanının dorsal yüzü",
+  "nerve": "Radial sinirin derin dalı (C7, C8)",
+  "artery": "Radial arter (radial rekürren arter dahil)",
+  "action": "El bileğine ekstansiyon ve abdüksiyon (radial deviasyon) yaptırır"
+ },
+ "extensor carpi radialis longus": {
+  "name": "Extensor carpi radialis longus kası",
+  "group": "Ön kolun arka yüzü, yüzeysel tabaka",
+  "origin": "Humerus lateral suprakondiler kenarının distal üçte biri",
+  "insertion": "2. metakarpal tabanının dorsal yüzü",
+  "nerve": "Radial sinir (C6, C7)",
+  "artery": "Radial arter (radial rekürren arter dahil)",
+  "action": "El bileğine ekstansiyon ve abdüksiyon (radial deviasyon) yaptırır; zayıf dirsek fleksörü"
+ },
+ "extensor digiti minimi": {
+  "name": "Extensor digiti minimi kası",
+  "group": "Ön kolun arka yüzü, yüzeysel tabaka",
+  "origin": "Humerusun lateral epikondili (ortak ekstansör başlangıç)",
+  "insertion": "Serçe parmağın ekstansör yayılımı, orta ve distal falankslara",
+  "nerve": "Posterior interosseöz sinir, radial sinirden (C7, C8)",
+  "artery": "Posterior interosseöz arter",
+  "action": "Serçe parmağa MKF ve İF eklemlerinde ekstansiyon yaptırır; el bileği ekstansiyonuna yardım eder"
+ },
+ "extensor digitorum": {
+  "name": "Extensor digitorum kası",
+  "group": "Ön kolun arka yüzü, yüzeysel tabaka",
+  "origin": "Humerusun lateral epikondili (ortak ekstansör başlangıç)",
+  "insertion": "Medial dört parmağın ekstansör yayılımları, orta ve distal falankslara",
+  "nerve": "Posterior interosseöz sinir, radial sinirden (C7, C8)",
+  "artery": "Posterior interosseöz arter",
+  "action": "Medial dört parmağa başlıca MKF eklemlerinde ekstansiyon yaptırır; el bileği ekstansiyonuna yardım eder"
+ },
+ "extensor indicis": {
+  "name": "Extensor indicis kası",
+  "group": "Ön kolun arka yüzü, derin tabaka",
+  "origin": "Ulnanın distal üçte birinin arka yüzü ve interosseöz membran",
+  "insertion": "İşaret parmağının ekstansör yayılımı",
+  "nerve": "Posterior interosseöz sinir, radial sinirden (C7, C8)",
+  "artery": "Posterior interosseöz arter",
+  "action": "İşaret parmağına bağımsız ekstansiyon yaptırır; el bileği ekstansiyonuna yardım eder"
+ },
+ "extensor pollicis brevis": {
+  "name": "Extensor pollicis brevis kası",
+  "group": "Ön kolun arka yüzü, derin tabaka",
+  "origin": "Radiusun distal üçte birinin arka yüzü ve interosseöz membran",
+  "insertion": "Başparmak proksimal falanks tabanının dorsal yüzü",
+  "nerve": "Posterior interosseöz sinir, radial sinirden (C7, C8)",
+  "artery": "Posterior interosseöz arter",
+  "action": "Başparmağa MKF ve KMK eklemlerinde ekstansiyon yaptırır"
+ },
+ "extensor pollicis longus": {
+  "name": "Extensor pollicis longus kası",
+  "group": "Ön kolun arka yüzü, derin tabaka",
+  "origin": "Ulnanın orta üçte birinin arka yüzü ve interosseöz membran",
+  "insertion": "Başparmak distal falanks tabanının dorsal yüzü",
+  "nerve": "Posterior interosseöz sinir, radial sinirden (C7, C8)",
+  "artery": "Posterior interosseöz arter",
+  "action": "Başparmağa tüm eklemlerinde (İF, MKF, KMK) ekstansiyon yaptırır"
+ },
+ "flexor carpi radialis": {
+  "name": "Flexor carpi radialis kası",
+  "group": "Ön kolun ön yüzü, yüzeysel tabaka",
+  "origin": "Humerusun medial epikondili (ortak fleksör başlangıç)",
+  "insertion": "2. metakarpal tabanı (3. metakarpa küçük bir uzantı)",
+  "nerve": "Median sinir (C6, C7)",
+  "artery": "Radial arterin kas dalları",
+  "action": "El bileğine fleksiyon ve abdüksiyon (radial deviasyon) yaptırır"
+ },
+ "flexor digitorum profundus": {
+  "name": "Flexor digitorum profundus kası",
+  "group": "Ön kolun ön yüzü, derin tabaka",
+  "origin": "Ulnanın medial ve ön yüzünün proksimal dörtte üçü; interosseöz membran",
+  "insertion": "Medial dört parmağın distal falanks tabanlarının palmar yüzü",
+  "nerve": "Medial kısım: ulnar sinir (C8, T1); lateral kısım: anterior interosseöz sinir, medianden (C8, T1)",
+  "artery": "Anterior interosseöz arter; ulnar arter",
+  "action": "Medial dört parmağın DİF eklemlerine fleksiyon yaptırır; PİF, MKF ve el bileği fleksiyonuna yardım eder"
+ },
+ "flexor pollicis longus": {
+  "name": "Flexor pollicis longus kası",
+  "group": "Ön kolun ön yüzü, derin tabaka",
+  "origin": "Radiusun ön yüzü ve komşu interosseöz membran",
+  "insertion": "Başparmak distal falanks tabanının palmar yüzü",
+  "nerve": "Anterior interosseöz sinir, median sinirden (C7, C8)",
+  "artery": "Anterior interosseöz arter",
+  "action": "Başparmağa, başlıca İF ekleminde fleksiyon yaptırır"
+ },
+ "infraspinatus": {
+  "name": "İnfraspinatus kası",
+  "group": "Rotator manşet",
+  "origin": "Skapulanın infraspinöz çukuru",
+  "insertion": "Humerusun büyük tüberkülü (orta faset)",
+  "nerve": "Supraskapular sinir (C5, C6)",
+  "artery": "Supraskapular arter; sirkumfleks skapular arter",
+  "action": "Kola dış rotasyon yaptırır; humerus başını glenoid içinde stabilize eder"
+ },
+ "opponens pollicis": {
+  "name": "Opponens pollicis kası",
+  "group": "Tenar kaslar",
+  "origin": "Fleksör retinakulum ve trapezium tüberkülü",
+  "insertion": "1. metakarpal kemiğin lateral kenarı",
+  "nerve": "Median sinirin rekürren dalı (C8, T1)",
+  "artery": "Radial arterin yüzeysel palmar dalı",
+  "action": "Başparmağa opozisyon yaptırır: KMK ekleminde 1. metakarpa fleksiyon ve iç rotasyon yaptırır"
+ },
+ "palmaris longus": {
+  "name": "Palmaris longus kası",
+  "group": "Ön kolun ön yüzü, yüzeysel tabaka",
+  "origin": "Humerusun medial epikondili (ortak fleksör başlangıç)",
+  "insertion": "Fleksör retinakulumun distal yarısı ve palmar aponevrozun tepesi",
+  "nerve": "Median sinir (C7, C8)",
+  "artery": "Ulnar arterin kas dalları (anterior ulnar rekürren)",
+  "action": "El bileğine fleksiyon yaptırır; palmar aponevrozu gerer"
+ },
+ "pronator quadratus": {
+  "name": "Pronator quadratus kası",
+  "group": "Ön kolun ön yüzü, derin tabaka",
+  "origin": "Ulna ön yüzünün distal dörtte biri",
+  "insertion": "Radius ön yüzünün distal dörtte biri",
+  "nerve": "Anterior interosseöz sinir, median sinirden (C8, T1)",
+  "artery": "Anterior interosseöz arter",
+  "action": "Ön kolun ana pronatörüdür; distal radius ve ulnayı bir arada tutar"
+ },
+ "subscapularis": {
+  "name": "Subscapularis kası",
+  "group": "Rotator manşet",
+  "origin": "Skapulanın subskapular çukuru",
+  "insertion": "Humerusun küçük tüberkülü",
+  "nerve": "Süperior ve inferior subskapular sinirler (C5–C7)",
+  "artery": "Subskapular arter",
+  "action": "Kola iç rotasyon ve addüksiyon yaptırır; humerus başını glenoid içinde stabilize eder"
+ },
+ "supinator": {
+  "name": "Supinator kası",
+  "group": "Ön kolun arka yüzü, derin tabaka",
+  "origin": "Lateral epikondil, radial kollateral ve anüler bağlar, ulnanın supinator kristası",
+  "insertion": "Radiusun proksimal üçte birinin lateral, arka ve ön yüzleri",
+  "nerve": "Radial sinirin derin dalı (C5, C6)",
+  "artery": "Radial rekürren arter; rekürren interosseöz arter",
+  "action": "Ön kola supinasyon yaptırır (dirsek ekstansiyondayken ana supinatör)"
+ },
+ "supraspinatus": {
+  "name": "Supraspinatus kası",
+  "group": "Rotator manşet",
+  "origin": "Skapulanın supraspinöz çukuru",
+  "insertion": "Humerusun büyük tüberkülü (üst faset)",
+  "nerve": "Supraskapular sinir (C5, C6)",
+  "artery": "Supraskapular arter",
+  "action": "Kolun abdüksiyonunu başlatır (ilk ~15°); humerus başını glenoid içinde stabilize eder"
+ },
+ "teres major": {
+  "name": "Teres major kası",
+  "group": "Skapulohumeral (omuz) kaslar",
+  "origin": "Skapula alt açısının arka yüzü",
+  "insertion": "Humerustaki intertüberküler oluğun medial dudağı",
+  "nerve": "İnferior subskapular sinir (C5, C6)",
+  "artery": "Torakodorsal ve sirkumfleks skapular arterler",
+  "action": "Kola addüksiyon, iç rotasyon ve ekstansiyon yaptırır"
+ },
+ "teres minor": {
+  "name": "Teres minor kası",
+  "group": "Rotator manşet",
+  "origin": "Skapula lateral kenarının orta kısmı",
+  "insertion": "Humerusun büyük tüberkülü (alt faset)",
+  "nerve": "Aksiller sinir (C5, C6)",
+  "artery": "Sirkumfleks skapular arter; posterior sirkumfleks humeral arter",
+  "action": "Kola dış rotasyon yaptırır; humerus başını glenoid içinde stabilize eder"
+ },
+ "dorsal interossei of hand": {
+  "name": "Elin dorsal interosseöz kasları",
+  "group": "Elin interosseöz kasları (4 kas)",
+  "origin": "Her biri iki başla, 1.–5. metakarpların birbirine bakan yüzlerinden",
+  "insertion": "İşaret, orta (iki yanda) ve yüzük parmaklarının proksimal falanks tabanları ve ekstansör yayılımları",
+  "nerve": "Ulnar sinirin derin dalı (C8, T1)",
+  "artery": "Dorsal ve palmar metakarpal arterler (derin palmar ark)",
+  "action": "İşaret, orta ve yüzük parmaklarına orta parmak ekseninden abdüksiyon yaptırır (DAB); MKF'ye fleksiyon, İF'ye ekstansiyon"
+ },
+ "lumbricals of hand": {
+  "name": "Elin lumbrical kasları",
+  "group": "Elin intrinsik kasları",
+  "origin": "Avuç içinde flexor digitorum profundus tendonları (1.–2. tek yönlü, 3.–4. çift yönlü tüysü)",
+  "insertion": "2.–5. parmakların ekstansör yayılımlarının lateral (radial) kenarı",
+  "nerve": "1. ve 2.: median sinir; 3. ve 4.: ulnar sinirin derin dalı (C8, T1)",
+  "artery": "Yüzeysel ve derin palmar arklar (ortak/özel palmar dijital ve palmar metakarpal arterler)",
+  "action": "2.–5. parmakların metakarpofalangeal eklemlerine fleksiyon, interfalangeal eklemlerine ekstansiyon yaptırır"
+ },
+ "palmar interossei of hand": {
+  "name": "Palmar interosseöz kaslar",
+  "group": "Elin intrinsik kasları",
+  "origin": "2., 4. ve 5. metakarpların palmar yüzleri (orta parmağa bakan taraf)",
+  "insertion": "2., 4. ve 5. parmakların ekstansör yayılımları ve proksimal falanks tabanları",
+  "nerve": "Ulnar sinirin derin dalı (C8, T1)",
+  "artery": "Derin palmar arktan çıkan palmar metakarpal arterler",
+  "action": "2., 4. ve 5. parmakları orta parmağa doğru addüksiyona getirir (PAD); MKF fleksiyonu ve İF ekstansiyonunda lumbrical kaslarına yardım eder"
+ },
+ "trapezius": {
+  "name": "Trapez kas",
+  "group": "Yüzeysel sırt (skapular) kasları",
+  "origin": "Linea nuchae superior, protuberantia occipitalis externa, ligamentum nuchae, C7–T12 diken çıkıntıları",
+  "insertion": "Klavikulanın lateral üçte biri, akromiyon ve spina scapulae",
+  "nerve": "Spinal aksesuar sinir (KS XI); C3, C4 (propriosepsiyon)",
+  "artery": "Transvers servikal arter (yüzeysel dal); ayrıca dorsal skapular ve posterior interkostal arterler",
+  "action": "İnen kısım: skapulayı kaldırır; transvers: geri çeker; çıkan: indirir; birlikte glenoidi yukarı döndürür"
+ },
+ "lumbar rotator": {
+  "name": "Lomber rotator kaslar (rotatores lumborum)",
+  "group": "Transversospinal (derin sırt)",
+  "origin": "Lomber omurların mamiller/transvers çıkıntıları",
+  "insertion": "1–2 seviye üstteki omurun laminası/diken çıkıntısının tabanı",
+  "nerve": "Spinal sinirlerin arka dallarının medial dalları",
+  "artery": "Lomber arterler",
+  "action": "Omurları stabilize eder; ekstansiyona ve karşı tarafa rotasyona yardım eder; propriosepsiyon"
+ },
+ "cervical rotator": {
+  "name": "Servikal rotator kaslar (rotatores cervicis)",
+  "group": "Transversospinal (derin sırt)",
+  "origin": "Servikal omurların transvers çıkıntıları",
+  "insertion": "1–2 seviye üstteki omurun laminası/diken çıkıntısının tabanı",
+  "nerve": "Spinal sinirlerin arka dallarının medial dalları",
+  "artery": "Vertebral ve derin servikal arterler",
+  "action": "Omurları stabilize eder; ekstansiyona ve karşı tarafa rotasyona yardım eder; propriosepsiyon"
+ },
+ "thoracic rotator": {
+  "name": "Torakal rotator kaslar (rotatores thoracis)",
+  "group": "Transversospinal (derin sırt)",
+  "origin": "Torakal omurların transvers çıkıntıları",
+  "insertion": "1–2 seviye üstteki omurun laminası/diken çıkıntısının tabanı",
+  "nerve": "Spinal sinirlerin arka dallarının medial dalları",
+  "artery": "Posterior interkostal arterler",
+  "action": "Omurları stabilize eder; ekstansiyona ve karşı tarafa rotasyona yardım eder; propriosepsiyon"
+ },
+ "iliocostalis cervicis": {
+  "name": "İliocostalis cervicis kası",
+  "group": "Erector spinae (derin sırt)",
+  "origin": "3.–6. kaburgaların açıları",
+  "insertion": "C4–C6 transvers çıkıntılarının arka tüberkülleri",
+  "nerve": "Spinal sinirlerin arka dallarının lateral dalları (alt servikal, üst torakal)",
+  "artery": "Derin servikal ve posterior interkostal arterler",
+  "action": "Servikal omurgaya ekstansiyon ve lateral fleksiyon yaptırır"
+ },
+ "iliocostalis lumborum": {
+  "name": "İliocostalis lumborum kası",
+  "group": "Erector spinae (derin sırt)",
+  "origin": "Ortak erector spinae tendonu: iliak krista, sakrumun arka yüzü, lomber diken çıkıntıları",
+  "insertion": "Alt 6 kaburganın açılarının alt kenarları",
+  "nerve": "Spinal sinirlerin arka dallarının lateral dalları (alt torakal, lomber)",
+  "artery": "Lomber, subkostal ve alt posterior interkostal arterler",
+  "action": "Lomber omurgaya ekstansiyon ve lateral fleksiyon yaptırır; alt kaburgaları indirir"
+ },
+ "iliocostalis thoracis": {
+  "name": "İliocostalis thoracis kası",
+  "group": "Erector spinae (derin sırt)",
+  "origin": "Alt 6 kaburganın açılarının üst kenarları",
+  "insertion": "Üst 6 kaburganın açıları ve C7 transvers çıkıntısı",
+  "nerve": "Spinal sinirlerin arka dallarının lateral dalları (torakal)",
+  "artery": "Posterior interkostal arterler",
+  "action": "Torakal omurgaya ekstansiyon ve lateral fleksiyon yaptırır"
+ },
+ "levator scapulae": {
+  "name": "Levator scapulae kası",
+  "group": "Yüzeysel sırt (skapular) kasları",
+  "origin": "C1–C4 transvers çıkıntılarının arka tüberkülleri",
+  "insertion": "Skapulanın medial kenarı, üst açıdan spina scapulae köküne kadar",
+  "nerve": "Dorsal skapular sinir (C5) ve servikal sinirler (C3, C4)",
+  "artery": "Dorsal skapular ve transvers servikal arterler",
+  "action": "Skapulayı kaldırır ve glenoidi aşağı döndürür; skapula sabitken boyna lateral fleksiyon yaptırır"
+ },
+ "longissimus capitis": {
+  "name": "Longissimus capitis kası",
+  "group": "Erector spinae (derin sırt)",
+  "origin": "T1–T5 transvers çıkıntıları ve C4–C7 eklem çıkıntıları",
+  "insertion": "Mastoid çıkıntının arka kenarı",
+  "nerve": "Spinal sinirlerin arka dallarının lateral dalları (orta ve alt servikal)",
+  "artery": "Oksipital ve derin servikal arterler",
+  "action": "Başa ekstansiyon yaptırır; başı aynı tarafa büker ve yüzü aynı tarafa döndürür"
+ },
+ "longissimus cervicis": {
+  "name": "Longissimus cervicis kası",
+  "group": "Erector spinae (derin sırt)",
+  "origin": "T1–T5 transvers çıkıntıları",
+  "insertion": "C2–C6 transvers çıkıntılarının arka tüberkülleri",
+  "nerve": "Spinal sinirlerin arka dallarının lateral dalları (alt servikal, üst torakal)",
+  "artery": "Derin servikal ve üst posterior interkostal arterler",
+  "action": "Servikal omurgaya ekstansiyon ve lateral fleksiyon yaptırır"
+ },
+ "longissimus thoracis": {
+  "name": "Longissimus thoracis kası",
+  "group": "Erector spinae (derin sırt)",
+  "origin": "Ortak erector spinae tendonu (sakrum, iliak krista, lomber dikenler); lomber transvers çıkıntılar",
+  "insertion": "Tüm torakal omurların transvers çıkıntıları ve alt 9–10 kaburga (tüberkülden açıya)",
+  "nerve": "Spinal sinirlerin arka dallarının lateral dalları (torakal, lomber)",
+  "artery": "Posterior interkostal, subkostal ve lomber arterler",
+  "action": "Omurgaya ekstansiyon ve lateral fleksiyon yaptırır; kaburgaları indirir"
+ },
+ "rhomboid major": {
+  "name": "Rhomboideus major kası",
+  "group": "Yüzeysel sırt (skapular) kasları",
+  "origin": "T2–T5 diken çıkıntıları",
+  "insertion": "Skapulanın medial kenarı, spina scapulae kökünden alt açıya kadar",
+  "nerve": "Dorsal skapular sinir (C4, C5)",
+  "artery": "Dorsal skapular arter",
+  "action": "Skapulaya retraksiyon yaptırır ve glenoidi aşağı döndürür; skapulayı göğüs duvarına sabitler"
+ },
+ "rhomboid minor": {
+  "name": "Rhomboideus minor kası",
+  "group": "Yüzeysel sırt (skapular) kasları",
+  "origin": "Ligamentum nuchae ve C7–T1 diken çıkıntıları",
+  "insertion": "Skapulanın medial kenarı, spina scapulae kökü hizasında",
+  "nerve": "Dorsal skapular sinir (C4, C5)",
+  "artery": "Dorsal skapular arter",
+  "action": "Skapulaya retraksiyon yaptırır ve glenoidi aşağı döndürür; skapulayı göğüs duvarına sabitler"
+ },
+ "semispinalis capitis": {
+  "name": "Semispinalis capitis kası",
+  "group": "Transversospinal (derin sırt)",
+  "origin": "C7–T6 transvers çıkıntıları ve C4–C6 eklem çıkıntıları",
+  "insertion": "Oksipital kemik, üst ve alt ense çizgileri arası (medial kısım)",
+  "nerve": "Servikal spinal sinirlerin arka dalları (büyük oksipital sinir dahil)",
+  "artery": "Oksipital ve derin servikal arterler",
+  "action": "Başa ekstansiyon yaptırır; yüzü hafifçe karşı tarafa döndürür"
+ },
+ "semispinalis cervicis": {
+  "name": "Semispinalis cervicis kası",
+  "group": "Transversospinal (derin sırt)",
+  "origin": "T1–T6 transvers çıkıntıları",
+  "insertion": "C2–C5 diken çıkıntıları (başlıca aksis)",
+  "nerve": "Servikal ve torakal spinal sinirlerin arka dallarının medial dalları",
+  "artery": "Derin servikal ve vertebral arterler",
+  "action": "Servikal omurgaya ekstansiyon yaptırır ve onu karşı tarafa döndürür"
+ },
+ "semispinalis thoracis": {
+  "name": "Semispinalis thoracis kası",
+  "group": "Transversospinal (derin sırt)",
+  "origin": "T6–T10 transvers çıkıntıları",
+  "insertion": "C6–T4 diken çıkıntıları",
+  "nerve": "Torakal spinal sinirlerin arka dallarının medial dalları",
+  "artery": "Posterior interkostal arterler",
+  "action": "Torakal omurgaya ekstansiyon yaptırır ve onu karşı tarafa döndürür"
+ },
+ "serratus posterior inferior": {
+  "name": "Serratus posterior inferior kası",
+  "group": "Ara sırt kasları",
+  "origin": "T11–L2 diken çıkıntıları (torakolomber fasya aracılığıyla)",
+  "insertion": "9.–12. kaburgaların alt kenarları, açılarının lateralinde",
+  "nerve": "T9–T12 ön dalları (alt interkostal ve subkostal sinirler)",
+  "artery": "Alt posterior interkostal ve subkostal arterler",
+  "action": "Alt kaburgaları indirir (geleneksel olarak zorlu ekspirasyona yardım eder); esas olarak proprioseptif olabilir"
+ },
+ "serratus posterior superior": {
+  "name": "Serratus posterior superior kası",
+  "group": "Ara sırt kasları",
+  "origin": "Ligamentum nuchae ve C7–T3 diken çıkıntıları",
+  "insertion": "2.–5. kaburgaların üst kenarları, açılarının lateralinde",
+  "nerve": "T2–T5 ön dalları (2.–5. interkostal sinirler)",
+  "artery": "Üst posterior interkostal arterler",
+  "action": "Üst kaburgaları kaldırır (geleneksel olarak inspirasyona yardım eder); esas olarak proprioseptif olabilir"
+ },
+ "spinalis": {
+  "name": "Spinalis kası",
+  "group": "Erector spinae (derin sırt)",
+  "origin": "T11–L2 diken çıkıntıları (thoracis); ligamentum nuchae ve C7–T2 (cervicis)",
+  "insertion": "Üst torakal omurların ve aksisin diken çıkıntıları; capitis kısmı oksipital kemiğe",
+  "nerve": "Spinal sinirlerin arka dalları",
+  "artery": "Posterior interkostal, derin servikal ve lomber arterler",
+  "action": "Omurgaya (ve başa) ekstansiyon yaptırır; zayıf lateral fleksiyon"
+ },
+ "spinalis thoracis": {
+  "name": "Spinalis thoracis kası",
+  "group": "Erector spinae (derin sırt)",
+  "origin": "T11–L2 diken çıkıntıları",
+  "insertion": "Üst torakal omurların diken çıkıntıları (T1–T8)",
+  "nerve": "Torakal spinal sinirlerin arka dalları",
+  "artery": "Posterior interkostal arterler",
+  "action": "Torakal omurgaya ekstansiyon yaptırır"
+ },
+ "splenius capitis": {
+  "name": "Splenius capitis kası",
+  "group": "Spinotransversal kaslar (derin sırt, yüzeysel tabaka)",
+  "origin": "Ligamentum nuchaenin alt yarısı ve C7–T3 diken çıkıntıları",
+  "insertion": "Mastoid çıkıntı ve üst ense çizgisinin lateral üçte biri",
+  "nerve": "Orta servikal spinal sinirlerin arka dallarının lateral dalları",
+  "artery": "Oksipital arter (ana); derin servikal arter",
+  "action": "İki taraf birlikte başa ve boyna ekstansiyon yaptırır; tek taraf başı aynı tarafa büker ve yüzü aynı tarafa döndürür"
+ },
+ "splenius cervicis": {
+  "name": "Splenius cervicis kası",
+  "group": "Spinotransversal kaslar (derin sırt, yüzeysel tabaka)",
+  "origin": "T3–T6 diken çıkıntıları",
+  "insertion": "C1–C3 transvers çıkıntılarının arka tüberkülleri",
+  "nerve": "Alt servikal spinal sinirlerin arka dallarının lateral dalları",
+  "artery": "Derin servikal ve oksipital arterler",
+  "action": "İki taraf birlikte boyna ekstansiyon yaptırır; tek taraf boynu aynı tarafa büker ve aynı tarafa döndürür"
+ },
+ "lateral lumbar intertransversarius": {
+  "name": "İntertransversarii laterales lumborum kasları",
+  "group": "Derin segmental sırt kasları",
+  "origin": "Bir lomber omurun transvers çıkıntısı",
+  "insertion": "Üstteki omurun transvers çıkıntısı",
+  "nerve": "Lomber spinal sinirlerin ön dalları",
+  "artery": "Lomber arterler",
+  "action": "Lomber omurgaya lateral fleksiyon yaptırır; komşu omurları stabilize eder"
+ },
+ "medial lumbar intertransversarius": {
+  "name": "İntertransversarii mediales lumborum kasları",
+  "group": "Derin segmental sırt kasları",
+  "origin": "Bir lomber omurun mamiller çıkıntısı",
+  "insertion": "Üstteki omurun aksesuar çıkıntısı",
+  "nerve": "Spinal sinirlerin arka dallarının medial dalları",
+  "artery": "Lomber arterler",
+  "action": "Lomber omurgaya lateral fleksiyon yaptırır; komşu omurları stabilize eder"
+ },
+ "anterior cervical intertransversarii": {
+  "name": "Anterior servikal intertransversarius kasları",
+  "group": "Derin segmental sırt kasları",
+  "origin": "Bir servikal transvers çıkıntının ön tüberkülü",
+  "insertion": "Üstteki transvers çıkıntının ön tüberkülü",
+  "nerve": "Servikal spinal sinirlerin ön dalları",
+  "artery": "Vertebral arter (ve çıkan servikal arter)",
+  "action": "Servikal omurgaya lateral fleksiyon yaptırır; komşu omurları stabilize eder"
+ },
+ "interspinales lumborum": {
+  "name": "İnterspinales lumborum kasları",
+  "group": "Derin segmental sırt kasları",
+  "origin": "Bir lomber omurun diken çıkıntısının üst yüzü",
+  "insertion": "Üstteki omurun diken çıkıntısının alt yüzü",
+  "nerve": "Spinal sinirlerin arka dallarının medial dalları",
+  "artery": "Lomber arterler",
+  "action": "Lomber omurgaya ekstansiyon yaptırır; stabilize eder ve proprioseptif geri bildirim sağlar"
+ },
+ "interspinalis thoracis": {
+  "name": "İnterspinales thoracis kasları",
+  "group": "Derin segmental sırt kasları",
+  "origin": "Üst (T2) ve alt (T12) torakal omurların diken çıkıntıları",
+  "insertion": "Üstteki omurun diken çıkıntısı (T1; T11)",
+  "nerve": "Spinal sinirlerin arka dallarının medial dalları",
+  "artery": "Posterior interkostal arterler",
+  "action": "Torakal omurgaya ekstansiyon yaptırır; stabilize eder ve proprioseptif geri bildirim sağlar"
+ },
+ "interspinales cervicis": {
+  "name": "İnterspinales cervicis kasları",
+  "group": "Derin segmental sırt kasları",
+  "origin": "C3–T1 diken çıkıntıları",
+  "insertion": "Üstteki omurun diken çıkıntısı (aksisten C7'ye)",
+  "nerve": "Spinal sinirlerin arka dallarının medial dalları",
+  "artery": "Derin servikal ve vertebral arterler",
+  "action": "Servikal omurgaya ekstansiyon yaptırır; stabilize eder ve proprioseptif geri bildirim sağlar"
+ },
+ "posterior cervical intertransversarii": {
+  "name": "Posterior servikal intertransversarius kasları",
+  "group": "Derin segmental sırt kasları",
+  "origin": "Bir servikal transvers çıkıntının arka tüberkülü",
+  "insertion": "Üstteki transvers çıkıntının arka tüberkülü",
+  "nerve": "Servikal spinal sinirlerin arka dalları (lateral kısımlar kısmen ön dallardan)",
+  "artery": "Vertebral ve derin servikal arterler",
+  "action": "Servikal omurgaya lateral fleksiyon yaptırır; komşu omurları stabilize eder"
+ },
+ "digastric": {
+  "name": "Digastrik kas",
+  "group": "Suprahiyoid kaslar",
+  "origin": "Arka karın: temporal kemiğin mastoid çentiği; ön karın: mandibulanın digastrik çukuru",
+  "insertion": "Ara tendon; fibröz bir askıyla hiyoid kemiğin gövdesine ve büyük boynuzuna tutturulur",
+  "nerve": "Ön karın: milohiyoid sinir (KS V3); arka karın: fasiyal sinir (KS VII)",
+  "artery": "Ön karın: submental arter; arka karın: oksipital ve posterior aurikular arterler",
+  "action": "Mandibulayı indirir (ağzı açar); yutma ve konuşmada hiyoidi kaldırır ve sabitler"
+ },
+ "longus colli": {
+  "name": "Longus colli kası",
+  "group": "Prevertebral kaslar",
+  "origin": "C5–T3 omur gövdeleri ve C3–C5 transvers çıkıntılarının ön tüberkülleri (üç kısım)",
+  "insertion": "Atlasın ön tüberkülü, C2–C4 gövdeleri, C5–C6 transvers çıkıntıları",
+  "nerve": "C2–C6 ön dalları",
+  "artery": "Vertebral, inferior tiroid ve çıkan servikal arterler",
+  "action": "Servikal omurgaya fleksiyon yaptırır; oblik kısımlar lateral fleksiyon ve rotasyona yardım eder"
+ },
+ "platysma": {
+  "name": "Platisma",
+  "group": "Mimik kasları (boyun)",
+  "origin": "Pectoralis major ve deltoid kasların üst kısmını örten yüzeysel fasya",
+  "insertion": "Mandibulanın alt kenarı, yüzün alt kısmının derisi ve ağız köşesi (modiolus)",
+  "nerve": "Fasiyal sinirin servikal dalı (KS VII)",
+  "artery": "Fasiyal arterin submental dalı ve supraskapular arter",
+  "action": "Boyun derisini gerer; ağız köşelerini aşağı çeker; mandibulanın inmesine yardım eder"
+ },
+ "geniohyoid": {
+  "name": "Geniohyoideus kası",
+  "group": "Suprahiyoid kaslar",
+  "origin": "Mandibulanın alt mental dikeni (genial tüberkül)",
+  "insertion": "Hiyoid gövdesinin ön yüzü",
+  "nerve": "Hipoglossal sinir (KS XII) ile taşınan C1 lifleri",
+  "artery": "Lingual arter (sublingual dal)",
+  "action": "Hiyoidi öne-yukarı çeker, ağız tabanını kısaltır; hiyoid sabitken mandibulayı indirir"
+ },
+ "longus capitis": {
+  "name": "Longus capitis kası",
+  "group": "Prevertebral kaslar",
+  "origin": "C3–C6 transvers çıkıntılarının ön tüberkülleri",
+  "insertion": "Oksipital kemiğin baziler kısmı",
+  "nerve": "C1–C3 ön dalları",
+  "artery": "Çıkan servikal, çıkan faringeal ve vertebral arterler",
+  "action": "Başı boyun üzerinde ve üst servikal omurgayı öne büker"
+ },
+ "mylohyoid": {
+  "name": "Mylohyoideus kası",
+  "group": "Suprahiyoid kaslar",
+  "origin": "Mandibulanın milohiyoid çizgisi",
+  "insertion": "Ortadaki milohiyoid rafe ve hiyoid gövdesi",
+  "nerve": "Milohiyoid sinir (inferior alveolar sinirden, KS V3)",
+  "artery": "İnferior alveolar arterin milohiyoid dalı; submental arter",
+  "action": "Ağız tabanını oluşturur; yutmada hiyoidi, ağız tabanını ve dili kaldırır; mandibulayı indirir"
+ },
+ "obliquus capitis inferior": {
+  "name": "Obliquus capitis inferior kası",
+  "group": "Suboksipital kaslar",
+  "origin": "Aksisin diken çıkıntısı",
+  "insertion": "Atlasın transvers çıkıntısı",
+  "nerve": "Suboksipital sinir (C1 arka dalı)",
+  "artery": "Vertebral, oksipital ve derin servikal arterler",
+  "action": "Atlanto-aksiyal eklemde atlası ve başı aynı tarafa döndürür"
+ },
+ "obliquus capitis superior": {
+  "name": "Obliquus capitis superior kası",
+  "group": "Suboksipital kaslar",
+  "origin": "Atlasın transvers çıkıntısı",
+  "insertion": "Oksipital kemik, üst ve alt ense çizgileri arası (lateral kısım)",
+  "nerve": "Suboksipital sinir (C1 arka dalı)",
+  "artery": "Vertebral ve oksipital arterler",
+  "action": "Atlanto-oksipital eklemde başa ekstansiyon yaptırır ve başı aynı tarafa büker"
+ },
+ "omohyoid": {
+  "name": "Omohyoideus kası",
+  "group": "İnfrahiyoid (şerit) kaslar",
+  "origin": "Alt karın: skapulanın üst kenarı, supraskapular çentiğin yakınında",
+  "insertion": "Üst karın: hiyoid kemik gövdesinin alt kenarı",
+  "nerve": "Servikal kulp (ansa cervicalis), C1–C3",
+  "artery": "Süperior tiroid arter (üst karın); transvers servikal ve supraskapular arterler (alt karın)",
+  "action": "Hiyoidi indirir ve sabitler; ara tendonu fasyal bir askıyla klavikulaya tutturulur"
+ },
+ "rectus capitis anterior": {
+  "name": "Rectus capitis anterior kası",
+  "group": "Prevertebral (ön vertebral) kaslar",
+  "origin": "Atlasın lateral kitlesinin ön yüzü ve transvers çıkıntısının kökü",
+  "insertion": "Oksipital kemiğin baziler kısmı, foramen magnumun önünde",
+  "nerve": "C1–C2 ön dalları",
+  "artery": "Vertebral ve çıkan faringeal arterler",
+  "action": "Atlanto-oksipital eklemde başa fleksiyon yaptırır; başı stabilize eder"
+ },
+ "rectus capitis posterior major": {
+  "name": "Rectus capitis posterior major kası",
+  "group": "Suboksipital kaslar",
+  "origin": "Aksisin (C2) diken çıkıntısı",
+  "insertion": "Oksipital kemikte alt ense çizgisinin lateral kısmı",
+  "nerve": "Suboksipital sinir (C1 arka dalı)",
+  "artery": "Oksipital ve vertebral arterler",
+  "action": "Başa ekstansiyon yaptırır; yüzü aynı tarafa döndürür"
+ },
+ "rectus capitis posterior minor": {
+  "name": "Rectus capitis posterior minor kası",
+  "group": "Suboksipital kaslar",
+  "origin": "Atlasın arka kavsinin arka tüberkülü",
+  "insertion": "Alt ense çizgisinin medial kısmı ve altındaki kemik",
+  "nerve": "Suboksipital sinir (C1 arka dalı)",
+  "artery": "Oksipital ve vertebral arterler",
+  "action": "Başa ekstansiyon yaptırır; proprioseptörlerden zengindir (postür kontrolü)"
+ },
+ "rectus capitis lateralis": {
+  "name": "Rectus capitis lateralis kası",
+  "group": "Prevertebral (ön vertebral) kaslar",
+  "origin": "Atlasın transvers çıkıntısının üst yüzü",
+  "insertion": "Oksipital kemiğin juguler çıkıntısı",
+  "nerve": "C1–C2 ön dalları",
+  "artery": "Vertebral, oksipital ve çıkan faringeal arterler",
+  "action": "Başı aynı tarafa lateral fleksiyona getirir; başı stabilize eder"
+ },
+ "scalenus anterior": {
+  "name": "Scalenus anterior kası",
+  "group": "Skalen (lateral vertebral) kaslar",
+  "origin": "C3–C6 transvers çıkıntılarının ön tüberkülleri",
+  "insertion": "1. kaburganın iç kenarındaki skalen tüberkül",
+  "nerve": "C4–C6 ön dalları",
+  "artery": "Çıkan servikal arter (inferior tiroid arterden)",
+  "action": "1. kaburgayı kaldırır (yardımcı inspirasyon); boyna fleksiyon ve lateral fleksiyon yaptırır"
+ },
+ "scalenus medius": {
+  "name": "Scalenus medius kası",
+  "group": "Skalen (lateral vertebral) kaslar",
+  "origin": "C2–C7 transvers çıkıntılarının arka tüberkülleri",
+  "insertion": "1. kaburganın üst yüzü, subklavyen arter oluğunun gerisinde",
+  "nerve": "C3–C8 ön dalları",
+  "artery": "Çıkan servikal arter (inferior tiroid arterden)",
+  "action": "1. kaburgayı kaldırır (yardımcı inspirasyon); boyna lateral fleksiyon yaptırır"
+ },
+ "scalenus posterior": {
+  "name": "Scalenus posterior kası",
+  "group": "Skalen (lateral vertebral) kaslar",
+  "origin": "C4–C6 transvers çıkıntılarının arka tüberkülleri",
+  "insertion": "2. kaburganın dış yüzü",
+  "nerve": "C6–C8 ön dalları",
+  "artery": "Çıkan servikal ve yüzeysel servikal arterler",
+  "action": "2. kaburgayı kaldırır (yardımcı inspirasyon); boyna lateral fleksiyon yaptırır"
+ },
+ "sternocleidomastoid": {
+  "name": "Sternokleidomastoid kas",
+  "group": "Boynun yüzeysel lateral kasları",
+  "origin": "Sternal baş: manubriumun ön yüzü; klavikular baş: klavikulanın medial üçte biri",
+  "insertion": "Mastoid çıkıntının lateral yüzü ve üst ense çizgisinin lateral yarısı",
+  "nerve": "Aksesuar sinir (KS XI); C2–C3'ten propriosepsiyon",
+  "artery": "Oksipital ve süperior tiroid arterler",
+  "action": "Tek taraf: başı aynı tarafa eğer, yüzü karşı tarafa döndürür; iki taraf: boyna fleksiyon, inspirasyona yardım"
+ },
+ "sternohyoid": {
+  "name": "Sternohyoideus kası",
+  "group": "İnfrahiyoid (şerit) kaslar",
+  "origin": "Manubriumun arka yüzü, klavikulanın medial ucu ve arka sternoklavikular bağ",
+  "insertion": "Hiyoid kemik gövdesinin alt kenarı, medial kısım",
+  "nerve": "Servikal kulp (ansa cervicalis), C1–C3",
+  "artery": "Süperior tiroid arter",
+  "action": "Yutmada yükselen hiyoidi aşağı indirir"
+ },
+ "sternothyroid": {
+  "name": "Sternothyroideus kası",
+  "group": "İnfrahiyoid (şerit) kaslar",
+  "origin": "Manubriumun arka yüzü ve 1. kaburga kıkırdağı",
+  "insertion": "Tiroid kıkırdak laminasının oblik çizgisi",
+  "nerve": "Servikal kulp (ansa cervicalis), C2–C3",
+  "artery": "Süperior tiroid arter",
+  "action": "Larinksi (tiroid kıkırdağı) ve hiyoidi indirir"
+ },
+ "stylohyoid": {
+  "name": "Stylohyoideus kası",
+  "group": "Suprahiyoid kaslar",
+  "origin": "Temporal kemiğin stiloid çıkıntısının arka kenarı",
+  "insertion": "Hiyoid gövdesinin büyük boynuzla birleşim yeri; digastrik tendonun çevresinde ikiye ayrılır",
+  "nerve": "Fasiyal sinir (KS VII), stilohiyoid dal",
+  "artery": "Fasiyal, oksipital ve posterior aurikular arterler",
+  "action": "Hiyoidi kaldırır ve geri çeker; yutmada ağız tabanını uzatır"
+ },
+ "thyrohyoid": {
+  "name": "Thyrohyoideus kası",
+  "group": "İnfrahiyoid (şerit) kaslar",
+  "origin": "Tiroid kıkırdak laminasının oblik çizgisi",
+  "insertion": "Hiyoid kemik gövdesinin ve büyük boynuzunun alt kenarı",
+  "nerve": "Hipoglossal sinirle seyreden C1 lifleri (tirohiyoid sinir)",
+  "artery": "Süperior tiroid arter (infrahiyoid dal)",
+  "action": "Hiyoidi indirir; hiyoid sabitken larinksi kaldırır"
+ },
+ "lateral papillary muscle of ventricle": {
+  "name": "Anterolateral papiller kas (sol ventrikül)",
+  "group": "Papiller kaslar, sol ventrikül",
+  "origin": "Sol ventrikülün anterolateral (sternokostal) duvarı",
+  "insertion": "Mitral kapağın ön ve arka kapakçıklarına giden korda tendinealar",
+  "nerve": "Kardiyak pleksus (otonom; yalnızca hız ve kasılma gücünü düzenler)",
+  "artery": "Çift beslenme: LAD'nin diyagonal dalları ve sirkumfleks arterin marjinal dalları",
+  "action": "Sistolde kasılarak kordaları gerer ve mitral kapakçıkların atriyuma ters dönmesini önler"
+ },
+ "anterior papillary muscle of ventricle": {
+  "name": "Ön papiller kas (sağ ventrikül)",
+  "group": "Papiller kaslar, sağ ventrikül",
+  "origin": "Sağ ventrikülün ön duvarı; septomarjinal trabekül tabanına katılır",
+  "insertion": "Triküspit kapağın ön ve arka kapakçıklarına giden korda tendinealar",
+  "nerve": "Kardiyak pleksus (otonom; yalnızca hız ve kasılma gücünü düzenler)",
+  "artery": "Anterior interventriküler arter (LAD) dalları, sağ koroner arterin katkısıyla",
+  "action": "Sistolde kasılarak kordaları gerer ve triküspit kapakçıkların ters dönmesini önler"
+ },
+ "posterior papillary muscle of ventricle": {
+  "name": "Arka papiller kas (sağ ventrikül)",
+  "group": "Papiller kaslar, sağ ventrikül",
+  "origin": "Sağ ventrikülün alt (diyafragmatik) duvarı",
+  "insertion": "Triküspit kapağın arka ve septal kapakçıklarına giden korda tendinealar",
+  "nerve": "Kardiyak pleksus (otonom; yalnızca hız ve kasılma gücünü düzenler)",
+  "artery": "Posterior interventriküler arter (genellikle sağ koroner arterden)",
+  "action": "Sistolde kasılarak kordaları gerer ve triküspit kapakçıkların ters dönmesini önler"
+ },
+ "septal papillary muscle of ventricle": {
+  "name": "Septal papiller kas (sağ ventrikül)",
+  "group": "Papiller kaslar, sağ ventrikül",
+  "origin": "Sağ ventrikülde interventriküler septum (çoğu kez küçük veya yok)",
+  "insertion": "Triküspit kapağın ön ve septal kapakçıklarına giden korda tendinealar",
+  "nerve": "Kardiyak pleksus (otonom; yalnızca hız ve kasılma gücünü düzenler)",
+  "artery": "Anterior interventriküler arterin (LAD) septal dalları",
+  "action": "Sistolde kasılarak kordaları gerer ve triküspit kapakçıkların ters dönmesini önler"
+ },
+ "genioglossus": {
+  "name": "Genioglossus kası",
+  "group": "Dilin dış (ekstrinsik) kasları",
+  "origin": "Mandibulanın üst mental dikeni (genial tüberkül)",
+  "insertion": "Dil sırtının tamamı; en alt lifler hiyoid gövdesine",
+  "nerve": "Hipoglossal sinir (KS XII)",
+  "artery": "Lingual arter (sublingual ve derin lingual dallar)",
+  "action": "Dili dışarı çıkarır ve ortasını çukurlaştırır; tek taraf kasılırsa dil karşı tarafa sapar"
+ },
+ "hyoglossus": {
+  "name": "Hyoglossus kası",
+  "group": "Dilin dış (ekstrinsik) kasları",
+  "origin": "Hiyoid kemiğin gövdesi ve büyük boynuzu",
+  "insertion": "Dilin yan ve alt yüzü",
+  "nerve": "Hipoglossal sinir (KS XII)",
+  "artery": "Lingual arter (sublingual ve dorsal lingual dallar)",
+  "action": "Dili aşağı çeker ve geri çeker"
+ },
+ "inferior pharyngeal constrictor": {
+  "name": "Constrictor pharyngis inferior kası",
+  "group": "Farinks konstriktörleri",
+  "origin": "Tirofaringeus: tiroid kıkırdağın oblik çizgisi; krikofaringeus: krikoid kıkırdağın yanı",
+  "insertion": "Arka orta farinks rafesi; krikofaringeus rafe olmadan halka şeklinde döner",
+  "nerve": "Faringeal pleksus (vagus, KS X); ayrıca rekürren ve eksternal laringeal sinirler",
+  "artery": "İnferior ve süperior tiroid arterler; çıkan faringeal arter",
+  "action": "Yutmada farinksin alt kısmını daraltır; krikofaringeus üst özofagus sfinkterini oluşturur"
+ },
+ "levator veli palatini": {
+  "name": "Levator veli palatini kası",
+  "group": "Yumuşak damak kasları",
+  "origin": "Temporal kemiğin petröz kısmı ve östaki borusunun kıkırdağı",
+  "insertion": "Palatin aponevrozun üst yüzü",
+  "nerve": "Faringeal pleksus (vagus, KS X)",
+  "artery": "Çıkan palatin arter (fasiyal arterden)",
+  "action": "Yutma ve konuşmada yumuşak damağı kaldırarak nazofarinksi kapatır"
+ },
+ "middle pharyngeal constrictor": {
+  "name": "Constrictor pharyngis medius kası",
+  "group": "Farinks konstriktörleri",
+  "origin": "Stilohiyoid bağ ile hiyoidin büyük ve küçük boynuzları",
+  "insertion": "Arka orta farinks rafesi",
+  "nerve": "Faringeal pleksus (vagus, KS X)",
+  "artery": "Çıkan faringeal arter; fasiyal arterin tonsiller dalı",
+  "action": "Orofarinksi daraltır, yutmada lokmayı aşağı iter"
+ },
+ "palatopharyngeus": {
+  "name": "Palatopharyngeus kası",
+  "group": "Yumuşak damak kasları / farinksin longitudinal kasları",
+  "origin": "Sert damak (arka kenar) ve palatin aponevroz",
+  "insertion": "Farinksin lateral duvarı ve tiroid kıkırdak laminasının arka kenarı",
+  "nerve": "Faringeal pleksus (vagus, KS X)",
+  "artery": "Çıkan palatin (fasiyal) ve büyük palatin arterler",
+  "action": "Farinksi ve larinksi kaldırır; yutmada palatofaringeal arkları birbirine yaklaştırır"
+ },
+ "salpingopharyngeus": {
+  "name": "Salpingopharyngeus kası",
+  "group": "Farinksin longitudinal kasları",
+  "origin": "Östaki borusunun (tuba auditiva) kıkırdak kısmı",
+  "insertion": "Farinksin lateral duvarında palatopharyngeus kasıyla kaynaşır",
+  "nerve": "Faringeal pleksus (vagus, KS X)",
+  "artery": "Çıkan faringeal arter",
+  "action": "Yutmada farinksi ve larinksi kaldırır; östaki borusunun açılmasına yardım edebilir"
+ },
+ "stylopharyngeus": {
+  "name": "Stylopharyngeus kası",
+  "group": "Farinksin longitudinal kasları",
+  "origin": "Temporal kemiğin stiloid çıkıntısı tabanının medial yüzü",
+  "insertion": "Tiroid kıkırdağın arka ve üst kenarları, palatopharyngeus kasıyla birlikte",
+  "nerve": "Glossofaringeal sinir (KS IX)",
+  "artery": "Çıkan faringeal arter",
+  "action": "Farinksi ve larinksi kaldırır; yutmada farinksi genişletir"
+ },
+ "superior pharyngeal constrictor": {
+  "name": "Constrictor pharyngis superior kası",
+  "group": "Farinks konstriktörleri",
+  "origin": "Pterigoid hamulus, pterigomandibular rafe, mandibulanın milohiyoid çizgisi, dilin yanı",
+  "insertion": "Oksipital kemiğin faringeal tüberkülü ve arka farinks rafesi",
+  "nerve": "Faringeal pleksus (vagus, KS X)",
+  "artery": "Çıkan faringeal arter; fasiyal arterin tonsiller dalı",
+  "action": "Yutmada farinksin üst kısmını daraltır; nazofarinksin kapanmasına yardım eder (Passavant kabartısı)"
+ },
+ "tensor veli palatini": {
+  "name": "Tensor veli palatini kası",
+  "group": "Yumuşak damak kasları",
+  "origin": "Skafoid çukur, sfenoid dikeni ve östaki borusunun kıkırdağı",
+  "insertion": "Palatin aponevroz; tendonu pterigoid hamulusun çevresinden dolanır",
+  "nerve": "Medial pterigoid kasının siniri (mandibular sinir, KS V3)",
+  "artery": "Çıkan palatin (fasiyal) ve büyük palatin arterler",
+  "action": "Yumuşak damağı gerer; yutma ve esneme sırasında östaki borusunu açar"
+ },
+ "uvular": {
+  "name": "Uvula kası (musculus uvulae)",
+  "group": "Yumuşak damak kasları",
+  "origin": "Palatin kemiklerin arka nazal dikeni ve palatin aponevroz",
+  "insertion": "Uvulanın mukozası",
+  "nerve": "Faringeal pleksus (vagus, KS X)",
+  "artery": "Küçük palatin arterler (inen palatin arterden)",
+  "action": "Uvulayı kısaltır ve kaldırır, nazofarinksin kapanmasına yardım eder"
+ },
+ "aryepiglotticus": {
+  "name": "Aryepiglotticus kası",
+  "group": "Larinksin iç (intrinsik) kasları",
+  "origin": "Aritenoid kıkırdağın tepesi (arytenoideus obliquus kasının devamı)",
+  "insertion": "Epiglotun lateral kenarı, ariepiglottik kıvrım içinde",
+  "nerve": "Rekürren laringeal sinir (KS X)",
+  "artery": "Süperior laringeal arter (süperior tiroid arterden)",
+  "action": "Larinks girişini daraltır ve epiglotu geriye çeker (yutmada sfinkter etkisi)"
+ },
+ "lateral crico-arytenoid": {
+  "name": "Cricoarytenoideus lateralis kası",
+  "group": "Larinksin iç (intrinsik) kasları",
+  "origin": "Krikoid kıkırdak kavsinin üst kenarı",
+  "insertion": "Aritenoid kıkırdağın musküler çıkıntısı",
+  "nerve": "Rekürren laringeal sinir (KS X)",
+  "artery": "Süperior ve inferior tiroid arterlerin laringeal dalları",
+  "action": "Aritenoidleri içe döndürerek vokal kordlara addüksiyon yaptırır"
+ },
+ "oblique arytenoid": {
+  "name": "Arytenoideus obliquus kası",
+  "group": "Larinksin iç (intrinsik) kasları",
+  "origin": "Bir aritenoid kıkırdağın musküler çıkıntısının arka yüzü",
+  "insertion": "Karşı aritenoidin tepesi; bazı lifler aryepiglotticus kası olarak devam eder",
+  "nerve": "Rekürren laringeal sinir (KS X)",
+  "artery": "Süperior ve inferior tiroid arterlerin laringeal dalları",
+  "action": "Aritenoidleri birbirine yaklaştırır, glottisin arka kısmını kapatır ve larinks girişini daraltır"
+ },
+ "cricothyroid": {
+  "name": "Cricothyroideus kası",
+  "group": "Larinksin iç (intrinsik) kasları",
+  "origin": "Krikoid kıkırdak kavsinin ön-lateral yüzü",
+  "insertion": "Düz kısım: tiroid laminasının alt kenarı; oblik kısım: alt boynuz",
+  "nerve": "Süperior laringeal sinirin eksternal dalı (KS X)",
+  "artery": "Süperior tiroid arterin krikotiroid dalı",
+  "action": "Tiroidi krikoid üzerinde öne eğerek vokal kordları uzatır ve gerer (sesi inceltir)"
+ },
+ "posterior crico-arytenoid": {
+  "name": "Cricoarytenoideus posterior kası",
+  "group": "Larinksin iç (intrinsik) kasları",
+  "origin": "Krikoid kıkırdak laminasının arka yüzü",
+  "insertion": "Aritenoid kıkırdağın musküler çıkıntısı",
+  "nerve": "Rekürren laringeal sinir (KS X)",
+  "artery": "İnferior laringeal arter (inferior tiroid arterden)",
+  "action": "Aritenoidleri dışa döndürerek vokal kordlara abdüksiyon yaptırır (tek abduktör)"
+ },
+ "thyro-arytenoid": {
+  "name": "Thyroarytenoideus kası",
+  "group": "Larinksin iç (intrinsik) kasları",
+  "origin": "Tiroid açısının iç yüzü ve medyan krikotiroid bağ",
+  "insertion": "Aritenoid kıkırdağın ön-lateral yüzü",
+  "nerve": "Rekürren laringeal sinir (KS X)",
+  "artery": "Süperior ve inferior tiroid arterlerin laringeal dalları",
+  "action": "Aritenoidleri öne çeker, vokal kordları kısaltır ve gevşetir (sesi kalınlaştırır)"
+ },
+ "vocalis": {
+  "name": "Vocalis kası",
+  "group": "Larinksin iç (intrinsik) kasları",
+  "origin": "Tiroid açısının iç yüzü (thyroarytenoideus kasının medial kısmı)",
+  "insertion": "Aritenoidin vokal çıkıntısı ve komşu vokal bağ",
+  "nerve": "Rekürren laringeal sinir (KS X)",
+  "artery": "Süperior ve inferior tiroid arterlerin laringeal dalları",
+  "action": "Vokal kord gerginliğine ince ayar yapar: fonasyonda arka kısımları gevşetir, ön kısımları gerer"
+ },
+ "transverse arytenoid": {
+  "name": "Arytenoideus transversus kası",
+  "group": "Larinksin iç (intrinsik) kasları",
+  "origin": "Bir aritenoid kıkırdağın arka yüzü ve lateral kenarı",
+  "insertion": "Karşı aritenoid kıkırdağın aynı yüzü",
+  "nerve": "Rekürren laringeal sinir (KS X)",
+  "artery": "Süperior ve inferior tiroid arterlerin laringeal dalları",
+  "action": "Aritenoidleri birbirine yaklaştırır (addüksiyon), glottisin arka (interkartilajinöz) kısmını kapatır"
+ },
+ "diaphragm": {
+  "name": "Diyafram",
+  "group": "Solunum kasları",
+  "origin": "Ksifoid çıkıntı; alt 6 kaburga kıkırdağının ve kaburganın iç yüzü; L1–L3 üzerindeki kruslar; arkuat bağlar",
+  "insertion": "Santral tendon (centrum tendineum)",
+  "nerve": "Frenik sinir (C3–C5); periferi alt interkostal sinirlerden duyusal",
+  "artery": "İnferior frenik arterler; ayrıca muskulofrenik, perikardiyakofrenik ve süperior frenik arterler",
+  "action": "İnspirasyonun ana kasıdır: kasılıp aşağı inerek göğüs boşluğunu genişletir; karın içi ıkınmaya yardım eder"
+ }
+}

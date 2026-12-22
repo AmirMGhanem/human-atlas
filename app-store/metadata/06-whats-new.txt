@@ -1,9 +1,10 @@
-New: study tools, free for everyone.
-• Muscle cards: tap a muscle to see its origin, insertion, nerve, blood supply and action, in English and Hebrew. Pins mark where it attaches, and the bones it attaches to light up.
-• Study sets: save structures into sets for each exam, add your own notes, and set an exam date.
-• Review on the model: the app shows a structure, you name it, then mark Again, Shaky or Knew it. Missed structures come back sooner.
-• Share a set with classmates as a message they paste into the app. No account needed.
-• Explode: pull the skull, the heart or any region apart, then tap a piece to learn it.
-• Search any of 3,400 structures by English, Hebrew or Latin name, or by where a muscle attaches.
-• A new launch screen, a reset-view button and quick tips for first-time users.
-• Fixed: some muscles were listed under bones, and the brain's ventricles under the heart.
+The biggest update yet, free for everyone.
+• Daily challenge: five structures to find on the body every day, a streak to keep, and a result to share.
+• Find it: quick rounds of muscles, bones, organs, the heart, vessels or nerves. A wrong tap tells you what you hit.
+• 26 ready-made sets for exam prep, from the rotator cuff to the major veins.
+• A new Study home with your streak, cards due today and all your sets.
+• 12 languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hebrew, Chinese and Japanese.
+• Muscle cards with origin, insertion, nerve, blood supply and action, with pins on the model.
+• Study sets with notes and an exam date, reviewed as flashcards on the 3D body, and shared with classmates as a message.
+• Explode the skull, the heart or any region, then tap a piece to learn it.
+• Search 3,400 structures in your language, in Latin, or by where a muscle attaches.

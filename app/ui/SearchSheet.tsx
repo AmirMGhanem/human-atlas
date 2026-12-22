@@ -4,6 +4,7 @@ import {useAtlas} from '../store';
 import {SYSTEMS} from '../anatomy';
 import {displayName, systemsOf} from '../atlas-index';
 import {buildSearch, search, suggestions, type SearchHit} from '../search';
+import {localeOf} from '../languages';
 import {useConceptName, useLanguage, useSystemName, useT} from '../i18n';
 import {haptic} from './haptics';
 import './settings.css';
@@ -26,7 +27,8 @@ export default function SearchSheet(){
  const inputRef=useRef<HTMLInputElement>(null);
  const titleId=useId(),listId=useId();
 
- const searchIndex=useMemo(()=>index?buildSearch(index,cards):null,[index,cards]);
+ const names=useAtlas(s=>s.names?.lang===lang?s.names.map:null);
+ const searchIndex=useMemo(()=>index?buildSearch(index,cards,names,lang):null,[index,cards,names,lang]);
  const hits=useMemo(()=>searchIndex?(query.trim()?search(searchIndex,query,{showIntimate}):suggestions(searchIndex)):[],[searchIndex,query,showIntimate]);
 
  useEffect(()=>{
@@ -47,7 +49,7 @@ export default function SearchSheet(){
   haptic.light();
  };
  const typed=query.trim().length>0;
- const count=(Math.floor(index.atlas.concepts.length/100)*100).toLocaleString(lang==='he'?'he-IL':'en-US');
+ const count=(Math.floor(index.atlas.concepts.length/100)*100).toLocaleString(localeOf(lang));
 
  return (
   <>
@@ -82,7 +84,7 @@ export default function SearchSheet(){
        const sys=SYSTEMS.find(s=>s.id===systemsOf(index,hit.concept)[0]);
        const name=conceptName(hit.concept);
        // Secondary line: Latin when shown, otherwise the English name under a Hebrew one.
-       const sub=hit.via?t(hit.via==='origin'?'card.origin':'card.insertion'):showLatin&&hit.concept.latin?hit.concept.latin:lang==='he'&&hit.concept.he?displayName(hit.concept.name):'';
+       const sub=hit.via?t(hit.via==='origin'?'card.origin':'card.insertion'):showLatin&&hit.concept.latin?hit.concept.latin:lang!=='en'&&conceptName(hit.concept)!==displayName(hit.concept.name)?displayName(hit.concept.name):'';
        return (
         <li key={hit.concept.id}>
          <button type="button" className={typed?'sr-row':'sr-chip'} style={{'--c':sys?.color} as CSSProperties} onClick={()=>pick(hit)}>

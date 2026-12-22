@@ -1,0 +1,45 @@
+{
+ "setName": "Membre supérieur – partiel",
+ "panels": {
+  "01-hero": {
+   "title": "Voyez l’intérieur\ndu corps humain.",
+   "sub": "Plus de 2 000 structures en 3D. Faites-le tourner, zoomez, démontez-le."
+  },
+  "02-daily": {
+   "title": "Un nouveau défi\nchaque jour.",
+   "sub": "Trouvez cinq structures sur le corps. Gardez votre série, partagez votre score."
+  },
+  "03-card": {
+   "title": "Maîtrisez chaque\nmuscle.",
+   "sub": "Origine, terminaison, innervation, vascularisation et action, sur le modèle."
+  },
+  "04-home": {
+   "title": "Pensé pour\nvos examens.",
+   "sub": "26 séries prêtes à l’emploi, vos séries et vos cartes du jour, au même endroit."
+  },
+  "05-review": {
+   "title": "Testez-vous\nsur le corps.",
+   "sub": "Nommez la structure, vérifiez la carte. Les ratées reviennent plus tôt."
+  },
+  "06-explode": {
+   "title": "Mettez-le\nen pièces.",
+   "sub": "Éclatez le crâne, le cœur ou toute une région, puis touchez une pièce."
+  },
+  "07-tap": {
+   "title": "Touchez pour\napprendre.",
+   "sub": "Noms, termes latins et rôle de chaque structure."
+  },
+  "08-layers": {
+   "title": "Le corps,\ncouche par couche.",
+   "sub": "Estompez la peau, les muscles ou les os pour voir ce qu’il y a dessous."
+  },
+  "09-languages": {
+   "title": "12 langues.",
+   "sub": "Chaque nom de structure et chaque fiche de muscle en français, avec le latin."
+  },
+  "10-offline": {
+   "title": "Hors ligne\net privé.",
+   "sub": "Pas de compte, pas de publicité, aucune donnée collectée. Marche partout."
+  }
+ }
+}

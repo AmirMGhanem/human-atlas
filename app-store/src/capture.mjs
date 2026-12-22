@@ -1,7 +1,8 @@
 // Captures real app screens (UI included) for the store screenshots.
 import {launch,openApp,store,settle} from './lib.mjs';
 import {scene,ALL_ON} from './scene.mjs';
-const [out,device,only]=process.argv.slice(2);
+import fs from 'node:fs';
+const [out,device,only,lang='en']=process.argv.slice(2);
 const DEV={iphone:{w:440,h:956,dpr:3},ipad:{w:1032,h:1376,dpr:2}}[device];
 const pad=device==='ipad';
 const select=async(p,id)=>{await closePanel(p);return store(p,(m,id)=>{const s=m.useAtlas.getState();const part=s.index.atlas.parts.find(x=>x.path.includes(id));s.selectConcept(id,part.path);},id).then(()=>settle(p,1400));};
@@ -17,8 +18,33 @@ const shots={
   await openPanel(p);
   await scene(p,{layers:{...ALL_ON,muscular:'faded'},frame:[.5,1],yaw:.4,zoom:pad?.62:.5,shift:[pad?-.1:-.08,-.02,0]});
  }},
- // Hebrew UI (right-to-left), with a structure selected.
- hebrew:{language:'he',run:p=>select(p,'FMA50801')},
+ // Daily challenge mid-round: two found, the second lit up on the body (1.3).
+ daily:{run:async p=>{
+  if(!pad)await p.addStyleTag({content:'.gm-top{top:62px!important}'});
+  await p.waitForFunction(()=>!!window.__store.getState().study,{timeout:20000});
+  await p.evaluate(()=>{
+   const s=window.__store.getState(),by=n=>s.index.atlas.concepts.find(c=>c.name===n).id;
+   s.startGame({mode:'daily',day:Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5),source:{kind:'daily'},
+    queue:[by('right rectus femoris'),by('right sartorius'),by('right femur'),by('stomach'),by('right radial artery')]});
+  });
+  await settle(p,900);
+  for(let k=0;k<2;k++){
+   await p.evaluate(k=>{const S=window.__store;if(k)S.getState().gameNext();const s=S.getState();s.gameTap(s.index.concept(s.game.queue[s.game.at]).parts[0]);},k);
+   await settle(p,700);
+  }
+  await settle(p,900);
+ }},
+ // Study home: a streak, cards due, today's challenge and the ready-made sets (1.3).
+ home:{run:async p=>{
+  await p.waitForFunction(()=>!!window.__store.getState().study,{timeout:20000});
+  await seedSet(p);
+  await p.evaluate(()=>{const st=window.__study.getState(),t=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
+   window.__study.setState({activity:Array.from({length:12},(_,i)=>t-11+i)});
+   const s=st.sets[0];window.__study.setState({sets:[{...s,items:s.items.map((i,k)=>k>=4&&k<7?{...i,box:1,due:t,seen:t-3}:i)}]});});
+  await store(p,m=>m.useAtlas.getState().openSheet('study'));await settle(p,1000);
+ }},
+ // The language picker, in the listing's language (1.3).
+ languages:{run:async p=>{await store(p,m=>m.useAtlas.getState().openSheet('settings'));await settle(p,900);}},
  liver:{run:p=>select(p,'FMA7197')},
  // Exploded skull with the spread slider showing (1.1).
  explode:{run:async p=>{
@@ -63,7 +89,7 @@ const shots={
 async function seedSet(p){
  return p.evaluate(()=>{
   const st=window.__study.getState(),s=window.__store.getState(),day=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
-  const id=st.createSet('Upper limb – midterm');
+  const id=st.createSet(window.__setName||'Upper limb – midterm');
   const d=new Date(Date.now()+12*864e5);st.setExam(id,d.toISOString().slice(0,10));
   const names=['right supraspinatus','right infraspinatus','right teres minor','subscapularis','acromial part of right deltoid','long head of right biceps brachii','right brachialis','right coracobrachialis','right brachioradialis','lateral head of right triceps brachii'];
   const ids=[];for(const n of names){const c=s.index.atlas.concepts.find(c=>c.name===n||c.name==='right '+n);if(c){st.addItem(id,c.id);ids.push(c.id);}}
@@ -77,7 +103,10 @@ async function seedSet(p){
 const b=await launch();
 for(const [name,shot] of Object.entries(shots)){
  if(only&&!only.split(',').includes(name))continue;
- const p=await openApp(b,{...DEV,language:shot.language??'en'});
+ const p=await openApp(b,{...DEV,language:lang});
+ const setName=JSON.parse(fs.readFileSync(new URL(`captions/${lang}.json`,import.meta.url),'utf8')).setName;
+ await p.evaluate(n=>{window.__setName=n;},setName);
+ if(lang!=='en')await p.waitForFunction(l=>window.__store.getState().names?.lang===l,{timeout:20000},lang);
  await shot.run(p);await settle(p,900);
  await p.screenshot({path:`${out}/${device}-${name}.jpg`,quality:92});
  await p.close();

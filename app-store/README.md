@@ -6,8 +6,9 @@ Everything for the Body Explorer listing in App Store Connect. Each text file ho
 app-store/
 ├── icon/AppIcon-1024.png          app icon, 1024×1024, no alpha (also in the Xcode asset catalog)
 ├── screenshots/
-│   ├── iphone-6.9/01…07.png       1320×2868  → "iPhone 6.9" Display"
-│   └── ipad-13/01…07.png          2064×2752  → "iPad 13" Display"
+│   ├── iphone-6.9/01…10.png       1320×2868  → "iPhone 6.9" Display"
+│   ├── ipad-13/01…10.png          2064×2752  → "iPad 13" Display"
+│   └── <L>/…                      the same per language (generated, not committed)
 ├── metadata/
 │   ├── 01-name.txt                App Information → Name (max 30)
 │   ├── 02-subtitle.txt            App Information → Subtitle (max 30)
@@ -64,4 +65,12 @@ Run them against the dev server, never a release build.
   from the hero's brain across every seam, then cuts it into panels.
 - `icon.html` / `icon.mjs`: the icon composite: a full body in dark glass with a scan band across the chest.
 
-Copy edits: panel headlines and sub-lines are in `PANELS` in `compose.mjs`.
+Copy edits: panel headlines and sub-lines are in `captions/<L>.json`, one file per listing language (the panel order is
+`SHOT` in `compose.mjs`). `./render-all.sh [languages…]` captures and composes every language: English lands in
+`../screenshots/iphone-6.9` and `../screenshots/ipad-13`, the others in `../screenshots/<L>/` (gitignored, ~25 MB each).
+
+## Languages (1.3)
+
+The listing is in 12 languages. App Store Connect locales: en-US, es-ES + es-MX (es), pt-BR, fr-FR + fr-CA (fr), de-DE, it, ru,
+tr, ar-SA, he, zh-Hans, ja. The English text is in `metadata/`; the others were translated (and keywords chosen per market) by AI
+translators and uploaded through the App Store Connect API, so edit them in App Store Connect.

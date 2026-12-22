@@ -1,0 +1,958 @@
+{
+ "names": [
+  {
+   "id": "FMA61680",
+   "en": "abdomen proper",
+   "chosen": "הבטן עצמה",
+   "note": "\"proper\" rendered \"עצמה/עצמו\" for all FMA \"... proper\" grouping regions (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA37451",
+   "en": "abductor digiti minimi of foot",
+   "chosen": "השריר מצדיד הזרת של כף הרגל",
+   "note": "CHANGED current: hand and foot muscles had the identical name and sided rows lacked the side; added \"of foot/hand\" and side (was: השריר מצדיד הזרת)"
+  },
+  {
+   "id": "FMA37464",
+   "en": "abductor digiti minimi of left foot",
+   "chosen": "השריר מצדיד הזרת של כף הרגל (שמאל)",
+   "note": "CHANGED current: hand and foot muscles had the identical name and sided rows lacked the side; added \"of foot/hand\" and side (was: השריר מצדיד הזרת)"
+  },
+  {
+   "id": "FMA37463",
+   "en": "abductor digiti minimi of right foot",
+   "chosen": "השריר מצדיד הזרת של כף הרגל (ימין)",
+   "note": "CHANGED current: hand and foot muscles had the identical name and sided rows lacked the side; added \"of foot/hand\" and side (was: השריר מצדיד הזרת)"
+  },
+  {
+   "id": "FMA37382",
+   "en": "abductor digiti minimi of hand",
+   "chosen": "השריר מצדיד הזרת של כף היד",
+   "note": "CHANGED current: same name as the foot muscle; added \"של כף היד\" and side (was: השריר מצדיד הזרת)"
+  },
+  {
+   "id": "FMA37397",
+   "en": "abductor digiti minimi of left hand",
+   "chosen": "השריר מצדיד הזרת של כף היד (שמאל)",
+   "note": "CHANGED current: same name as the foot muscle; added \"של כף היד\" and side (was: השריר מצדיד הזרת)"
+  },
+  {
+   "id": "FMA37396",
+   "en": "abductor digiti minimi of right hand",
+   "chosen": "השריר מצדיד הזרת של כף היד (ימין)",
+   "note": "CHANGED current: same name as the foot muscle; added \"של כף היד\" and side (was: השריר מצדיד הזרת)"
+  },
+  {
+   "id": "FMA3726",
+   "en": "anastomosis",
+   "chosen": "אנסטומוזה",
+   "note": "Loanword \"אנסטומוזה\" (common in Israeli teaching) (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA67552",
+   "en": "anatomical cavity",
+   "chosen": "חלל אנטומי",
+   "note": "CHANGED current: typo אנטוומי (was: חלל אנטוומי)"
+  },
+  {
+   "id": "FMA67135",
+   "en": "anatomical structure",
+   "chosen": "מבנה אנטומי",
+   "note": "CHANGED current: was \"postnatal anatomical structure\" (Wikidata concept mismatch) (was: מבנה אנטומי שלאחר לידה)"
+  },
+  {
+   "id": "FMA7378",
+   "en": "left anterior basal bronchopulmonary segment",
+   "chosen": "המקטע הסמפוני-ריאתי הבסיסי הקדמי (שמאל)",
+   "note": "Convention for all lung segments: \"מקטע סמפוני-ריאתי\"; apical = פסגתי; lingula = לשונית"
+  },
+  {
+   "id": "FMA3870",
+   "en": "right anterior branch of anterior interventricular branch of left coronary artery",
+   "chosen": "הענף הקדמי הימני של הענף הבין-חדרי הקדמי של העורק הכלילי השמאלי",
+   "note": "\"right\" here is a direction of the branch, not the body side; rendered \"הענף הקדמי הימני\""
+  },
+  {
+   "id": "FMA58082",
+   "en": "anterior chamber of left eyeball",
+   "chosen": "תא קדמי של גלגל העין (שמאל)",
+   "note": "CHANGED current: sided rows lacked the side (was: תא קדמי של גלגל העין)"
+  },
+  {
+   "id": "FMA58081",
+   "en": "anterior chamber of right eyeball",
+   "chosen": "תא קדמי של גלגל העין (ימין)",
+   "note": "CHANGED current: sided rows lacked the side (was: תא קדמי של גלגל העין)"
+  },
+  {
+   "id": "FMA77499",
+   "en": "anterior circumflex humeral vein",
+   "chosen": "וריד עצם הזרוע הכותר הקדמי",
+   "note": "Circumflex rendered \"כותר\" to match existing app names (עורק עצם הזרוע הכותר); \"מקיף\" is a competing term; used throughout (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA7253",
+   "en": "anterior cusp of aortic valve",
+   "chosen": "הפסיג הקדמי של מסתם אבי העורקים",
+   "note": "Cusp/leaflet rendered \"פסיג\" to match the existing \"מסתם תלת-פסיגי\"; \"צניף\"/\"עלעל\" compete (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA70487",
+   "en": "anterior division of left renal artery",
+   "chosen": "החלוקה הקדמית של עורק הכליה (שמאל)",
+   "note": "\"division\" rendered \"חלוקה\""
+  },
+  {
+   "id": "FMA9838",
+   "en": "anterior mediastinum",
+   "chosen": "הבינה הקדמית",
+   "note": "Kept existing \"הבינה\" for mediastinum (some sources use \"מיצר\"); all mediastinum names follow it (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA15750",
+   "en": "anterior sector of left liver",
+   "chosen": "המגזר הקדמי של חצי הכבד השמאלי",
+   "note": "Liver sector = \"מגזר\", hemiliver = \"חצי הכבד\"; compositional"
+  },
+  {
+   "id": "FMA71861",
+   "en": "anterior tributary of right hepatic biliary tree",
+   "chosen": "היובל הקדמי של עץ המרה הכבדי הימני",
+   "note": "Hepatic biliary tree = \"עץ המרה הכבדי\"; tributary = \"יובל\"; compositional"
+  },
+  {
+   "id": "FMA242611",
+   "en": "left archicortex",
+   "chosen": "ארכיקורטקס (שמאל)",
+   "note": "Loanword \"ארכיקורטקס\"; no settled Hebrew term known"
+  },
+  {
+   "id": "FMA67396",
+   "en": "articular disk of symphysis",
+   "chosen": "הדיסקית המפרקית של שלב החיק",
+   "note": "Compositional; pubic symphysis = \"שלב החיק\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA46602",
+   "en": "aryepiglotticus",
+   "chosen": "השריר הקיתוני-מכסי",
+   "note": "Compositional \"השריר הקיתוני-מכסי\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA5889",
+   "en": "autonomic ganglion",
+   "chosen": "גנגליון אוטונומי",
+   "note": "Ganglion kept as loanword \"גנגליון\" (matches existing app name); Academy term may be \"חרצוב\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA50542",
+   "en": "basilar artery",
+   "chosen": "העורק הבזילרי",
+   "note": "Loanword-adjective \"הבזילרי\"; Hebrew \"עורק הבסיס\" competes (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA16580",
+   "en": "bony pelvis",
+   "chosen": "האגן הגרמי",
+   "note": "CHANGED current: \"עצם האגן\" is the hip bone (os coxae), not the bony pelvis (was: עצם האגן)"
+  },
+  {
+   "id": "FMA22934",
+   "en": "brachial vein",
+   "chosen": "הוריד הברכיאלי",
+   "note": "Kept existing loanword \"הוריד הברכיאלי\" (also used for its tributary); \"וריד הזרוע\" would be more Hebrew (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA50801",
+   "en": "brain",
+   "chosen": "מוח",
+   "note": "CHANGED current: dropped \"האדם\" (Wikidata article title) (was: מוח האדם)"
+  },
+  {
+   "id": "FMA68109",
+   "en": "bronchial artery",
+   "chosen": "עורק סמפוני",
+   "note": "CHANGED current: was \"bronchial branches\" (plural Rami); singular artery (was: ענפי הסמפונות)"
+  },
+  {
+   "id": "FMA50330",
+   "en": "callosomarginal artery",
+   "chosen": "העורק השולי-כפיסי",
+   "note": "Compositional \"השולי-כפיסי\" (from \"כפיס המוח\"); pericallosal = \"הסב-כפיסי\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA23727",
+   "en": "capitate",
+   "chosen": "העצם הראשית",
+   "note": "Carpal bones (capitate, hamate, lunate, pisiform, scaphoid, trapezium, trapezoid, triquetral) built compositionally from Latin meaning; please verify against faculty usage (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA7161",
+   "en": "cardiovascular system",
+   "chosen": "מערכת הלב וכלי הדם",
+   "note": "CHANGED current: \"מחזור הדם\" means circulation, not the system (was: מחזור הדם)"
+  },
+  {
+   "id": "FMA23889",
+   "en": "carpal bone",
+   "chosen": "עצם שורש כף היד",
+   "note": "CHANGED current: plural -> singular (was: עצמות שורש כף היד)"
+  },
+  {
+   "id": "FMA14812",
+   "en": "celiac trunk",
+   "chosen": "גזע הבטן",
+   "note": "Same name as \"celiac artery\" (both = truncus coeliacus) (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA61934",
+   "en": "choroid plexus of cerebral hemisphere",
+   "chosen": "מקלעת הדמית של ההמיספרה המוחית",
+   "note": "CHANGED current: \"מקלעת דמים\" -> \"מקלעת הדמית\" (plexus choroideus) (was: מקלעת דמים)"
+  },
+  {
+   "id": "FMA6964",
+   "en": "ciliary ganglion",
+   "chosen": "הגנגליון הריסי",
+   "note": "Ganglion as \"גנגליון\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA84081",
+   "en": "circumventricular organ of neuraxis",
+   "chosen": "איבר סב-חדרי של ציר העצבים",
+   "note": "FMA grouping; \"ציר העצבים\" used for neuraxis throughout (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA3939",
+   "en": "common carotid artery",
+   "chosen": "העורק התרדמני המשותף",
+   "note": "CHANGED current: lacked \"common\" (משותף) and used adjective side format inconsistently (was: עורק תרדמני)"
+  },
+  {
+   "id": "FMA4058",
+   "en": "left common carotid artery",
+   "chosen": "העורק התרדמני המשותף (שמאל)",
+   "note": "CHANGED current: lacked \"common\" (משותף) and used adjective side format inconsistently (was: עורק התרדמני השמאלי)"
+  },
+  {
+   "id": "FMA3941",
+   "en": "right common carotid artery",
+   "chosen": "העורק התרדמני המשותף (ימין)",
+   "note": "CHANGED current: lacked \"common\" (משותף) and used adjective side format inconsistently (was: העורק התרדמני הימני)"
+  },
+  {
+   "id": "FMA14333",
+   "en": "common iliac vein",
+   "chosen": "וריד הכסל המשותף",
+   "note": "CHANGED current: \"וריד האגן והמפשעה\" is wrong; vena iliaca communis = וריד הכסל המשותף (was: וריד האגן והמפשעה)"
+  },
+  {
+   "id": "FMA21388",
+   "en": "left common iliac vein",
+   "chosen": "וריד הכסל המשותף (שמאל)",
+   "note": "CHANGED current: \"וריד האגן והמפשעה\" is wrong; vena iliaca communis = וריד הכסל המשותף (was: וריד האגן והמפשעה (שמאל))"
+  },
+  {
+   "id": "FMA21387",
+   "en": "right common iliac vein",
+   "chosen": "וריד הכסל המשותף (ימין)",
+   "note": "CHANGED current: \"וריד האגן והמפשעה\" is wrong; vena iliaca communis = וריד הכסל המשותף (was: וריד האגן והמפשעה (ימין))"
+  },
+  {
+   "id": "FMA7591",
+   "en": "costal cartilage",
+   "chosen": "סחוס הצלע",
+   "note": "CHANGED current: plural -> singular (was: סחוס הצלעות)"
+  },
+  {
+   "id": "FMA5865",
+   "en": "cranial nerve",
+   "chosen": "עצב גולגולתי",
+   "note": "CHANGED current: plural -> singular (was: עצבי הגולגולת)"
+  },
+  {
+   "id": "FMA24517",
+   "en": "cuneiform bone",
+   "chosen": "עצם טריזית",
+   "note": "Cuneiform = \"טריזי\"; cuboid = \"קובייתי\"; navicular = \"סירתי\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA65008",
+   "en": "deep muscle of posterior compartment of leg",
+   "chosen": "שריר עמוק של המדור האחורי של השוק",
+   "note": "CHANGED current: leg = שוק, compartment = מדור (was: שריר עמוק בחלק האחורי של הרגל)"
+  },
+  {
+   "id": "FMA23951",
+   "en": "distal phalanx of left thumb",
+   "chosen": "הגליל הרחוק של האגודל (שמאל)",
+   "note": "Phalanx = \"גליל\"; proximal/middle/distal = קרוב/אמצעי/רחוק; used for all phalanges and gut parts"
+  },
+  {
+   "id": "FMA22773",
+   "en": "dorsal carpal branch of left radial artery",
+   "chosen": "ענף שורש היד הגבי של עורק החישור (שמאל)",
+   "note": "CHANGED current: identical to the ulnar branch; added \"of radial artery\" (was: ענף שורש היד הגבי)"
+  },
+  {
+   "id": "FMA22755",
+   "en": "dorsal carpal branch of radial artery",
+   "chosen": "ענף שורש היד הגבי של עורק החישור",
+   "note": "CHANGED current: identical to the ulnar branch; added \"of radial artery\" (was: ענף שורש היד הגבי)"
+  },
+  {
+   "id": "FMA22772",
+   "en": "dorsal carpal branch of right radial artery",
+   "chosen": "ענף שורש היד הגבי של עורק החישור (ימין)",
+   "note": "CHANGED current: identical to the ulnar branch; added \"of radial artery\" (was: ענף שורש היד הגבי)"
+  },
+  {
+   "id": "FMA22820",
+   "en": "dorsal carpal branch of ulnar artery",
+   "chosen": "ענף שורש היד הגבי של עורק הגומד",
+   "note": "CHANGED current: identical to the radial branch; added \"of ulnar artery\" (was: ענף שורש היד הגבי)"
+  },
+  {
+   "id": "FMA22822",
+   "en": "left dorsal carpal branch of ulnar artery",
+   "chosen": "ענף שורש היד הגבי של עורק הגומד (שמאל)",
+   "note": "CHANGED current: identical to the radial branch; added \"of ulnar artery\" (was: ענף שורש היד הגבי (שמאל))"
+  },
+  {
+   "id": "FMA22821",
+   "en": "right dorsal carpal branch of ulnar artery",
+   "chosen": "ענף שורש היד הגבי של עורק הגומד (ימין)",
+   "note": "CHANGED current: identical to the radial branch; added \"of ulnar artery\" (was: ענף שורש היד הגבי (ימין))"
+  },
+  {
+   "id": "FMA26100",
+   "en": "eighth thoracic intervertebral symphysis",
+   "chosen": "השלב הבין-חולייתי החזי השמיני",
+   "note": "Intervertebral symphysis = \"שלב בין-חולייתי\"; compositional; numbering follows FMA (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA4149",
+   "en": "esophageal artery",
+   "chosen": "עורק הוושט",
+   "note": "CHANGED current: was \"esophageal branches\" (plural); singular artery (was: ענפי הוושט)"
+  },
+  {
+   "id": "FMA59992",
+   "en": "faucial part of mouth",
+   "chosen": "חלק מיצר הלוע של הפה",
+   "note": "Compositional (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA37383",
+   "en": "flexor digiti minimi brevis of hand",
+   "chosen": "השריר כופף הזרת הקצר של כף היד",
+   "note": "CHANGED current: added \"של כף היד\" to distinguish from the foot muscle; added side (was: השריר כופף הזרת הקצר)"
+  },
+  {
+   "id": "FMA37399",
+   "en": "flexor digiti minimi brevis of left hand",
+   "chosen": "השריר כופף הזרת הקצר של כף היד (שמאל)",
+   "note": "CHANGED current: added \"של כף היד\" to distinguish from the foot muscle; added side (was: השריר כופף הזרת הקצר)"
+  },
+  {
+   "id": "FMA37398",
+   "en": "flexor digiti minimi brevis of right hand",
+   "chosen": "השריר כופף הזרת הקצר של כף היד (ימין)",
+   "note": "CHANGED current: added \"של כף היד\" to distinguish from the foot muscle; added side (was: השריר כופף הזרת הקצר)"
+  },
+  {
+   "id": "FMA46690",
+   "en": "genioglossus",
+   "chosen": "שריר הסנטר והלשון",
+   "note": "Pattern \"שריר X ו-Y\" for genioglossus/geniohyoid/hyoglossus/sternothyroid/thyrohyoid, following the app's existing omohyoid/stylohyoid names (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA7160",
+   "en": "genital system",
+   "chosen": "מערכת הרבייה",
+   "note": "CHANGED current: dropped \"האנושית\" (was: מערכת הרבייה האנושית)"
+  },
+  {
+   "id": "FMA21376",
+   "en": "great saphenous vein",
+   "chosen": "הווריד הספני הגדול",
+   "note": "\"הווריד הספני\" is a loanword-adjective; no settled Hebrew term known (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA83874",
+   "en": "gyrus of neuraxis",
+   "chosen": "פיתול מוחי",
+   "note": "CHANGED current: plural -> singular (was: פיתולי המוח)"
+  },
+  {
+   "id": "FMA62032",
+   "en": "habenula",
+   "chosen": "הבנולה",
+   "note": "Loanword \"הבנולה\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA9714",
+   "en": "left hand",
+   "chosen": "כף היד (שמאל)",
+   "note": "CHANGED current: \"יד ימין\" -> \"כף היד (ימין)\" (app side convention; hand = כף היד) (was: יד שמאל)"
+  },
+  {
+   "id": "FMA9713",
+   "en": "right hand",
+   "chosen": "כף היד (ימין)",
+   "note": "CHANGED current: \"יד ימין\" -> \"כף היד (ימין)\" (app side convention; hand = כף היד) (was: יד ימין)"
+  },
+  {
+   "id": "FMA45950",
+   "en": "head of gastrocnemius",
+   "chosen": "ראש של שריר התאומים של השוק",
+   "note": "Gastrocnemius rendered \"שריר התאומים של השוק\" to avoid clash with gemellus (\"שריר התאומים העליון/התחתון\"); Hebrew sources often call gastrocnemius just \"שריר התאומים\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA7088",
+   "en": "heart",
+   "chosen": "לב",
+   "note": "CHANGED current: dropped \"האדם\" (Wikidata article title) (was: לב האדם)"
+  },
+  {
+   "id": "FMA15739",
+   "en": "hepatovenous segment ii",
+   "chosen": "המקטע הכבדי-ורידי II",
+   "note": "Compositional \"המקטע הכבדי-ורידי\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA24966",
+   "en": "left hip",
+   "chosen": "אזור מפרק הירך (שמאל)",
+   "note": "FMA \"hip\" is a region; rendered \"אזור מפרק הירך\""
+  },
+  {
+   "id": "FMA15408",
+   "en": "ileocolic vein",
+   "chosen": "וריד המעי העקום והמעי הגס",
+   "note": "CHANGED current: transliteration; aligned with the artery name (was: וריד אילאוקולי)"
+  },
+  {
+   "id": "FMA51048",
+   "en": "iliotibial tract",
+   "chosen": "המסילה הכסלית-שוקתית",
+   "note": "Compositional \"המסילה הכסלית-שוקתית\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA20686",
+   "en": "inferior epigastric artery",
+   "chosen": "העורק האפיגסטרי התחתון",
+   "note": "Loanword-adjective \"אפיגסטרי\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA67329",
+   "en": "insula",
+   "chosen": "אינסולה",
+   "note": "CHANGED current: removed parenthetical \"(מוח)\" (was: אינסולה (מוח))"
+  },
+  {
+   "id": "FMA72978",
+   "en": "left insula",
+   "chosen": "אינסולה (שמאל)",
+   "note": "CHANGED current: removed parenthetical \"(מוח)\" (was: אינסולה (מוח) (שמאל))"
+  },
+  {
+   "id": "FMA72977",
+   "en": "right insula",
+   "chosen": "אינסולה (ימין)",
+   "note": "CHANGED current: removed parenthetical \"(מוח)\" (was: אינסולה (מוח) (ימין))"
+  },
+  {
+   "id": "FMA18917",
+   "en": "internal pudendal vein",
+   "chosen": "וריד הערווה הפנימי",
+   "note": "Pudendal rendered \"הערווה\"; compositional (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA83740",
+   "en": "interpeduncular fossa",
+   "chosen": "הגומה הבין-רגלית",
+   "note": "Compositional \"הגומה הבין-רגלית\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA55108",
+   "en": "laryngeal cartilage",
+   "chosen": "סחוס הגרון",
+   "note": "CHANGED current: typo חסחוס (was: חסחוס הגרון)"
+  },
+  {
+   "id": "FMA43926",
+   "en": "lateral plantar artery",
+   "chosen": "העורק הפלנטרי הצדי",
+   "note": "Plantar rendered \"פלנטרי\" throughout (loan adjective) to avoid confusion with soleus = \"שריר הסוליה\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA49038",
+   "en": "lateral rectus",
+   "chosen": "השריר הישר הצדי",
+   "note": "CHANGED current: grammar (missing article) aligned with medial rectus (was: שריר הישר הצידי)"
+  },
+  {
+   "id": "FMA49055",
+   "en": "left lateral rectus",
+   "chosen": "השריר הישר הצדי (שמאל)",
+   "note": "CHANGED current: grammar (missing article) aligned with medial rectus (was: שריר הישר הצידי (שמאל))"
+  },
+  {
+   "id": "FMA49054",
+   "en": "right lateral rectus",
+   "chosen": "השריר הישר הצדי (ימין)",
+   "note": "CHANGED current: grammar (missing article) aligned with medial rectus (was: שריר הישר הצידי (ימין))"
+  },
+  {
+   "id": "FMA13363",
+   "en": "left lobe of liver",
+   "chosen": "האונה השמאלית של הכבד",
+   "note": "Asymmetric structures (heart chambers, coronary, hepatic, portal, colic, gastric) use adjective side (הימני/השמאלי) instead of \"(ימין)\", following existing app names like \"עורק כלילי ימני\" / \"עורק הקיבה הימני\""
+  },
+  {
+   "id": "FMA77178",
+   "en": "longissimus",
+   "chosen": "שריר הגב האריך",
+   "note": "CHANGED current: hybrid \"האריך-לונגיסימוס\"; uncertain whether \"שריר הגב האריך\" is the preferred form (was: שריר הגב האריך-לונגיסימוס)"
+  },
+  {
+   "id": "FMA57143",
+   "en": "left lower central secondary incisor tooth",
+   "chosen": "החותכת המרכזית הקבועה התחתונה (שמאל)",
+   "note": "Secondary teeth = \"קבועה\" (permanent); premolar = \"קדם-טוחנת\" to match existing \"קדם-טוחנות\""
+  },
+  {
+   "id": "FMA7184",
+   "en": "lower limb",
+   "chosen": "גפה תחתונה",
+   "note": "CHANGED current: \"רגל אדם\" -> \"גפה תחתונה\" (Wikidata label) (was: רגל אדם)"
+  },
+  {
+   "id": "FMA9921",
+   "en": "lumbar vertebra",
+   "chosen": "חוליה מותנית",
+   "note": "CHANGED current: plural -> singular (was: חוליות מותניים)"
+  },
+  {
+   "id": "FMA9612",
+   "en": "metacarpal bone",
+   "chosen": "עצם מסרק היד",
+   "note": "CHANGED current: plural -> singular, specified hand (was: עצמות המסרק)"
+  },
+  {
+   "id": "FMA62003",
+   "en": "metencephalon",
+   "chosen": "מטנצפלון",
+   "note": "Loanword \"מטנצפלון\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA7235",
+   "en": "mitral valve",
+   "chosen": "מסתם מיטרלי",
+   "note": "Kept existing \"מסתם מיטרלי\"; related names use \"המסתם המיטרלי\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA22472",
+   "en": "muscle of anterior compartment of leg",
+   "chosen": "שריר של המדור הקדמי של השוק",
+   "note": "CHANGED current: said \"internal\" (פנימי) compartment instead of anterior (was: שריר של המדור הפנימי של השוק)"
+  },
+  {
+   "id": "FMA22471",
+   "en": "muscle of leg",
+   "chosen": "שריר של השוק",
+   "note": "CHANGED current: \"רגל\" -> \"שוק\" (crus) (was: שריר רגל)"
+  },
+  {
+   "id": "FMA22474",
+   "en": "muscle of posterior compartment of leg",
+   "chosen": "שריר של המדור האחורי של השוק",
+   "note": "CHANGED current: leg = שוק, compartment = מדור (was: שריר בחלק האחורי של הרגל)"
+  },
+  {
+   "id": "FMA9621",
+   "en": "muscle of upper limb",
+   "chosen": "שריר של הגפה העליונה",
+   "note": "CHANGED current: gender error הגף -> הגפה (was: שריר של הגף העליונה)"
+  },
+  {
+   "id": "FMA86063",
+   "en": "myocardial zone 11",
+   "chosen": "אזור שריר הלב 11",
+   "note": "FMA abstract zone; literal (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA46472",
+   "en": "nose",
+   "chosen": "אף",
+   "note": "CHANGED current: dropped \"האנושי\" (Wikidata article title) (was: האף האנושי)"
+  },
+  {
+   "id": "FMA49870",
+   "en": "left ophthalmic artery",
+   "chosen": "עורק העין (שמאל)",
+   "note": "CHANGED current: \"אופתלמולוגי\" means ophthalmology-related; -> \"עורק העין\" (was: עורק אופתלמולוגי (שמאל))"
+  },
+  {
+   "id": "FMA49868",
+   "en": "ophthalmic artery",
+   "chosen": "עורק העין",
+   "note": "CHANGED current: \"אופתלמולוגי\" means ophthalmology-related; -> \"עורק העין\" (was: עורק אופתלמולוגי)"
+  },
+  {
+   "id": "FMA49869",
+   "en": "right ophthalmic artery",
+   "chosen": "עורק העין (ימין)",
+   "note": "CHANGED current: \"אופתלמולוגי\" means ophthalmology-related; -> \"עורק העין\" (was: עורק אופתלמולוגי (ימין))"
+  },
+  {
+   "id": "FMA37384",
+   "en": "opponens digiti minimi of hand",
+   "chosen": "השריר מנגד הזרת של כף היד",
+   "note": "CHANGED current: added \"של כף היד\" to distinguish from the foot muscle; added side (was: השריר מנגד הזרת)"
+  },
+  {
+   "id": "FMA37401",
+   "en": "opponens digiti minimi of left hand",
+   "chosen": "השריר מנגד הזרת של כף היד (שמאל)",
+   "note": "CHANGED current: added \"של כף היד\" to distinguish from the foot muscle; added side (was: השריר מנגד הזרת)"
+  },
+  {
+   "id": "FMA37400",
+   "en": "opponens digiti minimi of right hand",
+   "chosen": "השריר מנגד הזרת של כף היד (ימין)",
+   "note": "CHANGED current: added \"של כף היד\" to distinguish from the foot muscle; added side (was: השריר מנגד הזרת)"
+  },
+  {
+   "id": "FMA72706",
+   "en": "left parahippocampal gyrus",
+   "chosen": "גירוס פארהיפוקמפאלי (שמאל)",
+   "note": "Kept existing \"גירוס פארהיפוקמפאלי\" though other gyri use \"פיתול\""
+  },
+  {
+   "id": "FMA45732",
+   "en": "parenchyma",
+   "chosen": "פרנכימה",
+   "note": "CHANGED current: \"רקמת תווך\" means stroma (the opposite); -> \"פרנכימה\" (was: רקמת תווך)"
+  },
+  {
+   "id": "FMA62394",
+   "en": "peduncle of midbrain",
+   "chosen": "רגלית המוח האמצעי",
+   "note": "CHANGED current: plural -> singular, \"of midbrain\" added (was: רגליות המוח)"
+  },
+  {
+   "id": "FMA22561",
+   "en": "left plantaris",
+   "chosen": "השריר הפלנטרי (שמאל)",
+   "note": "\"השריר הפלנטרי\" loan adjective; uncertain"
+  },
+  {
+   "id": "FMA67943",
+   "en": "pons",
+   "chosen": "פונס",
+   "note": "Kept existing loanword \"פונס\" (Hebrew \"גשר המוח\" competes); pontine artery = \"עורק הפונס\" (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA9637",
+   "en": "portion of tissue",
+   "chosen": "רקמה",
+   "note": "CHANGED current: \"רקמת תאים\" -> \"רקמה\" (was: רקמת תאים)"
+  },
+  {
+   "id": "FMA55637",
+   "en": "premolar tooth",
+   "chosen": "שן קדם-טוחנת",
+   "note": "CHANGED current: plural -> singular (was: קדם-טוחנות)"
+  },
+  {
+   "id": "FMA66643",
+   "en": "pulmonary vein",
+   "chosen": "וריד ריאתי",
+   "note": "CHANGED current: plural -> singular (was: ורידי הריאה)"
+  },
+  {
+   "id": "FMA46318",
+   "en": "left rectus capitis lateralis",
+   "chosen": "השריר הישר הצדי של הראש (שמאל)",
+   "note": "CHANGED current: \"שריר המפרקת הצידי\" lost \"rectus\"; aligned with rectus capitis posterior major (was: שריר המפרקת הצידי (שמאל))"
+  },
+  {
+   "id": "FMA46316",
+   "en": "rectus capitis lateralis",
+   "chosen": "השריר הישר הצדי של הראש",
+   "note": "CHANGED current: \"שריר המפרקת הצידי\" lost \"rectus\"; aligned with rectus capitis posterior major (was: שריר המפרקת הצידי)"
+  },
+  {
+   "id": "FMA46317",
+   "en": "right rectus capitis lateralis",
+   "chosen": "השריר הישר הצדי של הראש (ימין)",
+   "note": "CHANGED current: \"שריר המפרקת הצידי\" lost \"rectus\"; aligned with rectus capitis posterior major (was: שריר המפרקת הצידי (ימין))"
+  },
+  {
+   "id": "FMA7574",
+   "en": "rib",
+   "chosen": "צלע",
+   "note": "CHANGED current: plural -> singular (was: צלעות)"
+  },
+  {
+   "id": "FMA16202",
+   "en": "sacrum",
+   "chosen": "עצם העצה",
+   "note": "CHANGED current: transliteration \"סקרום\" -> \"עצם העצה\" (was: סקרום)"
+  },
+  {
+   "id": "FMA9597",
+   "en": "salivary gland",
+   "chosen": "בלוטת רוק",
+   "note": "CHANGED current: plural -> singular (was: בלוטות רוק)"
+  },
+  {
+   "id": "FMA22823",
+   "en": "semispinalis",
+   "chosen": "השריר החצי-קוצי",
+   "note": "CHANGED current: plural/garbled -> singular \"השריר החצי-קוצי\" (was: שרירי חצי-הקוץ)"
+  },
+  {
+   "id": "FMA13406",
+   "en": "left serratus posterior inferior",
+   "chosen": "שריר המסור האחורי התחתון (שמאל)",
+   "note": "CHANGED current: article aligned with serratus posterior superior (was: שריר מסור אחורי תחתון (שמאל))"
+  },
+  {
+   "id": "FMA13405",
+   "en": "right serratus posterior inferior",
+   "chosen": "שריר המסור האחורי התחתון (ימין)",
+   "note": "CHANGED current: article aligned with serratus posterior superior (was: שריר מסור אחורי תחתון (ימין))"
+  },
+  {
+   "id": "FMA13402",
+   "en": "serratus posterior inferior",
+   "chosen": "שריר המסור האחורי התחתון",
+   "note": "CHANGED current: article aligned with serratus posterior superior (was: שריר מסור אחורי תחתון)"
+  },
+  {
+   "id": "FMA72063",
+   "en": "set of cervical vertebrae",
+   "chosen": "החוליות הצוואריות",
+   "note": "CHANGED current: spelling צואריות (was: חוליות צואריות)"
+  },
+  {
+   "id": "FMA70800",
+   "en": "set of dorsal metacarpal arteries",
+   "chosen": "עורקי מסרק היד הגביים",
+   "note": "CHANGED current: typo \"מתוך\" for \"מסרק\" (was: עורקי מתוך היד הגביים)"
+  },
+  {
+   "id": "FMA12525",
+   "en": "seventh cervical vertebra",
+   "chosen": "החוליה הצווארית השביעית",
+   "note": "CHANGED current: \"C7 (עצם)\" -> full name (was: C7 (עצם))"
+  },
+  {
+   "id": "FMA7475",
+   "en": "short bone",
+   "chosen": "עצם קצרה",
+   "note": "CHANGED current: \"קטנה\" (small) -> \"קצרה\" (short) (was: עצם קטנה)"
+  },
+  {
+   "id": "FMA14830",
+   "en": "sigmoid artery",
+   "chosen": "עורק המעי העקול",
+   "note": "CHANGED current: plural -> singular (was: עורקי המעי העקול)"
+  },
+  {
+   "id": "FMA23881",
+   "en": "skeletal system",
+   "chosen": "מערכת השלד",
+   "note": "CHANGED current: \"שלד האדם\" -> system name (was: שלד האדם)"
+  },
+  {
+   "id": "FMA7163",
+   "en": "skin",
+   "chosen": "עור",
+   "note": "CHANGED current: dropped \"האדם\" (was: עור האדם)"
+  },
+  {
+   "id": "FMA46565",
+   "en": "skull",
+   "chosen": "גולגולת",
+   "note": "CHANGED current: dropped \"האדם\" (was: גולגולת האדם)"
+  },
+  {
+   "id": "FMA77179",
+   "en": "spinalis",
+   "chosen": "השריר הקוצי",
+   "note": "CHANGED current: garbled hybrid \"השרירים הקוציים-ספינליס\" (was: השרירים הקוציים-ספינליס)"
+  },
+  {
+   "id": "FMA50685",
+   "en": "left splenial artery",
+   "chosen": "עורק הספלניום (שמאל)",
+   "note": "Loanword \"ספלניום\" (splenium of corpus callosum)"
+  },
+  {
+   "id": "FMA77180",
+   "en": "splenius",
+   "chosen": "השריר הרטייתי",
+   "note": "CHANGED current: garbled \"שרירי הצואר האיספלנים\". NEW term \"השריר הרטייתי\" is compositional (splenius = bandage); reviewer please confirm (was: שרירי הצואר האיספלנים)"
+  },
+  {
+   "id": "FMA13347",
+   "en": "left sternohyoid",
+   "chosen": "שריר עצם החזה ועצם הלשון (שמאל)",
+   "note": "CHANGED current: transliteration; aligned with omohyoid/stylohyoid pattern (was: שריר הסטרנוהיואיד (שמאל))"
+  },
+  {
+   "id": "FMA13346",
+   "en": "right sternohyoid",
+   "chosen": "שריר עצם החזה ועצם הלשון (ימין)",
+   "note": "CHANGED current: transliteration; aligned with omohyoid/stylohyoid pattern (was: שריר הסטרנוהיואיד (ימין))"
+  },
+  {
+   "id": "FMA13341",
+   "en": "sternohyoid",
+   "chosen": "שריר עצם החזה ועצם הלשון",
+   "note": "CHANGED current: transliteration; aligned with omohyoid/stylohyoid pattern (was: שריר הסטרנוהיואיד)"
+  },
+  {
+   "id": "FMA83738",
+   "en": "subarachnoid incisure",
+   "chosen": "החריץ התת-עכבישי",
+   "note": "Compositional; uncertain concept (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA49045",
+   "en": "left superior rectus",
+   "chosen": "השריר הישר העליון (שמאל)",
+   "note": "CHANGED current: transliteration \"רקטוס\"; aligned with inferior/medial rectus (was: שריר רקטוס עליון (שמאל))"
+  },
+  {
+   "id": "FMA49044",
+   "en": "right superior rectus",
+   "chosen": "השריר הישר העליון (ימין)",
+   "note": "CHANGED current: transliteration \"רקטוס\"; aligned with inferior/medial rectus (was: שריר רקטוס עליון (ימין))"
+  },
+  {
+   "id": "FMA49035",
+   "en": "superior rectus",
+   "chosen": "השריר הישר העליון",
+   "note": "CHANGED current: transliteration \"רקטוס\"; aligned with inferior/medial rectus (was: שריר רקטוס עליון)"
+  },
+  {
+   "id": "FMA14349",
+   "en": "left suprarenal vein",
+   "chosen": "וריד יותרת הכליה (שמאל)",
+   "note": "CHANGED current: said \"left\" suprarenal vein for every row incl. right (was: וריד יותרת הכליה השמאלי (שמאל))"
+  },
+  {
+   "id": "FMA14343",
+   "en": "right suprarenal vein",
+   "chosen": "וריד יותרת הכליה (ימין)",
+   "note": "CHANGED current: said \"left\" suprarenal vein for every row incl. right (was: וריד יותרת הכליה השמאלי (ימין))"
+  },
+  {
+   "id": "FMA14348",
+   "en": "suprarenal vein",
+   "chosen": "וריד יותרת הכליה",
+   "note": "CHANGED current: said \"left\" suprarenal vein for every row incl. right (was: וריד יותרת הכליה השמאלי)"
+  },
+  {
+   "id": "FMA58840",
+   "en": "suspensory ligament of left lens",
+   "chosen": "רצועת התלייה של העדשה (שמאל)",
+   "note": "CHANGED current: \"ממברנת זין\" -> descriptive term; could also be \"הזונולה של צין\" (was: ממברנת זין)"
+  },
+  {
+   "id": "FMA58838",
+   "en": "suspensory ligament of lens",
+   "chosen": "רצועת התלייה של העדשה",
+   "note": "CHANGED current: \"ממברנת זין\" -> descriptive term; could also be \"הזונולה של צין\" (was: ממברנת זין)"
+  },
+  {
+   "id": "FMA58839",
+   "en": "suspensory ligament of right lens",
+   "chosen": "רצועת התלייה של העדשה (ימין)",
+   "note": "CHANGED current: \"ממברנת זין\" -> descriptive term; could also be \"הזונולה של צין\" (was: ממברנת זין)"
+  },
+  {
+   "id": "FMA24491",
+   "en": "tarsal bone",
+   "chosen": "עצם שורש כף הרגל",
+   "note": "CHANGED current: plural -> singular (was: עצמות שורש הרגל)"
+  },
+  {
+   "id": "FMA62000",
+   "en": "telencephalon",
+   "chosen": "המוח הגדול",
+   "note": "Kept existing \"המוח הגדול\"; related names (basal ganglion, septum, white matter, stria of telencephalon) follow it although \"המוח הסופי\" is the strict term (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA50671",
+   "en": "left thalamogeniculate artery",
+   "chosen": "העורק התלמי-ברכי (שמאל)",
+   "note": "Compositional"
+  },
+  {
+   "id": "FMA9139",
+   "en": "thoracic vertebra",
+   "chosen": "חוליה חזית",
+   "note": "CHANGED current: plural -> singular (was: חוליות בית החזה)"
+  },
+  {
+   "id": "FMA22673",
+   "en": "left thoraco-acromial artery",
+   "chosen": "העורק החזי-אקרומיאלי (שמאל)",
+   "note": "NEW: \"החזי-אקרומיאלי\" uses the Latin-derived adjective; Hebrew alternative \"עורק החזה וזיז הכתף\""
+  },
+  {
+   "id": "FMA24444",
+   "en": "left trapezium",
+   "chosen": "עצם הטרפז (שמאל)",
+   "note": "Carpal bone: \"עצם הטרפז\"; trapezoid \"העצם דמוית הטרפז\"; uncertain"
+  },
+  {
+   "id": "FMA54397",
+   "en": "upper jaw",
+   "chosen": "הלסת העליונה",
+   "note": "Same name as \"maxilla\" (FMA region vs bone) (applies to the sided variants too)"
+  },
+  {
+   "id": "FMA7101",
+   "en": "left ventricle",
+   "chosen": "החדר השמאלי",
+   "note": "CHANGED current: \"חדר הימני (לב)\"/\"חדר שמאל\" -> \"החדר הימני\"/\"החדר השמאלי\" (was: חדר שמאל)"
+  },
+  {
+   "id": "FMA7098",
+   "en": "right ventricle",
+   "chosen": "החדר הימני",
+   "note": "CHANGED current: \"חדר הימני (לב)\"/\"חדר שמאל\" -> \"החדר הימני\"/\"החדר השמאלי\" (was: חדר הימני (לב))"
+  },
+  {
+   "id": "FMA4066",
+   "en": "left vertebral artery",
+   "chosen": "העורק החוליתי (שמאל)",
+   "note": "CHANGED current: plural \"העורקים החוליתיים\" -> singular (was: העורקים החוליתיים (שמאל))"
+  },
+  {
+   "id": "FMA3958",
+   "en": "right vertebral artery",
+   "chosen": "העורק החוליתי (ימין)",
+   "note": "CHANGED current: plural \"העורקים החוליתיים\" -> singular (was: העורקים החוליתיים (ימין))"
+  },
+  {
+   "id": "FMA3956",
+   "en": "vertebral artery",
+   "chosen": "העורק החוליתי",
+   "note": "CHANGED current: plural \"העורקים החוליתיים\" -> singular (was: העורקים החוליתיים)"
+  },
+  {
+   "id": "FMA83930",
+   "en": "white matter of telencephalon",
+   "chosen": "החומר הלבן של המוח הגדול",
+   "note": "Same name as \"cerebral white matter\" (applies to the sided variants too)"
+  }
+ ]
+}

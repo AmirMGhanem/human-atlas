@@ -1,0 +1,15 @@
+{
+ "setName": "Üst ekstremite – vize",
+ "panels": {
+  "01-hero": {"title": "İnsan vücudunun\niçini gör.", "sub": "3B'de 2.000'den fazla yapı. Döndür, yakınlaştır, parçalarına ayır."},
+  "02-daily": {"title": "Her gün\nyeni bir görev.", "sub": "Vücutta beş yapıyı bul. Serini sürdür, sonucunu paylaş."},
+  "03-card": {"title": "Her kası\ntanı.", "sub": "Origo, insersiyo, sinir, kanlanma ve işlev; modelde iğnelerle."},
+  "04-home": {"title": "Sınava hazırlık\niçin tasarlandı.", "sub": "26 hazır set, kendi setlerin ve bugün tekrar bekleyenler tek yerde."},
+  "05-review": {"title": "Kendini\nvücutta sına.", "sub": "Yapının adını söyle, kartı kontrol et. Bilemediklerin daha erken gelir."},
+  "06-explode": {"title": "Parçalarına\nayır.", "sub": "Kafatasını, kalbi ya da herhangi bir bölgeyi ayrıştır, bir parçaya dokun."},
+  "07-tap": {"title": "Bir parçaya dokun,\nöğren.", "sub": "Adlar, Latince terimler ve her yapının ne işe yaradığı."},
+  "08-layers": {"title": "Vücudu katman\nkatman aç.", "sub": "Altında ne olduğunu görmek için deriyi, kası ya da kemiği soldur."},
+  "09-languages": {"title": "12 dil.", "sub": "Tüm yapı adları ve kas kartları kendi dilinde, Latincesiyle birlikte."},
+  "10-offline": {"title": "Çevrimdışı\nve gizli.", "sub": "Hesap yok, reklam yok, hiçbir veri toplanmaz. Her yerde çalışır."}
+ }
+}

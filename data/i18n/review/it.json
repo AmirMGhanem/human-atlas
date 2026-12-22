@@ -1,0 +1,413 @@
+{
+ "names": [
+  {
+   "id": "FMA67135",
+   "en": "anatomical structure",
+   "chosen": "Struttura anatomica",
+   "note": "Wikidata label \"struttura anatomica postnatale\" is narrower; used plain term."
+  },
+  {
+   "id": "FMA9706",
+   "en": "bile duct",
+   "chosen": "Dotto biliare",
+   "note": "Wikidata \"sistema biliare\" is broader (biliary system); FMA \"bile duct\" is the duct."
+  },
+  {
+   "id": "FMA16580",
+   "en": "bony pelvis",
+   "chosen": "Pelvi ossea",
+   "note": "Latin anchor \"Os coxae\" and Wikidata \"osso iliaco\" mean the hip bone; FMA \"bony pelvis\" is the whole bony pelvis, so used \"pelvi ossea\"."
+  },
+  {
+   "id": "FMA61681",
+   "en": "back of abdomen",
+   "chosen": "Regione lombare",
+   "note": "FMA \"back of abdomen\", Latin Lumbus; translated as the lumbar region rather than literal \"parte posteriore dell'addome\"."
+  },
+  {
+   "id": "FMA49143",
+   "en": "check ligament of lateral rectus",
+   "chosen": "Legamento di contenimento del muscolo retto laterale",
+   "note": "\"Check ligament\" has no fixed Italian textbook term; also \"legamento di arresto\"/\"espansione orbitaria\". Applied to all six check ligament names."
+  },
+  {
+   "id": "FMA3932",
+   "en": "brachiocephalic artery",
+   "chosen": "Tronco brachiocefalico",
+   "note": "FMA says \"brachiocephalic artery\"; Italian teaching uses \"tronco brachiocefalico\" (also \"arteria anonima\", the Wikidata label)."
+  },
+  {
+   "id": "FMA12520",
+   "en": "axis",
+   "chosen": "Epistrofeo",
+   "note": "Italian also uses \"asse\"; \"epistrofeo\" is the usual textbook term."
+  },
+  {
+   "id": "FMA61841",
+   "en": "amygdala",
+   "chosen": "Corpo amigdaloideo",
+   "note": "Wikidata \"amigdala\" is also common; chose TA form."
+  },
+  {
+   "id": "FMA15419",
+   "en": "anterior branch of right portal vein",
+   "chosen": "Ramo anteriore del ramo destro della vena porta",
+   "note": "FMA \"right portal vein\" rendered as \"ramo destro della vena porta\" (TA: ramus dexter venae portae hepatis) throughout; surgical texts also say \"vena porta destra\"."
+  },
+  {
+   "id": "FMA37451",
+   "en": "abductor digiti minimi of foot",
+   "chosen": "Muscolo abduttore del mignolo del piede",
+   "note": "Some Italian texts say \"abduttore del quinto dito\" for the foot."
+  },
+  {
+   "id": "FMA50087",
+   "en": "anterior choroidal artery",
+   "chosen": "Arteria coroidea anteriore",
+   "note": "Wikidata \"coroidale\"; Italian textbooks use \"coroidea\"/\"corioidea\"."
+  },
+  {
+   "id": "FMA24479",
+   "en": "fibula",
+   "chosen": "Fibula",
+   "note": "Italian uses both \"fibula\" (TA) and \"perone\" (Wikidata, clinical). Chose \"fibula\" and, to match, \"vena fibulare\" and \"muscolo fibulare breve/lungo/terzo\"; many Italian textbooks still say \"muscolo peroneo\"."
+  },
+  {
+   "id": "FMA21185",
+   "en": "femoral vein",
+   "chosen": "Vena femorale",
+   "note": "Wikidata label \"vena femorale superficiale\" is a clinical misnomer for the femoral vein; not used."
+  },
+  {
+   "id": "FMA52781",
+   "en": "external ear",
+   "chosen": "Orecchio esterno",
+   "note": "The Latin anchor \"Musculi auriculares\" is wrong for this row (auricular muscles); translated the English \"external ear\"."
+  },
+  {
+   "id": "FMA7202",
+   "en": "gallbladder",
+   "chosen": "Cistifellea",
+   "note": "Also \"colecisti\" or \"vescica biliare\" (TA italiana)."
+  },
+  {
+   "id": "FMA59992",
+   "en": "faucial part of mouth",
+   "chosen": "Parte faucale della bocca",
+   "note": "No standard Italian term; built literally (fauces region of the oral cavity)."
+  },
+  {
+   "id": "FMA59764",
+   "en": "gingiva of lower jaw",
+   "chosen": "Gengiva della mandibola",
+   "note": "FMA \"gingiva of lower jaw\"/\"upper jaw\"; rendered as mandibola/mascella; also \"gengiva inferiore/superiore\"."
+  },
+  {
+   "id": "FMA3807",
+   "en": "right conus artery",
+   "chosen": "Arteria del cono destra",
+   "note": "FMA \"right conus artery\" (ramo del cono arterioso of the right coronary artery); wording built compositionally."
+  },
+  {
+   "id": "FMA22695",
+   "en": "deep brachial artery",
+   "chosen": "Arteria profonda del braccio",
+   "note": "TA form; Wikidata says \"arteria brachiale profonda\", also common."
+  },
+  {
+   "id": "FMA38500",
+   "en": "extensor digitorum",
+   "chosen": "Muscolo estensore delle dita",
+   "note": "Also called \"estensore comune delle dita\" in older Italian texts."
+  },
+  {
+   "id": "FMA49038",
+   "en": "lateral rectus",
+   "chosen": "Muscolo retto laterale dell'occhio",
+   "note": "The Latin anchor \"Musculus pterygoideus externus\" is wrong for this row (and its left/right rows); followed the English (extraocular lateral rectus)."
+  },
+  {
+   "id": "FMA16585",
+   "en": "hip bone",
+   "chosen": "Osso dell'anca",
+   "note": "TA italiana; Wikidata \"osso iliaco\" is also common (\"osso coxale\" too). Applied to left/right too."
+  },
+  {
+   "id": "FMA54241",
+   "en": "hair of head",
+   "chosen": "Capelli",
+   "note": "FMA \"hair of head\"; rendered as plural \"capelli\" (scalp hair) rather than literal \"pelo della testa\"."
+  },
+  {
+   "id": "FMA55677",
+   "en": "hollow tree organ",
+   "chosen": "Organo cavo ramificato",
+   "note": "FMA abstract class \"hollow tree organ\"; no standard term, built compositionally."
+  },
+  {
+   "id": "FMA50735",
+   "en": "hepatic portal vein",
+   "chosen": "Vena porta",
+   "note": "FMA \"hepatic portal vein\"; Italian teaching says simply \"vena porta\" (TA: vena porta epatica)."
+  },
+  {
+   "id": "FMA64917",
+   "en": "hypothenar muscle",
+   "chosen": "Muscolo ipotenar",
+   "note": "Also \"muscolo dell'eminenza ipotenar\"."
+  },
+  {
+   "id": "FMA23119",
+   "en": "medial collateral artery",
+   "chosen": "Arteria collaterale media",
+   "note": "FMA English says \"medial collateral artery\" but TA (Latin anchor) is \"arteria collateralis media\"; followed TA (\"media\", not \"mediale\")."
+  },
+  {
+   "id": "FMA7184",
+   "en": "lower limb",
+   "chosen": "Arto inferiore",
+   "note": "The Latin anchor \"Crus humanum\" means the leg (gamba), not the whole lower limb; followed the English."
+  },
+  {
+   "id": "FMA22474",
+   "en": "muscle of posterior compartment of leg",
+   "chosen": "Muscolo della loggia posteriore della gamba",
+   "note": "Latin anchor \"Sura\" and Wikidata \"polpaccio\" name the calf region, not the muscle class; followed the English."
+  },
+  {
+   "id": "FMA54398",
+   "en": "lower jaw",
+   "chosen": "Mascella inferiore",
+   "note": "FMA \"lower jaw\" (region) kept apart from \"mandibola\" (the bone, FMA52748); colloquial but understood."
+  },
+  {
+   "id": "FMA9711",
+   "en": "maxilla",
+   "chosen": "Mascella",
+   "note": "TA italiana \"mascella\"; Wikidata \"osso mascellare\". Applied to left/right."
+  },
+  {
+   "id": "FMA55675",
+   "en": "neuraxis",
+   "chosen": "Nevrasse",
+   "note": "FMA \"neuraxis\"; Wikidata \"sistema nervoso centrale\". Kept \"nevrasse\" as used in all \"... of neuraxis\" names."
+  },
+  {
+   "id": "FMA57143",
+   "en": "left lower central secondary incisor tooth",
+   "chosen": "Incisivo centrale inferiore permanente sinistro",
+   "note": "FMA \"secondary\" tooth = permanent tooth; all \"secondary\" teeth rendered \"permanente\", and \"dente\" dropped (incisivo, canino, molare...)."
+  },
+  {
+   "id": "FMA62004",
+   "en": "medulla oblongata",
+   "chosen": "Midollo allungato",
+   "note": "Wikidata \"bulbo\" is also common (bulbo rachideo)."
+  },
+  {
+   "id": "FMA24499",
+   "en": "navicular bone of foot",
+   "chosen": "Osso navicolare del piede",
+   "note": "Wikidata \"osso scafoide del tarso\" is the older Italian name."
+  },
+  {
+   "id": "FMA24485",
+   "en": "patella",
+   "chosen": "Rotula",
+   "note": "Italian uses both \"rotula\" (common, Wikidata) and \"patella\" (TA). Chose \"rotula\"; \"parte rotulea del ginocchio\" for the patellar part of the knee."
+  },
+  {
+   "id": "FMA61896",
+   "en": "postcentral gyrus",
+   "chosen": "Giro postcentrale",
+   "note": "Wikidata \"area somestesica primaria\" is a functional area, not the gyrus."
+  },
+  {
+   "id": "FMA15757",
+   "en": "region of anterior sector of left liver (in-vivo)",
+   "chosen": "Regione in vivo del settore anteriore del fegato sinistro",
+   "note": "FMA \"(in-vivo)\" kept without parentheses as \"regione in vivo ...\"; same for the other two \"(in-vivo)\" regions."
+  },
+  {
+   "id": "FMA265228",
+   "en": "pancreaticobiliary system",
+   "chosen": "Sistema biliopancreatico",
+   "note": "FMA \"pancreaticobiliary system\"; Italian usually says \"biliopancreatico\"."
+  },
+  {
+   "id": "FMA20570",
+   "en": "peritoneal mesentery",
+   "chosen": "Meso peritoneale",
+   "note": "FMA \"peritoneal mesentery\" (any meso); rendered as \"meso peritoneale\" rather than \"mesentere\", which in Italian means the small-bowel mesentery."
+  },
+  {
+   "id": "FMA50379",
+   "en": "polar temporal artery",
+   "chosen": "Arteria temporale polare",
+   "note": "TA \"arteria polaris temporalis\"; also \"arteria temporopolare\"."
+  },
+  {
+   "id": "FMA62033",
+   "en": "pineal body",
+   "chosen": "Corpo pineale",
+   "note": "TA form; Wikidata \"ghiandola pineale\" also common."
+  },
+  {
+   "id": "FMA50652",
+   "en": "splenial artery",
+   "chosen": "Arteria dello splenio",
+   "note": "FMA \"splenial artery\" (to the splenium of the corpus callosum; TA ramus corporis callosi dorsalis); no fixed Italian name, built compositionally."
+  },
+  {
+   "id": "FMA77180",
+   "en": "splenius",
+   "chosen": "Muscolo splenio",
+   "note": "Wikidata \"muscoli spinotrasversari\" is a broader group; used \"muscolo splenio\"."
+  },
+  {
+   "id": "FMA9348",
+   "en": "subaortic curtain of left ventricle",
+   "chosen": "Cortina subaortica del ventricolo sinistro",
+   "note": "FMA \"subaortic curtain\" (aortomitral fibrous continuity); no standard Italian term, literal."
+  },
+  {
+   "id": "FMA83738",
+   "en": "subarachnoid incisure",
+   "chosen": "Incisura subaracnoidea",
+   "note": "FMA-specific term; literal translation, not in Italian textbooks."
+  },
+  {
+   "id": "FMA7166",
+   "en": "left side of heart",
+   "chosen": "Cuore sinistro",
+   "note": "FMA \"left/right side of heart\"; Italian physiology uses \"cuore sinistro/destro\"."
+  },
+  {
+   "id": "FMA71012",
+   "en": "skin appendage",
+   "chosen": "Annesso cutaneo",
+   "note": "Wikidata \"fanera\" is also used in Italian; chose the more common textbook term."
+  },
+  {
+   "id": "FMA7163",
+   "en": "skin",
+   "chosen": "Cute",
+   "note": "Also \"pelle\"; \"cute\" is the anatomical term."
+  },
+  {
+   "id": "FMA4088",
+   "en": "left superior intercostal artery",
+   "chosen": "Arteria intercostale superiore sinistra",
+   "note": "FMA has both \"superior intercostal artery\" (left/right) and \"supreme intercostal artery\" (FMA76998); kept \"superiore\" vs \"suprema\" to tell them apart, though in TA they are the same (arteria intercostalis suprema)."
+  },
+  {
+   "id": "FMA70353",
+   "en": "subdivision of thyrocervical artery",
+   "chosen": "Suddivisione dell'arteria tireocervicale",
+   "note": "FMA \"thyrocervical artery\"; Italian usually says \"tronco tireocervicale\"."
+  },
+  {
+   "id": "FMA9708",
+   "en": "talus",
+   "chosen": "Astragalo",
+   "note": "Italian uses \"astragalo\" (common, Wikidata) and \"talo\" (TA). Chose \"astragalo\"."
+  },
+  {
+   "id": "FMA23715",
+   "en": "triquetral",
+   "chosen": "Osso piramidale",
+   "note": "Traditional Italian name; TA italiana also \"osso triquetro\"."
+  },
+  {
+   "id": "FMA53673",
+   "en": "viscerocranium",
+   "chosen": "Splancnocranio",
+   "note": "FMA \"viscerocranium\"; Italian textbooks say \"splancnocranio\" (also \"viscerocranio\")."
+  },
+  {
+   "id": "FMA71103",
+   "en": "left upper urinary tract",
+   "chosen": "Vie urinarie superiori sinistre",
+   "note": "FMA \"upper urinary tract\"; rendered with the usual Italian plural \"vie urinarie\", hence plural side agreement."
+  },
+  {
+   "id": "FMA3855",
+   "en": "trunk of left coronary artery",
+   "chosen": "Tronco dell'arteria coronaria sinistra",
+   "note": "Clinically \"tronco comune della coronaria sinistra\"; kept literal."
+  },
+  {
+   "id": "FMA62327",
+   "en": "tuber cinereum",
+   "chosen": "Tuber cinereum",
+   "note": "Latin term used unchanged in Italian (also \"tuber cinereo\")."
+  }
+ ],
+ "cards": [
+  {
+   "key": "superficial perineal",
+   "field": "name",
+   "note": "Names file has 'Muscolo superficiale del perineo' (drops 'trasverso'); card uses the correct TA name 'Muscolo trasverso superficiale del perineo' (m. transversus perinei superficialis). Suggest fixing the names entry."
+  },
+  {
+   "key": "external intercostal",
+   "field": "name",
+   "note": "Card name plural ('Muscoli intercostali esterni') as in the English; the names file uses the singular. Same for internal/innermost intercostals, rotatores, intertransversarii, interspinales."
+  },
+  {
+   "key": "inferior oblique",
+   "field": "nerve",
+   "note": "Cranial nerves written 'NC III' etc. (nervo cranico + Roman numeral), the usual Italian abbreviation for CN; used on all cards."
+  },
+  {
+   "key": "tibialis posterior",
+   "field": "insertion",
+   "note": "Talus rendered 'astragalo' (sustentacolo dell'astragalo) to match the names file's choice; TA italiana also uses 'talo'."
+  },
+  {
+   "key": "fibularis longus",
+   "field": "name",
+   "note": "'Fibulare' (TA) used throughout for fibularis/fibular nerve/artery, matching the names file; many Italian clinicians still say 'peroneo'. Kept 'fibulare (peroneo)' only where the English gives 'peroneal'."
+  },
+  {
+   "key": "semispinalis cervicis",
+   "field": "insertion",
+   "note": "Axis rendered 'epistrofeo', matching the names file (Italian also uses 'asse')."
+  },
+  {
+   "key": "dorsal interossei of hand",
+   "field": "action",
+   "note": "English mnemonic DAB adapted as 'DAB: Dorsali ABducono'; PAD (palmar interossei) as 'PAD: Palmari ADducono' — both work in Italian."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "artery",
+   "note": "LAD rendered 'IVA' (arteria interventricolare anteriore), the usual Italian abbreviation; Italian clinicians also say 'discendente anteriore (DA)'."
+  },
+  {
+   "key": "first lumbrical of foot",
+   "field": "action",
+   "note": "Joint abbreviations localized: MTP→MTF, MCP→MCF, PIP→IFP, DIP→IFD, IP→IF; CMC kept (carpometacarpale)."
+  },
+  {
+   "key": "first lumbrical of foot",
+   "field": "insertion",
+   "note": "Little toe rendered 'quinto dito' (as in the names file's phalanx names); muscle names keep 'mignolo del piede' as in the names file."
+  },
+  {
+   "key": "lateral crico-arytenoid",
+   "field": "action",
+   "note": "'Vocal folds' rendered 'corde vocali', the term Italian students use; TA italiana 'pliche vocali'."
+  },
+  {
+   "key": "psoas major",
+   "field": "origin",
+   "note": "Lumbar 'transverse processes' kept as 'processi trasversi'; many Italian texts call them 'processi costiformi'."
+  },
+  {
+   "key": "levatores costarum longi",
+   "field": "nerve",
+   "note": "English source: nerve roots '(C8–T11)' look copied from levatores costarum breves; the long levatores arise only from about T7–T10, so the realistic supply is the posterior rami of roughly T7–T11. Translated as written."
+  }
+ ]
+}

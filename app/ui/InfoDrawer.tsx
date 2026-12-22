@@ -3,6 +3,7 @@ import {ArrowUpLeft, BookmarkPlus, Expand, Focus, X} from 'lucide-react';
 import {explodeTarget, useAtlas, type Selection} from '../store';
 import {SYSTEMS, type SystemId} from '../anatomy';
 import {breadcrumb, explanationFor, systemsOf, type Crumb} from '../atlas-index';
+import {dirOf} from '../languages';
 import {localizeExplanation, useConceptName, useLanguage, useSystemName, useT} from '../i18n';
 import {haptic} from './haptics';
 import MuscleCard from './MuscleCard';
@@ -50,7 +51,7 @@ export default function InfoDrawer({card}:{card:CardView|null}){
  const lang=useLanguage();
  const conceptName=useConceptName();
  const systemName=useSystemName();
- const rtl=lang==='he';
+ const rtl=dirOf(lang)==='rtl';
 
  const wide=useWide();
  const titleId=useId();
@@ -117,7 +118,7 @@ export default function InfoDrawer({card}:{card:CardView|null}){
  const nameOf=(id:string)=>{
   const c=index.concept(id);
   if(!c)return id;
-  if(id==='body'&&rtl)return t('drawer.bodyRoot');
+  if(id==='body')return t('drawer.bodyRoot');
   return conceptName(c);
  };
 

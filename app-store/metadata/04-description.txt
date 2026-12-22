@@ -2,34 +2,42 @@ Body Explorer is a 3D atlas of the human body that fits in your pocket. Turn it,
 
 More than 2,000 individually selectable structures, from the largest bones to the smallest nerve branches, all rendered in real time on your iPhone or iPad.
 
+A DAILY CHALLENGE
+Every day there are five new structures to find on the 3D body, the same for everyone. Tap each one in three tries or fewer, keep your streak going, and share your result with classmates without giving the answers away.
+
+FIND IT
+Quick rounds of eight structures: muscles, bones, organs, the heart, arteries, veins, nerves or a mix. A wrong tap tells you what you hit, so every round teaches something.
+
+READY-MADE SETS
+26 sets built for exam prep, from the rotator cuff and the forearm flexors to the cranial bones, the heart and the major vessels. Find them on the body, review them as flashcards, or make them your own.
+
 STUDY FOR YOUR EXAM
-Every muscle has a card with its origin, insertion, nerve, blood supply and action, in English and Hebrew. Pins show where it attaches, and the bones it attaches to light up on the model.
-Save structures into study sets, add your own notes, then review them on the 3D body: the app shows a structure, you name it, and the ones you miss come back sooner. Share a set with classmates as a simple message, with no account needed.
+Every muscle has a card with its origin, insertion, nerve, blood supply and action. Pins show where it attaches, and the bones it attaches to light up on the model.
+Save structures into your own study sets, add notes, then review them on the 3D body: the app shows a structure, you name it, and the ones you miss come back sooner. Share a set with classmates as a simple message.
 
 TAP TO LEARN
 Tap any part to see its name, its Latin term, the systems it belongs to and a short explanation of what it does. Step out to the region it sits in, or step in to the parts it contains.
 
 TAKE IT APART
-Explode the skull, the heart or any part of the body and watch its pieces drift apart, like an exploded diagram you can turn in your hand. Set the spread with a slider and tap any piece to learn what it is.
+Explode the skull, the heart or any part of the body and watch its pieces drift apart, like an exploded diagram you can turn in your hand.
 
 FIND ANYTHING
-Search all 3,400 structures by their English, Hebrew or Latin name and fly straight to them. Search an attachment, such as "greater tubercle", to find the muscles that attach there.
+Search all 3,400 structures by name in your language, in English or in Latin, and fly straight to them. Search an attachment, such as "greater tubercle", to find the muscles that attach there.
 
 PEEL BACK THE LAYERS
 Skin, muscles, arteries, veins, nerves, bones, ligaments and organs each have their own layer. Fade any of them to glass to see what lies beneath, or long-press a layer to see that system on its own.
 
-ENGLISH AND HEBREW
-The whole app is available in English and Hebrew, with a right-to-left layout and Hebrew anatomy names. It follows your device's language and can be switched any time in Settings.
+12 LANGUAGES
+English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hebrew, Chinese and Japanese, with every structure name and muscle card translated and Latin terms alongside. Arabic and Hebrew use a right-to-left layout. The app follows your device's language and can be switched any time in Settings.
 
 MADE FOR STUDYING
 • Frame any structure in one tap
-• Latin terms alongside English names
 • Smooth on iPhone and iPad, with a battery-saving graphics mode
 • Respects Reduce Motion
 • Intimate anatomy is hidden by default and can be turned on in Settings
 
 OFFLINE AND PRIVATE
-Everything runs on your device, including your study sets and notes. No account, no ads, no tracking, and nothing is collected. It works on a plane, in a lecture hall or anywhere without a signal.
+Everything runs on your device, including your progress, study sets and notes. No account, no ads, no tracking, and nothing is collected. It works on a plane, in a lecture hall or anywhere without a signal.
 
 Built on open scientific data: BodyParts3D (© The Database Center for Life Science, CC BY 4.0). Full credits are in Settings.
 

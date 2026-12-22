@@ -1,0 +1,358 @@
+{
+ "names": [
+  {
+   "id": "FMA51061",
+   "en": "calcaneal tendon",
+   "chosen": "Aşil tendonu",
+   "note": "Eponym \"Aşil tendonu\" chosen as it is what Turkish students and clinicians use; TA-style alternative \"kalkaneal tendon\" (tendo calcaneus)."
+  },
+  {
+   "id": "FMA14542",
+   "en": "appendix",
+   "chosen": "Apendiks",
+   "note": "\"Apendiks\" (appendix vermiformis) instead of colloquial Wikidata \"Apandis\"."
+  },
+  {
+   "id": "FMA22654",
+   "en": "axillary artery",
+   "chosen": "Aksiller arter",
+   "note": "Latin-derived \"aksiller arter\" used for consistency; Wikidata gives Turkish-origin \"koltuk altı atardamarı\" (both are taught)."
+  },
+  {
+   "id": "FMA49143",
+   "en": "check ligament of lateral rectus",
+   "chosen": "Rectus lateralis kasının durdurucu bağı",
+   "note": "No settled Turkish term for \"check ligament\"; built compositionally as \"durdurucu bağ\"."
+  },
+  {
+   "id": "FMA49146",
+   "en": "check ligament of medial rectus",
+   "chosen": "Rectus medialis kasının durdurucu bağı",
+   "note": "No settled Turkish term for \"check ligament\"; built compositionally as \"durdurucu bağ\"."
+  },
+  {
+   "id": "FMA24496",
+   "en": "calcaneus",
+   "chosen": "Kalkaneus",
+   "note": "Latin-derived \"Kalkaneus\" chosen over Turkish \"topuk kemiği\" (Wikidata) for consistency with other bone names."
+  },
+  {
+   "id": "FMA13321",
+   "en": "clavicle",
+   "chosen": "Klavikula",
+   "note": "\"Klavikula\" chosen; Turkish-origin \"köprücük kemiği\" (Wikidata) is equally common."
+  },
+  {
+   "id": "FMA87542",
+   "en": "anterior thoracic wall",
+   "chosen": "Ön toraks duvarı",
+   "note": "Distinct FMA concept from \"anterior chest wall\"; rendered \"Ön toraks duvarı\" vs \"Ön göğüs duvarı\" to keep them distinguishable."
+  },
+  {
+   "id": "FMA14812",
+   "en": "celiac trunk",
+   "chosen": "Çölyak gövde",
+   "note": "Separate FMA entry from \"celiac artery\"; rendered \"Çölyak gövde\" vs \"Çölyak arter\"."
+  },
+  {
+   "id": "FMA70248",
+   "en": "femoral artery",
+   "chosen": "Femoral arter",
+   "note": "Wikidata label \"Femoral sinir\" (femoral nerve) is wrong; chose \"Femoral arter\"."
+  },
+  {
+   "id": "FMA3939",
+   "en": "common carotid artery",
+   "chosen": "Ana karotis arter",
+   "note": "\"Ana karotis arter\" chosen; \"ortak karotis arter\" is also used in Turkish texts."
+  },
+  {
+   "id": "FMA14764",
+   "en": "common iliac artery",
+   "chosen": "Ana iliak arter",
+   "note": "\"Ana iliak arter\" chosen; \"ortak iliak arter\" is also used."
+  },
+  {
+   "id": "FMA7131",
+   "en": "esophagus",
+   "chosen": "Özofagus",
+   "note": "Latin-derived \"Özofagus\" chosen; Turkish-origin \"yemek borusu\" (Wikidata) is equally standard."
+  },
+  {
+   "id": "FMA59992",
+   "en": "faucial part of mouth",
+   "chosen": "Ağzın fausiyal kısmı",
+   "note": "No standard Turkish term; built as \"Ağzın fausiyal kısmı\" (fauces region)."
+  },
+  {
+   "id": "FMA46325",
+   "en": "geniohyoid",
+   "chosen": "Geniohyoideus kası",
+   "note": "Muscle names given as Latin name + \"kası\" (\"Geniohyoideus kası\"); Wikidata \"Geniohyoid kas\" is an accepted Turkicized variant."
+  },
+  {
+   "id": "FMA13335",
+   "en": "external oblique",
+   "chosen": "Obliquus externus abdominis kası",
+   "note": "Latin name + \"kası\" (\"Obliquus externus abdominis kası\"); colloquial alternative \"dış oblik kas\"."
+  },
+  {
+   "id": "FMA37452",
+   "en": "flexor accessorius",
+   "chosen": "Quadratus plantae kası",
+   "note": "FMA \"flexor accessorius\" = TA musculus quadratus plantae; used the TA name."
+  },
+  {
+   "id": "FMA7206",
+   "en": "duodenum",
+   "chosen": "Duodenum",
+   "note": "Kept \"Duodenum\"; Turkish-origin \"onikiparmak bağırsağı\" (Wikidata) also used."
+  },
+  {
+   "id": "FMA49038",
+   "en": "lateral rectus",
+   "chosen": "Rectus lateralis kası",
+   "note": "Input Latin field is wrong (\"Musculus pterygoideus externus\"); translated as the eye muscle (musculus rectus lateralis) per the English name."
+  },
+  {
+   "id": "FMA52749",
+   "en": "hyoid bone",
+   "chosen": "Hiyoid kemik",
+   "note": "\"Hiyoid kemik\" chosen; Turkish-origin \"dil kemiği\" (Wikidata) is also standard."
+  },
+  {
+   "id": "FMA50735",
+   "en": "hepatic portal vein",
+   "chosen": "Hepatik portal ven",
+   "note": "Rendered \"Hepatik portal ven\" to keep it distinct from the generic FMA \"portal vein\" entry (\"Portal ven\"); in Turkish teaching it is usually just \"portal ven\" (Turkish-origin \"kapı toplardamarı\" also exists)."
+  },
+  {
+   "id": "FMA15810",
+   "en": "left hemiliver",
+   "chosen": "Karaciğerin sol yarısı",
+   "note": "No fixed Turkish term for FMA \"hemiliver\"; rendered \"Karaciğerin sol yarısı\"."
+  },
+  {
+   "id": "FMA55677",
+   "en": "hollow tree organ",
+   "chosen": "Boşluklu dallanan organ",
+   "note": "Abstract FMA class; built compositionally."
+  },
+  {
+   "id": "FMA59101",
+   "en": "lacrimal gland",
+   "chosen": "Gözyaşı bezi",
+   "note": "Lacrimal apparatus soft parts use Turkish-origin \"gözyaşı ...\" (gland, sac, canaliculus, lake, duct); the bone and nerve keep Latin-derived \"Lakrimal kemik\", \"Lakrimal sinir\" in line with other skull bones and nerves."
+  },
+  {
+   "id": "FMA23048",
+   "en": "lateral proper palmar digital artery of little finger",
+   "chosen": "Serçe parmağın lateral özel palmar dijital arteri",
+   "note": "\"Proper palmar digital artery\" rendered \"özel palmar dijital arter\"; \"proper palmar dijital arter\" is also seen."
+  },
+  {
+   "id": "FMA23119",
+   "en": "medial collateral artery",
+   "chosen": "Orta kollateral arter",
+   "note": "FMA English says \"medial\" but TA Latin is Arteria collateralis media (middle); followed TA: \"Orta kollateral arter\"."
+  },
+  {
+   "id": "FMA55723",
+   "en": "lower central secondary incisor tooth",
+   "chosen": "Alt santral kalıcı kesici diş",
+   "note": "\"Secondary\" teeth rendered as \"kalıcı\" (permanent); molar = \"büyük azı dişi\", premolar = \"küçük azı dişi\", as in Turkish dental anatomy."
+  },
+  {
+   "id": "FMA55675",
+   "en": "neuraxis",
+   "chosen": "Nöraksis",
+   "note": "FMA \"neuraxis\" kept as \"Nöraksis\" (= central nervous system, Wikidata \"merkezî sinir sistemi\") to stay distinct from other CNS terms."
+  },
+  {
+   "id": "FMA62004",
+   "en": "medulla oblongata",
+   "chosen": "Medulla oblongata",
+   "note": "Latin term kept; Turkish-origin \"omurilik soğanı\" (Wikidata) is also standard."
+  },
+  {
+   "id": "FMA83738",
+   "en": "subarachnoid incisure",
+   "chosen": "Subaraknoid çentik",
+   "note": "Unfamiliar FMA term with no Turkish equivalent I know; built compositionally as \"Subaraknoid çentik\"."
+  },
+  {
+   "id": "FMA65551",
+   "en": "subdivisionof autonomic nervous system",
+   "chosen": "Otonom sinir sisteminin alt bölümü",
+   "note": "Input English has a typo (\"subdivisionof\"); translated as \"subdivision of autonomic nervous system\"."
+  },
+  {
+   "id": "FMA76998",
+   "en": "supreme intercostal artery",
+   "chosen": "En üst interkostal arter",
+   "note": "Rendered \"En üst interkostal arter\" (a. intercostalis suprema)."
+  },
+  {
+   "id": "FMA63812",
+   "en": "set of arteries",
+   "chosen": "Arterler kümesi",
+   "note": "FMA \"set of ...\" nodes: concrete sets rendered as natural plurals (\"Dorsal dijital arterler\"); purely abstract sets as \"... kümesi\"."
+  },
+  {
+   "id": "FMA15900",
+   "en": "urinary bladder",
+   "chosen": "Mesane",
+   "note": "\"Mesane\" chosen (standard in Turkish medicine); Wikidata \"İdrar kesesi\" is the Turkish-origin synonym."
+  },
+  {
+   "id": "FMA7159",
+   "en": "urinary system",
+   "chosen": "Üriner sistem",
+   "note": "Rendered \"Üriner sistem\"; Wikidata \"boşaltım sistemi\" is broader (excretory system)."
+  },
+  {
+   "id": "FMA62000",
+   "en": "telencephalon",
+   "chosen": "Telensefalon",
+   "note": "Wikidata \"Serebrum\" is a near-synonym; kept \"Telensefalon\" to match the FMA concept."
+  },
+  {
+   "id": "FMA24476",
+   "en": "tibia",
+   "chosen": "Tibia",
+   "note": "Latin-derived \"Tibia\" chosen over Turkish-origin \"kaval kemiği\" (Wikidata); likewise \"Ulna\" vs \"dirsek kemiği\", \"Talus\" vs \"aşık kemiği\"."
+  },
+  {
+   "id": "FMA7394",
+   "en": "trachea",
+   "chosen": "Trakea",
+   "note": "\"Trakea\" chosen; Turkish-origin \"soluk borusu\" (Wikidata) is equally common."
+  },
+  {
+   "id": "FMA7488",
+   "en": "xiphoid process",
+   "chosen": "Ksifoid çıkıntı",
+   "note": "Rendered \"Ksifoid çıkıntı\"; Wikidata \"Xiphoid işlemi\" is a mistranslation (\"process\" as \"işlem\")."
+  },
+  {
+   "id": "FMA58827",
+   "en": "vitreous body",
+   "chosen": "Vitreus cisim",
+   "note": "Rendered \"Vitreus cisim\"; Wikidata \"vitreus sıvı\" is inaccurate (it is a gel body)."
+  },
+  {
+   "id": "FMA59086",
+   "en": "tarsal plate of eyelid",
+   "chosen": "Göz kapağının tarsal plağı",
+   "note": "\"Tarsal plak\" chosen; TA \"tarsus palpebrae\"."
+  },
+  {
+   "id": "FMA16580",
+   "en": "bony pelvis",
+   "chosen": "Kemik pelvis",
+   "note": "Input Latin \"Os coxae\" and Wikidata \"kalça kemiği\" mean the hip bone, not the bony pelvis; translated per English as \"Kemik pelvis\"."
+  },
+  {
+   "id": "FMA52781",
+   "en": "external ear",
+   "chosen": "Dış kulak",
+   "note": "Input Latin \"Musculi auriculares\" (auricular muscles) does not match; translated per English as \"Dış kulak\"."
+  },
+  {
+   "id": "FMA7184",
+   "en": "lower limb",
+   "chosen": "Alt ekstremite",
+   "note": "Input Latin \"Crus humanum\" (= leg) does not match; translated per English as \"Alt ekstremite\"."
+  },
+  {
+   "id": "FMA22474",
+   "en": "muscle of posterior compartment of leg",
+   "chosen": "Bacağın arka kompartman kası",
+   "note": "Input Latin \"Sura\" / Wikidata \"Baldır\" (calf region) do not match; translated per English."
+  },
+  {
+   "id": "FMA5018",
+   "en": "bone organ",
+   "chosen": "Kemik organ",
+   "note": "Wikidata \"Kemik doku\" (bone tissue) is a different concept; rendered \"Kemik organ\"."
+  },
+  {
+   "id": "FMA61681",
+   "en": "back of abdomen",
+   "chosen": "Bel",
+   "note": "Rendered \"Bel\" (lumbus), matching the Latin anchor; Wikidata \"Lumbar\" is an adjective."
+  }
+ ],
+ "cards": [
+  {
+   "key": "*",
+   "field": "name",
+   "note": "Muscle names follow the tr names files (Latin TA name + 'kası', e.g. 'Obliquus inferior kası', 'Geniohyoideus kası', 'Constrictor pharyngis superior kası'); Turkish clinical speech often Turkifies these ('alt oblik kas', 'geniohiyoid kas', 'üst farinks konstriktörü'). Kept consistent with the names files; descriptive Turkish forms remain for 'Deltoid kas', 'Trapez kas', 'Digastrik kas', 'Sternokleidomastoid kas', 'Dış/İç interkostal', 'Platisma', 'Diyafram'."
+  },
+  {
+   "key": "*",
+   "field": "artery",
+   "note": "Named vessels and nerves use the Latin positional adjectives of the names files (Anterior/Posterior tibial arter, İnferior gluteal, Süperior tiroid, İnternal pudendal/torasik). Rami and divisions of nerves are rendered in Turkish ('ön dal', 'arka dal', 'derin dal', 'yüzeysel dal'), as in Turkish textbooks."
+  },
+  {
+   "key": "*",
+   "field": "nerve",
+   "note": "Cranial nerves are written 'KS III', 'KS XI' (kraniyal sinir), the Turkish abbreviation of 'CN'; Roman numerals kept."
+  },
+  {
+   "key": "*",
+   "field": "action",
+   "note": "Joint abbreviations Turkified as used in Turkish clinical texts: MTF (MTP), MKF (MCP), İF (IP), PİF (PIP), DİF (DIP), KMK (CMC). LAD and VMO kept as in Turkish clinical use."
+  },
+  {
+   "key": "dorsal interossei of hand",
+   "field": "action",
+   "note": "English mnemonics DAB/PAD kept unchanged; they are English acronyms (Dorsal ABduct / Palmar ADduct) and may be unfamiliar to some Turkish students."
+  },
+  {
+   "key": "palmar interossei of hand",
+   "field": "action",
+   "note": "PAD mnemonic kept as in English."
+  },
+  {
+   "key": "omohyoid",
+   "field": "nerve",
+   "note": "'Servikal kulp (ansa cervicalis)': Turkish courses mostly say just 'ansa cervicalis'; Turkish gloss added so the field is not bare Latin. Same for sternohyoid and sternothyroid. No structure name for ansa cervicalis exists in the names files."
+  },
+  {
+   "key": "levatores costarum longi",
+   "field": "nerve",
+   "note": "English source says 'thoracic spinal nerves (C8–T11)': C8 is cervical, so 'thoracic' and the root range disagree slightly. Translated as-is."
+  },
+  {
+   "key": "sternothyroid",
+   "field": "nerve",
+   "note": "Source gives ansa cervicalis C2–C3 here but C1–C3 for sternohyoid and omohyoid; both are found in references (Moore: C1–C3 for all). Translated as-is."
+  },
+  {
+   "key": "interspinalis thoracis",
+   "field": "origin",
+   "note": "Source wording 'upper (T2) and lower (T12) thoracic vertebrae' is compressed (thoracic interspinales usually exist only at T1–T2 and T11–T12); translated literally."
+  },
+  {
+   "key": "lumbar rotator",
+   "field": "name",
+   "note": "Names file uses 'Lomber rotator kas' while the English card says 'Rotatores lumborum'; card name combines both: 'Lomber rotator kaslar (rotatores lumborum)'. Same for cervical and thoracic rotators."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "name",
+   "note": "No papillary-muscle names in the tr names files; 'Anterolateral papiller kas (sol ventrikül)' etc. chosen. Valve cusps called 'kapakçık' to match names file ('Kalp kapağının kapakçığı')."
+  },
+  {
+   "key": "external intercostal",
+   "field": "name",
+   "note": "Names file has singular 'Dış interkostal kas'; card (plural in English) uses 'Dış interkostal kaslar'. Same for internal and innermost ('En iç interkostal kaslar')."
+  },
+  {
+   "key": "lateral lumbar intertransversarius",
+   "field": "name",
+   "note": "Names file singular 'İntertransversarius lateralis lumborum kası'; card plural Latin 'İntertransversarii laterales lumborum kasları' to match the plural English card name. Same for medial."
+  }
+ ]
+}

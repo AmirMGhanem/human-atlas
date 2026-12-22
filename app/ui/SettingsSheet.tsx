@@ -1,14 +1,26 @@
 import {useEffect, useId, useRef, type ReactNode} from 'react';
 import {ChevronRight, Settings, X} from 'lucide-react';
+import {Check} from 'lucide-react';
 import {useAtlas, type Language, type MotionPref, type Quality} from '../store';
-import {translate, useT} from '../i18n';
+import {useT} from '../i18n';
+import {LANGUAGES} from '../languages';
 import {haptic} from './haptics';
 import './settings.css';
 
-// Each language is labelled in its own language, whatever the current UI language is.
-const LANGUAGE_OPTIONS:{value:Language;label:string}[]=[
- {value:'en',label:translate('en','settings.langEn')},{value:'he',label:translate('he','settings.langHe')},
-];
+/** The app's languages, each labelled in its own language whatever the current UI language is. */
+function LanguageGrid({label,value,onChange}:{label:string;value:Language;onChange:(v:Language)=>void}){
+ return (
+  <div className="st-langs" role="radiogroup" aria-label={label}>
+   {LANGUAGES.map(l=>(
+    <button key={l.code} type="button" role="radio" aria-checked={value===l.code}
+     className="st-lang" onClick={()=>{if(l.code!==value){onChange(l.code);haptic.light();}}}>
+     <span className="st-lang-name" lang={l.code} dir={l.dir}>{l.name}</span>
+     {value===l.code&&<Check size={16} aria-hidden="true"/>}
+    </button>
+   ))}
+  </div>
+ );
+}
 
 function Section({title,children}:{title:string;children:ReactNode}){
  const id=useId();
@@ -103,6 +115,8 @@ export default function SettingsSheet(){
  const openSheet=useAtlas(s=>s.openSheet);
 
  const open=sheet==='settings';
+ // A round owns the top of the screen (close, title, reset); settings wait until it ends.
+ const inGame=useAtlas(s=>!!s.game);
  const titleId=useId();
  const gearRef=useRef<HTMLButtonElement>(null);
  const sheetRef=useRef<HTMLDivElement>(null);
@@ -128,7 +142,7 @@ export default function SettingsSheet(){
 
  return (
   <>
-   <button
+   {!inGame&&<button
     ref={gearRef}
     type="button"
     className="st-gear"
@@ -136,7 +150,7 @@ export default function SettingsSheet(){
     onClick={()=>openSheet('settings')}
    >
     <Settings size={22} strokeWidth={1.75}/>
-   </button>
+   </button>}
 
    {open&&(
     <>
@@ -152,12 +166,7 @@ export default function SettingsSheet(){
       <div className="st-body">
        <Section title={t('settings.language')}>
         <div className="st-row is-stack">
-         <SegmentedButtons
-          label={t('settings.language')}
-          value={settings.language}
-          options={LANGUAGE_OPTIONS}
-          onChange={v=>setSetting('language',v)}
-         />
+         <LanguageGrid label={t('settings.language')} value={settings.language} onChange={v=>setSetting('language',v)}/>
         </div>
        </Section>
 

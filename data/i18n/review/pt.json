@@ -1,0 +1,370 @@
+{
+ "names": [
+  {
+   "id": "FMA61841",
+   "en": "amygdala",
+   "chosen": "Corpo amigdaloide",
+   "note": "Wikidata \"amígdala cerebelosa\" is a different structure (cerebellar tonsil). Used TA Latin Corpus amygdaloideum → \"Corpo amigdaloide\"; \"amígdala\" is the common short form."
+  },
+  {
+   "id": "FMA14545",
+   "en": "ascending colon",
+   "chosen": "Colo ascendente",
+   "note": "Used TA-pt (SBA) \"colo\"; \"cólon\" is very common in Brazilian clinical usage and is the Wikidata label. Same choice for descending/transverse colon, mesocolo, tênia do colo, marginal artery of colon."
+  },
+  {
+   "id": "FMA78467",
+   "en": "cerebral aqueduct",
+   "chosen": "Aqueduto do mesencéfalo",
+   "note": "TA-pt \"aqueduto do mesencéfalo\"; \"aqueduto cerebral\" (Wikidata) is a widespread older/common alternative."
+  },
+  {
+   "id": "FMA9706",
+   "en": "bile duct",
+   "chosen": "Ducto colédoco",
+   "note": "FMA \"bile duct\" = ductus choledochus → \"Ducto colédoco\" (TA-pt). Wikidata \"ducto biliar\" is generic."
+  },
+  {
+   "id": "FMA62004",
+   "en": "medulla oblongata",
+   "chosen": "Bulbo",
+   "note": "Chose \"Bulbo\" (standard in Brazilian teaching, TA-pt \"bulbo/medula oblonga\"). Wikidata \"bulbo raquidiano\" is obsolete. Could be \"Medula oblonga\" if reviewer prefers the full TA form."
+  },
+  {
+   "id": "FMA58241",
+   "en": "lens",
+   "chosen": "Lente",
+   "note": "TA-pt \"lente\"; \"cristalino\" (Wikidata) is the traditional/clinical term still widely used."
+  },
+  {
+   "id": "FMA19386",
+   "en": "seminal vesicle",
+   "chosen": "Glândula seminal",
+   "note": "TA-pt (2001) renamed it \"glândula seminal\"; \"vesícula seminal\" (Wikidata) is still the more common term in many Brazilian texts."
+  },
+  {
+   "id": "FMA22963",
+   "en": "median cubital vein",
+   "chosen": "Veia intermédia do cotovelo",
+   "note": "TA-pt \"veia intermédia do cotovelo\"; \"veia cubital mediana\" (Wikidata) is a common alternative. Same for median antebrachial vein → \"veia intermédia do antebraço\"."
+  },
+  {
+   "id": "FMA15810",
+   "en": "left hemiliver",
+   "chosen": "Hemifígado esquerdo",
+   "note": "FMA \"left/right liver\" (functional hemiliver) rendered consistently as \"hemifígado esquerdo/direito\" (e.g. \"Setor anterior do hemifígado esquerdo\"); surgical texts also say \"fígado esquerdo\"."
+  },
+  {
+   "id": "FMA15415",
+   "en": "left portal vein",
+   "chosen": "Ramo esquerdo da veia porta",
+   "note": "FMA \"left/right portal vein\" = ramus sinister/dexter venae portae → \"Ramo esquerdo/direito da veia porta\"; all \"... of left/right portal vein\" names use this. Unsided \"portal vein\" → \"Veia porta\"."
+  },
+  {
+   "id": "FMA14340",
+   "en": "middle hepatic vein",
+   "chosen": "Veia hepática intermédia",
+   "note": "TA-pt \"veia hepática intermédia\" (Latin v. hepatica intermedia); \"veia hepática média\" is very common in clinical/surgical use."
+  },
+  {
+   "id": "FMA7236",
+   "en": "aortic valve",
+   "chosen": "Valva da aorta",
+   "note": "TA-pt \"valva da aorta\" (Wikidata \"valva aórtica\", also common). Pulmonary valve → \"Valva do tronco pulmonar\" (common: \"valva pulmonar\")."
+  },
+  {
+   "id": "FMA7251",
+   "en": "cusp of aortic valve",
+   "chosen": "Válvula semilunar da valva da aorta",
+   "note": "Semilunar cusps rendered with TA-pt \"válvula semilunar\"; atrioventricular leaflets rendered as \"cúspide\". Many texts use \"cúspide\" for both."
+  },
+  {
+   "id": "FMA7253",
+   "en": "anterior cusp of aortic valve",
+   "chosen": "Válvula semilunar anterior da valva da aorta",
+   "note": "FMA term not in TA (aortic cusps are right/left/posterior). Translated literally."
+  },
+  {
+   "id": "FMA7247",
+   "en": "left anterior cusp of pulmonary valve",
+   "chosen": "Válvula semilunar anterior esquerda da valva do tronco pulmonar",
+   "note": "FMA uses old left/right anterior + posterior naming for pulmonary cusps (TA: anterior, right, left). Translated literally."
+  },
+  {
+   "id": "FMA52781",
+   "en": "external ear",
+   "chosen": "Orelha externa",
+   "note": "Wikidata \"ouvido externo\" is lay/obsolete; TA-pt \"orelha externa\". Note: the Latin anchor (Musculi auriculares) is wrong for this row."
+  },
+  {
+   "id": "FMA54398",
+   "en": "lower jaw",
+   "chosen": "Maxilar inferior",
+   "note": "FMA \"lower/upper jaw\" (region, distinct from the bone mandible/maxilla) → \"Maxilar inferior/superior\" to keep them distinct from \"Mandíbula\"/\"Maxila\". Not TA terms."
+  },
+  {
+   "id": "FMA15757",
+   "en": "region of anterior sector of left liver (in-vivo)",
+   "chosen": "Região do setor anterior do hemifígado esquerdo",
+   "note": "Dropped \"(in-vivo)\" qualifier per the no-parentheses rule; same for the posterior-sector row."
+  },
+  {
+   "id": "FMA23876",
+   "en": "skeleton (in vivo)",
+   "chosen": "Esqueleto in vivo",
+   "note": "Rendered \"Esqueleto in vivo\" without parentheses."
+  },
+  {
+   "id": "FMA58838",
+   "en": "suspensory ligament of lens",
+   "chosen": "Zônula ciliar",
+   "note": "Rendered with TA-pt term \"Zônula ciliar\" (= suspensory ligament of lens)."
+  },
+  {
+   "id": "FMA19088",
+   "en": "coccygeus",
+   "chosen": "Músculo coccígeo",
+   "note": "\"Músculo coccígeo\"; TA98/TA-pt also lists it as \"músculo isquiococcígeo\"."
+  },
+  {
+   "id": "FMA49143",
+   "en": "check ligament of lateral rectus",
+   "chosen": "Ligamento de contenção do músculo reto lateral",
+   "note": "No standard TA-pt term (TA: lacertus musculi recti lateralis). Built as \"Ligamento de contenção do músculo reto lateral\"."
+  },
+  {
+   "id": "FMA3807",
+   "en": "right conus artery",
+   "chosen": "Artéria do cone arterial direita",
+   "note": "Rendered \"Artéria do cone arterial\" (ramus coni arteriosi); compositional."
+  },
+  {
+   "id": "FMA61965",
+   "en": "fornix of forebrain",
+   "chosen": "Fórnice",
+   "note": "TA-pt \"fórnice\"; \"fórnix\" (Wikidata) is also widely used."
+  },
+  {
+   "id": "FMA22838",
+   "en": "deep palmar arterial arch",
+   "chosen": "Arco arterial palmar profundo",
+   "note": "FMA has both \"deep palmar arch\" (sided) and \"deep palmar arterial arch\" (unsided); rendered \"Arco palmar profundo\" and \"Arco arterial palmar profundo\" to keep them distinct. Same for the superficial arch."
+  },
+  {
+   "id": "FMA61681",
+   "en": "back of abdomen",
+   "chosen": "Parte posterior do abdome",
+   "note": "Literal \"Parte posterior do abdome\"; Wikidata/Latin point to lumbar region (\"região lombar\")."
+  },
+  {
+   "id": "FMA24816",
+   "en": "anterior chest",
+   "chosen": "Parte anterior do peito",
+   "note": "FMA distinguishes chest from thorax; \"chest\" rendered as \"peito\", \"thorax\" as \"tórax\" (e.g. \"Parede anterior do peito\" vs \"Parede torácica anterior\")."
+  },
+  {
+   "id": "FMA50352",
+   "en": "intermediomedial branch of left callosomarginal artery",
+   "chosen": "Ramo intermediomedial da artéria calosomarginal esquerda",
+   "note": "Literal compositional term (TA: ramo frontal intermédio medial)."
+  },
+  {
+   "id": "FMA59992",
+   "en": "faucial part of mouth",
+   "chosen": "Parte faucial da boca",
+   "note": "Compositional; no standard TA-pt term."
+  },
+  {
+   "id": "FMA55723",
+   "en": "lower central secondary incisor tooth",
+   "chosen": "Dente incisivo central inferior permanente",
+   "note": "\"secondary\" (FMA) = permanent dentition → \"permanente\" for all secondary teeth."
+  },
+  {
+   "id": "FMA9615",
+   "en": "cricoid cartilage",
+   "chosen": "Cartilagem cricóidea",
+   "note": "Chose textbook forms \"cricóidea/tireóidea/aritenóidea\"; post-2009 spelling \"cricoide/tireoide/aritenoide\" (Wikidata) is also correct."
+  },
+  {
+   "id": "FMA50544",
+   "en": "anterior inferior cerebellar artery",
+   "chosen": "Artéria cerebelar inferior anterior",
+   "note": "Used common form \"artéria cerebelar inferior anterior\"; TA-pt literal is \"artéria inferior anterior do cerebelo\". Same pattern for superior and posterior inferior cerebellar arteries."
+  },
+  {
+   "id": "FMA23712",
+   "en": "lunate",
+   "chosen": "Osso semilunar",
+   "note": "TA-pt \"osso semilunar\"; \"osso lunato\" is also seen. Triquetral → TA-pt \"osso piramidal\" (alt. \"piramidal/triquetro\")."
+  },
+  {
+   "id": "FMA22430",
+   "en": "rectus femoris",
+   "chosen": "Músculo reto femoral",
+   "note": "TA-pt \"músculo reto femoral\"; Wikidata \"reto da coxa\" is an older alternative."
+  },
+  {
+   "id": "FMA61908",
+   "en": "fusiform gyrus",
+   "chosen": "Giro fusiforme",
+   "note": "\"Giro fusiforme\" (common); TA-pt also \"giro occipitotemporal lateral\"."
+  },
+  {
+   "id": "FMA4707",
+   "en": "great cardiac vein",
+   "chosen": "Veia cardíaca magna",
+   "note": "TA-pt \"veia cardíaca magna/parva\"; Wikidata \"maior\" is a common alternative."
+  },
+  {
+   "id": "FMA14796",
+   "en": "left gastro-epiploic artery",
+   "chosen": "Artéria gastromental esquerda",
+   "note": "TA-pt \"artéria gastromental\"; \"gastro-omental\"/\"gastroepiploica\" also used."
+  },
+  {
+   "id": "FMA50147",
+   "en": "branch of left anterior choroidal artery to posterior limb of left internal capsule",
+   "chosen": "Ramo da artéria corióidea anterior esquerda para o ramo posterior da cápsula interna esquerda",
+   "note": "\"posterior limb\" → \"ramo posterior da cápsula interna\" (alt. \"perna posterior\"), giving the repeated \"ramo\"."
+  },
+  {
+   "id": "FMA7096",
+   "en": "right atrium",
+   "chosen": "Átrio direito",
+   "note": "Wikidata \"aurícula direita\" is a lay/old usage; TA-pt \"átrio\"."
+  },
+  {
+   "id": "FMA45738",
+   "en": "platysma",
+   "chosen": "Platisma",
+   "note": "TA-pt name is just \"Platisma\" (no \"músculo\"); left as such."
+  },
+  {
+   "id": "FMA22474",
+   "en": "muscle of posterior compartment of leg",
+   "chosen": "Músculo do compartimento posterior da perna",
+   "note": "Wikidata \"panturrilha\" (calf) is a different concept; translated literally."
+  },
+  {
+   "id": "FMA45628",
+   "en": "portal venous system",
+   "chosen": "Sistema porta hepático",
+   "note": "Rendered \"Sistema porta hepático\"."
+  },
+  {
+   "id": "FMA4838",
+   "en": "azygos vein",
+   "chosen": "Veia ázigo",
+   "note": "TA-pt \"veia ázigo\"; \"ázigos\" (Wikidata) also common."
+  },
+  {
+   "id": "FMA49055",
+   "en": "left lateral rectus",
+   "chosen": "Músculo reto lateral do bulbo do olho esquerdo",
+   "note": "Latin anchor in input is wrong (Musculus pterygoideus externus); translated as the extraocular lateral rectus \"Músculo reto lateral do bulbo do olho\"."
+  },
+  {
+   "id": "FMA49040",
+   "en": "inferior oblique",
+   "chosen": "Músculo oblíquo inferior do bulbo do olho",
+   "note": "Eye muscles named with \"do bulbo do olho\" to avoid confusion with obliquus capitis / rectus capitis muscles."
+  },
+  {
+   "id": "FMA3870",
+   "en": "right anterior branch of anterior interventricular branch of left coronary artery",
+   "chosen": "Ramo anterior direito do ramo interventricular anterior da artéria coronária esquerda",
+   "note": "Mixed-side name (right branch of LEFT coronary); kept both sides literally."
+  },
+  {
+   "id": "FMA65551",
+   "en": "subdivisionof autonomic nervous system",
+   "chosen": "Subdivisão do sistema nervoso autônomo",
+   "note": "Input English has a typo (\"subdivisionof\"); translated as \"Subdivisão do sistema nervoso autônomo\"."
+  },
+  {
+   "id": "FMA49033",
+   "en": "extra-ocular muscle",
+   "chosen": "Músculo extraocular",
+   "note": "\"Músculo extraocular\" (common); TA-pt also \"músculo extrínseco do bulbo do olho\"."
+  },
+  {
+   "id": "FMA62000",
+   "en": "telencephalon",
+   "chosen": "Telencéfalo",
+   "note": "Wikidata \"cérebro\" is broader/ambiguous; used \"Telencéfalo\"."
+  }
+ ],
+ "cards": [
+  {
+   "key": "levatores costarum longi",
+   "field": "nerve",
+   "note": "Source inconsistency: origin is from about T7–T10 but nerve roots say C8–T11 (copied from the breves card). Translated as given; English should probably read lower thoracic posterior rami (≈T7–T11)."
+  },
+  {
+   "key": "levatores costarum longi",
+   "field": "group",
+   "note": "Source inconsistency: breves are grouped 'Thoracic wall (deep back)', longi 'Deep back muscles (segmental)'. Translated as given."
+  },
+  {
+   "key": "semimembranosus",
+   "field": "nerve",
+   "note": "English mixes 'tibial division' (semimembranosus, semitendinosus) and 'tibial part' (biceps femoris, adductor magnus) of the sciatic nerve; mirrored as 'divisão tibial' / 'parte tibial'. Same nerve component."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "name",
+   "note": "Card says 'anterolateral papillary muscle'; the structure name (FMA) is 'Músculo papilar lateral do ventrículo esquerdo'. Card follows the English card name."
+  },
+  {
+   "key": "lateral papillary muscle of ventricle",
+   "field": "artery",
+   "note": "LAD rendered as 'artéria interventricular anterior (DA)', DA = descendente anterior, the Brazilian clinical abbreviation. The names files use both 'artéria interventricular anterior' and 'ramo interventricular anterior'; same for the other papillary cards."
+  },
+  {
+   "key": "dorsal interossei of hand",
+   "field": "name",
+   "note": "Card name plural 'Músculos interósseos dorsais da mão'; names file has the FMA set form 'Conjunto dos músculos interósseos dorsais da mão'. Same pattern for palmar interossei, lumbricals of hand, levatores costarum, interspinales and cervical intertransversarii; rotatores and lumbar intertransversarii are singular in the names file but plural on the card (English card is plural)."
+  },
+  {
+   "key": "dorsal interossei of hand",
+   "field": "action",
+   "note": "Mnemonics DAB/PAD kept as in English (also used in Brazilian teaching). Joint abbreviations localized: MTP→MTF, MCP→MCF, IP→IF, PIP→IFP, DIP→IFD, CMC kept."
+  },
+  {
+   "key": "triceps brachii",
+   "field": "origin",
+   "note": "'Radial groove' rendered with TA-pt 'sulco do nervo radial'."
+  },
+  {
+   "key": "deltoid",
+   "field": "insertion",
+   "note": "TA-pt 'tuberosidade para o músculo deltoide'; 'tuberosidade deltóidea' is the common alternative."
+  },
+  {
+   "key": "geniohyoid",
+   "field": "origin",
+   "note": "'Mental spine (genial tubercle)' rendered 'espinha geniana inferior (tubérculo geniano)' (TA-pt; TA2 'espinha mentual')."
+  },
+  {
+   "key": "inferior oblique",
+   "field": "name",
+   "note": "Extraocular muscle names follow the names file ('... do bulbo do olho') to avoid confusion with obliquus capitis / rectus capitis."
+  },
+  {
+   "key": "tibialis anterior",
+   "field": "nerve",
+   "note": "English 'deep fibular (peroneal) nerve' kept as 'nervo fibular (peroneal) profundo'; elsewhere only TA-pt 'fibular' is used, as in the English."
+  },
+  {
+   "key": "lateral crico-arytenoid",
+   "field": "action",
+   "note": "Laryngeal cartilages written in the textbook forms 'cricóidea/tireóidea/aritenóidea', matching the names file (post-2009 spelling 'cricoide/aritenoide' also correct)."
+  },
+  {
+   "key": "gastrocnemius",
+   "field": "action",
+   "note": "Plantarflexion/dorsiflexion rendered 'flexão plantar' / 'dorsiflexão' (TA-pt also 'extensão' for dorsiflexion of the ankle)."
+  }
+ ]
+}

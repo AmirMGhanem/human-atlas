@@ -1,6 +1,6 @@
 # Body Explorer
 
-Offline iOS 3D anatomy atlas (iPhone + iPad), built on a fork of [human-atlas](https://github.com/ashemag/human-atlas). See [ARCHITECTURE.md](ARCHITECTURE.md).
+Offline iOS 3D anatomy atlas (iPhone + iPad) in 12 languages, with muscle cards, study sets, a daily challenge and a "Find it" game. Built on a fork of [human-atlas](https://github.com/ashemag/human-atlas). See [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ## Build
 
@@ -18,7 +18,10 @@ iOS builds and TestFlight uploads run on Codemagic (`codemagic.yaml`); no Xcode 
 1. `scripts/build-atlas.mjs` merges the 2,234 BodyParts3D meshes into one mesh per anatomical system (15 draw calls),
    writes a per-vertex `_MESHID` attribute so every structure stays individually addressable, quantizes and
    meshopt-compresses each system to `.glb`, and writes `atlas.json` (names, Latin terms, hierarchy).
-2. `scripts/validate-atlas.mjs` decodes every `.glb` and checks it against the source vertex by vertex.
+2. `scripts/build-cards.mjs` builds the muscle cards and attachment pins from `data/muscles/cards.json`.
+3. `scripts/validate-atlas.mjs` decodes every `.glb` and checks it against the source vertex by vertex.
+4. `scripts/build-study.mjs` writes the ready-made sets and the "Find it" pool (`data/study/`).
+5. `scripts/build-i18n.mjs` writes one name-and-card pack per language from `data/i18n/` and fails on any gap.
 
 `node scripts/fetch-metadata.mjs` refreshes the committed metadata (DBCLS IS-A/PART-OF tables, Wikidata Latin labels).
 It's the only step that uses the network, and it never runs in CI. Details: [ARCHITECTURE.md](ARCHITECTURE.md#asset-pipeline).
