@@ -5,7 +5,7 @@ import type {SystemId} from './anatomy';
 import type {AtlasIndex} from './atlas-index';
 import type {CardIndex} from './study/cards';
 import {deviceLanguage,isLanguage,type Language} from './languages';
-import type {StudyData} from './study/data';
+import type {SetCategory, StudyData} from './study/data';
 import {judge,judgeIndex,level,MAX_TRIES,type Answer,type JudgeIndex,type Level,type Verdict} from './study/game';
 import {comboOf,HEARTS,limitOf,points,RUSH_MS,scoreOf,type Mode,type PlayMode,type Question,type Setup} from './play/engine';
 
@@ -108,7 +108,9 @@ const QUESTION_CAP_MS=5*60_000;
 /** Flashcard session over one study set: the remaining queue (concept ids) and whether the answer is showing. */
 export interface Review {setId:string;queue:string[];done:number;total:number;revealed:boolean}
 
-export type PlayPlace='home'|'boards'|'badges'|{setup:PlayMode;set?:Setup['set']};
+/** Where the Study page is: its home, one body region's sets, one of the student's sets, or a ready-made set. */
+export type StudyPlace={kind:'home'}|{kind:'region';category:SetCategory}|{kind:'set';id:string}|{kind:'ready';id:string};
+export type PlayPlace='home'|'boards'|'badges'|'history'|{setup:PlayMode;set?:Setup['set']};
 
 interface State {
  index:AtlasIndex|null;
@@ -124,6 +126,8 @@ interface State {
  /** Set whose structures are all highlighted on the body. */
  showingSet:string|null;
  showSet:(id:string|null)=>void;
+ studyAt:StudyPlace;
+ openStudy:(at?:StudyPlace)=>void;
  review:Review|null;
  startReview:(setId:string,queue:string[])=>void;
  reveal:()=>void;
@@ -198,7 +202,7 @@ interface State {
 }
 
 export const useAtlas=create<State>()(persist((set,get)=>({
- index:null,room:null,roomBack:false,names:null,cards:null,study:null,game:null,adding:null,showingSet:null,review:null,layers:{...DEFAULT_LAYERS},isolated:null,selection:null,insets:{right:0,bottom:0,left:0,top:0},frameNonce:0,resetNonce:0,explode:null,
+ index:null,room:null,roomBack:false,names:null,cards:null,study:null,game:null,adding:null,showingSet:null,review:null,studyAt:{kind:'home'},layers:{...DEFAULT_LAYERS},isolated:null,selection:null,insets:{right:0,bottom:0,left:0,top:0},frameNonce:0,resetNonce:0,explode:null,
 
  setIndex:index=>set({index}),
  openRoom:room=>set(s=>room===null&&s.roomBack&&s.room!=='home'?{room:'home',roomBack:false}
@@ -207,6 +211,7 @@ export const useAtlas=create<State>()(persist((set,get)=>({
  setNames:names=>set({names}),
  setAdding:adding=>set({adding}),
  showSet:id=>{set({showingSet:id,selection:null});get().explodeEnd();},
+ openStudy:(at={kind:'home'})=>set({studyAt:at,sheet:'study',play:null,room:null,roomBack:false,selection:null,showingSet:null}),
  startReview:(setId,queue)=>{
   if(!queue.length)return;get().explodeEnd();
   set(s=>({review:{setId,queue,done:0,total:queue.length,revealed:false},sheet:null,showingSet:null,selection:null,frameNonce:s.frameNonce+1}));
@@ -218,7 +223,8 @@ export const useAtlas=create<State>()(persist((set,get)=>({
   const queue=again&&cur?[...rest.slice(0,gap),cur,...rest.slice(gap)]:rest;
   return {review:{...r,queue,done:again?r.done:r.done+1,revealed:false},frameNonce:s.frameNonce+1};
  }),
- endReview:()=>set(s=>({review:null,frameNonce:s.frameNonce+1})),
+ // Flashcards end where they were started: on the set's page.
+ endReview:()=>set(s=>({review:null,...(s.review?{sheet:'study' as const,studyAt:{kind:'set' as const,id:s.review.setId}}:{}),resetNonce:s.resetNonce+1})),
  setStudy:study=>set({study}),
  startGame:({mode,day,setup=null,questions,answers=[],tries=0,countdown=false})=>{
   if(!questions.length)return;get().explodeEnd();

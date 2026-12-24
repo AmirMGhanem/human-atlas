@@ -6,7 +6,7 @@ import {today} from './study/leitner';
 // daily challenge included, is free, and the other features keep their checks so a future Pro can grow here.
 // While purchases can't be offered (no key, web, offline before the first load) nothing is limited.
 
-export type Feature='muscleCards'|'studySets'|'review'|'share'|'unlimitedPractice';
+export type Feature='muscleCards'|'studySets'|'review'|'unlimitedPractice';
 
 /** Features Pro covers today. */
 export const PRO_FEATURES:readonly Feature[]=['unlimitedPractice'];

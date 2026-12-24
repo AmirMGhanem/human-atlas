@@ -137,7 +137,7 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
 - **Top bar**: search, plus a reset-view button that appears once the camera rests away from home (`onAway`) or something is selected.
 - **Tips**: three first-run cards (tap, move, layers), persisted as `settings.tipsSeen`; selecting anything counts as done.
 
-## Study (muscle cards, study sets, review, sharing)
+## Study (muscle cards, study sets, review)
 
 - **Cards**: `data/muscles/cards.json` (authored, see its README) → `scripts/build-cards.mjs` → `public/atlas/male/cards.json`, one card
   per muscle with its parts per side. Attachment pins come from the source meshes: muscle vertices within an adaptive distance of the
@@ -154,15 +154,20 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
 - **Review** (`app/study/leitner.ts`): five Leitner boxes (0/1/3/7/14 days). Again → box 0 and the card comes back three cards later;
   Shaky → at least box 1, due tomorrow; Knew it → next box. During review the camera frames each structure above the answer panel and
   taps on the model are ignored.
-- **Sharing** (`app/study/share.ts`): `BE1-` + base64url JSON of the set's name, FMA ids and (optionally) notes, inside a plain message
-  with the App Store link. No server; import finds the code anywhere in pasted text and skips ids this version doesn't know.
+- **Set codes** (`app/study/share.ts`): `BE1-` + base64url JSON of a set's name, FMA ids and notes. Sharing and importing sets were
+  taken out of the app in 1.5; only the format (and its tests) stays.
 - **Ready-made sets** (`data/study/ready-sets.json` → `scripts/build-study.mjs` → `public/atlas/male/study.json`): 26 curated sets
   in six categories, names and descriptions in all 12 languages. Opening one shows its structures; reviewing, showing or adding it
   copies it into the student's own sets (found again by its structures, so a language change doesn't duplicate it).
-- **Study home** (`app/ui/StudyHome.tsx`, the list view of `StudySheet`): streak (`app/study/streak.ts`: consecutive active days
-  ending today or yesterday), cards due, today's challenge, "Find it" scene chips, your sets, ready-made sets. The navigation
-  bar (`app/ui/NavBar.tsx`: Body, Organs, Daily, Study) stays over the body, the organs' home and this sheet, and steps aside for a
-  selection, a room, the game and flashcards.
+- **Study page** (`app/ui/StudyPage.tsx`, `studypage.css`, 1.5): a full page in the Play section's look, green. `studyAt` in the store says
+  where it is: home, a body region, one of the student's sets, or a ready-made set. Home has one card with what to do now
+  (`app/study/plan.ts`: the set with the nearest exam, else one already started, at most 10 cards a sitting), the last seven days, the
+  student's sets, and six regions leading to the ready-made sets. A set page has one Learn button; renaming, exam date, order, notes,
+  reset and delete are behind Edit. Flashcards end back on the set's page. Pictures: `app-store/src/sets-art.mjs` → `public/study/`.
+- **Navigation bar** (`app/ui/NavBar.tsx`: Body, Organs, Play, Study): over the body and each section's home, from the moment the splash is
+  gone; it steps aside for a selection, a room, a set, the game and flashcards.
+- **History** (`app/play/History.tsx`, 1.5): the last 100 finished rounds (`history` in `app/play/progress.ts`) by day, with what was missed;
+  daily results from before it existed are filled in from the study log, without a score.
 - **Find it** (`app/study/game.ts`, `app/play/Round.tsx`, `app/play/start.ts`, game actions in `store.ts`): a structure is named,
   the player taps it on the model. Three tries; a wrong tap says what was hit (other side / close / wrong) and flashes it; "Show me"
   reveals and frames it. `build-study` measures each candidate's visible size from fixed views (`data/study/findable.json`) so only

@@ -99,9 +99,8 @@ const shots={
  }},
  // A study set mid-way through the term (1.2).
  studyset:{run:async p=>{
-  await seedSet(p);
-  await store(p,m=>m.useAtlas.getState().openSheet('study'));await settle(p,500);
-  await p.evaluate(()=>document.querySelector('.sd-set').click());await settle(p,900);
+  const id=await seedSet(p);await safeTop(p);
+  await p.evaluate(id=>window.__store.getState().openStudy({kind:'set',id}),id);await settle(p,900);
  }},
  // Review on the model, answer revealed (1.2).
  review:{run:async p=>{

@@ -1,5 +1,5 @@
 import {useEffect, useMemo} from 'react';
-import {Award, Check, Flame, Play as PlayIcon, Trophy} from 'lucide-react';
+import {Award, Check, Flame, Play as PlayIcon, Trophy, History as HistoryIcon} from 'lucide-react';
 import {useAtlas} from '../store';
 import {useStudy} from '../study/sets';
 import {today} from '../study/leitner';
@@ -18,6 +18,7 @@ import {artOf} from './art';
 import SetupScreen from './SetupScreen';
 import Boards from './Boards';
 import Badges from './Badges';
+import History from './History';
 import './play.css';
 
 /** The Play section: its home, or the setup, leaderboards or badges opened from it. */
@@ -32,6 +33,7 @@ export default function PlaySection(){
  if(!place)return null;
  if(place==='boards')return <Boards/>;
  if(place==='badges')return <Badges/>;
+ if(place==='history')return <History/>;
  if(typeof place==='object')return <SetupScreen key={place.setup} mode={place.setup} set={place.set}/>;
  return <Home/>;
 }
@@ -64,7 +66,10 @@ function Home(){
       <span className="pl-link-icon is-trophy"><Trophy size={20} aria-hidden="true"/></span><b>{t('boards.title')}</b>
      </button>
      <button type="button" className="pl-link" onClick={()=>{open('badges');haptic.light();}}>
-      <span className="pl-link-icon is-badge"><Award size={20} aria-hidden="true"/></span><b>{t('badges.title')}<small>{badges.length}/{BADGES.length}</small></b>
+      <span className="pl-link-icon is-badge"><Award size={20} aria-hidden="true"/><small>{badges.length}</small></span><b>{t('badges.title')}</b>
+     </button>
+     <button type="button" className="pl-link" onClick={()=>{open('history');haptic.light();}}>
+      <span className="pl-link-icon is-history"><HistoryIcon size={20} aria-hidden="true"/></span><b>{t('history.title')}</b>
      </button>
     </div>
     <ul className="pl-modes">

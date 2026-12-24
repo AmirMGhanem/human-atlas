@@ -9,12 +9,12 @@ export default function ShowingSet(){
  const t=useT();
  const id=useAtlas(s=>s.showingSet);
  const showSet=useAtlas(s=>s.showSet);
- const openSheet=useAtlas(s=>s.openSheet);
+ const openStudy=useAtlas(s=>s.openStudy);
  const set=useStudy(s=>id?s.sets.find(x=>x.id===id)??null:null);
  if(!id||!set)return null;
  return (
   <div className="ss" role="status">
-   <button type="button" className="ss-name" onClick={()=>{showSet(null);openSheet('study');}}>{set.name}</button>
+   <button type="button" className="ss-name" onClick={()=>{openStudy({kind:'set',id});}}>{set.name}</button>
    <button type="button" className="ss-close" aria-label={t('study.hideOnBody')} onClick={()=>showSet(null)}><X size={18}/></button>
   </div>
  );

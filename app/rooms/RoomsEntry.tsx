@@ -7,14 +7,13 @@ import './rooms.css';
 
 const ICON:Record<RoomId,LucideIcon>={heart:HeartPulse,eye:Eye,ear:Ear,kidney:Bean,lungs:Wind};
 
-/** A door to the organ rooms besides the navigation bar: in the study home (the whole section), and in the drawer of anything
- *  that belongs to one of the organs (straight into that room). */
-export default function RoomsEntry({place,room}:{place:'card'|'drawer';room?:RoomId}){
- const t=useT(),seen=useAtlas(s=>s.settings.roomsSeen),open=useAtlas(s=>s.openRoom),Icon=ICON[room??'heart'];
+/** A door into an organ's room from the drawer of anything that belongs to it. */
+export default function RoomsEntry({room}:{room:RoomId}){
+ const t=useT(),seen=useAtlas(s=>s.settings.roomsSeen),open=useAtlas(s=>s.openRoom),Icon=ICON[room];
  return (
-  <button type="button" className={`he is-${place}${room?` is-${room}`:''}`} onClick={()=>{open(room??'home');haptic.medium();}}>
-   <span className="he-icon" aria-hidden="true"><Icon size={place==='card'?30:24}/></span>
-   <span className="he-text"><span className="he-title">{t(room?`${room}.enter` as Key:'rooms.enter')}</span>{!room&&<span className="he-sub">{t('rooms.enterSub')}</span>}</span>
+  <button type="button" className={`he is-drawer is-${room}`} onClick={()=>{open(room);haptic.medium();}}>
+   <span className="he-icon" aria-hidden="true"><Icon size={24}/></span>
+   <span className="he-text"><span className="he-title">{t(`${room}.enter` as Key)}</span></span>
    {!seen?<span className="he-new">{t('rooms.new')}</span>:<ChevronRight size={20} className="ico-flip" aria-hidden="true"/>}
   </button>
  );

@@ -1,14 +1,19 @@
 import {create} from 'zustand';
 import {createJSONStorage, persist, type StateStorage} from 'zustand/middleware';
 import {Preferences} from '@capacitor/preferences';
-import {BADGES, badgeProgress, DEFAULT_SETUP, levelOf, MODES, ranked, stars, TOPICS, weekOf, xpFor, type Badge, type Facts, type Mode, type PlayMode, type Setup} from './engine';
+import {BADGES, badgeProgress, DEFAULT_SETUP, levelOf, MODES, ranked, stars, TOPICS, weekOf, xpFor, type Badge, type Facts, type Mode, type PlayMode, type Setup, type Topic} from './engine';
 import type {Answer} from '../study/game';
+import {today} from '../study/leitner';
 import {streakOf} from '../study/streak';
 import {useStudy} from '../study/sets';
 import {useRooms} from '../rooms/progress';
 
 // The player's game progress, in native storage like the study sets: XP, this week's XP, bests, badges and the last
 // setup of each mode. It never leaves the device, except scores the player sends to Game Center by signing in.
+
+/** A finished round, for the history. */
+export interface Past {at:number;mode:Mode;score:number;right:number;total:number;stars:number;/** What it was about; 'set' = a study set. */topic:Topic|'set';missed:string[]}
+export const KEEP_ROUNDS=100;
 
 interface Saved {
  xp:number;week:{week:number;xp:number};
@@ -22,6 +27,8 @@ interface Saved {
  signedIn:boolean;
  bestCombo:number;rushRight:number;survivalRight:number;rounds:number;right:number;flawless:boolean;
  badges:Badge[];
+ /** Finished rounds, newest first. */
+ history:Past[];
  setups:Partial<Record<PlayMode,Setup>>;
  sound:boolean;
  /** Country for the country leaderboard (ISO code), null = follow the phone's region, '' = none. */
@@ -38,7 +45,7 @@ interface PlayState extends Saved {
  setSound:(on:boolean)=>void;
  setCountry:(c:string|null)=>void;
 }
-const EMPTY:Saved={xp:0,week:{week:0,xp:0},best:{},rankedBest:{},pending:{},bestCombo:0,rushRight:0,survivalRight:0,rounds:0,right:0,flawless:false,badges:[],setups:{},sound:true,country:null,signedIn:false};
+const EMPTY:Saved={xp:0,week:{week:0,xp:0},best:{},rankedBest:{},pending:{},bestCombo:0,rushRight:0,survivalRight:0,rounds:0,right:0,flawless:false,badges:[],history:[],setups:{},sound:true,country:null,signedIn:false};
 
 export function factsOf(s:Saved):Facts{
  const st=useStudy.getState(),rooms=useRooms.getState().rooms;
@@ -67,6 +74,8 @@ export const usePlay=create<PlayState>()(persist((set,get)=>({
    bestCombo:Math.max(s.bestCombo,r.bestCombo),rounds:s.rounds+1,right:s.right+right,
    rushRight:r.mode==='rush'?Math.max(s.rushRight,right):s.rushRight,survivalRight:r.mode==='survival'?Math.max(s.survivalRight,right):s.survivalRight,
    flawless:s.flawless||((r.mode==='find'||r.mode==='name')&&r.complete&&r.total>=10&&r.answers.every(a=>a.found&&a.tries<=1))};
+  if(r.answers.length)next.history=[{at:now,mode:r.mode,score:r.score,right,total:r.answers.length,stars:stars(r.mode,r.answers,r.total),topic:r.setup?.set?'set' as const:r.setup?.topic??'all',
+   missed:[...new Set(r.answers.filter(a=>!a.found).map(a=>a.id))].slice(0,20)},...s.history].slice(0,KEEP_ROUNDS);
   const badges=earned(next);next.badges=[...s.badges,...badges];
   set(next);
   return {score:r.score,xp,before:s.xp,after:next.xp,stars:stars(r.mode,r.answers,r.total),previous,isBest:r.score>0&&r.score>(previous??0),badges,ranked:counts};
@@ -91,7 +100,20 @@ export function repairPlay(saved:unknown):Saved{
  for(const m of MODES){const s=obj(r.setups)[m];if(s)setups[m]=repairSetup(s);}
  return {xp:n0(r.xp),week:{week:n0(obj(r.week).week),xp:n0(obj(r.week).xp)},best:nums(r.best,['daily',...MODES] as const),rankedBest:nums(r.rankedBest,['rush','survival'] as const),pending:nums(r.pending,['rush','survival'] as const),
   bestCombo:n0(r.bestCombo),rushRight:n0(r.rushRight),survivalRight:n0(r.survivalRight),rounds:n0(r.rounds),right:n0(r.right),flawless:r.flawless===true,
-  badges:Array.isArray(r.badges)?BADGES.filter(b=>(r.badges as unknown[]).includes(b)):[],setups,sound:r.sound!==false,signedIn:r.signedIn===true,country:typeof r.country==='string'?r.country:null};
+  badges:Array.isArray(r.badges)?BADGES.filter(b=>(r.badges as unknown[]).includes(b)):[],history:Array.isArray(r.history)?r.history.map(repairPast).filter((x):x is Past=>!!x).slice(0,KEEP_ROUNDS):[],setups,sound:r.sound!==false,signedIn:r.signedIn===true,country:typeof r.country==='string'?r.country:null};
+}
+function repairPast(v:unknown):Past|null{
+ const p=(v??{}) as Partial<Past>;
+ if(!n0(p.at)||!(p.mode==='daily'||MODES.includes(p.mode as PlayMode)))return null;
+ return {at:n0(p.at),mode:p.mode!,score:n0(p.score),right:n0(p.right),total:n0(p.total),stars:Math.min(3,n0(p.stars)),topic:p.topic==='set'||TOPICS.includes(p.topic as Topic)?p.topic!:'all',
+  missed:Array.isArray(p.missed)?p.missed.filter(x=>typeof x==='string'):[]};
+}
+/** Everything played, newest first. Daily challenges from before the history existed come from the study log (no score). */
+export function pastRounds(history:readonly Past[],dailyLog:readonly {day:number;found:number;total:number}[]):(Past|Omit<Past,'score'>)[]{
+ const have=new Set(history.filter(p=>p.mode==='daily').map(p=>today(new Date(p.at))));
+ const noon=(day:number)=>{const d=new Date(day*864e5);return new Date(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate(),12).getTime();};
+ const old=dailyLog.filter(l=>!have.has(l.day)).map(l=>({at:noon(l.day),mode:'daily' as const,right:l.found,total:l.total,stars:l.total?Math.floor(l.found/l.total*3):0,topic:'all' as const,missed:[]}));
+ return [...history,...old].sort((a,b)=>b.at-a.at);
 }
 export function repairSetup(v:unknown):Setup{
  const s=(v??{}) as Partial<Setup>,d=DEFAULT_SETUP;

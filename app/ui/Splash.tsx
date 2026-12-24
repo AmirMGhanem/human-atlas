@@ -8,7 +8,7 @@ const MIN_SHOW_MS=1300;
 
 /** Continues the native launch screen: a scan line sweeps down the glass body as the anatomy loads, then it fades away.
  *  progress is 0–1 while loading and null once the model is ready. */
-export default function Splash({progress,error,onLeave}:{progress:number|null;error:string;onLeave:()=>void}){
+export default function Splash({progress,error,onLeave,onGone}:{progress:number|null;error:string;onLeave:()=>void;onGone:()=>void}){
  const t=useT();
  const [gone,setGone]=useState(false),[shown,setShown]=useState(false);
  useEffect(()=>{const id=window.setTimeout(()=>setShown(true),MIN_SHOW_MS);return ()=>window.clearTimeout(id);},[]);
@@ -16,7 +16,7 @@ export default function Splash({progress,error,onLeave}:{progress:number|null;er
  useEffect(()=>{
   if(!leaving)return;
   onLeave();
-  const id=window.setTimeout(()=>setGone(true),EXIT_MS);
+  const id=window.setTimeout(()=>{setGone(true);onGone();},EXIT_MS);
   return ()=>window.clearTimeout(id);
  // eslint-disable-next-line react-hooks/exhaustive-deps -- fire once as the splash starts to leave.
  },[leaving]);

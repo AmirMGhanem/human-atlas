@@ -26,14 +26,13 @@ import {cardFor, loadCards} from './study/cards';
 import {useStudy} from './study/sets';
 import {markerBus} from './ui/Pins';
 import Pins from './ui/Pins';
-import StudySheet from './ui/StudySheet';
+import StudyPage from './ui/StudyPage';
 import AddToSet from './ui/AddToSet';
 import ReviewPanel from './ui/ReviewPanel';
 import Toast from './ui/Toast';
 import ShowingSet from './ui/ShowingSet';
 import ProSheet from './ui/ProSheet';
 import {initPro} from './pro';
-import RoomsEntry from './rooms/RoomsEntry';
 import {initReminders} from './reminders';
 
 // Loaded when first opened: each room has its own 3D scene.
@@ -55,7 +54,7 @@ export default function Home(){
  const host=useRef<HTMLDivElement>(null),viewer=useRef<Viewer|null>(null);
  const index=useAtlas(s=>s.index),layers=useAtlas(s=>s.layers),selection=useAtlas(s=>s.selection),insets=useAtlas(s=>s.insets);
  const cards=useAtlas(s=>s.cards),review=useAtlas(s=>s.review),showingSet=useAtlas(s=>s.showingSet);
- const game=useAtlas(s=>s.game),study=useAtlas(s=>s.study),sheet=useAtlas(s=>s.sheet),room=useAtlas(s=>s.room),play=useAtlas(s=>s.play);
+ const game=useAtlas(s=>s.game),study=useAtlas(s=>s.study),sheet=useAtlas(s=>s.sheet),room=useAtlas(s=>s.room),play=useAtlas(s=>s.play),studyAt=useAtlas(s=>s.studyAt);
  // Purchases and reminders start once, beside the anatomy load (both are no-ops off the device).
  useEffect(()=>{void initPro();initReminders();initGameCenter(openActivity);},[]);
  // A wrong tap in the game tints what was tapped for a moment, so the player sees what they hit.
@@ -63,7 +62,7 @@ export default function Home(){
  const shownSetConcepts=useStudy(s=>showingSet?s.sets.find(x=>x.id===showingSet)?.items.map(i=>i.concept).join(' ')??'':'');
  const frameNonce=useAtlas(s=>s.frameNonce),resetNonce=useAtlas(s=>s.resetNonce),settings=useAtlas(s=>s.settings),explode=useAtlas(s=>s.explode);
  // Share of systems loaded (0–1) until the first full frame is drawn, then null. Text is translated at render time.
- const [progress,setProgress]=useState<number|null>(0),[error,setError]=useState(''),[arriving,setArriving]=useState(false),[away,setAway]=useState(false);
+ const [progress,setProgress]=useState<number|null>(0),[error,setError]=useState(''),[arriving,setArriving]=useState(false),[splashGone,setSplashGone]=useState(false),[away,setAway]=useState(false);
  const systemReduce=usePrefersReducedMotion(),reduceMotion=settings.motion==='reduce'||(settings.motion==='system'&&systemReduce);
  // Document language and direction follow the UI language (Hebrew is right-to-left).
  useEffect(()=>{document.documentElement.lang=settings.language;document.documentElement.dir=dirOf(settings.language);},[settings.language]);
@@ -197,15 +196,15 @@ export default function Home(){
 
  return <main className="app">
   <div className={`viewport${arriving?' is-arriving':''}`} ref={host} key={settings.body}/>
-  <Splash progress={progress} error={error} onLeave={()=>setArriving(true)}/>
+  <Splash progress={progress} error={error} onLeave={()=>setArriving(true)} onGone={()=>setSplashGone(true)}/>
   {index&&!review&&!game&&<LayerPanel/>}
   {index&&!review&&!game&&<InfoDrawer card={card}/>}
   {index&&!review&&!game&&<Pins/>}
   {index&&!review&&!game&&<TopBar away={away}/>}
-  {index&&!review&&!game&&!showingSet&&progress===null&&settings.tipsSeen&&(room==='home'||play==='home'||!room&&!play&&(sheet==='study'||!sheet&&!selection))&&<NavBar/>}
+  {index&&!review&&!game&&!showingSet&&splashGone&&settings.tipsSeen&&(room==='home'||play==='home'||!room&&!play&&(sheet==='study'?studyAt.kind==='home':!sheet&&!selection))&&<NavBar/>}
   {index&&<ReviewPanel/>}
   {index&&<Round/>}
-  <StudySheet/>
+  {index&&sheet==='study'&&<StudyPage/>}
   <AddToSet/>
   <Toast/>
   {index&&!review&&!game&&<ShowingSet/>}

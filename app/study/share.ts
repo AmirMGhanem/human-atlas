@@ -1,9 +1,9 @@
+// Not offered in the app since 1.5 (it was hard to understand); the format stays so old codes can be read again one day.
 // A study set travels as a short text code inside an ordinary message (WhatsApp, Messages, mail), so sharing needs no
 // server and no account. The receiver taps Paste in the app's Import screen. Format:
 //   BE1-<base64url of JSON {n: name, i: [concept ids], t?: [notes, same order]}>
 // FMA ids, the bulk of every set, are sent as bare numbers to keep codes short.
 
-export const APP_STORE_URL='https://apps.apple.com/app/id6823626044';
 const PREFIX='BE1-';
 const CODE=/BE1-[A-Za-z0-9_-]{4,}/;
 export const MAX_NAME=80,MAX_ITEMS=500,MAX_NOTE=2000;
@@ -45,9 +45,4 @@ export function decodeSet(text:string):DecodeResult{
   });
   return {ok:true,set:{name:body.n.trim().slice(0,MAX_NAME),items}};
  }catch{return {ok:false,reason:'invalid'};}
-}
-
-/** The message that goes into the share sheet: readable on its own, with the code and the App Store link. */
-export function shareMessage(set:SharedSet,code:string,t:(key:'share.message',vars:Record<string,string|number>)=>string):string{
- return t('share.message',{name:set.name,n:set.items.length,code,url:APP_STORE_URL});
 }

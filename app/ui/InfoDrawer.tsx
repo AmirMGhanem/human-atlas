@@ -198,7 +198,7 @@ export default function InfoDrawer({card}:{card:CardView|null}){
      })}
     </nav>
 
-    {room&&<RoomsEntry place="drawer" room={room}/>}
+    {room&&<RoomsEntry room={room}/>}
     {card&&<MuscleCard view={card}/>}
 
     {explanation.text&&(

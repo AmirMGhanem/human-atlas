@@ -12,7 +12,7 @@ import './game.css';
  *  It steps aside while something is selected, in a room, and during the game and flashcards (page.tsx). */
 export default function NavBar(){
  const t=useT();
- const {openSheet,openRoom,openPlay,setSetting}=useAtlas.getState();
+ const {openStudy,openRoom,openPlay,setSetting}=useAtlas.getState();
  const sheet=useAtlas(s=>s.sheet),room=useAtlas(s=>s.room),play=useAtlas(s=>s.play),study=useAtlas(s=>s.study);
  const roomsSeen=useAtlas(s=>s.settings.roomsSeen);
  const daily=useStudy(s=>s.daily),streak=streakOf(useStudy(s=>s.activity),today());
@@ -30,7 +30,7 @@ export default function NavBar(){
    {item('body',PersonStanding,t('nav.body'),()=>openRoom(null))}
    {item('organs',HeartPulse,t('nav.organs'),()=>openRoom('home'),!roomsSeen&&<span className="nv-new">{t('rooms.new')}</span>)}
    {item('play',Gamepad2,t('nav.play'),()=>openPlay('home'),total===0?null:done?<span className="nv-ok"><Check size={11} strokeWidth={3.4} aria-hidden="true"/></span>:<span className="nv-dot" aria-hidden="true"/>)}
-   {item('study',BookOpen,t('nav.study'),()=>{openRoom(null);openSheet('study');setSetting('studySeen',true);},streak>0&&<span className="nv-count" role="img" aria-label={t('dock.streak',{n:streak})}>{streak}</span>)}
+   {item('study',BookOpen,t('nav.study'),()=>{openStudy();setSetting('studySeen',true);},streak>0&&<span className="nv-count" role="img" aria-label={t('dock.streak',{n:streak})}>{streak}</span>)}
   </nav>
  );
 }
