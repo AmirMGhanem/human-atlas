@@ -563,7 +563,7 @@ export const RU: Locale = {
  "eye.see.arm": "На вытянутую руку",
  "eye.see.book": "Вблизи",
  "eye.see.sight": "Какой глаз",
- "eye.see.near": "Близорукость",
+ "eye.see.near": "Близо\u00ADрукость",
  "eye.see.normal": "Норма",
  "eye.see.far": "Дально\u00ADзоркость",
  "eye.see.glassesOn": "Надеть очки",
