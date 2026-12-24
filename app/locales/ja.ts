@@ -145,7 +145,7 @@ export const JA: Locale = {
  "card.title": "筋のデータ",
  "card.showOn": "{what}をモデルで表示",
  "card.report": "誤りを報告",
- "card.reviewNote": "標準的な解剖学の文献と照合済みです。誤りを見つけたらお知らせください。",
+ "card.reviewNote": "AIの助けを借りて書かれています。重要な内容は教科書で確認してください。誤りを見つけたらお知らせください。",
  "study.waiting": {other: "{n}枚のカードが待っています"},
  "study.allDone": "今日の分は完了",
  "study.allDoneSub": "また明日。下から別のセットも選べます。",

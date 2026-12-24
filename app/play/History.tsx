@@ -3,7 +3,7 @@ import {ArrowLeft, BookmarkPlus, Check, ChevronDown, History as HistoryIcon, Sta
 import {useAtlas} from '../store';
 import {useStudy} from '../study/sets';
 import {today} from '../study/leitner';
-import {useConceptName, useLanguage, useT} from '../i18n';
+import {isMissesSet, useConceptName, useLanguage, useT} from '../i18n';
 import {localeOf} from '../languages';
 import {haptic} from '../ui/haptics';
 import {toast} from '../ui/Toast';
@@ -46,7 +46,7 @@ function Item({p}:{p:ReturnType<typeof pastRounds>[number]}){
  const t=useT(),lang=useLanguage(),index=useAtlas(s=>s.index),conceptName=useConceptName(),[open,setOpen]=useState(false),[saved,setSaved]=useState(false);
  const missed=p.missed.filter(id=>index?.concept(id)),score='score' in p?p.score:null;
  const save=()=>{
-  const st=useStudy.getState(),name=t('play.missesSet'),set=st.sets.find(s=>s.name===name)?.id??st.createSet(name);
+  const st=useStudy.getState(),name=t('play.missesSet'),set=st.sets.find(s=>isMissesSet(s.name))?.id??st.createSet(name);
   for(const id of missed)useStudy.getState().addItem(set,id);
   setSaved(true);haptic.medium();toast(t('play.missesSaved',{name}));
  };

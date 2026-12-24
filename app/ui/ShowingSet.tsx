@@ -1,12 +1,12 @@
 import {X} from 'lucide-react';
 import {useAtlas} from '../store';
 import {useStudy} from '../study/sets';
-import {useT} from '../i18n';
+import {useSetLabel, useT} from '../i18n';
 import './study.css';
 
 /** While a study set is highlighted on the body: its name and a way back. */
 export default function ShowingSet(){
- const t=useT();
+ const t=useT(),setLabel=useSetLabel();
  const id=useAtlas(s=>s.showingSet);
  const showSet=useAtlas(s=>s.showSet);
  const openStudy=useAtlas(s=>s.openStudy);
@@ -14,7 +14,7 @@ export default function ShowingSet(){
  if(!id||!set)return null;
  return (
   <div className="ss" role="status">
-   <button type="button" className="ss-name" onClick={()=>{openStudy({kind:'set',id});}}>{set.name}</button>
+   <button type="button" className="ss-name" onClick={()=>{openStudy({kind:'set',id});}}>{setLabel(set.name)}</button>
    <button type="button" className="ss-close" aria-label={t('study.hideOnBody')} onClick={()=>showSet(null)}><X size={18}/></button>
   </div>
  );

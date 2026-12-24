@@ -145,7 +145,7 @@ export const FR: Locale = {
  "card.title": "Fiche du muscle",
  "card.showOn": "Afficher {what} sur le modèle",
  "card.report": "Signaler une erreur",
- "card.reviewNote": "Vérifié à partir d’ouvrages d’anatomie de référence. Vous avez repéré une erreur ? Dites-le-nous.",
+ "card.reviewNote": "Rédigé avec l’aide de l’IA : comparez les points importants avec votre manuel. Vous avez repéré une erreur ? Dites-le-nous.",
  "study.waiting": {one: "1 carte vous attend", other: "{n} cartes vous attendent"},
  "study.allDone": "C’est fini pour aujourd’hui",
  "study.allDoneSub": "Revenez demain ou choisissez une autre série plus bas.",

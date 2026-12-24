@@ -2,6 +2,7 @@ import {useCallback} from 'react';
 import {useAtlas, type LayerGroupId} from './store';
 import {displayName, type Explanation} from './atlas-index';
 import type {SystemId} from './anatomy';
+import {setText, type ReadySet} from './study/data';
 import {dirOf, localeOf, type Language} from './languages';
 import {EN, type Key, type Locale, type Plural} from './locales/en';
 import {HE} from './locales/he';
@@ -64,6 +65,19 @@ export function useConceptName(){
   if(sys)return translate(lang,`system.${sys}` as Key);
   return (c.id&&names?.get(c.id))||displayName(c.name);
  },[lang,names]);
+}
+
+/** The name of a student's set. Names the app gave itself (a ready-made set's, or the one for game misses) are stored in
+ *  the language of that moment, so they are shown in the current one; names the student typed stay as they are. */
+export function setLabel(lang:Language,name:string,ready:readonly Pick<ReadySet,'name'>[]=[]):string{
+ const own=ready.find(r=>Object.values(r.name).includes(name));
+ return own?setText(own.name,lang):isMissesSet(name)?translate(lang,'play.missesSet'):name;
+}
+/** Whether a set is the one that collects game misses, whichever language it was made in. */
+export const isMissesSet=(name:string)=>Object.values(LOCALES).some(l=>l['play.missesSet']===name);
+export function useSetLabel(){
+ const lang=useLanguage(),ready=useAtlas(s=>s.study?.sets);
+ return useCallback((name:string)=>setLabel(lang,name,ready),[lang,ready]);
 }
 
 /** Explanation text in the current language. */

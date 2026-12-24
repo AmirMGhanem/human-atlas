@@ -3,7 +3,7 @@ import {ArrowLeft, Heart, Play as PlayIcon, Timer, Trophy, Volume2, VolumeX} fro
 import {useAtlas} from '../store';
 import {useStudy} from '../study/sets';
 import {setText} from '../study/data';
-import {useLanguage, useT} from '../i18n';
+import {useLanguage, useSetLabel, useT} from '../i18n';
 import {haptic} from '../ui/haptics';
 import {toast} from '../ui/Toast';
 import {practiceLeft} from '../entitlements';
@@ -20,7 +20,7 @@ const MAX_SETS_SHOWN=8;
 
 /** Choose what to play, then start. Remembers the last choice of each mode. */
 export default function SetupScreen({mode,set}:{mode:PlayMode;set?:Setup['set']}){
- const t=useT(),lang=useLanguage(),open=useAtlas(s=>s.openPlay),study=useAtlas(s=>s.study),sets=useStudy(s=>s.sets);
+ const t=useT(),lang=useLanguage(),setLabel=useSetLabel(),open=useAtlas(s=>s.openPlay),study=useAtlas(s=>s.study),sets=useStudy(s=>s.sets);
  const best=usePlay(s=>s.best[mode]),soundOn=usePlay(s=>s.sound),setSound=usePlay(s=>s.setSound);
  useStudy(s=>s.practice);usePro(s=>s.pro||!s.available);
  const left=practiceLeft(),endless=mode==='rush'||mode==='survival';
@@ -62,7 +62,7 @@ export default function SetupScreen({mode,set}:{mode:PlayMode;set?:Setup['set']}
      <div className="ps-chips">
       {ready&&<Chip on onClick={()=>{}}>{setText(ready.name,lang)}</Chip>}
       {topics.map(x=><Chip key={x} on={!s.set&&s.topic===x} onClick={()=>change({topic:x,set:undefined})}>{t(`topic.${x}`)}</Chip>)}
-      {own.map(x=><Chip key={x.id} on={s.set?.kind==='set'&&s.set.id===x.id} onClick={()=>change({set:{kind:'set',id:x.id}})}>{x.name}</Chip>)}
+      {own.map(x=><Chip key={x.id} on={s.set?.kind==='set'&&s.set.id===x.id} onClick={()=>change({set:{kind:'set',id:x.id}})}>{setLabel(x.name)}</Chip>)}
      </div>
     </Group>
     {endless?(

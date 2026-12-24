@@ -145,7 +145,7 @@ export const TR: Locale = {
  "card.title": "Kas bilgileri",
  "card.showOn": "Modelde göster: {what}",
  "card.report": "Hata bildir",
- "card.reviewNote": "Standart anatomi kaynaklarıyla kontrol edildi. Bir hata mı gördün? Bize bildir.",
+ "card.reviewNote": "Yapay zekâ yardımıyla yazıldı: önemli bilgileri ders kitabınla karşılaştır. Bir hata mı gördün? Bize bildir.",
  "study.waiting": {one: "1 kart seni bekliyor", other: "{n} kart seni bekliyor"},
  "study.allDone": "Bugünlük tamam",
  "study.allDoneSub": "Yarın yine gel ya da aşağıdan başka bir set seç.",

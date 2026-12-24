@@ -145,7 +145,7 @@ export const ZH: Locale = {
  "card.title": "肌肉要点",
  "card.showOn": "在模型上显示{what}",
  "card.report": "报告错误",
- "card.reviewNote": "已对照标准解剖学参考资料核对。发现错误？请告诉我们。",
+ "card.reviewNote": "借助 AI 编写：重要内容请对照教材核实。发现错误？请告诉我们。",
  "study.waiting": {other: "{n} 张卡片等着你"},
  "study.allDone": "今天的都学完了",
  "study.allDoneSub": "明天再来，或在下面选另一个学习集。",

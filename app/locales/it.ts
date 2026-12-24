@@ -145,7 +145,7 @@ export const IT: Locale = {
  "card.title": "Scheda del muscolo",
  "card.showOn": "Mostra {what} sul modello",
  "card.report": "Segnala un errore",
- "card.reviewNote": "Verificato su testi di anatomia di riferimento. Hai trovato un errore? Scrivici.",
+ "card.reviewNote": "Scritto con l’aiuto dell’IA: confronta i dati importanti con il tuo libro di testo. Hai trovato un errore? Scrivici.",
  "study.waiting": {one: "1 scheda ti aspetta", other: "{n} schede ti aspettano"},
  "study.allDone": "Per oggi hai finito",
  "study.allDoneSub": "Torna domani o scegli un altro set qui sotto.",

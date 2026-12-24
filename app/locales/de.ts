@@ -145,7 +145,7 @@ export const DE: Locale = {
  "card.title": "Muskelsteckbrief",
  "card.showOn": "{what} am Modell zeigen",
  "card.report": "Fehler melden",
- "card.reviewNote": "Mit anatomischen Standardwerken abgeglichen. Fehler entdeckt? Sag uns Bescheid.",
+ "card.reviewNote": "Mit Hilfe von KI geschrieben: Vergleiche Wichtiges mit deinem Lehrbuch. Fehler entdeckt? Sag uns Bescheid.",
  "study.waiting": {one: "1 Karte wartet", other: "{n} Karten warten"},
  "study.allDone": "Für heute geschafft",
  "study.allDoneSub": "Komm morgen wieder oder wähle unten ein anderes Set.",

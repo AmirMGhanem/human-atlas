@@ -6,7 +6,7 @@ import {useAtlas, type Game} from '../store';
 import {useStudy} from '../study/sets';
 import {clock, dailyNumber, found, grid, totalMs} from '../study/game';
 import {streakOf} from '../study/streak';
-import {useConceptName, useLanguage, useT} from '../i18n';
+import {isMissesSet, useConceptName, useLanguage, useT} from '../i18n';
 import {haptic} from '../ui/haptics';
 import {toast} from '../ui/Toast';
 import {drawCard, shareCard} from '../ui/shareCard';
@@ -56,7 +56,7 @@ export default function Results({game,outcome}:{game:Game;outcome:Outcome|null})
  };
  const copy=async(text:string)=>{try{await navigator.clipboard.writeText(text);toast(t('share.copied'));setShared(true);}catch{/* nothing else to try */}};
  const save=()=>{
-  const st=useStudy.getState(),name=t('play.missesSet'),set=st.sets.find(s=>s.name===name)?.id??st.createSet(name);
+  const st=useStudy.getState(),name=t('play.missesSet'),set=st.sets.find(s=>isMissesSet(s.name))?.id??st.createSet(name);
   for(const id of missed)useStudy.getState().addItem(set,id);
   setSaved(true);haptic.medium();toast(t('play.missesSaved',{name}));
  };

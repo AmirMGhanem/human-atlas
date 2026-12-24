@@ -139,7 +139,7 @@ export const EN = {
  'card.title': 'Muscle facts',
  'card.showOn': 'Show {what} on the model',
  'card.report': 'Report a mistake',
- 'card.reviewNote': 'Checked against standard anatomy references. Spotted an error? Tell us.',
+ 'card.reviewNote': 'Written with the help of AI: compare important facts with your textbook. Spotted an error? Tell us.',
  'study.waiting': {one: '1 card is waiting', other: '{n} cards are waiting'},
  'study.allDone': 'All done for today',
  'study.allDoneSub': 'Come back tomorrow, or pick another set below.',

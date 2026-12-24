@@ -11,7 +11,7 @@ import {listed} from '../play/format';
 import {MIN_ROUND, playableOf, roundSize} from '../play/start';
 import {systemsOf} from '../atlas-index';
 import {localeOf} from '../languages';
-import {useConceptName, useLanguage, useT} from '../i18n';
+import {useConceptName, useLanguage, useSetLabel, useT} from '../i18n';
 import {haptic} from './haptics';
 import {toast} from './Toast';
 import '../play/play.css';
@@ -75,13 +75,13 @@ function Bar({items,label}:{items:StudySet['items'];label:string}){
 }
 
 function Home(){
- const t=useT(),lang=useLanguage(),open=useAtlas(s=>s.openStudy),study=useAtlas(s=>s.study),has=useHas(),art=useArt();
+ const t=useT(),lang=useLanguage(),setLabel=useSetLabel(),open=useAtlas(s=>s.openStudy),study=useAtlas(s=>s.study),has=useHas(),art=useArt();
  const sets=useStudy(s=>s.sets),activity=useStudy(s=>s.activity),day=today(),streak=streakOf(activity,day);
  const next=useMemo(()=>nextSet(sets,has,day),[sets,has,day]),first=study?.sets.find(s=>s.id===FIRST);
  const n=next?Math.min(SESSION,dueIn(next,has,day).length):0;
  const letters=useMemo(()=>new Intl.DateTimeFormat(localeOf(lang),{weekday:'narrow',timeZone:'UTC'}),[lang]);
  const start=()=>{if(next)learn(next,has);else if(first)learn(take(first,setText(first.name,lang),has),has);};
- const now=next?{title:t('study.waiting',{n}),sub:next.name,img:art(next)}
+ const now=next?{title:t('study.waiting',{n}),sub:setLabel(next.name),img:art(next)}
   :sets.some(s=>s.items.length)?{title:t('study.allDone'),sub:t('study.allDoneSub'),img:null}
   :first?{title:t('study.startHere'),sub:listed([setText(first.name,lang),t('study.items',{n:first.items.length})],lang),img:`study/${first.id}.webp`}:null;
  return (
@@ -102,7 +102,7 @@ function Home(){
     </div>
     <h3 className="sy-h">{t('home.mySets')}</h3>
     <ul className="sy-list">
-     {sets.map(s=><li key={s.id}><SetRow img={art(s)} name={s.name} items={s.items} onOpen={()=>open({kind:'set',id:s.id})}/></li>)}
+     {sets.map(s=><li key={s.id}><SetRow img={art(s)} name={setLabel(s.name)} items={s.items} onOpen={()=>open({kind:'set',id:s.id})}/></li>)}
      <li><NewSet/></li>
     </ul>
     {study&&study.sets.length>0&&<>
@@ -158,7 +158,7 @@ function Region({category}:{category:SetCategory}){
 function SetPage({set,ready}:{set:StudySet|null;ready:ReadySet|null}){
  const t=useT(),lang=useLanguage(),conceptName=useConceptName(),index=useAtlas(s=>s.index)!,cards=useAtlas(s=>s.cards),study=useAtlas(s=>s.study),has=useHas(),art=useArt();
  const {openStudy,openPlay,openSheet,showSet,selectConcept}=useAtlas.getState(),[editing,setEditing]=useState(false);
- const at=useAtlas(s=>s.studyAt),name=set?.name??setText(ready!.name,lang);
+ const setLabel=useSetLabel(),at=useAtlas(s=>s.studyAt),name=set?setLabel(set.name):setText(ready!.name,lang);
  const ids=useMemo(()=>(set?set.items.map(i=>i.concept):ready!.items).filter(has),[set,ready,has]);
  const playable=useMemo(()=>study?roundSize(playableOf(ids))>=MIN_ROUND:false,[ids,study]);
  const c=set?counts(set.items):null,due=set?dueIn(set,has,today()).length:ids.length,seen=!!set?.items.some(i=>i.seen);
@@ -198,7 +198,7 @@ function SetPage({set,ready}:{set:StudySet|null;ready:ReadySet|null}){
 
 /** Everything that changes a set, kept out of the way of learning it. */
 function Edit({set,onChoose}:{set:StudySet;onChoose:()=>void}){
- const t=useT(),conceptName=useConceptName(),index=useAtlas(s=>s.index)!,st=useStudy.getState(),id=useId(),[name,setName]=useState(set.name);
+ const t=useT(),conceptName=useConceptName(),index=useAtlas(s=>s.index)!,setLabel=useSetLabel(),st=useStudy.getState(),id=useId(),[name,setName]=useState(()=>setLabel(set.name));
  const remove=(k:number)=>{
   const item=set.items[k],label=conceptName(index.concept(item.concept)!);st.removeItem(set.id,item.concept);haptic.light();
   // Undo puts back the note, but the card starts over like any newly added one.
@@ -206,12 +206,12 @@ function Edit({set,onChoose}:{set:StudySet;onChoose:()=>void}){
  };
  const del=()=>{
   const d=st.deleteSet(set.id);if(!d)return;haptic.medium();
-  toast(t('study.deleted',{name:d.set.name}),{label:t('study.undo'),run:()=>useStudy.getState().restoreSet(d.set,d.at)});
+  toast(t('study.deleted',{name:setLabel(d.set.name)}),{label:t('study.undo'),run:()=>useStudy.getState().restoreSet(d.set,d.at)});
  };
  return (
   <div className="sy-editing">
    <label htmlFor={id+'n'}>{t('study.newName')}</label>
-   <input id={id+'n'} className="sy-input" value={name} maxLength={80} onChange={e=>{setName(e.target.value);st.renameSet(set.id,e.target.value);}} onBlur={()=>setName(useStudy.getState().sets.find(s=>s.id===set.id)?.name??name)}/>
+   <input id={id+'n'} className="sy-input" value={name} maxLength={80} onChange={e=>{setName(e.target.value);st.renameSet(set.id,e.target.value);}} onBlur={()=>setName(setLabel(useStudy.getState().sets.find(s=>s.id===set.id)?.name??name))}/>
    <label htmlFor={id+'e'}>{t('study.examDate')}</label>
    <input id={id+'e'} className="sy-input" type="date" value={set.exam} onChange={e=>st.setExam(set.id,e.target.value)}/>
    <h3 className="sy-h">{t('study.inSet')}</h3>

@@ -3,7 +3,7 @@ import {Check, Plus, X} from 'lucide-react';
 import {useAtlas} from '../store';
 import {useStudy} from '../study/sets';
 import {MAX_ITEMS} from '../study/share';
-import {useConceptName, useT} from '../i18n';
+import {useConceptName, useSetLabel, useT} from '../i18n';
 import {haptic} from './haptics';
 import {toast} from './Toast';
 import './settings.css';
@@ -12,7 +12,7 @@ import './study.css';
 /** Picks the study set for the structure in `adding`. One tap adds and closes; "New set…" names a set in place. */
 export default function AddToSet(){
  const t=useT();
- const conceptName=useConceptName();
+ const conceptName=useConceptName(),setLabel=useSetLabel();
  const index=useAtlas(s=>s.index);
  const adding=useAtlas(s=>s.adding);
  const setAdding=useAtlas(s=>s.setAdding);
@@ -37,9 +37,9 @@ export default function AddToSet(){
  const close=()=>setAdding(null);
  const add=(setId:string)=>{
   const st=useStudy.getState(),target=st.sets.find(s=>s.id===setId);if(!target)return;
-  if(target.items.some(i=>i.concept===adding)){toast(t('add.already',{name:target.name}));close();return;}
+  if(target.items.some(i=>i.concept===adding)){toast(t('add.already',{name:setLabel(target.name)}));close();return;}
   if(target.items.length>=MAX_ITEMS){toast(t('study.full'));return;}
-  st.addItem(setId,adding);haptic.light();toast(t('add.added',{name:target.name}));close();
+  st.addItem(setId,adding);haptic.light();toast(t('add.added',{name:setLabel(target.name)}));close();
  };
  const create=()=>{const n=name.trim();if(!n)return;const id=useStudy.getState().createSet(n);add(id);};
  // The set used last comes first.
@@ -61,7 +61,7 @@ export default function AddToSet(){
        return (
         <li key={s.id}>
          <button type="button" className="st-link as-row" onClick={()=>add(s.id)}>
-          <span className="as-name">{s.name}<span className="as-count">{s.items.length===1?t('study.item1'):t('study.items',{n:s.items.length})}</span></span>
+          <span className="as-name">{setLabel(s.name)}<span className="as-count">{s.items.length===1?t('study.item1'):t('study.items',{n:s.items.length})}</span></span>
           {has&&<span className="as-in"><Check size={16} aria-hidden="true"/>{t('add.inSet')}</span>}
          </button>
         </li>

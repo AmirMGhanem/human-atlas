@@ -4,7 +4,7 @@ import {useAtlas} from '../store';
 import {useStudy} from '../study/sets';
 import {AGAIN_GAP, type Grade} from '../study/leitner';
 import {cardFor, factText} from '../study/cards';
-import {useConceptName, useLanguage, useT} from '../i18n';
+import {useConceptName, useLanguage, useSetLabel, useT} from '../i18n';
 import {haptic} from './haptics';
 import {goodMoment} from '../rating';
 import './study.css';
@@ -23,7 +23,7 @@ export default function ReviewPanel(){
  const nextCard=useAtlas(s=>s.nextCard);
  const endReview=useAtlas(s=>s.endReview);
  const showLatin=useAtlas(s=>s.settings.showLatin);
- const setName=useStudy(s=>review?s.sets.find(x=>x.id===review.setId)?.name??'':'');
+ const setLabel=useSetLabel(),setName=setLabel(useStudy(s=>review?s.sets.find(x=>x.id===review.setId)?.name??'':''));
  const titleId=useId();
  const panelRef=useRef<HTMLDivElement>(null);
  const setInsets=useAtlas(s=>s.setInsets);

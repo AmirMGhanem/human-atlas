@@ -1,7 +1,7 @@
 import {describe, expect, it} from 'vitest';
 import {EN} from './locales/en';
 import {LANGUAGES} from './languages';
-import {LOCALES, translate} from './i18n';
+import {isMissesSet, LOCALES, setLabel, translate} from './i18n';
 import {norm} from './search';
 
 const ph=(s:string)=>[...s.matchAll(/\{(\w+)\}/g)].map(m=>m[1]).sort().join(',');
@@ -37,4 +37,13 @@ describe('search normalisation',()=>{
   expect(norm('大腿二頭筋')).toBe('大腿二頭筋');
   expect(norm('ガングリオン')).toBe('ガングリオン');
  });
+});
+describe('names of study sets',()=>{
+ const ready=[{name:{en:'Muscles of the arm',he:'שרירי הזרוע'}}];
+ it('shows names the app gave in the current language, whichever language they were stored in',()=>{
+  expect(setLabel('en','שרירי הזרוע',ready)).toBe('Muscles of the arm');
+  expect(setLabel('he','Muscles of the arm',ready)).toBe('שרירי הזרוע');
+  for(const {code} of LANGUAGES){const n=translate(code,'play.missesSet');expect(isMissesSet(n)).toBe(true);expect(setLabel('en',n)).toBe('Game misses');}
+ });
+ it('leaves names the student typed alone',()=>{expect(setLabel('en','מבחן ינואר',ready)).toBe('מבחן ינואר');});
 });

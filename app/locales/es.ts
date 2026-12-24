@@ -145,7 +145,7 @@ export const ES: Locale = {
  "card.title": "Datos del músculo",
  "card.showOn": "Mostrar {what} en el modelo",
  "card.report": "Informar de un error",
- "card.reviewNote": "Revisado con obras de referencia de anatomía. ¿Has visto un error? Avísanos.",
+ "card.reviewNote": "Escrito con ayuda de IA: compara los datos importantes con tu libro de texto. ¿Has visto un error? Avísanos.",
  "study.waiting": {one: "Te espera 1 tarjeta", other: "Te esperan {n} tarjetas"},
  "study.allDone": "Listo por hoy",
  "study.allDoneSub": "Vuelve mañana o elige otra lista más abajo.",
