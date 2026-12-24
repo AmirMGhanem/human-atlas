@@ -2,9 +2,9 @@ Body Explorer is an offline 3D anatomy atlas for education. No account or sign-i
 
 How to try it:
 1. Tap any structure on the body to open its details (name, Latin term, explanation).
-2. Daily challenge: with nothing selected, tap "Daily challenge" at the bottom of the main screen. The app names a structure; find it on the body and tap it (three tries, or "Show me"). After five structures it shows the result, which can be shared as text.
-3. New in 1.4, Inside the heart: with nothing selected, tap "Step inside the heart" at the bottom of the main screen. Four tabs: Dig (seven levels), Blood (guided tour), Beat (heart rate and ECG) and Quiz. The heart rate and ECG are an illustration only: the app does not measure anything and does not use HealthKit, the camera or any sensor.
-4. Study: tap "Study" at the bottom of the main screen (or the book icon, top right). It shows the streak, cards due, quick "Find it" rounds by system, your own study sets and 26 ready-made sets. Open a ready-made set and tap "Find them on the body" or "Review as flashcards".
+2. A navigation bar at the bottom has four places: Body, Organs, Daily and Study. (It hides while a structure is selected; close the details panel to see it.) Daily: the app names a structure; find it on the body and tap it (three tries, or "Show me"). After five structures it shows the result, which can be shared as text or as a picture.
+3. New in 1.4, Explore inside: tap "Organs" and pick the heart, eye, ear, kidney or lungs. Each has four tabs: Dig (seven levels), a guided journey, an interactive tab and a quiz. Heart rate, ECG, urine volume, breathing and pitch are illustrations only: the app does not measure anything and does not use HealthKit, the camera, the microphone or any sensor.
+4. Study: tap "Study" in the navigation bar. It shows the streak, cards due, quick "Find it" rounds by system, your own study sets and 26 ready-made sets. Open a ready-made set and tap "Find them on the body" or "Review as flashcards".
 5. Tap a muscle (for example the shoulder muscles) to see its muscle card: origin, insertion, nerve, blood supply and action, with pins on the model. "Add to set" saves it to a study set; sets can be reviewed as flashcards, shared as a plain text message and imported from that message. Everything is stored only on the device.
 6. Open a structure such as the skull (search, top right) and tap Explode in its details panel.
 7. Settings (gear, top right): the app is available in 12 languages; the language can be changed there.
@@ -15,4 +15,4 @@ The app may show Apple's standard rating prompt after a completed challenge or r
 
 Settings → "Show intimate anatomy" is off by default. When it is on, the untextured anatomical model shows external genitalia for educational completeness. It is never shown unless the user turns it on.
 
-The 3D data comes from BodyParts3D (CC BY 4.0); attributions are in Settings → Credits & Licenses.
+The 3D data comes from BodyParts3D, the Human Reference Atlas and the Human Bony Labyrinth data set (all CC BY 4.0); attributions are in Settings → Credits & Licenses.

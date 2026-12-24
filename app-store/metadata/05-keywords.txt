@@ -1,1 +1,1 @@
-anatomy,skeleton,muscles,organs,bones,brain,heart,nerves,medical,nursing,quiz,flashcards,exam,daily
+skeleton,muscle,organs,bones,brain,heart,eye,lungs,kidney,nerves,medical,nursing,quiz,flashcard,exam

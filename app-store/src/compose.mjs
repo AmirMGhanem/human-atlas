@@ -12,7 +12,7 @@ const rl=name=>`renders/${process.argv[2]&&process.argv[2]!=='en'?process.argv[2
 // Order matters: the first three show in search results.
 const LANG=process.argv[2]??'en';
 const CAP=JSON.parse(fs.readFileSync(here(`captions/${LANG}.json`),'utf8')).panels;
-const SHOT={'01-hero':null,'02-heart':'room','03-daily':'daily','04-card':'card','05-home':'home','06-review':'review','07-explode':'explode','08-layers':'layers','09-languages':'languages','10-offline':'vessels'};
+const SHOT={'01-hero':null,'02-organs':'organs','03-heart':'room','04-eye':'eye','05-lungs':'sacs','06-daily':'daily','07-card':'card','08-study':'home','09-explode':'explode','10-offline':'vessels'};
 const PANELS=Object.entries(SHOT).map(([id,shot])=>({id,...(shot?{shot}:{}),...CAP[id]}));
 const DIR=LANG==='en'?'':`${LANG}/`;
 

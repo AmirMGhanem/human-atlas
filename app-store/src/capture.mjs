@@ -10,15 +10,22 @@ async function closePanel(p){if(await p.$eval('.lp-toggle',el=>el.getAttribute('
 async function openPanel(p){
  if(await p.$eval('.lp-toggle',el=>el.getAttribute('aria-expanded'))!=='true'){await p.click('.lp-toggle');await settle(p,400);}
 }
+async function room(p,id,level){
+ if(!pad)await p.addStyleTag({content:'.hr-top{top:62px!important}.hr-rail{top:126px!important}'});
+ await store(p,(m,id)=>m.useAtlas.getState().openRoom(id),id);await p.waitForSelector('.hr.is-ready',{timeout:30000});await settle(p,1500);
+ await p.evaluate(i=>document.querySelectorAll('.hr-tick')[i].click(),level);await settle(p,1500);
+}
 const shots={
  heart:{run:p=>select(p,'FMA7088')},
- // Inside the heart: cut open, blood moving (1.4).
- room:{run:async p=>{
-  if(!pad)await p.addStyleTag({content:'.hr-top{top:62px!important}.hr-rail{top:126px!important}'});
-  await store(p,m=>m.useAtlas.getState().openRoom('heart'));await p.waitForSelector('.hr.is-ready',{timeout:30000});await settle(p,1500);
-  await p.evaluate(()=>document.querySelectorAll('.hr-tick')[2].click());await settle(p,1500);
-  await p.evaluate(()=>window.__heart.setBlood(true));await settle(p,3500);
+ // The organ rooms (1.4): the section's home, the heart cut open with blood moving, light crossing the eye, the air sacs.
+ organs:{run:async p=>{
+  await p.evaluate(()=>{const S=window.__store;S.getState().setSetting('roomsSeen',true);});
+  if(!pad)await p.addStyleTag({content:'.rh-scroll{padding-top:74px!important}'});
+  await store(p,m=>m.useAtlas.getState().openRoom('home'));await p.waitForSelector('.rh-img');await settle(p,1200);
  }},
+ room:{run:async p=>{await room(p,'heart',2);await p.evaluate(()=>window.__heart.setFlow(true));await settle(p,3500);}},
+ eye:{run:async p=>{await room(p,'eye',3);await p.evaluate(()=>document.querySelectorAll('.hr-tab')[2].click());await settle(p,3000);}},
+ sacs:{run:async p=>{await room(p,'lungs',4);await settle(p,2500);}},
  brain:{run:p=>select(p,'FMA50801')},
  layers:{run:async p=>{
   await store(p,m=>{const s=m.useAtlas.getState();s.showAllLayers();s.toggleLayer('muscles');});
