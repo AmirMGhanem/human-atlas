@@ -1,5 +1,5 @@
 import {useEffect, useState} from 'react';
-import {Eye, Glasses, Sun, SunMedium} from 'lucide-react';
+import {Eye, Glasses, Sun} from 'lucide-react';
 import {useT, type Key} from '../../i18n';
 import {haptic} from '../../ui/haptics';
 import {OrganStage} from '../stage';
@@ -48,5 +48,5 @@ export const EYE:RoomDef={
  journey:['cornea','iris','lens','vitreous','macula','cones','ganglion','optic-nerve'],stepLevel:{6:'layers',7:'layers'},
  quiz:QUIZ,quizLevel:{cones:'layers',bipolar:'layers',ganglion:'layers'},tapQuiz:true,
  behind:{journey:'inside',play:'inside',quiz:'inside'},
- Play:See,icons:{journey:Sun,play:SunMedium,badge:Eye},
+ Play:See,icons:{journey:Sun,play:Glasses,badge:Eye},
 };

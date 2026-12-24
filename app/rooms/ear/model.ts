@@ -40,7 +40,7 @@ vec3 move(vec3 p,float k){
  if(k<2.5){vec2 d=p.xy-vec2(${AXIS[0]},${AXIS[1]});float c=cos(uBones),s=sin(uBones);return vec3(${AXIS[0]}+d.x*c-d.y*s,${AXIS[1]}+d.x*s+d.y*c,p.z);}
  return p+vec3(uStapes,0.,0.);
 }`},
- effects:api=>[vibration(api),soundRings(api),place(api),signals(api)],
+ effects:api=>[vibration(api),soundRings(api),place(api),signals(api),darkness(api)],
 };
 
 // ---------- pitch ----------
@@ -147,4 +147,12 @@ function signals(api:StageApi):Effect{
    const w=i<count?smooth(0,.12,s)*(1-smooth(.9,1,s))*on:0;m.makeScale(w,w,w).setPosition(p.x,p.y+Math.cos(a)*r,p.z+Math.sin(a)*r);dots.setMatrixAt(i,m);}
   dots.instanceMatrix.needsUpdate=true;
  }};
+}
+
+/** From outside, the canal simply goes dark: a plug a little way in, so nothing shows through. */
+function darkness(api:StageApi):Effect{
+ const b=api.data.bore as number[][],n=b.length,at=(i:number)=>new T.Vector3(b[i][0],b[i][1],b[i][2]);
+ const i=Math.round((n-1)*.45),p=at(i),m=new T.Mesh(new T.CircleGeometry(b[i][3]*1.7,40),new T.MeshBasicMaterial({color:'#1a0d0c',side:T.DoubleSide}));
+ m.position.copy(p);m.lookAt(p.clone().add(at(n-1).sub(at(0))));m.userData.id='canal';api.world.add(m);
+ return {update(f){m.visible=f.level==='outer';}};
 }
