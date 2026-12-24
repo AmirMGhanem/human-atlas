@@ -20,7 +20,7 @@ export const DATA_SOURCES:DataSource[]=[
   license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',
   url:'https://dbarchive.biosciencedbc.jp/en/bodyparts3d/',
   usedFor:'Male model geometry, English names and the IS-A / PART-OF hierarchy. Mitsuhashi et al. (2009), Nucleic Acids Research, doi:10.1093/nar/gkn613.',
-  changes:'Converted to meters / Y-up; simplified with meshoptimizer (0.2% error per structure, plus a lighter motion level of detail); merged into one mesh per system with a per-vertex structure index; quantized and compressed. Display systems and colors curated for this app.',
+  changes:'Converted to meters / Y-up; simplified with meshoptimizer (0.2% error per structure, plus a lighter motion level of detail); merged into one mesh per system with a per-vertex structure index; quantized and compressed. Display systems and colors curated for this app. In the heart room the heart is split into tappable parts and animated; its wiring, wall layers and cells are drawn for this app.',
  },
  {
   id:'wikidata',title:'Wikidata',

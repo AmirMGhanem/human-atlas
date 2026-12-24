@@ -49,6 +49,8 @@ export interface Settings {
  tipsSeen:boolean;
  /** The study sets sheet was opened once; until then its button carries a "new" dot. */
  studySeen:boolean;
+ /** The heart room was opened once; until then its button says it's new. */
+ heartSeen:boolean;
  /** Daily challenge reminder (local notification) and its time, "HH:MM". */
  reminder:boolean;
  reminderTime:string;
@@ -56,7 +58,7 @@ export interface Settings {
  reminderAsked:boolean;
 }
 // First launch follows the device language (Info.plist declares every supported language, so WKWebView reports it).
-export const DEFAULT_SETTINGS:Settings={body:'male',showIntimate:false,showLatin:true,haptics:true,motion:'system',quality:'balanced',language:deviceLanguage(),tipsSeen:false,studySeen:false,reminder:false,reminderTime:'19:00',reminderAsked:false};
+export const DEFAULT_SETTINGS:Settings={body:'male',showIntimate:false,showLatin:true,haptics:true,motion:'system',quality:'balanced',language:deviceLanguage(),tipsSeen:false,studySeen:false,heartSeen:false,reminder:false,reminderTime:'19:00',reminderAsked:false};
 
 /** Selected concept plus the hierarchy path it was reached by (root 'body' → concept). */
 export interface Selection {concept:string;path:string[]}
@@ -162,13 +164,17 @@ interface State {
  resetSettings:()=>void;
  /** Which full-screen sheet is open over the viewer, if any. */
  sheet:Sheet|null;
+ /** An organ room is open: a full-screen world of its own over the body. */
+ room:'heart'|null;
+ openRoom:(room:'heart'|null)=>void;
  openSheet:(sheet:Sheet|null)=>void;
 }
 
 export const useAtlas=create<State>()(persist((set,get)=>({
- index:null,names:null,cards:null,study:null,game:null,adding:null,showingSet:null,review:null,layers:{...DEFAULT_LAYERS},isolated:null,selection:null,insets:{right:0,bottom:0,left:0},frameNonce:0,resetNonce:0,explode:null,
+ index:null,room:null,names:null,cards:null,study:null,game:null,adding:null,showingSet:null,review:null,layers:{...DEFAULT_LAYERS},isolated:null,selection:null,insets:{right:0,bottom:0,left:0},frameNonce:0,resetNonce:0,explode:null,
 
  setIndex:index=>set({index}),
+ openRoom:room=>set(s=>({room,sheet:null,settings:room?{...s.settings,heartSeen:true}:s.settings})),
  setCards:cards=>set({cards}),
  setNames:names=>set({names}),
  setAdding:adding=>set({adding}),
@@ -190,7 +196,7 @@ export const useAtlas=create<State>()(persist((set,get)=>({
   if(!queue.length)return;get().explodeEnd();
   const done=answers.length>=queue.length;
   set(s=>({game:{mode,day,source,queue,at:Math.min(answers.length,queue.length-1),answers,from:answers.length,tries:done?0:Math.max(0,Math.min(MAX_TRIES-1,tries)),phase:done?'done':'ask',last:null,nonce:0,started:performance.now()},
-   review:null,sheet:null,showingSet:null,selection:null,adding:null,resetNonce:s.resetNonce+1}));
+   room:null,review:null,sheet:null,showingSet:null,selection:null,adding:null,resetNonce:s.resetNonce+1}));
  },
  gameTap:part=>{
   const g=get().game,ix=judgeOf(get().index);if(!g||!ix||g.phase!=='ask')return null;

@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 3016",
-    "atlas": "node scripts/build-atlas.mjs && node scripts/build-cards.mjs && node scripts/validate-atlas.mjs && node scripts/build-study.mjs && node scripts/build-i18n.mjs",
+    "atlas": "node scripts/build-atlas.mjs && node scripts/build-heart.mjs && node scripts/build-cards.mjs && node scripts/validate-atlas.mjs && node scripts/build-study.mjs && node scripts/build-i18n.mjs",
     "build": "npm run atlas && npm run licenses && vite build",
     "check": "tsc --noEmit",
     "test": "vitest run",

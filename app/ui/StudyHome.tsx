@@ -14,6 +14,7 @@ import {toast} from './Toast';
 import {entitled, practiceLeft} from '../entitlements';
 import {usePro} from '../pro';
 import './pro.css';
+import HeartEntry from '../rooms/HeartEntry';
 
 const SCENES:(Scene|'mixed')[]=['mixed','muscles','bones','organs','heart','arteries','veins','nerves','joints'];
 export const CATEGORIES:SetCategory[]=['upper-limb','lower-limb','head-neck','trunk','organs','vessels-nerves'];
@@ -72,6 +73,8 @@ export function StudyToday(){
      <span className="sh-daily-cta">{doneToday?t('home.seeResults'):todays.length?t('home.resume'):<><Play size={16} aria-hidden="true"/>{t('home.play')}</>}</span>
     </button>
    )}
+
+   <HeartEntry place="card"/>
 
    {study&&(
     <section className="st-section" aria-labelledby="sh-find">

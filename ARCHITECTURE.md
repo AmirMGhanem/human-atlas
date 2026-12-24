@@ -185,6 +185,21 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
   daily challenge never counts. Without a key, on the web, or before the plans load, nothing is limited. The last
   known Pro state is cached for offline launches.
 
+## Heart room (`app/rooms/`, 1.4)
+
+- A full-screen place of its own (`store.room`, lazy-loaded `HeartRoom.tsx`), opened from the button above the dock, the study home and
+  the drawer of any heart structure. Four tabs: **Dig** (seven levels: surface, vessels, chambers, valves, wiring, wall, cells),
+  **Blood** (eight-step tour), **Beat** (45–180 bpm with ECG, sound and haptics) and **Quiz** (ten stops along the blood's route).
+- **Model**: `scripts/build-heart.mjs` → `public/atlas/male/rooms/heart.glb` (16 tappable meshes, 80k triangles, 0.5 MB) and
+  `heart.json` (chamber centres, valve openings, apex, wiring paths). The one-piece ventricular wall is split by nearest chamber.
+- **Scene** (`heartScene.ts`): its own WebGL context, disposed on leaving. All motion is one deformation field in the vertex
+  shader (squeeze, twist, base-to-apex pull, atrial kick), repeated in TypeScript for the blood cells; valve leaflets move first. The cut is the
+  four-chamber plane, applied to undeformed positions so it travels with the tissue; back faces painted flat make cut walls look solid.
+- **Timing** (`beat.ts`): pure functions of seconds-into-beat and rate, shared by motion, blood, ECG, sound and haptics.
+- **Wiring, wall block and muscle cells** (`heartMicro.ts`) are original procedural 3D, schematic by design; the room says so.
+- Progress (`progress.ts`): deepest level and best quiz score, in Preferences. Data options for further rooms: `docs/organ-rooms.md`.
+- The text was written for this app and has not yet been checked by a clinician or anatomist.
+
 ## Camera (`app/camera-rig.ts`)
 
 Replaces OrbitControls. Pose = target + yaw/pitch/distance.

@@ -10,6 +10,7 @@ import MuscleCard from './MuscleCard';
 import type {CardView} from '../study/cards';
 import {entitled} from '../entitlements';
 import './ui.css';
+import HeartEntry from '../rooms/HeartEntry';
 
 // Wide = side drawer (tablet, landscape phone). Everything else = bottom sheet.
 const WIDE_QUERY='(min-width: 768px), (min-width: 600px) and (max-height: 500px)';
@@ -195,6 +196,7 @@ export default function InfoDrawer({card}:{card:CardView|null}){
      })}
     </nav>
 
+    {primary==='cardiac'&&<HeartEntry place="drawer"/>}
     {card&&<MuscleCard view={card}/>}
 
     {explanation.text&&(

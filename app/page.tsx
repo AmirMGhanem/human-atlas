@@ -1,4 +1,4 @@
-import {useEffect,useRef,useState} from 'react';
+import {lazy,Suspense,useEffect,useRef,useState} from 'react';
 import {loadAtlas} from './atlas';
 import {buildIndex} from './atlas-index';
 import {EXPLODE_CLOSE_MS,groupOfSystem,selectionParts,useAtlas,type Quality} from './store';
@@ -29,7 +29,11 @@ import Toast from './ui/Toast';
 import ShowingSet from './ui/ShowingSet';
 import ProSheet from './ui/ProSheet';
 import {initPro} from './pro';
+import HeartEntry from './rooms/HeartEntry';
 import {initReminders} from './reminders';
+
+// Loaded when first opened: the room has its own 3D scene.
+const HeartRoom=lazy(()=>import('./rooms/HeartRoom'));
 
 // Dev stats + perf toggles stay on until the release build sets VITE_STATS=0.
 const STATS=import.meta.env.VITE_STATS!=='0';
@@ -47,7 +51,7 @@ export default function Home(){
  const host=useRef<HTMLDivElement>(null),viewer=useRef<Viewer|null>(null);
  const index=useAtlas(s=>s.index),layers=useAtlas(s=>s.layers),selection=useAtlas(s=>s.selection),insets=useAtlas(s=>s.insets);
  const cards=useAtlas(s=>s.cards),review=useAtlas(s=>s.review),showingSet=useAtlas(s=>s.showingSet);
- const game=useAtlas(s=>s.game),study=useAtlas(s=>s.study),sheet=useAtlas(s=>s.sheet);
+ const game=useAtlas(s=>s.game),study=useAtlas(s=>s.study),sheet=useAtlas(s=>s.sheet),room=useAtlas(s=>s.room);
  // Purchases and reminders start once, beside the anatomy load (both are no-ops off the device).
  useEffect(()=>{void initPro();initReminders();},[]);
  // A wrong tap in the game tints what was tapped for a moment, so the player sees what they hit.
@@ -191,7 +195,7 @@ export default function Home(){
   {index&&!review&&!game&&<InfoDrawer card={card}/>}
   {index&&!review&&!game&&<Pins/>}
   {index&&!review&&!game&&<TopBar away={away}/>}
-  {index&&!review&&!game&&!selection&&!showingSet&&!sheet&&progress===null&&settings.tipsSeen&&<Dock/>}
+  {index&&!review&&!game&&!selection&&!showingSet&&!sheet&&progress===null&&settings.tipsSeen&&!room&&<><HeartEntry place="dock"/><Dock/></>}
   {index&&<ReviewPanel/>}
   {index&&<GamePanel/>}
   <StudySheet/>
@@ -203,6 +207,7 @@ export default function Home(){
   <SettingsSheet/>
   <CreditsSheet/>
   <ProSheet/>
+  {room==='heart'&&<Suspense fallback={<div className="hr"/>}><HeartRoom reduceMotion={reduceMotion} dpr={Math.min(2,dpr)}/></Suspense>}
   {STATS&&<div className="dev-tools">
    <button onClick={()=>setSpin(s=>!s)}>{spin?'Stop':'Spin'}</button>
    <button onClick={()=>setDpr(d=>DPRS[(DPRS.indexOf(d)+1)%DPRS.length])}>DPR {dpr}</button>

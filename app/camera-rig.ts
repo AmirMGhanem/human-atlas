@@ -10,7 +10,7 @@ import * as T from 'three';
 
 export interface Pose {target:T.Vector3;yaw:number;pitch:number;distance:number}
 export interface RigEvents {onTap:(x:number,y:number)=>void;onDoubleTap:()=>void;onTwoFingerDoubleTap:()=>void}
-export interface Insets {left:number;right:number;bottom:number}
+export interface Insets {left:number;right:number;bottom:number;top?:number}
 
 const TAP_MOVE=10,TAP_MS=320,DOUBLE_MS=320,DOUBLE_PX=30;
 const PITCH=[-1.45,1.45] as const,RUBBER=.3,SPRING=14,FRICTION=6.5;
@@ -54,7 +54,7 @@ export class CameraRig {
  /** Pose that fits a box in the area left free by UI insets, keeping the current viewing direction. */
  fit(box:T.Box3,yaw=this.pose.yaw,pitch=this.pose.pitch,margin=1.55):Pose{
   const sphere=box.getBoundingSphere(new T.Sphere()),tanV=Math.tan(T.MathUtils.degToRad(this.camera.fov/2));
-  const fw=Math.max(80,this.width-this.insets.left-this.insets.right),fh=Math.max(80,this.height-this.insets.bottom);
+  const fw=Math.max(80,this.width-this.insets.left-this.insets.right),fh=Math.max(80,this.height-this.insets.bottom-(this.insets.top??0));
   const tan=Math.min(tanV*fh/this.height,tanV*this.camera.aspect*fw/this.width);
   return {target:sphere.center.clone(),yaw,pitch,distance:T.MathUtils.clamp(sphere.radius/tan*margin,this.minDistance,this.maxDistance)};
  }
@@ -62,7 +62,7 @@ export class CameraRig {
   *  screen instead of being sized for its diagonal. */
  fitUpright(box:T.Box3,yaw:number,pitch:number,margin:number):Pose{
   const size=box.getSize(new T.Vector3()),tanV=Math.tan(T.MathUtils.degToRad(this.camera.fov/2));
-  const fw=Math.max(80,this.width-this.insets.left-this.insets.right),fh=Math.max(80,this.height-this.insets.bottom);
+  const fw=Math.max(80,this.width-this.insets.left-this.insets.right),fh=Math.max(80,this.height-this.insets.bottom-(this.insets.top??0));
   const tanH=tanV*fh/this.height,tanW=tanV*this.camera.aspect*fw/this.width,depth=Math.max(size.x,size.z)/2;
   const distance=Math.max(size.y/2/tanH,Math.max(size.x,size.z)/2/tanW)*margin+depth;
   return {target:box.getCenter(new T.Vector3()),yaw,pitch,distance:T.MathUtils.clamp(distance,this.minDistance,this.maxDistance)};
@@ -106,8 +106,8 @@ export class CameraRig {
   c.up.set(0,1,0);c.lookAt(p.target);
   c.near=Math.max(.002,p.distance*.02);c.far=p.distance+6;
   // Shift the projection centre into the area not covered by panels, so framed content is centred in what's visible.
-  const {left,right,bottom}=this.insets;
-  if(left||right||bottom)c.setViewOffset(this.width,this.height,(right-left)/2,bottom/2,this.width,this.height);else c.clearViewOffset();
+  const {left,right,bottom,top=0}=this.insets;
+  if(left||right||bottom||top)c.setViewOffset(this.width,this.height,(right-left)/2,(bottom-top)/2,this.width,this.height);else c.clearViewOffset();
   c.updateProjectionMatrix();c.updateMatrixWorld();
  }
 
@@ -133,8 +133,8 @@ export class CameraRig {
  private zoomAt(factor:number,x:number,y:number){
   const p=this.pose,raw=p.distance*factor;
   const over=raw<this.minDistance||raw>this.maxDistance,next=over?p.distance*(1+(factor-1)*RUBBER):raw;
-  const s=this.worldPerPixel(),{left,right,bottom}=this.insets;
-  const cx=(this.width-left-right)/2+left,cy=(this.height-bottom)/2;
+  const s=this.worldPerPixel(),{left,right,bottom,top=0}=this.insets;
+  const cx=(this.width-left-right)/2+left,cy=(this.height-bottom+top)/2;
   const rightV=new T.Vector3().setFromMatrixColumn(this.camera.matrixWorld,0),upV=new T.Vector3().setFromMatrixColumn(this.camera.matrixWorld,1);
   const offset=rightV.multiplyScalar((x-cx)*s).addScaledVector(upV,-(y-cy)*s);
   p.target.addScaledVector(offset,1-next/p.distance);p.distance=next;this.changed=true;
