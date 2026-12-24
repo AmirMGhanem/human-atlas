@@ -21,4 +21,4 @@ Because no data is collected, there is nothing to access, export or delete on ou
 
 If this policy ever changes, the new version will be published at this address before the change takes effect.
 
-Contact: open an issue at https://github.com/AmirMGhanem/human-atlas/issues
+Contact: support@bodyexplorer.net

@@ -31,8 +31,8 @@ app-store/
 
 ## Upload order
 
-1. **Privacy policy URL.** `08-privacy-policy-url.txt` points at `main`. Until this folder is merged to `main`, use
-   `https://github.com/AmirMGhanem/human-atlas/blob/ios-app/app-store/privacy-policy.md` instead.
+1. **Privacy policy and support URLs.** Both point to the website, so bodyexplorer.net must be live first.
+   The App Review contact stays the owner's own email, not the support address.
 2. **App Information:** name, subtitle, categories, age rating (11), privacy policy URL.
 3. **App Privacy:** answer per `12-app-privacy.txt` → "Data Not Collected" (until a version sells Pro).
 4. **Pricing and Availability:** Free, all countries.
