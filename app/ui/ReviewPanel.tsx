@@ -6,7 +6,7 @@ import {AGAIN_GAP, type Grade} from '../study/leitner';
 import {cardFor, factText} from '../study/cards';
 import {useConceptName, useLanguage, useT} from '../i18n';
 import {haptic} from './haptics';
-import {maybeAskForRating} from '../rating';
+import {goodMoment} from '../rating';
 import './study.css';
 
 /** 3D flashcards: the structure lights up unnamed; Reveal shows its name (and muscle facts); the grade schedules it.
@@ -45,9 +45,9 @@ export default function ReviewPanel(){
   document.addEventListener('keydown',onKey);return ()=>document.removeEventListener('keydown',onKey);
  },[review,endReview]);
 
- // Finishing a real session (not a handful of cards) is a good moment to ask for a rating; rating.ts decides.
+ // Finishing a real session (not a handful of cards) went well; rating.ts may ask for a rating after it is closed.
  const finishedSession=!!review&&!review.queue.length&&review.total>=8;
- useEffect(()=>{if(finishedSession)maybeAskForRating('review');},[finishedSession]);
+ useEffect(()=>{if(finishedSession)goodMoment();},[finishedSession]);
 
  if(!review||!index)return null;
  const current=review.queue[0];

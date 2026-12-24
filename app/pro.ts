@@ -103,7 +103,3 @@ export async function restore():Promise<boolean|null>{
  catch{return null;}
  finally{usePro.setState({busy:null});}
 }
-
-export const MANAGE_URL='https://apps.apple.com/account/subscriptions';
-export const TERMS_URL='https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
-export const PRIVACY_URL='https://github.com/AmirMGhanem/human-atlas/blob/main/app-store/privacy-policy.md';

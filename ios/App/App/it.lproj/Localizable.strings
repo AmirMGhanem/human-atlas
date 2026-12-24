@@ -1,0 +1,19 @@
+/* Siri and Shortcuts actions (AppActions.swift). Mode and organ names match app/locales. */
+"Daily challenge" = "Sfida giornaliera";
+"Rush" = "Sprint";
+"Survival" = "Survival";
+"Find it" = "Trovalo!";
+"Name it" = "Che cos’è?";
+"Heart" = "Cuore";
+"Eye" = "Occhio";
+"Ear" = "Orecchio";
+"Kidney" = "Rene";
+"Lungs" = "Polmoni";
+"Opens today’s five structures." = "Apre le cinque strutture di oggi.";
+"Game" = "Gioco";
+"Play a game" = "Fai una partita";
+"Starts an anatomy game on the 3D body." = "Avvia un gioco di anatomia sul corpo in 3D.";
+"Organ" = "Organo";
+"Explore an organ" = "Esplora un organo";
+"Goes inside an organ, down to its cells." = "Entra in un organo, fino alle sue cellule.";
+"Which organ?" = "Quale organo?";

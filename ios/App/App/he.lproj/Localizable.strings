@@ -1,0 +1,19 @@
+/* Siri and Shortcuts actions (AppActions.swift). Mode and organ names match app/locales. */
+"Daily challenge" = "אתגר יומי";
+"Rush" = "נגד השעון";
+"Survival" = "הישרדות";
+"Find it" = "איפה זה?";
+"Name it" = "מה זה?";
+"Heart" = "הלב";
+"Eye" = "העין";
+"Ear" = "האוזן";
+"Kidney" = "הכליה";
+"Lungs" = "הריאות";
+"Opens today’s five structures." = "פותח את חמשת המבנים של היום.";
+"Game" = "משחק";
+"Play a game" = "לשחק משחק";
+"Starts an anatomy game on the 3D body." = "מתחיל משחק אנטומיה על הגוף בתלת ממד.";
+"Organ" = "איבר";
+"Explore an organ" = "לחקור איבר";
+"Goes inside an organ, down to its cells." = "נכנס לתוך איבר, עד לתאים שלו.";
+"Which organ?" = "איזה איבר?";

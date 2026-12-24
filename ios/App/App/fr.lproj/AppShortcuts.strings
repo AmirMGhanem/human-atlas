@@ -1,0 +1,7 @@
+/* What people can say to Siri. Every sentence needs ${applicationName}. */
+"Start the daily challenge in ${applicationName}" = "Commence le défi du jour dans ${applicationName}";
+"Play today’s challenge in ${applicationName}" = "Joue au défi d’aujourd’hui dans ${applicationName}";
+"Play a game in ${applicationName}" = "Joue une partie dans ${applicationName}";
+"Play ${game} in ${applicationName}" = "Joue à ${game} dans ${applicationName}";
+"Explore an organ in ${applicationName}" = "Explore un organe dans ${applicationName}";
+"Explore ${organ} in ${applicationName}" = "Explore ${organ} dans ${applicationName}";

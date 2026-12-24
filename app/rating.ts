@@ -1,9 +1,12 @@
 import {Capacitor, registerPlugin} from '@capacitor/core';
+import {useAtlas} from './store';
 import {useStudy} from './study/sets';
 import {today} from './study/leitner';
 
-// Asks for an App Store rating at a good moment only: after a strong game round or a review session, never in the first
-// three days of studying, at most once every 120 days. iOS applies its own limit on top and may show nothing.
+// Asks for an App Store rating, following Apple's advice: after something went well, at a pause, never in the middle of
+// a task and never as the answer to a button. So a good result is only remembered (goodMoment); the question comes once
+// the player has left the results by themselves and nothing else is open. Never in the first three days, only after three
+// days of use, at most once every 120 days. iOS applies its own limit on top (three times a year) and may show nothing.
 
 const Rating=registerPlugin<{request:()=>Promise<void>}>('Rating');
 const MIN_DAYS_IN=3,GAP_DAYS=120,MIN_STUDY_DAYS=3;
@@ -15,9 +18,35 @@ export function ratingAllowed(st=useStudy.getState(),day=today()):boolean{
  return last===undefined||day-last>=GAP_DAYS;
 }
 
-export function maybeAskForRating(_why:'game'|'review'){
- if(!Capacitor.isNativePlatform()||!ratingAllowed())return;
- useStudy.getState().noteRatingAsked(today());
- // A short pause so the prompt doesn't land on top of the tap that finished the round.
- setTimeout(()=>{Rating.request().catch(()=>{});},1200);
+/** A result worth remembering: three stars, a beaten record, or a new badge on a round that went at least fairly well. */
+export const isGoodRound=(o:{stars:number;isBest:boolean;previous:number|null;badges:readonly unknown[]},right:number)=>
+ right>=3&&(o.stars>=3||o.stars>=1&&(o.isBest&&o.previous!==null||o.badges.length>0));
+
+/** The screen has to be this quiet for this long. */
+const QUIET_MS=1800;
+/** Later than this the good result is forgotten: the question would come out of nowhere. */
+const FRESH_MS=5*60_000;
+
+type Screen=Pick<ReturnType<typeof useAtlas.getState>,'game'|'review'|'sheet'|'adding'|'room'|'play'|'selection'>;
+/** Home of Play or Study, or the body itself, with nothing going on. */
+export const isPause=(s:Screen)=>!s.game&&!s.review&&!s.adding&&!s.room&&!s.selection&&(s.sheet===null||s.sheet==='study')&&(s.play===null||typeof s.play==='string');
+
+let stop:(()=>void)|null=null;
+/** Call when a round or a review ended well. Asks at the next pause, if asking is allowed at all. */
+export function goodMoment(){
+ if(!Capacitor.isNativePlatform()||stop||!ratingAllowed())return;
+ const until=Date.now()+FRESH_MS;let timer:ReturnType<typeof setTimeout>|undefined;
+ const end=()=>{clearTimeout(timer);off();stop=null;};
+ const ask=()=>{
+  if(Date.now()>until){end();return;}
+  if(!isPause(useAtlas.getState())||document.hidden)return;
+  end();
+  // Only a question that was really put counts towards the 120 days.
+  useStudy.getState().noteRatingAsked(today());
+  Rating.request().catch(()=>{});
+ };
+ // Every change on screen starts the wait again; leaving the pause (a new round) cancels it until the next one.
+ const look=()=>{clearTimeout(timer);if(isPause(useAtlas.getState()))timer=setTimeout(ask,QUIET_MS);};
+ const off=useAtlas.subscribe(look);
+ stop=end;
 }

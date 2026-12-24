@@ -25,15 +25,19 @@ const sharedPrefix=(paths:string[][])=>{
  return paths[0].slice(0,n);
 };
 
+/** A hierarchy path that contains the concept, so the breadcrumb and "Part of" make sense. A grouping concept that is on
+ *  no part's path (e.g. "skull") hangs below the deepest ancestor all its parts share. */
+export function pathTo(index:AtlasIndex,c:AtlasConcept):string[]{
+ const paths=c.parts.map(i=>index.atlas.parts[i].path),via=paths.find(p=>p.includes(c.id));
+ return via?via.slice(0,via.indexOf(c.id)+1):[...sharedPrefix(paths),c.id];
+}
+
 export function buildSearch(index:AtlasIndex,cards?:CardIndex|null,names?:Map<string,string>|null,lang:Language='en'):SearchIndex{
  const parts=index.atlas.parts,entries:Entry[]=[];
  for(const c of index.atlas.concepts){
   // Whole systems are the layer panel's job; listing them here would also duplicate names ("Heart" the system and the organ).
   if(c.id==='body'||c.id.startsWith('system:')||!c.parts.length)continue;
-  // Reach the concept through a hierarchy path that contains it, so the breadcrumb and "Part of" make sense. A grouping
-  // concept that is on no part's path (e.g. "skull") hangs below the deepest ancestor all its parts share.
-  const via=c.parts.map(i=>parts[i].path).find(p=>p.includes(c.id));
-  const path=via?via.slice(0,via.indexOf(c.id)+1):[...sharedPrefix(c.parts.map(i=>parts[i].path)),c.id];
+  const path=pathTo(index,c);
   const keys=[c.name,names?.get(c.id),c.latin].filter((k):k is string=>!!k).map(norm);
   entries.push({concept:c,keys,path,intimate:c.parts.every(i=>parts[i].intimate==='hide')});
  }

@@ -4,7 +4,7 @@ import {useAtlas, type Game} from '../store';
 import {useStudy} from '../study/sets';
 import {dailyNumber, found, MAX_TRIES, type Answer} from '../study/game';
 import {useConceptName, useLanguage, useT} from '../i18n';
-import {maybeAskForRating} from '../rating';
+import {goodMoment, isGoodRound} from '../rating';
 import {haptic} from '../ui/haptics';
 import {HEARTS, multiplier} from './engine';
 import {usePlay, type Outcome} from './progress';
@@ -38,8 +38,8 @@ export default function Round(){
   if(g.from>=g.queue.length){setOutcome({rid:g.rid,o:null});return;}
   const o=usePlay.getState().finish({mode:g.mode,setup:g.setup,answers:g.answers,total:g.queue.length,score:g.score,bestCombo:g.bestCombo,complete:g.answers.length>=g.queue.length});
   setOutcome({rid:g.rid,o});void syncScores();
-  // A good round is a good moment to ask for a rating (rating.ts decides whether it's allowed at all).
-  if(o.stars>=2&&found(g.answers)>=3)maybeAskForRating('game');
+  // rating.ts may ask for a rating later, once the player has left the results.
+  if(isGoodRound(o,found(g.answers)))goodMoment();
  },[done,rid]);
  const on=!!game;
  useEffect(()=>on?()=>restSound():undefined,[on]);

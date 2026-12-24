@@ -6,7 +6,7 @@ import {today} from './study/leitner';
 import {DAILY_COUNT, dailyNumber} from './study/game';
 import {streakOf} from './study/streak';
 import {translate} from './i18n';
-import {startDaily} from './play/start';
+import {openTarget} from './open';
 
 // The daily challenge reminder: local notifications the phone schedules itself (no server, nothing leaves the device).
 // Two weeks are scheduled ahead and rebuilt whenever something changes (launch, coming back to the app, finishing the
@@ -108,11 +108,7 @@ export function initReminders(){
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)void syncReminders();});
  void LocalNotifications.addListener('localNotificationActionPerformed',e=>{
   if((e.notification.extra as {kind?:string}|undefined)?.kind!=='daily')return;
-  // The app may still be loading the model: start the round once the game data is there.
-  const go=()=>{const s=useAtlas.getState();if(s.study&&useStudy.getState().hydrated&&!s.game){s.openSheet(null);startDaily();return true;}return false;};
-  if(go())return;
-  const stop=useAtlas.subscribe(()=>{if(go())stop();});
-  setTimeout(stop,60_000);
+  openTarget('daily');
  });
  void syncReminders();
 }

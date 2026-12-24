@@ -20,7 +20,8 @@ import Round from './play/Round';
 import PlaySection from './play/PlayHome';
 import {usePlay} from './play/progress';
 import {initGameCenter} from './play/gamecenter';
-import {openActivity} from './play/start';
+import {openTarget} from './open';
+import {initSpotlight} from './spotlight';
 import NavBar from './ui/NavBar';
 import {cardFor, loadCards} from './study/cards';
 import {useStudy} from './study/sets';
@@ -55,8 +56,8 @@ export default function Home(){
  const index=useAtlas(s=>s.index),layers=useAtlas(s=>s.layers),selection=useAtlas(s=>s.selection),insets=useAtlas(s=>s.insets);
  const cards=useAtlas(s=>s.cards),review=useAtlas(s=>s.review),showingSet=useAtlas(s=>s.showingSet);
  const game=useAtlas(s=>s.game),study=useAtlas(s=>s.study),sheet=useAtlas(s=>s.sheet),room=useAtlas(s=>s.room),play=useAtlas(s=>s.play),studyAt=useAtlas(s=>s.studyAt);
- // Purchases and reminders start once, beside the anatomy load (both are no-ops off the device).
- useEffect(()=>{void initPro();initReminders();initGameCenter(openActivity);},[]);
+ // Purchases, reminders, Game Center and iPhone search start once, beside the anatomy load (all no-ops off the device).
+ useEffect(()=>{void initPro();initReminders();initGameCenter(openTarget);initSpotlight();},[]);
  // A wrong tap in the game tints what was tapped for a moment, so the player sees what they hit.
  const [flash,setFlash]=useState<number[]|null>(null);
  const shownSetConcepts=useStudy(s=>showingSet?s.sets.find(x=>x.id===showingSet)?.items.map(i=>i.concept).join(' ')??'':'');

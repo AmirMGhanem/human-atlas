@@ -1,0 +1,298 @@
+{
+ "date": "2026-12-24",
+ "note": "Places in the first 200 results of the iTunes Search API before 1.5 and 1.6 text went live. null = not in the results.",
+ "ranks": {
+  "us": {
+   "anatomy": {
+    "rank": null,
+    "of": 179
+   },
+   "3d anatomy": {
+    "rank": 54,
+    "of": 174
+   },
+   "human anatomy": {
+    "rank": 30,
+    "of": 174
+   },
+   "anatomy atlas": {
+    "rank": 112,
+    "of": 167
+   },
+   "anatomy quiz": {
+    "rank": null,
+    "of": 173
+   },
+   "anatomy game": {
+    "rank": null,
+    "of": 153
+   },
+   "body explorer": {
+    "rank": 1,
+    "of": 149
+   },
+   "human body": {
+    "rank": null,
+    "of": 158
+   },
+   "muscles anatomy": {
+    "rank": 69,
+    "of": 169
+   },
+   "learn anatomy": {
+    "rank": null,
+    "of": 172
+   },
+   "skeleton": {
+    "rank": null,
+    "of": 170
+   },
+   "anatomy flashcards": {
+    "rank": 90,
+    "of": 174
+   },
+   "organs": {
+    "rank": null,
+    "of": 179
+   },
+   "bones quiz": {
+    "rank": null,
+    "of": 163
+   },
+   "medical student": {
+    "rank": null,
+    "of": 172
+   },
+   "anatomy offline": {
+    "rank": 3,
+    "of": 186
+   },
+   "anatomy free": {
+    "rank": null,
+    "of": 195
+   },
+   "human body 3d": {
+    "rank": 53,
+    "of": 164
+   },
+   "muscle anatomy": {
+    "rank": null,
+    "of": 164
+   },
+   "heart anatomy": {
+    "rank": null,
+    "of": 170
+   }
+  },
+  "de": {
+   "anatomie": {
+    "rank": null,
+    "of": 164
+   },
+   "anatomie 3d": {
+    "rank": 160,
+    "of": 167
+   },
+   "anatomie quiz": {
+    "rank": null,
+    "of": 174
+   },
+   "muskeln lernen": {
+    "rank": null,
+    "of": 159
+   },
+   "anatomie lernen": {
+    "rank": null,
+    "of": 163
+   }
+  },
+  "es": {
+   "anatomia": {
+    "rank": null,
+    "of": 164
+   },
+   "anatomia 3d": {
+    "rank": 90,
+    "of": 139
+   },
+   "cuerpo humano": {
+    "rank": 86,
+    "of": 94
+   },
+   "musculos": {
+    "rank": null,
+    "of": 176
+   }
+  },
+  "fr": {
+   "anatomie": {
+    "rank": 158,
+    "of": 163
+   },
+   "anatomie 3d": {
+    "rank": null,
+    "of": 160
+   },
+   "corps humain": {
+    "rank": 106,
+    "of": 114
+   }
+  },
+  "br": {
+   "anatomia": {
+    "rank": 156,
+    "of": 160
+   },
+   "anatomia 3d": {
+    "rank": 48,
+    "of": 141
+   },
+   "corpo humano": {
+    "rank": 117,
+    "of": 141
+   }
+  },
+  "tr": {
+   "anatomi": {
+    "rank": null,
+    "of": 168
+   },
+   "insan vücudu": {
+    "rank": null,
+    "of": 190
+   }
+  },
+  "il": {
+   "אנטומיה": {
+    "rank": 23,
+    "of": 184
+   },
+   "anatomy": {
+    "rank": 41,
+    "of": 186
+   }
+  },
+  "sa": {
+   "تشريح": {
+    "rank": 30,
+    "of": 149
+   },
+   "جسم الانسان": {
+    "rank": null,
+    "of": 187
+   }
+  },
+  "jp": {
+   "解剖学": {
+    "rank": 74,
+    "of": 141
+   },
+   "人体": {
+    "rank": null,
+    "of": 147
+   }
+  },
+  "it": {
+   "anatomia": {
+    "rank": null,
+    "of": 156
+   },
+   "corpo umano": {
+    "rank": 73,
+    "of": 85
+   }
+  },
+  "ru": {
+   "анатомия": {
+    "rank": 89,
+    "of": 138
+   },
+   "анатомия человека": {
+    "rank": 66,
+    "of": 78
+   }
+  },
+  "cn": {
+   "解剖": {
+    "rank": 26,
+    "of": 121
+   },
+   "人体": {
+    "rank": 30,
+    "of": 123
+   }
+  }
+ },
+ "text_1_5": {
+  "en-US": {
+   "name": "Body Explorer: 3D Anatomy",
+   "subtitle": "Human anatomy atlas, offline",
+   "keywords": "skeleton,muscle,organs,bones,brain,heart,eye,lungs,kidney,nerves,medical,nursing,quiz,flashcard,exam"
+  },
+  "es-ES": {
+   "name": "Body Explorer: Anatomía 3D",
+   "subtitle": "Atlas de anatomía humana",
+   "keywords": "corazón,ojo,oído,pulmón,riñón,músculo,hueso,esqueleto,cuerpo,órgano,cerebro,nervio,medicina,examen"
+  },
+  "es-MX": {
+   "name": "Body Explorer: Anatomía 3D",
+   "subtitle": "Atlas de anatomía humana",
+   "keywords": "corazón,ojo,oído,pulmón,riñón,músculo,hueso,esqueleto,cuerpo,órgano,cerebro,nervio,medicina,examen"
+  },
+  "pt-BR": {
+   "name": "Body Explorer: Anatomia 3D",
+   "subtitle": "Atlas do corpo humano offline",
+   "keywords": "coração,olho,ouvido,pulmão,rim,músculo,osso,esqueleto,órgão,cérebro,nervo,medicina,enfermagem,quiz"
+  },
+  "fr-FR": {
+   "name": "Body Explorer : Anatomie 3D",
+   "subtitle": "Atlas du corps humain et quiz",
+   "keywords": "coeur,oeil,poumon,rein,oreille,squelette,muscle,os,organe,cerveau,nerf,médecine,infirmier,ifsi,kiné"
+  },
+  "fr-CA": {
+   "name": "Body Explorer : Anatomie 3D",
+   "subtitle": "Atlas du corps humain et quiz",
+   "keywords": "coeur,oeil,poumon,rein,oreille,squelette,muscle,os,organe,cerveau,nerf,médecine,infirmier,ifsi,kiné"
+  },
+  "de-DE": {
+   "name": "Body Explorer: 3D-Anatomie",
+   "subtitle": "Anatomie lernen mit 3D-Atlas",
+   "keywords": "herz,auge,lunge,niere,ohr,körper,skelett,muskel,knochen,organ,medizin,physikum,gehirn,nerv,pflege"
+  },
+  "it": {
+   "name": "Body Explorer: Anatomia 3D",
+   "subtitle": "Atlante di anatomia umana",
+   "keywords": "cuore,occhio,polmoni,rene,orecchio,corpo,scheletro,muscoli,organi,cervello,nervi,medicina,quiz,esame"
+  },
+  "ru": {
+   "name": "Body Explorer: 3D-анатомия",
+   "subtitle": "Атлас анатомии человека офлайн",
+   "keywords": "сердце,глаз,лёгкие,почки,ухо,скелет,мышца,кость,тело,орган,мозг,нерв,череп,медицина,экзамен,тест"
+  },
+  "tr": {
+   "name": "Body Explorer: 3B Anatomi",
+   "subtitle": "Çevrimdışı insan vücudu atlası",
+   "keywords": "kalp,göz,kulak,akciğer,böbrek,iskelet,kas,kemik,organ,beyin,sinir,tıp,hemşirelik,tus,sınav,latince"
+  },
+  "ar-SA": {
+   "name": "Body Explorer: تشريح 3D",
+   "subtitle": "أطلس تشريح جسم الإنسان",
+   "keywords": "قلب,عين,رئة,كلية,أذن,عضلات,عظام,هيكل,عظمي,دماغ,عصب,أعضاء,طب,تمريض,اختبار,امتحان,بطاقات,ثلاثي,الأبعاد"
+  },
+  "he": {
+   "name": "Body Explorer: אנטומיה תלת ממד",
+   "subtitle": "אטלס גוף האדם, גם בלי אינטרנט",
+   "keywords": "לב,עין,ריאות,כליה,אוזן,שלד,שריר,עצם,איבר,מוח,עצב,רפואה,סיעוד,מבחן,כרטיסיות,עורק,גולגולת,וריד,anatomy"
+  },
+  "zh-Hans": {
+   "name": "Body Explorer: 3D人体解剖",
+   "subtitle": "离线解剖图谱：骨骼、肌肉与器官",
+   "keywords": "心脏,眼睛,耳朵,肺,肾脏,大脑,神经,血管,骨头,头骨,关节,起止点,医学生,护理,护考,考研,执业医师,考试,复习,抽认卡,记忆卡,生理学,生物,细胞,康复,健身,拉丁文,模型"
+  },
+  "ja": {
+   "name": "Body Explorer: 3D解剖学",
+   "subtitle": "人体解剖図・骨と筋肉をオフラインで",
+   "keywords": "心臓,目,耳,肺,腎臓,脳,神経,血管,骨格,臓器,細胞,医学生,看護,国家試験,理学療法,作業療法,柔道整復,鍼灸,歯学,薬学,クイズ,単語カード,暗記,試験対策,勉強,起始停止,ラテン語"
+  }
+ }
+}

@@ -21,8 +21,7 @@ import {challengeFriends, loadBoard, useGameCenter} from './gamecenter';
 import {startPlay} from './start';
 import {sound, unlockSound} from './sound';
 import {compact} from './format';
-
-const APP_LINK='https://apps.apple.com/app/id6823626044';
+import {APP_LINK} from '../links';
 
 /** The end of a round: stars, score, what it earned, where it ranks, and what to look at again. */
 export default function Results({game,outcome}:{game:Game;outcome:Outcome|null}){

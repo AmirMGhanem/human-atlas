@@ -1,0 +1,7 @@
+/* What people can say to Siri. Every sentence needs ${applicationName}. */
+"Start the daily challenge in ${applicationName}" = "${applicationName}でデイリーチャレンジを始める";
+"Play today’s challenge in ${applicationName}" = "${applicationName}で今日のチャレンジをする";
+"Play a game in ${applicationName}" = "${applicationName}でゲームをする";
+"Play ${game} in ${applicationName}" = "${applicationName}で${game}をする";
+"Explore an organ in ${applicationName}" = "${applicationName}で臓器を探検する";
+"Explore ${organ} in ${applicationName}" = "${applicationName}で${organ}を探検する";

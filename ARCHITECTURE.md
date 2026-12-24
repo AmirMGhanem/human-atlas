@@ -208,6 +208,22 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
   are the Game Center achievement images).
 - Signing: the App ID has the Game Center capability; `codemagic.yaml` fetches the active profile on every build.
 
+## Being found: iPhone search, Siri, links (1.6)
+
+- `app/open.ts` opens a **target** from outside the app: `daily`, a game mode, `organ:heart`, `set:arm-muscles`,
+  `structure:FMA9611`. It waits for a cold start, the latest request wins, and a round being played is never interrupted.
+- `ios/App/App/SearchPlugin.swift` holds a request until the web app listens. Requests come from search results, Siri
+  (`AppActions.swift`), links (`bodyexplorer://organ/heart`; in-app events need them), reminders and the Games app.
+- **iPhone search** (`app/spotlight.ts`): about 1,500 entries in the app's language (organs, ready-made sets, one entry per
+  structure without left/right pairs, nothing intimate). Rebuilt only when their content changes: the version is stored
+  with the list itself (Core Spotlight client state). All on the phone.
+- **Siri and Shortcuts** need iOS 16.4. The texts are in `<language>.lproj/Localizable.strings`, the spoken sentences in
+  `AppShortcuts.strings`; `actions.test.ts` checks both against the Swift file and the app's modes and rooms.
+- **Links to our pages** are all in `app/links.ts`.
+- **Rating request** (`app/rating.ts`): a good result is remembered, and the question comes at the next pause (results or
+  flashcards closed, home of Play or Study or the body, 1.8 s without a change), never over the results.
+- Store search text, ranks and drafts: `app-store/search-1.6/`, `app-store/drafts/`.
+
 ## Organ rooms: "Explore inside" (`app/rooms/`, 1.4)
 
 - A section of its own: the **Organs** tab of the navigation bar opens its home (`Rooms.tsx`), with a card per organ and how far the

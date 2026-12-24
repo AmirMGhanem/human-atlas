@@ -76,15 +76,3 @@ export function startPlay(mode:PlayMode,setup:Setup):boolean|'limit'{
  useStudy.getState().notePractice();
  return true;
 }
-
-/** Opens what the Games app asked for, as soon as the body and the questions are loaded. A round being played goes on. */
-export function openActivity(what:'daily'|'rush'|'survival'){
- const ready=()=>{const s=useAtlas.getState();return !!(s.index&&s.study&&useStudy.getState().hydrated&&usePlay.getState().hydrated);};
- const go=(left:number)=>{
-  if(!ready()){if(left)setTimeout(()=>go(left-1),250);return;}
-  const st=useAtlas.getState();if(st.game)return;
-  // Always the setup that counts for the leaderboards and challenges.
-  if(what==='daily'?!startDaily():!startPlay(what,DEFAULT_SETUP))st.openPlay('home');
- };
- go(120);
-}

@@ -23,6 +23,8 @@ app-store/
 │   ├── 11-age-rating.txt          App Information → Age Rating questionnaire answers
 │   ├── 12-app-privacy.txt         App Privacy questionnaire answers
 │   └── 13-review-notes.txt        version page → App Review Information → Notes
+├── search-1.6/                    name, subtitle and keywords for 1.6, with reasons, ranks and scripts
+├── drafts/                        in-app events and a screenshot test, not in App Store Connect
 ├── privacy-policy.md              the page 08-privacy-policy-url.txt points to
 └── src/                           scripts that render all of the above from the running app
 ```

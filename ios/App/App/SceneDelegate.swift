@@ -13,13 +13,18 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         window?.makeKeyAndVisible()
 
         SceneDelegateProxy.shared.scene(scene, willConnectTo: session, options: connectionOptions)
+        // A search result or a link can be what launches the app.
+        connectionOptions.userActivities.forEach { OpenRequests.shared.send(searchResult: $0) }
+        connectionOptions.urlContexts.forEach { OpenRequests.shared.send(link: $0.url) }
     }
 
     func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>) {
+        if URLContexts.contains(where: { OpenRequests.shared.send(link: $0.url) }) { return }
         SceneDelegateProxy.shared.scene(scene, openURLContexts: URLContexts)
     }
 
     func scene(_ scene: UIScene, continue userActivity: NSUserActivity) {
+        if OpenRequests.shared.send(searchResult: userActivity) { return }
         SceneDelegateProxy.shared.scene(scene, continue: userActivity)
     }
 }
@@ -29,6 +34,8 @@ class AppViewController: CAPBridgeViewController {
     override open func capacitorDidLoad() {
         bridge?.registerPluginInstance(RatingPlugin())
         bridge?.registerPluginInstance(GameCenterPlugin())
+        bridge?.registerPluginInstance(SearchPlugin())
+        if #available(iOS 16.4, *) { BodyExplorerShortcuts.updateAppShortcutParameters() }
     }
 }
 

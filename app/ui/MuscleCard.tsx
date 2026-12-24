@@ -4,9 +4,9 @@ import {useAtlas} from '../store';
 import {factText, type CardView} from '../study/cards';
 import {entitled} from '../entitlements';
 import {useLanguage, useT} from '../i18n';
+import {reportCard} from '../links';
 import './study.css';
 
-const REPORT_URL='https://github.com/AmirMGhanem/human-atlas/issues/new';
 
 /** Origin, insertion, nerve, blood supply and action of the selected muscle. Origin and insertion rows fly to the
  *  attachment; matching pins mark it on the model. */
@@ -25,7 +25,7 @@ export default function MuscleCard({view}:{view:CardView}){
   {key:'artery',label:t('card.artery'),text:factText(card.artery,lang),parts:sides.flatMap(s=>s.artery)},
   {key:'action',label:t('card.action'),text:factText(card.action,lang),parts:[]},
  ];
- const report=`${REPORT_URL}?title=${encodeURIComponent(`Card: ${card.name.en}`)}&body=${encodeURIComponent(`Muscle: ${card.name.en}\nWhat is wrong:\n`)}`;
+ const report=reportCard(card.name.en);
  return (
   <section className="mc" aria-labelledby={titleId}>
    <h3 id={titleId} className="id-h">{t('card.title')}{card.group&&<span className="mc-group"> · {factText(card.group,lang)}</span>}</h3>

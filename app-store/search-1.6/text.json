@@ -1,0 +1,72 @@
+{
+ "en-US": {
+  "name": "Body Explorer: 3D Anatomy Quiz",
+  "subtitle": "Human atlas to learn & play",
+  "keywords": "game,offline,muscle,bones,skeleton,organs,heart,brain,lungs,eye,nerves,medical,nursing,flashcards"
+ },
+ "es-ES": {
+  "name": "Body Explorer: Anatomía 3D",
+  "subtitle": "Atlas del cuerpo humano y quiz",
+  "keywords": "juego,aprender,humana,músculos,huesos,esqueleto,órganos,corazón,cerebro,riñón,medicina,enfermería"
+ },
+ "es-MX": {
+  "name": "Body Explorer: Anatomía 3D",
+  "subtitle": "Atlas del cuerpo humano y quiz",
+  "keywords": "juego,aprender,músculos,huesos,esqueleto,órganos,medicina,anatomy,physiology,skull,spine,joints"
+ },
+ "pt-BR": {
+  "name": "Body Explorer: Anatomia 3D",
+  "subtitle": "Atlas do corpo humano e quiz",
+  "keywords": "jogo,estudar,humana,músculos,ossos,esqueleto,órgãos,coração,cérebro,medicina,enfermagem,offline"
+ },
+ "fr-FR": {
+  "name": "Body Explorer : Anatomie 3D",
+  "subtitle": "Atlas du corps humain et quiz",
+  "keywords": "jeu,apprendre,humaine,muscles,os,squelette,organes,coeur,cerveau,médecine,infirmier,ifsi,kiné,pass"
+ },
+ "fr-CA": {
+  "name": "Body Explorer : Anatomie 3D",
+  "subtitle": "Atlas du corps humain et quiz",
+  "keywords": "jeu,apprendre,humaine,muscles,os,squelette,organes,coeur,cerveau,médecine,soins,infirmiers,physio"
+ },
+ "de-DE": {
+  "name": "Body Explorer: Anatomie 3D",
+  "subtitle": "Körper-Atlas, Quiz & Lernspiel",
+  "keywords": "lernen,mensch,muskeln,knochen,skelett,organe,herz,gehirn,nerven,medizin,physikum,pflege,offline"
+ },
+ "it": {
+  "name": "Body Explorer: Anatomia 3D",
+  "subtitle": "Atlante del corpo umano e quiz",
+  "keywords": "gioco,imparare,umana,muscoli,ossa,scheletro,organi,cuore,cervello,polmoni,medicina,infermieristica"
+ },
+ "ru": {
+  "name": "Body Explorer: Анатомия 3D",
+  "subtitle": "Атлас тела человека и игра",
+  "keywords": "викторина,тест,учить,мышцы,кости,скелет,органы,сердце,мозг,лёгкие,нервы,медицина,экзамен,офлайн"
+ },
+ "tr": {
+  "name": "Body Explorer: 3B Anatomi Quiz",
+  "subtitle": "İnsan vücudu atlası ile öğren",
+  "keywords": "oyun,çevrimdışı,3d,kas,kemik,iskelet,organ,kalp,beyin,göz,akciğer,sinir,tıp,hemşirelik,tus,sınav"
+ },
+ "ar-SA": {
+  "name": "Body Explorer: اختبار تشريح 3D",
+  "subtitle": "أطلس جسم الإنسان، تعلم والعب",
+  "keywords": "التشريح,الانسان,لعبة,عضلات,عظام,هيكل,عظمي,أعضاء,قلب,دماغ,رئة,عين,طب,تمريض,بدون,انترنت,بطاقات,anatomy"
+ },
+ "he": {
+  "name": "Body Explorer: אנטומיה תלת ממד",
+  "subtitle": "אטלס גוף האדם, חידון ומשחק",
+  "keywords": "ללמוד,שרירים,עצמות,שלד,איברים,לב,מוח,ריאות,כליה,עין,עצבים,רפואה,סיעוד,מבחן,כרטיסיות,אופליין,anatomy"
+ },
+ "zh-Hans": {
+  "name": "Body Explorer: 3D人体解剖学图谱测验",
+  "subtitle": "边玩边学骨骼、肌肉与器官，可离线",
+  "keywords": "游戏,答题,心脏,大脑,眼睛,耳朵,肺,肾脏,神经,血管,关节,起止点,医学生,护理,护考,考研,执业医师,复习,抽认卡,生理,生物,细胞,康复,健身,拉丁文,模型"
+ },
+ "ja": {
+  "name": "Body Explorer: 3D解剖学クイズ",
+  "subtitle": "人体アトラスで骨・筋肉・臓器を楽しく学ぶ",
+  "keywords": "図鑑,ゲーム,オフライン,心臓,脳,目,耳,肺,腎臓,神経,血管,骨格,細胞,医学生,看護,国家試験,理学療法,作業療法,柔道整復,鍼灸,単語カード,暗記,勉強,起始停止,模型"
+ }
+}
