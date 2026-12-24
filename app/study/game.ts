@@ -126,7 +126,7 @@ export function judge(ix:JudgeIndex,target:string,part:number):Verdict{
 
 // ---------- scoring ----------
 export const MAX_TRIES=3;
-export interface Answer {id:string;tries:number;found:boolean;ms:number}
+export interface Answer {id:string;tries:number;found:boolean;ms:number;/** Points won (rounds before 1.5 have none). */points?:number}
 /** 🟩 first try · 🟨 found on a later try · 🟥 not found. */
 export const mark=(a:Answer)=>!a.found?'🟥':a.tries<=1?'🟩':'🟨';
 export const grid=(answers:readonly Answer[])=>answers.map(mark).join('');

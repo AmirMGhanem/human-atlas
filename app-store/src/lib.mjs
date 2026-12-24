@@ -7,8 +7,9 @@ export async function launch(){
 }
 
 /** Opens the app at a device size and resolves once all systems are loaded. */
-export async function openApp(browser,{w,h,dpr,url='http://localhost:3099/',transparent=false,hideUi=false,body='male',language='en'}){
+export async function openApp(browser,{w,h,dpr,url='http://localhost:3099/',transparent=false,hideUi=false,body='male',language='en',init=null}){
  const page=await browser.newPage();
+ if(init)await page.evaluateOnNewDocument(...init);
  await page.evaluateOnNewDocument((body,language)=>localStorage.setItem('body-explorer.settings',JSON.stringify({state:{settings:{body,language,tipsSeen:true,studySeen:true}},version:2})),body,language);
  await page.setViewport({width:w,height:h,deviceScaleFactor:dpr,isMobile:true,hasTouch:true});
  const ready=new Promise(res=>page.on('console',m=>{if(m.text().startsWith('[ready]'))res();}));

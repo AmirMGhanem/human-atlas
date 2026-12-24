@@ -5,37 +5,37 @@
    "title": "See inside\nthe human body.",
    "sub": "More than 2,000 structures in 3D. Turn it, zoom in, take it apart."
   },
-  "02-organs": {
+  "02-quiz": {
+   "title": "What is\nlit up?",
+   "sub": "Choose your topic, difficulty and time. Then beat the clock."
+  },
+  "03-organs": {
    "title": "Step inside\nfive organs.",
    "sub": "Heart, eye, ear, kidney and lungs. Each one goes seven levels deep."
   },
-  "03-heart": {
+  "04-play": {
+   "title": "Play your way\nto anatomy.",
+   "sub": "Four games, a daily challenge, levels and badges."
+  },
+  "05-heart": {
    "title": "Ride with\nthe blood.",
    "sub": "Cut the heart open, follow every beat and change its pace."
   },
-  "04-eye": {
+  "06-study": {
+   "title": "Quiz yourself\non the body.",
+   "sub": "Name the structure, check the card. The ones you miss come back sooner."
+  },
+  "07-boards": {
+   "title": "Climb the\nleaderboard.",
+   "sub": "Compete with friends, your country and the world."
+  },
+  "08-eye": {
    "title": "Follow light\ninto the eye.",
    "sub": "Focus near and far, change the light, try on glasses."
   },
-  "05-lungs": {
-   "title": "Dig down\nto the cells.",
-   "sub": "From the whole organ to the tiny sacs where air meets blood."
-  },
-  "06-daily": {
-   "title": "A new challenge\nevery day.",
-   "sub": "Find five structures on the body. Keep your streak and share your score."
-  },
-  "07-card": {
+  "09-card": {
    "title": "Know every\nmuscle.",
    "sub": "Origin, insertion, nerve, blood supply and action, with pins on the model."
-  },
-  "08-study": {
-   "title": "Built for\nexam prep.",
-   "sub": "26 ready-made sets, your own sets and what's due today, in one place."
-  },
-  "09-explode": {
-   "title": "Take it\napart.",
-   "sub": "Explode the skull, the heart or any region, then tap a piece to learn it."
   },
   "10-offline": {
    "title": "Offline\nand private.",

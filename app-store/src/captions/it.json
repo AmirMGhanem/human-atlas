@@ -5,37 +5,37 @@
    "title": "Guarda dentro\nil corpo umano.",
    "sub": "Oltre 2.000 strutture in 3D. Ruotalo, ingrandiscilo, smontalo."
   },
-  "02-organs": {
+  "02-quiz": {
+   "title": "Cosa si è\nilluminato?",
+   "sub": "Scegli argomento, difficoltà e tempo. Poi batti il cronometro."
+  },
+  "03-organs": {
    "title": "Entra in\ncinque organi.",
    "sub": "Cuore, occhio, orecchio, rene e polmoni, ognuno con sette livelli."
   },
-  "03-heart": {
+  "04-play": {
+   "title": "L'anatomia\nè un gioco.",
+   "sub": "Quattro giochi, una sfida al giorno, livelli e badge."
+  },
+  "05-heart": {
    "title": "Viaggia con\nil sangue.",
    "sub": "Apri il cuore a metà, segui ogni battito e cambia il ritmo."
   },
-  "04-eye": {
+  "06-study": {
+   "title": "Mettiti alla prova\nsul corpo.",
+   "sub": "Di' il nome, controlla la carta. Quelle che sbagli tornano prima."
+  },
+  "07-boards": {
+   "title": "Scala la\nclassifica.",
+   "sub": "Sfida gli amici, il tuo Paese e il mondo intero."
+  },
+  "08-eye": {
    "title": "Segui la luce\nnell’occhio.",
    "sub": "Metti a fuoco vicino e lontano, cambia la luce, prova gli occhiali."
   },
-  "05-lungs": {
-   "title": "Scava fino\nalle cellule.",
-   "sub": "Dall’organo intero ai minuscoli alveoli dove l’aria incontra il sangue."
-  },
-  "06-daily": {
-   "title": "Una nuova sfida\nogni giorno.",
-   "sub": "Trova cinque strutture sul corpo. Mantieni la serie e condividi il punteggio."
-  },
-  "07-card": {
+  "09-card": {
    "title": "Conosci ogni\nmuscolo.",
    "sub": "Origine, inserzione, nervo, vascolarizzazione, azione e segnaposto sul modello."
-  },
-  "08-study": {
-   "title": "Pensato per\ngli esami.",
-   "sub": "26 set pronti, i tuoi set e le carte da ripassare oggi, tutto in un posto."
-  },
-  "09-explode": {
-   "title": "Smontalo\npezzo per pezzo.",
-   "sub": "Esplodi il cranio, il cuore o qualsiasi regione, poi tocca un pezzo."
   },
   "10-offline": {
    "title": "Offline\ne privato.",

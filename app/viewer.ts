@@ -210,9 +210,14 @@ export class Viewer {
  }
 
  /** Fly the camera to fit the given parts (or the whole body), in the space not covered by UI. */
- frameParts(parts:readonly number[]|null,dur=this.motionMs){
+ frameParts(parts:readonly number[]|null,dur=this.motionMs,facing=false){
   if(!parts?.length){this.rig.flyTo(this.homePose(),dur);return;}
-  this.rig.flyTo(this.rig.fit(this.boxOf(parts)),dur);
+  const box=this.boxOf(parts);
+  if(!facing){this.rig.flyTo(this.rig.fit(box),dur);return;}
+  // Seen from its own side of the body, with enough around it to tell where it is.
+  const c=box.getCenter(new T.Vector3()),m=this.body.getCenter(new T.Vector3());
+  const pose=this.rig.fit(box,c.z<m.z-.01?Math.PI-.3:.3,.05);
+  pose.distance=Math.max(pose.distance,1.1);this.rig.flyTo(pose,dur);
  }
  // At home the standing body fills most of the free height.
  /** World bounds of parts where they are drawn now, exploded-view offsets included. */

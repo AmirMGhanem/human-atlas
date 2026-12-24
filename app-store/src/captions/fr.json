@@ -5,37 +5,37 @@
    "title": "Voyez l’intérieur\ndu corps humain.",
    "sub": "Plus de 2 000 structures en 3D. Faites-le tourner, zoomez, démontez-le."
   },
-  "02-organs": {
+  "02-quiz": {
+   "title": "Qu’est-ce qui\ns’allume ?",
+   "sub": "Choisissez thème, difficulté et temps. Puis battez le chrono."
+  },
+  "03-organs": {
    "title": "Entrez dans\ncinq organes.",
    "sub": "Cœur, œil, oreille, rein et poumons, chacun sur sept niveaux."
   },
-  "03-heart": {
+  "04-play": {
+   "title": "L’anatomie\nen jouant.",
+   "sub": "Quatre jeux, un défi du jour, des niveaux et des badges."
+  },
+  "05-heart": {
    "title": "Voyagez avec\nle sang.",
    "sub": "Ouvrez le cœur, suivez chaque battement et changez son rythme."
   },
-  "04-eye": {
+  "06-study": {
+   "title": "Testez-vous\nsur le corps.",
+   "sub": "Nommez la structure, vérifiez la carte. Les ratées reviennent plus tôt."
+  },
+  "07-boards": {
+   "title": "Grimpez au\nclassement.",
+   "sub": "Mesurez-vous à vos amis, à votre pays et au monde entier."
+  },
+  "08-eye": {
    "title": "Suivez la\nlumière.",
    "sub": "Regardez de près ou de loin, changez l’éclairage, essayez des lunettes."
   },
-  "05-lungs": {
-   "title": "Plongez au cœur\ndes cellules.",
-   "sub": "De l’organe entier aux minuscules alvéoles où l’air rencontre le sang."
-  },
-  "06-daily": {
-   "title": "Un nouveau défi\nchaque jour.",
-   "sub": "Trouvez cinq structures sur le corps. Gardez votre série, partagez votre score."
-  },
-  "07-card": {
+  "09-card": {
    "title": "Maîtrisez chaque\nmuscle.",
    "sub": "Origine, terminaison, innervation, vascularisation et action, sur le modèle."
-  },
-  "08-study": {
-   "title": "Pensé pour\nvos examens.",
-   "sub": "26 séries prêtes à l’emploi, vos séries et vos cartes du jour, au même endroit."
-  },
-  "09-explode": {
-   "title": "Mettez-le\nen pièces.",
-   "sub": "Éclatez le crâne, le cœur ou toute une région, puis touchez une pièce."
   },
   "10-offline": {
    "title": "Hors ligne\net privé.",

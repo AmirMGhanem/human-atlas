@@ -1,3 +1,5 @@
+Quiz yourself on a real 3D body. Study with cards that light up on the model. Take guided journeys inside five organs, with the blood, the light, a sound, a drop of water or a breath.
+
 Body Explorer is a 3D atlas of the human body that fits in your pocket. Turn it, zoom in, peel it back layer by layer, and tap any structure to learn what it is.
 
 More than 2,000 individually selectable structures, from the largest bones to the smallest nerve branches, all rendered in real time on your iPhone or iPad.
@@ -5,11 +7,8 @@ More than 2,000 individually selectable structures, from the largest bones to th
 EXPLORE INSIDE FIVE ORGANS
 Step inside the heart, eye, ear, kidney and lungs. Each one goes seven levels deep, from the surface down to its cells, and any part you tap tells you what it does. Follow the blood, the light, a sound, a drop of water or a breath on its way through. Change the heart rate, try on glasses, play a note, drink more water or breathe deeper, and watch what happens. Then take the quiz, where you are the traveller.
 
-A DAILY CHALLENGE
-Every day there are five new structures to find on the 3D body, the same for everyone. Tap each one in three tries or fewer, keep your streak going, and share your result with classmates without giving the answers away.
-
-FIND IT
-Quick rounds of eight structures: muscles, bones, organs, the heart, arteries, veins, nerves or a mix. A wrong tap tells you what you hit, so every round teaches something.
+PLAY
+Four ways to test yourself. Find it: tap the named structure on the 3D body. Name it: pick what is lit up. Rush: as many as you can in 90 seconds. Survival: three hearts, and it keeps getting harder. Choose the topic, difficulty and time, chain answers for combos, earn badges, and climb the leaderboards against your friends, your country and the world. And every day there are five new structures, the same for everyone.
 
 READY-MADE SETS
 26 sets built for exam prep, from the rotator cuff and the forearm flexors to the cranial bones, the heart and the major vessels. Find them on the body, review them as flashcards, or make them your own.
@@ -40,7 +39,7 @@ MADE FOR STUDYING
 • Intimate anatomy is hidden by default and can be turned on in Settings
 
 OFFLINE AND PRIVATE
-Everything runs on your device, including your progress, study sets and notes. No account, no ads, no tracking, and nothing is collected. It works on a plane, in a lecture hall or anywhere without a signal.
+Everything runs on your device, including your progress, study sets and notes. No account, no ads, no tracking, and nothing is collected. It works on a plane, in a lecture hall or anywhere without a signal. Leaderboards use Apple’s Game Center and are optional.
 
 Built on open scientific data: BodyParts3D (© The Database Center for Life Science), the Human Reference Atlas 3D organs and the Human Bony Labyrinth data set, all CC BY 4.0. Full credits are in Settings.
 

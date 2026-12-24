@@ -5,37 +5,37 @@
    "title": "Der Mensch\nvon innen.",
    "sub": "Mehr als 2.000 Strukturen in 3D. Drehen, zoomen, zerlegen."
   },
-  "02-organs": {
+  "02-quiz": {
+   "title": "Was leuchtet\nhier?",
+   "sub": "Wähle Thema, Schwierigkeit und Zeit. Dann schlag die Uhr."
+  },
+  "03-organs": {
    "title": "Fünf Organe\nvon innen.",
    "sub": "Herz, Auge, Ohr, Niere und Lunge. Jedes geht sieben Ebenen tief."
   },
-  "03-heart": {
+  "04-play": {
+   "title": "Anatomie lernen?\nSpielend leicht.",
+   "sub": "Vier Spielmodi, eine Tages-Challenge, Level und Abzeichen."
+  },
+  "05-heart": {
    "title": "Reise mit\ndem Blut.",
    "sub": "Schneide das Herz auf, folge jedem Schlag und ändere das Tempo."
   },
-  "04-eye": {
+  "06-study": {
+   "title": "Teste dich\nam Körper.",
+   "sub": "Nenne die Struktur, prüfe die Karte. Was du nicht wusstest, kommt früher wieder."
+  },
+  "07-boards": {
+   "title": "Hol dir\nPlatz eins.",
+   "sub": "Miss dich mit Freunden, deinem Land und der ganzen Welt."
+  },
+  "08-eye": {
    "title": "Folge dem Licht\nins Auge.",
    "sub": "Sieh nah und fern, ändere das Licht, setz eine Brille auf."
   },
-  "05-lungs": {
-   "title": "Tiefer, bis zu\nden Zellen.",
-   "sub": "Vom ganzen Organ bis zu den Bläschen, wo Luft auf Blut trifft."
-  },
-  "06-daily": {
-   "title": "Jeden Tag eine\nneue Challenge.",
-   "sub": "Finde fünf Strukturen am Körper. Halte deine Serie und teile dein Ergebnis."
-  },
-  "07-card": {
+  "09-card": {
    "title": "Kenne jeden\nMuskel.",
    "sub": "Ursprung, Ansatz, Innervation, Blutversorgung und Funktion, mit Pins am Modell."
-  },
-  "08-study": {
-   "title": "Gemacht für\ndie Prüfung.",
-   "sub": "26 fertige Sets, deine eigenen Sets und was heute fällig ist, an einem Ort."
-  },
-  "09-explode": {
-   "title": "Nimm ihn\nauseinander.",
-   "sub": "Zerlege den Schädel, das Herz oder jede Region und tippe auf ein Teil."
   },
   "10-offline": {
    "title": "Offline\nund privat.",

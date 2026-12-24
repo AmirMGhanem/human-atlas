@@ -5,37 +5,37 @@
    "title": "Mira el interior\ndel cuerpo humano.",
    "sub": "Más de 2000 estructuras en 3D. Gíralo, amplíalo y desármalo."
   },
-  "02-organs": {
+  "02-quiz": {
+   "title": "¿Qué es\nlo que brilla?",
+   "sub": "Elige tema, dificultad y tiempo. Y gánale al reloj."
+  },
+  "03-organs": {
    "title": "Entra en\ncinco órganos.",
    "sub": "Corazón, ojo, oído, riñón y pulmones. Siete niveles en cada uno."
   },
-  "03-heart": {
+  "04-play": {
+   "title": "Aprende anatomía\njugando.",
+   "sub": "Cuatro juegos, un reto diario, niveles e insignias."
+  },
+  "05-heart": {
    "title": "Viaja con\nla sangre.",
    "sub": "Abre el corazón, sigue cada latido y cambia su ritmo."
   },
-  "04-eye": {
+  "06-study": {
+   "title": "Ponte a prueba\nen el cuerpo.",
+   "sub": "Nombra la estructura y comprueba la tarjeta. Las que fallas vuelven antes."
+  },
+  "07-boards": {
+   "title": "Sube en la\nclasificación.",
+   "sub": "Compite con tus amigos, tu país y el mundo."
+  },
+  "08-eye": {
    "title": "Sigue la luz\npor el ojo.",
    "sub": "Enfoca de cerca y de lejos, cambia la luz, prueba unas gafas."
   },
-  "05-lungs": {
-   "title": "Llega hasta\nlas células.",
-   "sub": "Del órgano entero a los alvéolos, donde se tocan aire y sangre."
-  },
-  "06-daily": {
-   "title": "Un reto nuevo\ncada día.",
-   "sub": "Encuentra 5 estructuras en el cuerpo. Mantén tu racha y comparte tu resultado."
-  },
-  "07-card": {
+  "09-card": {
    "title": "Conoce cada\nmúsculo.",
    "sub": "Origen, inserción, inervación, irrigación y acción, con marcadores en el modelo."
-  },
-  "08-study": {
-   "title": "Hecha para\ntus exámenes.",
-   "sub": "26 listas preparadas, tus listas y las tarjetas para hoy, en un solo lugar."
-  },
-  "09-explode": {
-   "title": "Desármalo\npieza a pieza.",
-   "sub": "Separa el cráneo, el corazón o cualquier región y toca una pieza para conocerla."
   },
   "10-offline": {
    "title": "Sin conexión\ny privada.",

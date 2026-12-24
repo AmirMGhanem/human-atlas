@@ -15,6 +15,21 @@ async function room(p,id,level){
  await store(p,(m,id)=>m.useAtlas.getState().openRoom(id),id);await p.waitForSelector('.hr.is-ready',{timeout:30000});await settle(p,1500);
  await p.evaluate(i=>document.querySelectorAll('.hr-tick')[i].click(),level);await settle(p,1500);
 }
+const safeTop=p=>pad?null:p.addStyleTag({content:'.pl-scroll{padding-top:74px!important}'});
+/** A player some weeks in: levels, bests, badges, a streak. */
+async function playing(p){
+ await p.waitForFunction(()=>!!window.__store.getState().study&&window.__play.getState().hydrated,{timeout:20000});
+ await p.evaluate(()=>{const t=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
+  window.__store.getState().setSetting('roomsSeen',true);window.__study.setState({activity:Array.from({length:12},(_,i)=>t-12+i)});
+  window.__play.setState({xp:3310,week:{week:Math.floor((Math.floor(Date.now()/864e5)+3)/7),xp:1460},best:{find:3420,name:2985,rush:6150,survival:8720},badges:['first','daily','streak7','flawless','combo10','rush10','found100']});});
+}
+// Stand-in for Game Center (dev server only): invented players.
+const REGION={en:'US',es:'ES',pt:'BR',fr:'FR',de:'DE',it:'IT',ru:'KZ',tr:'TR',ar:'SA',he:'IL',zh:'CN',ja:'JP'};
+const gameCenter=[region=>{
+ const P=[['Mia',2310],['Kenji',2085],['Sofia',1720],['Alex',1460],['Omar',1335],['Lucas',1190],['Hana',1040],['Emma',965],['Noah',880],['Leila',790],['Marco',705],['Ines',640]];
+ const entries=P.map(([name,score],i)=>({id:name,rank:i+1,name,score,me:i===3}));
+ window.__gameCenter={signIn:async()=>({signedIn:true,name:'Alex',region}),submit:async()=>{},award:async()=>{},photo:async()=>({url:null}),load:async()=>({entries,me:entries[3],total:900})};
+},REGION[lang]];
 const shots={
  heart:{run:p=>select(p,'FMA7088')},
  // The organ rooms (1.4): the section's home, the heart cut open with blood moving, light crossing the eye, the air sacs.
@@ -32,26 +47,32 @@ const shots={
   await openPanel(p);
   await scene(p,{layers:{...ALL_ON,muscular:'faded'},frame:[.5,1],yaw:.4,zoom:pad?.62:.5,shift:[pad?-.1:-.08,-.02,0]});
  }},
- // Daily challenge mid-round: two found, the second lit up on the body (1.3).
- daily:{run:async p=>{
-  if(!pad)await p.addStyleTag({content:'.gm-top{top:62px!important}'});
-  await p.waitForFunction(()=>!!window.__store.getState().study,{timeout:20000});
+ // The game (1.5): its home with some progress, a "Name it" question on a combo, and the weekly leaderboard.
+ play:{run:async p=>{
+  await safeTop(p);await playing(p);
+  await store(p,m=>m.useAtlas.getState().openPlay('home'));await settle(p,1800);
+ }},
+ quiz:{run:async p=>{
+  if(pad)await p.addStyleTag({content:'.rd-panel{bottom:190px!important}'});
+  if(!pad)await p.addStyleTag({content:'.rd-top{top:62px!important}.rd-clock{top:158px!important}.rd-combo{top:206px!important}.rd-panel{bottom:170px!important}'});
+  await playing(p);
   await p.evaluate(()=>{
-   const s=window.__store.getState(),by=n=>s.index.atlas.concepts.find(c=>c.name===n).id;
-   s.startGame({mode:'daily',day:Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5),source:{kind:'daily'},
-    queue:[by('right rectus femoris'),by('right sartorius'),by('right femur'),by('stomach'),by('right radial artery')]});
+   const s=window.__store.getState(),by=n=>s.index.atlas.concepts.find(c=>c.name===n).id,q=(n,...o)=>({id:by(n),kind:'name',choices:[...o,n].map(by).sort()});
+   const Q=[['right sartorius','right rectus femoris','right gracilis','right vastus lateralis'],['right rectus femoris','right sartorius','right gracilis','right vastus medialis'],['right gluteus maximus','right gluteus medius','right semitendinosus','right gracilis'],
+    ['right brachialis','right coracobrachialis','right brachioradialis','right supraspinatus'],['right vastus lateralis','right rectus femoris','right sartorius','right gracilis']].map(x=>q(...x));
+   s.startGame({mode:'name',day:1,setup:{topic:'muscles',level:'medium',count:10,seconds:15,ask:'both'},questions:[...Q,...Q]});
+   for(let i=0;i<4;i++){const g=()=>window.__store.getState();g().gameChoose(g().game.queue[g().game.at]);g().gameNext();}
   });
-  await settle(p,900);
-  for(let k=0;k<2;k++){
-   await p.evaluate(k=>{const S=window.__store;if(k)S.getState().gameNext();const s=S.getState();s.gameTap(s.index.concept(s.game.queue[s.game.at]).parts[0]);},k);
-   await settle(p,700);
-  }
-  await settle(p,900);
+  await settle(p,2600);
+ }},
+ boards:{run:async p=>{
+  await safeTop(p);await playing(p);
+  await store(p,m=>m.useAtlas.getState().openPlay('boards'));await settle(p,1500);
  }},
  // Study home: a streak, cards due, today's challenge and the ready-made sets (1.3).
  home:{run:async p=>{
   await p.waitForFunction(()=>!!window.__store.getState().study,{timeout:20000});
-  await seedSet(p);
+  await seedSet(p);await p.evaluate(()=>window.__store.getState().setSetting('roomsSeen',true));
   await p.evaluate(()=>{const st=window.__study.getState(),t=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
    window.__study.setState({activity:Array.from({length:12},(_,i)=>t-11+i)});
    const s=st.sets[0];window.__study.setState({sets:[{...s,items:s.items.map((i,k)=>k>=4&&k<7?{...i,box:1,due:t,seen:t-3}:i)}]});});
@@ -117,7 +138,7 @@ async function seedSet(p){
 const b=await launch();
 for(const [name,shot] of Object.entries(shots)){
  if(only&&!only.split(',').includes(name))continue;
- const p=await openApp(b,{...DEV,language:lang});
+ const p=await openApp(b,{...DEV,language:lang,init:gameCenter});
  const setName=JSON.parse(fs.readFileSync(new URL(`captions/${lang}.json`,import.meta.url),'utf8')).setName;
  await p.evaluate(n=>{window.__setName=n;},setName);
  if(lang!=='en')await p.waitForFunction(l=>window.__store.getState().names?.lang===l,{timeout:20000},lang);

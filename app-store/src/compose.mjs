@@ -12,7 +12,7 @@ const rl=name=>`renders/${process.argv[2]&&process.argv[2]!=='en'?process.argv[2
 // Order matters: the first three show in search results.
 const LANG=process.argv[2]??'en';
 const CAP=JSON.parse(fs.readFileSync(here(`captions/${LANG}.json`),'utf8')).panels;
-const SHOT={'01-hero':null,'02-organs':'organs','03-heart':'room','04-eye':'eye','05-lungs':'sacs','06-daily':'daily','07-card':'card','08-study':'home','09-explode':'explode','10-offline':'vessels'};
+const SHOT={'01-hero':null,'02-quiz':'quiz','03-organs':'organs','04-play':'play','05-heart':'room','06-study':'review','07-boards':'boards','08-eye':'eye','09-card':'card','10-offline':'vessels'};
 const PANELS=Object.entries(SHOT).map(([id,shot])=>({id,...(shot?{shot}:{}),...CAP[id]}));
 const DIR=LANG==='en'?'':`${LANG}/`;
 
@@ -46,7 +46,14 @@ for(const [dir,cfg] of Object.entries(DEVICES)){
   await page.evaluate(x=>{document.body.style.transform=`translateX(${-x}px)`;},first*cfg.W);
   fs.mkdirSync(here(`../screenshots/${DIR}${dir}`),{recursive:true});
   const out=here(`../screenshots/${DIR}${dir}/${p.id}.png`);
-  await page.screenshot({path:out,clip:{x:(i-first)*cfg.W,y:0,width:cfg.W,height:cfg.H}});
+  // Chrome sometimes drops a large picture from a shot: anything with nothing bright in its lower half is shot again.
+  for(let k=0;;k++){
+   await page.screenshot({path:out,clip:{x:(i-first)*cfg.W,y:0,width:cfg.W,height:cfg.H}});
+   const top=+execFileSync('python3',['-c',`from PIL import Image
+im=Image.open('${out}').convert('L');print(im.crop((0,im.height//2,im.width,im.height)).getextrema()[1])`]);
+   if(top>90)break;if(k>=8)throw new Error(`${LANG} ${p.id}: blank`);
+   await page.evaluate(()=>{for(const i of document.images){i.style.display='none';void i.offsetWidth;i.style.display='';}});await new Promise(r=>setTimeout(r,700));
+  }
  }
  await page.close();
 }

@@ -12,7 +12,7 @@ import {systemsOf} from '../atlas-index';
 import {useConceptName, useLanguage, useT} from '../i18n';
 import {haptic} from './haptics';
 import {ReadySetDetail, ReadySets, StudyToday} from './StudyHome';
-import {MIN_ROUND, playableOf, roundSize, startPractice} from './gameStart';
+import {MIN_ROUND, playableOf, roundSize} from '../play/start';
 import {setText} from '../study/data';
 import {Crosshair} from 'lucide-react';
 import {toast} from './Toast';
@@ -207,7 +207,7 @@ function SetDetail({set}:{set:StudySet}){
     </div>
    )}
    {playable>=MIN_ROUND&&(
-    <button type="button" className="sd-btn sd-find" onClick={()=>{if(startPractice({kind:'set',id:set.id})===true){openSheet(null);haptic.medium();}}}>
+    <button type="button" className="sd-btn sd-find" onClick={()=>{useAtlas.getState().openPlay({setup:'find',set:{kind:'set',id:set.id}});haptic.medium();}}>
      <Crosshair size={18} aria-hidden="true"/>{t('ready.find')}
     </button>
    )}

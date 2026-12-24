@@ -1,53 +1,26 @@
 import {useMemo} from 'react';
-import {ChevronRight, Crosshair, Flame, Layers3, Play} from 'lucide-react';
+import {ChevronRight, Flame, Gamepad2, Layers3} from 'lucide-react';
 import {useAtlas} from '../store';
 import {useStudy} from '../study/sets';
 import {queue, today} from '../study/leitner';
-import {dailyNumber, found, type Scene} from '../study/game';
 import {setText, type ReadySet, type SetCategory} from '../study/data';
 import {streakOf} from '../study/streak';
 import {useLanguage, useT} from '../i18n';
-import {dailyQueue, MIN_ROUND, playableOf, roundSize, sceneSize, startDaily, startPractice} from './gameStart';
+import {MIN_ROUND, playableOf, roundSize} from '../play/start';
 import {haptic} from './haptics';
 import './game.css';
 import {toast} from './Toast';
-import {entitled, practiceLeft} from '../entitlements';
-import {usePro} from '../pro';
-import './pro.css';
+import {entitled} from '../entitlements';
 import RoomsEntry from '../rooms/RoomsEntry';
 
-const SCENES:(Scene|'mixed')[]=['mixed','muscles','bones','organs','heart','arteries','veins','nerves','joints'];
 export const CATEGORIES:SetCategory[]=['upper-limb','lower-limb','head-neck','trunk','organs','vessels-nerves'];
 
-/** The top of the study sheet: streak and what's due, today's challenge, quick "Find it" rounds, then the sets. */
+/** The top of the study sheet: the streak and what's due, then a door to the organ rooms. */
 export function StudyToday(){
  const t=useT();
- const openSheet=useAtlas(s=>s.openSheet);
- const study=useAtlas(s=>s.study);
- const activity=useStudy(s=>s.activity);
- const daily=useStudy(s=>s.daily);
- const sets=useStudy(s=>s.sets);
- const index=useAtlas(s=>s.index);
- const day=today();
- const streak=streakOf(activity,day);
+ const activity=useStudy(s=>s.activity),sets=useStudy(s=>s.sets),index=useAtlas(s=>s.index);
+ const day=today(),streak=streakOf(activity,day);
  const due=useMemo(()=>sets.reduce((n,s)=>n+queue(s.items.filter(i=>index?.concept(i.concept)),'due',day).length,0),[sets,index,day]);
- const todays=daily?.day===day?daily.answers:[];
- // Free rounds left today (null = unlimited); re-read when a round is played or Pro changes.
- useStudy(s=>s.practice);usePro(s=>s.pro||!s.available);
- const left=practiceLeft();
- const total=study?dailyQueue(day).length:0;
- const doneToday=total>0&&todays.length>=total;
- const playable=total>0;
- // Scenes with only a couple of visible structures (joints) would make a two-question round.
- const scenes=useMemo(()=>study?SCENES.filter(s=>s==='mixed'||sceneSize(s)>=MIN_ROUND+2):[],[study]);
-
- const play=()=>{if(startDaily()){openSheet(null);haptic.medium();}};
- const practice=(scene:Scene|'mixed')=>{
-  const r=startPractice({kind:'random',scene:scene==='mixed'?undefined:scene});
-  if(r===true){openSheet(null);haptic.medium();}
-  else if(r===false)toast(t('game.unavailable'));
- };
-
  return (
   <>
    <div className="sh-stats">
@@ -62,35 +35,7 @@ export function StudyToday(){
      <span className="sh-stat-label">{t('home.due',{n:due})}</span>
     </div>
    </div>
-
-   {playable&&(
-    <button type="button" className={`sh-daily${doneToday?' is-done':''}`} onClick={play}>
-     <span className="sh-daily-icon" aria-hidden="true"><Crosshair size={26}/></span>
-     <span className="sh-daily-text">
-      <span className="sh-daily-title">{t('game.dailyN',{n:dailyNumber(day)})}</span>
-      <span className="sh-daily-sub">{doneToday?t('home.dailyDone',{k:found(todays),n:total}):todays.length?t('home.dailyResume',{k:todays.length,n:total}):t('home.dailyBody')}</span>
-     </span>
-     <span className="sh-daily-cta">{doneToday?t('home.seeResults'):todays.length?t('home.resume'):<><Play size={16} aria-hidden="true"/>{t('home.play')}</>}</span>
-    </button>
-   )}
-
    <RoomsEntry place="card"/>
-
-   {study&&(
-    <section className="st-section" aria-labelledby="sh-find">
-     <h3 id="sh-find" className="st-h">{t('home.findIt')}</h3>
-     <p className="sh-note">{t('home.findItBody')}</p>
-     <div className="sh-chips">
-      {scenes.map(s=><button key={s} type="button" className="sh-chip" onClick={()=>practice(s)}>{t(`scene.${s}`)}</button>)}
-     </div>
-     {left!==null&&(
-      <p className="sh-left">
-       <span>{t('pro.left',{n:left})}</span>
-       <button type="button" onClick={()=>{openSheet('pro');haptic.light();}}>{t('pro.unlimited')}</button>
-      </p>
-     )}
-    </section>
-   )}
   </>
  );
 }
@@ -135,7 +80,7 @@ export function ReadySetDetail({set,onAdded}:{set:ReadySet;onAdded:(id:string)=>
  const t=useT();
  const lang=useLanguage();
  const index=useAtlas(s=>s.index);
- const openSheet=useAtlas(s=>s.openSheet);
+ const openSheet=useAtlas(s=>s.openSheet),openPlay=useAtlas(s=>s.openPlay);
  const startReview=useAtlas(s=>s.startReview);
  const showSet=useAtlas(s=>s.showSet);
  const names=useAtlas(s=>s.names?.lang===lang?s.names.map:null);
@@ -155,8 +100,8 @@ export function ReadySetDetail({set,onAdded}:{set:ReadySet;onAdded:(id:string)=>
    <p className="sh-desc">{setText(set.description,lang)}</p>
    <div className="sd-actions">
     {canFind&&(
-     <button type="button" className="sd-btn is-primary" onClick={()=>{if(startPractice({kind:'ready',id:set.id})===true){openSheet(null);haptic.medium();}}}>
-      <Crosshair size={18} aria-hidden="true"/>{t('ready.find')}
+     <button type="button" className="sd-btn is-primary" onClick={()=>{openPlay({setup:'find',set:{kind:'ready',id:set.id}});haptic.medium();}}>
+      <Gamepad2 size={18} aria-hidden="true"/>{t('ready.find')}
      </button>
     )}
     <button type="button" className={`sd-btn${canFind?'':' is-primary'}`} onClick={()=>{if(!entitled('review'))return;const id=own();haptic.medium();startReview(id,queue(useStudy.getState().sets.find(s=>s.id===id)!.items,'all',today()).map(i=>i.concept));}}>

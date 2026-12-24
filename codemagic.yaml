@@ -18,6 +18,14 @@ definitions:
       script: npm run build
     - name: Sync Capacitor iOS
       script: npx cap sync ios
+    - name: Fetch the current provisioning profile
+      # Codemagic's stored copy goes stale whenever the App ID's capabilities change (Game Center, 1.5), so the active one
+      # is fetched from Apple on every build. The certificate still comes from ios_signing.
+      script: |
+        PROFILES="$HOME/Library/MobileDevice/Provisioning Profiles"
+        rm -f "$PROFILES"/*.mobileprovision "$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles"/*.mobileprovision
+        app-store-connect list-profiles --type IOS_APP_STORE --state ACTIVE --name "Body Explorer App Store GC" --save
+        ls "$PROFILES"
     - name: Apply signing profiles
       script: xcode-project use-profiles --project "$XCODE_PROJECT"
     - name: Build IPA

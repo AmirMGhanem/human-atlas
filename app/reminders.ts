@@ -6,7 +6,7 @@ import {today} from './study/leitner';
 import {DAILY_COUNT, dailyNumber} from './study/game';
 import {streakOf} from './study/streak';
 import {translate} from './i18n';
-import {startDaily} from './ui/gameStart';
+import {startDaily} from './play/start';
 
 // The daily challenge reminder: local notifications the phone schedules itself (no server, nothing leaves the device).
 // Two weeks are scheduled ahead and rebuilt whenever something changes (launch, coming back to the app, finishing the

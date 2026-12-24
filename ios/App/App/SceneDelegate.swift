@@ -28,6 +28,7 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 class AppViewController: CAPBridgeViewController {
     override open func capacitorDidLoad() {
         bridge?.registerPluginInstance(RatingPlugin())
+        bridge?.registerPluginInstance(GameCenterPlugin())
     }
 }
 

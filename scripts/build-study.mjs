@@ -52,6 +52,8 @@ for(const c of cards.cards)for(const sd of c.sides){
  const id=byParts.get(partsKey(sd.parts));if(!id)continue;cardSides++;
  if(seen.has(id))pool.add(id);
 }
+// Regions with names nobody is taught aren't fair questions.
+for(const c of atlas.concepts)if(/chest wall$/.test(c.name))pool.delete(c.id);
 const level=s=>s>=8000?'easy':s>=1500?'medium':'hard'; // same as app/study/game.ts
 const levels={easy:0,medium:0,hard:0};for(const i of pool)if(seen.get(i).seen>=400)levels[level(seen.get(i).seen)]++;
 if(levels.easy<10||levels.medium<10||levels.hard<5)errors.push(`pool too thin for the daily mix: ${JSON.stringify(levels)}`);

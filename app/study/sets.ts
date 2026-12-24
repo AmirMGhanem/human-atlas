@@ -134,7 +134,7 @@ export function migrateStudy(saved:unknown,version:number):Pick<StudyState,'sets
  const days=(v:unknown)=>Array.isArray(v)?[...new Set(v.filter((d):d is number=>Number.isInteger(d)))].sort((a,b)=>a-b).slice(-KEEP_DAYS):[];
  const answer=(a:unknown):a is Answer=>!!a&&typeof (a as Answer).id==='string'&&typeof (a as Answer).found==='boolean';
  const d=raw.daily as DailyRecord|undefined;
- const daily=d&&Number.isInteger(d.day)&&Array.isArray(d.answers)?{day:d.day,answers:d.answers.filter(answer).map(a=>({id:a.id,found:a.found,tries:num(a.tries,1),ms:Math.max(0,num(a.ms))})),tries:Math.max(0,num(d.tries))}:null;
+ const daily=d&&Number.isInteger(d.day)&&Array.isArray(d.answers)?{day:d.day,answers:d.answers.filter(answer).map(a=>({id:a.id,found:a.found,tries:num(a.tries,1),ms:Math.max(0,num(a.ms)),...(num(a.points)>0?{points:num(a.points)}:{})})),tries:Math.max(0,num(d.tries))}:null;
  const dailyLog=Array.isArray(raw.dailyLog)?(raw.dailyLog as StudyState['dailyLog']).filter(l=>l&&Number.isInteger(l.day)).map(l=>({day:l.day,found:num(l.found),total:num(l.total,5),ms:num(l.ms)})).slice(-KEEP_DAYS):[];
  return {sets,lastSetId:typeof raw.lastSetId==='string'?raw.lastSetId:null,daily,dailyLog,activity:days(raw.activity),ratingAsked:days(raw.ratingAsked),firstDay:Number.isInteger(raw.firstDay)?raw.firstDay as number:null,practice:practiceOf(raw.practice)};
 }

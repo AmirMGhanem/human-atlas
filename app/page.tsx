@@ -16,7 +16,11 @@ import {dirOf} from './languages';
 import {applyPack, loadPack} from './names';
 import {loadStudyData} from './study/data';
 import {layersFor} from './study/game';
-import GamePanel from './ui/GamePanel';
+import Round from './play/Round';
+import PlaySection from './play/PlayHome';
+import {usePlay} from './play/progress';
+import {initGameCenter} from './play/gamecenter';
+import {openActivity} from './play/start';
 import NavBar from './ui/NavBar';
 import {cardFor, loadCards} from './study/cards';
 import {useStudy} from './study/sets';
@@ -51,9 +55,9 @@ export default function Home(){
  const host=useRef<HTMLDivElement>(null),viewer=useRef<Viewer|null>(null);
  const index=useAtlas(s=>s.index),layers=useAtlas(s=>s.layers),selection=useAtlas(s=>s.selection),insets=useAtlas(s=>s.insets);
  const cards=useAtlas(s=>s.cards),review=useAtlas(s=>s.review),showingSet=useAtlas(s=>s.showingSet);
- const game=useAtlas(s=>s.game),study=useAtlas(s=>s.study),sheet=useAtlas(s=>s.sheet),room=useAtlas(s=>s.room);
+ const game=useAtlas(s=>s.game),study=useAtlas(s=>s.study),sheet=useAtlas(s=>s.sheet),room=useAtlas(s=>s.room),play=useAtlas(s=>s.play);
  // Purchases and reminders start once, beside the anatomy load (both are no-ops off the device).
- useEffect(()=>{void initPro();initReminders();},[]);
+ useEffect(()=>{void initPro();initReminders();initGameCenter(openActivity);},[]);
  // A wrong tap in the game tints what was tapped for a moment, so the player sees what they hit.
  const [flash,setFlash]=useState<number[]|null>(null);
  const shownSetConcepts=useStudy(s=>showingSet?s.sets.find(x=>x.id===showingSet)?.items.map(i=>i.concept).join(' ')??'':'');
@@ -117,7 +121,7 @@ export default function Home(){
   },{stats:STATS,dpr});
   viewer.current=v;
   // Dev builds only: handles for the browser test scripts.
-  if(STATS)Object.assign(window as object,{__viewer:v,__store:useAtlas,__study:useStudy});
+  if(STATS)Object.assign(window as object,{__viewer:v,__store:useAtlas,__study:useStudy,__play:usePlay});
   return()=>{v.dispose();viewer.current=null;};
   // dpr, lod and motion are applied live below rather than rebuilding the viewer.
   // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -131,7 +135,9 @@ export default function Home(){
  // What is highlighted: the flashcard being reviewed, else a study set shown on the body, else the selection.
  const reviewConcept=review?.queue[0]??null;
  const card=!review&&selection?cardFor(cards,index,selection.concept):null;
- const gameTarget=game?game.queue[game.at]:null,gameShown=!!game&&(game.phase==='found'||game.phase==='revealed');
+ const gameTarget=game?game.queue[game.at]:null,gameAsks=game&&game.phase==='ask'?game.questions[game.at].kind:null,
+  // A "name" question lights the structure from the start; a "find" question only once answered.
+  gameShown=!!game&&(game.phase==='found'||game.phase==='revealed'||gameAsks==='name');
  useEffect(()=>{
   // A round shows only what its question needs (the scene's layers), and lights the answer once found or shown.
   if(game&&index){
@@ -149,7 +155,7 @@ export default function Home(){
   // A muscle card brings its attachment bones forward, tinted, whatever the bone layer.
   const context=card?new Set(card.sides.flatMap(sd=>[...sd.origin.bones,...sd.insertion.bones])):null;
   viewer.current?.setView({layer:sys=>layers[groupOfSystem(sys)],selected:highlight?new Set(parts):null,focus:!review&&explodeParts?new Set(explodeParts):null,context,showIntimate:settings.showIntimate});
- },[index,layers,selection,settings.showIntimate,explode?.concept,explodeParts,reviewConcept,showingSet,shownSetConcepts,card,game?.phase,gameTarget,flash,study]); // eslint-disable-line react-hooks/exhaustive-deps
+ },[index,layers,selection,settings.showIntimate,explode?.concept,explodeParts,reviewConcept,showingSet,shownSetConcepts,card,game?.phase,game?.rid,gameTarget,flash,study]); // eslint-disable-line react-hooks/exhaustive-deps
  // Origin and insertion pins for the card on screen.
  useEffect(()=>{
   if(!card||game){viewer.current?.setMarkers(null);return;}
@@ -172,8 +178,9 @@ export default function Home(){
   const st=useAtlas.getState();
   const g=st.game;
   if(g){
-   const t=g.phase==='revealed'?st.index?.concept(g.queue[g.at]):null;
-   if(t)viewer.current?.frameParts(t.parts);
+   const naming=g.questions[g.at].kind==='name'&&g.phase!=='ready'&&g.phase!=='done';
+   const t=g.phase==='revealed'||naming?st.index?.concept(g.queue[g.at]):null;
+   if(t)viewer.current?.frameParts(t.parts,undefined,true);
    return;
   }
   const rc=st.review?.queue[0],shown=st.showingSet?useStudy.getState().sets.find(x=>x.id===st.showingSet):null;
@@ -181,7 +188,7 @@ export default function Home(){
   if(st.review&&!rc){viewer.current?.resetView();return;}
   if(!st.review&&st.explode&&!st.explode.closing)viewer.current?.frameExplodedGroup();
   else if(parts)viewer.current?.frameParts(parts);
- },[frameNonce,insets.left,insets.right,insets.bottom]);
+ },[frameNonce,insets.left,insets.right,insets.bottom,insets.top,gameAsks]);
  useEffect(()=>{if(resetNonce)viewer.current?.resetView();},[resetNonce]);
  useEffect(()=>{viewer.current?.setReducedMotion(reduceMotion);},[reduceMotion,index]);
  useEffect(()=>{if(viewer.current)viewer.current.spin=spin;},[spin,index]);
@@ -195,9 +202,9 @@ export default function Home(){
   {index&&!review&&!game&&<InfoDrawer card={card}/>}
   {index&&!review&&!game&&<Pins/>}
   {index&&!review&&!game&&<TopBar away={away}/>}
-  {index&&!review&&!game&&!showingSet&&progress===null&&settings.tipsSeen&&(room==='home'||!room&&(sheet==='study'||!sheet&&!selection))&&<NavBar/>}
+  {index&&!review&&!game&&!showingSet&&progress===null&&settings.tipsSeen&&(room==='home'||play==='home'||!room&&!play&&(sheet==='study'||!sheet&&!selection))&&<NavBar/>}
   {index&&<ReviewPanel/>}
-  {index&&<GamePanel/>}
+  {index&&<Round/>}
   <StudySheet/>
   <AddToSet/>
   <Toast/>
@@ -207,6 +214,7 @@ export default function Home(){
   <SettingsSheet/>
   <CreditsSheet/>
   <ProSheet/>
+  {index&&play&&!game&&<PlaySection/>}
   {room&&<Suspense fallback={<div className="hr"/>}><Rooms room={room} reduceMotion={reduceMotion} dpr={Math.min(2,dpr)}/></Suspense>}
   {STATS&&<div className="dev-tools">
    <button onClick={()=>setSpin(s=>!s)}>{spin?'Stop':'Spin'}</button>

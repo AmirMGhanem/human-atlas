@@ -163,7 +163,7 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
   ending today or yesterday), cards due, today's challenge, "Find it" scene chips, your sets, ready-made sets. The navigation
   bar (`app/ui/NavBar.tsx`: Body, Organs, Daily, Study) stays over the body, the organs' home and this sheet, and steps aside for a
   selection, a room, the game and flashcards.
-- **Find it** (`app/study/game.ts`, `app/ui/GamePanel.tsx`, `app/ui/gameStart.ts`, game actions in `store.ts`): a structure is named,
+- **Find it** (`app/study/game.ts`, `app/play/Round.tsx`, `app/play/start.ts`, game actions in `store.ts`): a structure is named,
   the player taps it on the model. Three tries; a wrong tap says what was hit (other side / close / wrong) and flashes it; "Show me"
   reveals and frames it. `build-study` measures each candidate's visible size from fixed views (`data/study/findable.json`) so only
   structures you can actually see and tap are asked, with an easy/medium/hard level. Practice rounds are 8 structures (random, a scene,
@@ -185,6 +185,23 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
   Pro unlocks unlimited "Find it" practice; free users get `FREE_PRACTICE` (3) rounds a day (`entitlements.ts`), the
   daily challenge never counts. Without a key, on the web, or before the plans load, nothing is limited. The last
   known Pro state is cached for offline launches.
+
+## The game: "Play" (`app/play/`, 1.5)
+
+- `engine.ts`: the rules, pure and tested: modes (daily, find, name, rush, survival), building a round, wrong answers for
+  "name" questions, points, combos, stars, XP, levels, badges. `../store.ts` runs a round (`Game`), `progress.ts` keeps the
+  results in native storage, `start.ts` connects both to the atlas, `Round.tsx`/`Results.tsx` are the screens.
+- Only Rush and Survival rounds with every topic and both question types are ranked (`ranked`), so scores compare.
+- The daily round is still `dailyPick` (`study/game.ts`): same five for everyone on a day.
+- **Game Center** (`gamecenter.ts` + `ios/App/App/GameCenterPlugin.swift`): scores are sent after each round and again when
+  the leaderboards open, so rounds played offline catch up. Weekly boards hold the XP of the current week (Monday 00:00
+  UTC). Game Center has no country filter: each country in `countries.ts` has its own weekly board, and the player's
+  weekly XP goes to the world's and to theirs. Ids are permanent once live
+  (listed in `app-store/gamecenter.py`). Every score sent uses up a try in a friends' challenge, so each ranked round is
+  sent once (`pending` in `progress.ts`). Challenges and the Games app's deep links need iOS 26.
+- Art: `app-store/src/modes-art.mjs` (mode pictures) and `badges.mjs` (medals; the 1024 px copies in `app-store/badges`
+  are the Game Center achievement images).
+- Signing: the App ID has the Game Center capability; `codemagic.yaml` fetches the active profile on every build.
 
 ## Organ rooms: "Explore inside" (`app/rooms/`, 1.4)
 
