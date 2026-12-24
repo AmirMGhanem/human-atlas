@@ -5,37 +5,37 @@
    "title": "Voyez l’intérieur\ndu corps humain.",
    "sub": "Plus de 2 000 structures en 3D. Faites-le tourner, zoomez, démontez-le."
   },
-  "02-heart": {
-   "title": "Entrez dans\nle cœur.",
-   "sub": "De la surface à une seule cellule. Suivez le sang, changez le rythme."
+  "02-organs": {
+   "title": "Entrez dans\ncinq organes.",
+   "sub": "Cœur, œil, oreille, rein et poumons, chacun sur sept niveaux."
   },
-  "03-daily": {
+  "03-heart": {
+   "title": "Voyagez avec\nle sang.",
+   "sub": "Ouvrez le cœur, suivez chaque battement et changez son rythme."
+  },
+  "04-eye": {
+   "title": "Suivez la\nlumière.",
+   "sub": "Regardez de près ou de loin, changez l’éclairage, essayez des lunettes."
+  },
+  "05-lungs": {
+   "title": "Plongez au cœur\ndes cellules.",
+   "sub": "De l’organe entier aux minuscules alvéoles où l’air rencontre le sang."
+  },
+  "06-daily": {
    "title": "Un nouveau défi\nchaque jour.",
    "sub": "Trouvez cinq structures sur le corps. Gardez votre série, partagez votre score."
   },
-  "04-card": {
+  "07-card": {
    "title": "Maîtrisez chaque\nmuscle.",
    "sub": "Origine, terminaison, innervation, vascularisation et action, sur le modèle."
   },
-  "05-home": {
+  "08-study": {
    "title": "Pensé pour\nvos examens.",
    "sub": "26 séries prêtes à l’emploi, vos séries et vos cartes du jour, au même endroit."
   },
-  "06-review": {
-   "title": "Testez-vous\nsur le corps.",
-   "sub": "Nommez la structure, vérifiez la carte. Les ratées reviennent plus tôt."
-  },
-  "07-explode": {
+  "09-explode": {
    "title": "Mettez-le\nen pièces.",
    "sub": "Éclatez le crâne, le cœur ou toute une région, puis touchez une pièce."
-  },
-  "08-layers": {
-   "title": "Le corps,\ncouche par couche.",
-   "sub": "Estompez la peau, les muscles ou les os pour voir ce qu’il y a dessous."
-  },
-  "09-languages": {
-   "title": "12 langues.",
-   "sub": "Chaque nom de structure et chaque fiche de muscle en français, avec le latin."
   },
   "10-offline": {
    "title": "Hors ligne\net privé.",

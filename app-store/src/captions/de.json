@@ -5,37 +5,37 @@
    "title": "Der Mensch\nvon innen.",
    "sub": "Mehr als 2.000 Strukturen in 3D. Drehen, zoomen, zerlegen."
   },
-  "02-heart": {
-   "title": "Komm\nins Herz.",
-   "sub": "Von der Oberfläche bis zur Zelle. Folge dem Blut, ändere den Puls."
+  "02-organs": {
+   "title": "Fünf Organe\nvon innen.",
+   "sub": "Herz, Auge, Ohr, Niere und Lunge. Jedes geht sieben Ebenen tief."
   },
-  "03-daily": {
+  "03-heart": {
+   "title": "Reise mit\ndem Blut.",
+   "sub": "Schneide das Herz auf, folge jedem Schlag und ändere das Tempo."
+  },
+  "04-eye": {
+   "title": "Folge dem Licht\nins Auge.",
+   "sub": "Sieh nah und fern, ändere das Licht, setz eine Brille auf."
+  },
+  "05-lungs": {
+   "title": "Tiefer, bis zu\nden Zellen.",
+   "sub": "Vom ganzen Organ bis zu den Bläschen, wo Luft auf Blut trifft."
+  },
+  "06-daily": {
    "title": "Jeden Tag eine\nneue Challenge.",
    "sub": "Finde fünf Strukturen am Körper. Halte deine Serie und teile dein Ergebnis."
   },
-  "04-card": {
+  "07-card": {
    "title": "Kenne jeden\nMuskel.",
    "sub": "Ursprung, Ansatz, Innervation, Blutversorgung und Funktion, mit Pins am Modell."
   },
-  "05-home": {
+  "08-study": {
    "title": "Gemacht für\ndie Prüfung.",
    "sub": "26 fertige Sets, deine eigenen Sets und was heute fällig ist, an einem Ort."
   },
-  "06-review": {
-   "title": "Teste dich\nam Körper.",
-   "sub": "Nenne die Struktur, prüfe die Karte. Was du nicht wusstest, kommt früher wieder."
-  },
-  "07-explode": {
+  "09-explode": {
    "title": "Nimm ihn\nauseinander.",
    "sub": "Zerlege den Schädel, das Herz oder jede Region und tippe auf ein Teil."
-  },
-  "08-layers": {
-   "title": "Ebene für Ebene\nunter die Haut.",
-   "sub": "Blende Haut, Muskeln oder Knochen aus und sieh, was darunter liegt."
-  },
-  "09-languages": {
-   "title": "12 Sprachen.",
-   "sub": "Alle Strukturnamen und Muskelkarten in deiner Sprache, mit Latein daneben."
   },
   "10-offline": {
    "title": "Offline\nund privat.",

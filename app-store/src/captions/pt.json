@@ -5,37 +5,37 @@
    "title": "Veja o corpo\nhumano por dentro.",
    "sub": "Mais de 2.000 estruturas em 3D. Gire, amplie e desmonte."
   },
-  "02-heart": {
-   "title": "Entre no\ncoração.",
-   "sub": "Da superfície até uma única célula. Siga o sangue, mude o ritmo."
+  "02-organs": {
+   "title": "Entre em\ncinco órgãos.",
+   "sub": "Coração, olho, ouvido, rim e pulmões. Sete níveis em cada um."
   },
-  "03-daily": {
+  "03-heart": {
+   "title": "Viaje com\no sangue.",
+   "sub": "Abra o coração, siga cada batimento e mude o ritmo."
+  },
+  "04-eye": {
+   "title": "Siga a luz\npelo olho.",
+   "sub": "Foque de perto e de longe, mude a luz, experimente óculos."
+  },
+  "05-lungs": {
+   "title": "Desça até\nas células.",
+   "sub": "Do órgão inteiro aos alvéolos, onde ar e sangue se encontram."
+  },
+  "06-daily": {
    "title": "Um novo desafio\ntodo dia.",
    "sub": "Ache cinco estruturas no corpo. Mantenha a sequência e compartilhe."
   },
-  "04-card": {
+  "07-card": {
    "title": "Conheça cada\nmúsculo.",
    "sub": "Origem, inserção, inervação, irrigação e ação, com marcadores no modelo."
   },
-  "05-home": {
+  "08-study": {
    "title": "Feito para\na prova.",
    "sub": "26 listas prontas, suas próprias listas e os cartões de hoje, num só lugar."
   },
-  "06-review": {
-   "title": "Revise direto\nno corpo 3D.",
-   "sub": "Diga o nome da estrutura e confira. As que você errar voltam mais cedo."
-  },
-  "07-explode": {
+  "09-explode": {
    "title": "Separe\npeça por peça.",
    "sub": "Separe o crânio, o coração ou qualquer região e toque numa peça para estudá-la."
-  },
-  "08-layers": {
-   "title": "Retire as camadas,\numa a uma.",
-   "sub": "Esmaeça pele, músculo ou osso para ver o que há por baixo."
-  },
-  "09-languages": {
-   "title": "12 idiomas.",
-   "sub": "Cada estrutura e cada ficha de músculo em português, com o latim ao lado."
   },
   "10-offline": {
    "title": "Offline\ne privado.",

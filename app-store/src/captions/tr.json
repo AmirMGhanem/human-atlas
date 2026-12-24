@@ -5,37 +5,37 @@
    "title": "İnsan vücudunun\niçini gör.",
    "sub": "3B'de 2.000'den fazla yapı. Döndür, yakınlaştır, parçalarına ayır."
   },
-  "02-heart": {
-   "title": "Kalbin\niçine gir.",
-   "sub": "Yüzeyden tek bir hücreye. Kanı takip et, nabzı değiştir."
+  "02-organs": {
+   "title": "Beş organın\niçine gir.",
+   "sub": "Kalp, göz, kulak, böbrek ve akciğerler. Her biri yedi katman derin."
   },
-  "03-daily": {
+  "03-heart": {
+   "title": "Kanla birlikte\nyol al.",
+   "sub": "Kalbi kesip aç, her atışı izle ve temposunu değiştir."
+  },
+  "04-eye": {
+   "title": "Işığı gözün\niçinde izle.",
+   "sub": "Yakına ve uzağa odaklan, ışığı değiştir, gözlük tak."
+  },
+  "05-lungs": {
+   "title": "Hücrelere\nkadar in.",
+   "sub": "Bütün organdan, havanın kanla buluştuğu minik keseciklere."
+  },
+  "06-daily": {
    "title": "Her gün\nyeni bir görev.",
    "sub": "Vücutta beş yapıyı bul. Serini sürdür, sonucunu paylaş."
   },
-  "04-card": {
+  "07-card": {
    "title": "Her kası\ntanı.",
    "sub": "Origo, insersiyo, sinir, kanlanma ve işlev; modelde iğnelerle."
   },
-  "05-home": {
+  "08-study": {
    "title": "Sınava hazırlık\niçin tasarlandı.",
    "sub": "26 hazır set, kendi setlerin ve bugün tekrar bekleyenler tek yerde."
   },
-  "06-review": {
-   "title": "Kendini\nvücutta sına.",
-   "sub": "Yapının adını söyle, kartı kontrol et. Bilemediklerin daha erken gelir."
-  },
-  "07-explode": {
+  "09-explode": {
    "title": "Parçalarına\nayır.",
    "sub": "Kafatasını, kalbi ya da herhangi bir bölgeyi ayrıştır, bir parçaya dokun."
-  },
-  "08-layers": {
-   "title": "Vücudu katman\nkatman aç.",
-   "sub": "Altında ne olduğunu görmek için deriyi, kası ya da kemiği soldur."
-  },
-  "09-languages": {
-   "title": "12 dil.",
-   "sub": "Tüm yapı adları ve kas kartları kendi dilinde, Latincesiyle birlikte."
   },
   "10-offline": {
    "title": "Çevrimdışı\nve gizli.",

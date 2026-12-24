@@ -118,7 +118,7 @@
 .hr-field > span em{font-style:normal;color:var(--warm);text-align:end}
 .hr-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:8px}
 .hr-row .hr-btn.is-primary{flex:1 1 auto;padding:0 12px;white-space:nowrap}
-.hr-choice{min-width:0;min-height:46px;padding:6px 6px;overflow-wrap:anywhere;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:var(--text-primary);font:inherit;font-size:15px;font-weight:600;touch-action:manipulation}
+.hr-choice{hyphens:manual;min-width:0;min-height:46px;padding:6px 6px;overflow-wrap:anywhere;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:var(--text-primary);font:inherit;font-size:15px;font-weight:600;touch-action:manipulation}
 .hr-choice[aria-pressed="true"]{background:color-mix(in srgb,var(--warm) 20%,transparent);border-color:var(--warm);color:var(--warm)}
 
 /* The section's home. The heart leads; the others sit two by two. */

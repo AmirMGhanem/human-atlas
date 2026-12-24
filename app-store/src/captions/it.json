@@ -5,37 +5,37 @@
    "title": "Guarda dentro\nil corpo umano.",
    "sub": "Oltre 2.000 strutture in 3D. Ruotalo, ingrandiscilo, smontalo."
   },
-  "02-heart": {
-   "title": "Entra\nnel cuore.",
-   "sub": "Dalla superficie a una singola cellula. Segui il sangue, cambia il ritmo."
+  "02-organs": {
+   "title": "Entra in\ncinque organi.",
+   "sub": "Cuore, occhio, orecchio, rene e polmoni, ognuno con sette livelli."
   },
-  "03-daily": {
+  "03-heart": {
+   "title": "Viaggia con\nil sangue.",
+   "sub": "Apri il cuore a metà, segui ogni battito e cambia il ritmo."
+  },
+  "04-eye": {
+   "title": "Segui la luce\nnell’occhio.",
+   "sub": "Metti a fuoco vicino e lontano, cambia la luce, prova gli occhiali."
+  },
+  "05-lungs": {
+   "title": "Scava fino\nalle cellule.",
+   "sub": "Dall’organo intero ai minuscoli alveoli dove l’aria incontra il sangue."
+  },
+  "06-daily": {
    "title": "Una nuova sfida\nogni giorno.",
    "sub": "Trova cinque strutture sul corpo. Mantieni la serie e condividi il punteggio."
   },
-  "04-card": {
+  "07-card": {
    "title": "Conosci ogni\nmuscolo.",
    "sub": "Origine, inserzione, nervo, vascolarizzazione, azione e segnaposto sul modello."
   },
-  "05-home": {
+  "08-study": {
    "title": "Pensato per\ngli esami.",
    "sub": "26 set pronti, i tuoi set e le carte da ripassare oggi, tutto in un posto."
   },
-  "06-review": {
-   "title": "Mettiti alla prova\nsul corpo.",
-   "sub": "Di' il nome, controlla la carta. Quelle che sbagli tornano prima."
-  },
-  "07-explode": {
+  "09-explode": {
    "title": "Smontalo\npezzo per pezzo.",
    "sub": "Esplodi il cranio, il cuore o qualsiasi regione, poi tocca un pezzo."
-  },
-  "08-layers": {
-   "title": "Scopri il corpo\nstrato per strato.",
-   "sub": "Sfuma cute, muscoli o ossa per vedere cosa c'è sotto."
-  },
-  "09-languages": {
-   "title": "12 lingue.",
-   "sub": "Ogni nome e ogni scheda dei muscoli nella tua lingua, con il latino a fianco."
   },
   "10-offline": {
    "title": "Offline\ne privato.",
