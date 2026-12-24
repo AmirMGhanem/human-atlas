@@ -29,11 +29,11 @@ import Toast from './ui/Toast';
 import ShowingSet from './ui/ShowingSet';
 import ProSheet from './ui/ProSheet';
 import {initPro} from './pro';
-import HeartEntry from './rooms/HeartEntry';
+import RoomsEntry from './rooms/RoomsEntry';
 import {initReminders} from './reminders';
 
-// Loaded when first opened: the room has its own 3D scene.
-const HeartRoom=lazy(()=>import('./rooms/HeartRoom'));
+// Loaded when first opened: each room has its own 3D scene.
+const Rooms=lazy(()=>import('./rooms/Rooms'));
 
 // Dev stats + perf toggles stay on until the release build sets VITE_STATS=0.
 const STATS=import.meta.env.VITE_STATS!=='0';
@@ -195,7 +195,7 @@ export default function Home(){
   {index&&!review&&!game&&<InfoDrawer card={card}/>}
   {index&&!review&&!game&&<Pins/>}
   {index&&!review&&!game&&<TopBar away={away}/>}
-  {index&&!review&&!game&&!selection&&!showingSet&&!sheet&&progress===null&&settings.tipsSeen&&!room&&<><HeartEntry place="dock"/><Dock/></>}
+  {index&&!review&&!game&&!selection&&!showingSet&&!sheet&&progress===null&&settings.tipsSeen&&!room&&<><RoomsEntry place="dock"/><Dock/></>}
   {index&&<ReviewPanel/>}
   {index&&<GamePanel/>}
   <StudySheet/>
@@ -207,7 +207,7 @@ export default function Home(){
   <SettingsSheet/>
   <CreditsSheet/>
   <ProSheet/>
-  {room==='heart'&&<Suspense fallback={<div className="hr"/>}><HeartRoom reduceMotion={reduceMotion} dpr={Math.min(2,dpr)}/></Suspense>}
+  {room&&<Suspense fallback={<div className="hr"/>}><Rooms room={room} reduceMotion={reduceMotion} dpr={Math.min(2,dpr)}/></Suspense>}
   {STATS&&<div className="dev-tools">
    <button onClick={()=>setSpin(s=>!s)}>{spin?'Stop':'Spin'}</button>
    <button onClick={()=>setDpr(d=>DPRS[(DPRS.indexOf(d)+1)%DPRS.length])}>DPR {dpr}</button>

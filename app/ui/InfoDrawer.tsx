@@ -10,7 +10,8 @@ import MuscleCard from './MuscleCard';
 import type {CardView} from '../study/cards';
 import {entitled} from '../entitlements';
 import './ui.css';
-import HeartEntry from '../rooms/HeartEntry';
+import RoomsEntry from '../rooms/RoomsEntry';
+import {roomFor} from '../rooms/registry';
 
 // Wide = side drawer (tablet, landscape phone). Everything else = bottom sheet.
 const WIDE_QUERY='(min-width: 768px), (min-width: 600px) and (max-height: 500px)';
@@ -110,6 +111,7 @@ export default function InfoDrawer({card}:{card:CardView|null}){
  const path=shown.path;
  const systems=systemsOf(index,concept);
  const primary=systems[0];
+ const room=roomFor(concept.name,primary);
  const explanation=explanationFor(concept.name,(primary??'') as SystemId);
  const explanationText=localizeExplanation(lang,concept.name,(primary??'') as SystemId|'',explanation);
  const primarySystem=primary?systemById(primary):undefined;
@@ -196,7 +198,7 @@ export default function InfoDrawer({card}:{card:CardView|null}){
      })}
     </nav>
 
-    {primary==='cardiac'&&<HeartEntry place="drawer"/>}
+    {room&&<RoomsEntry place="drawer" room={room}/>}
     {card&&<MuscleCard view={card}/>}
 
     {explanation.text&&(

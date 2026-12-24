@@ -1,11 +1,10 @@
-import type {PartId, Tappable} from './heartScene';
+import type {Question} from './registry';
 
 // Blood's way through the heart: the guided tour's eight steps and the quiz built on the same route.
 
 /** Parts lit at each tour step. */
-export const JOURNEY:Tappable[]=['right-atrium','tricuspid-valve','right-ventricle','pulmonary-artery','pulmonary-artery','left-atrium','left-ventricle','aorta'];
+export const JOURNEY:(string|null)[]=['right-atrium','tricuspid-valve','right-ventricle','pulmonary-artery',null,'left-atrium','left-ventricle','aorta'];
 
-export interface Question {at:PartId;answer:PartId;options:PartId[]}
 /** Every stop in order; wrong options are nearby places people really mix up. */
 export const QUIZ:Question[]=[
  {at:'right-atrium',answer:'tricuspid-valve',options:['mitral-valve','tricuspid-valve','aortic-valve']},

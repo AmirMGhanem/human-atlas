@@ -4,6 +4,7 @@ import {MeshoptDecoder} from 'three/examples/jsm/libs/meshopt_decoder.module.js'
 import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
 import {CameraRig, type Insets} from '../camera-rig';
 import {beatAt, soundTimes, type BeatState} from './beat';
+import type {OrganScene, SceneEvents, SceneOptions} from './stage';
 import {buildCells, buildWall, type Micro} from './heartMicro';
 
 // The heart room's 3D view (no React). One mesh per part in heart space (scripts/build-heart.mjs: decimetres, y up,
@@ -94,16 +95,14 @@ function beatPoint(p:T.Vector3,f:Field,uV:number,uA:number,out:T.Vector3){
 
 interface PartMesh {id:PartId;solid:T.Mesh;glass:T.Mesh;alpha:number;target:number;glow:number;glowTarget:number;center:T.Vector3}
 
-export interface HeartEvents {onTap:(id:Tappable|null)=>void;onBeat:(second:boolean,bpm:number)=>void;onReady:()=>void;onError:(message:string)=>void;
- /** Every frame: seconds into the beat and the rate, for the ECG trace. */
- onClock?:(t:number,bpm:number)=>void}
+
 
 /** Blood path: points through the heart and the share of the way where each valve sits. */
 interface Stream {curve:T.CatmullRomCurve3;inflow:number;outflow:number;oxy:boolean}
 const CELLS=260;
 
 const HEART_BOUNDS=new T.Box3(new T.Vector3(-.6,-.6,-.6),new T.Vector3(.6,.8,.6));
-export class HeartScene {
+export class HeartScene implements OrganScene {
  private renderer:T.WebGLRenderer;private scene=new T.Scene();private heart=new T.Group();private camera=new T.PerspectiveCamera(32,1,.01,40);
  private rig:CameraRig;private parts=new Map<PartId,PartMesh>();private observer:ResizeObserver;private raf=0;private last=0;private disposed=false;
  private data!:HeartData;private field!:Field;private cutNormal=new T.Vector3(0,0,1);private cutRange:[number,number]=[1,0];
@@ -115,7 +114,7 @@ export class HeartScene {
  private micro=new Map<'wall'|'cells',Micro>();private stage:'heart'|'wall'|'cells'='heart';private fade=0;private next:Depth|null=null;private veil:HTMLElement;
  private focusId:Tappable|null=null;private insets:Insets={left:0,right:0,bottom:0};private ready=false;private readonly dpr:number;
 
- constructor(private host:HTMLElement,private events:HeartEvents,opts:{dpr:number;reduced:boolean}){
+ constructor(private host:HTMLElement,private events:SceneEvents,opts:SceneOptions){
   this.reduced=opts.reduced;this.dpr=Math.min(window.devicePixelRatio||1,opts.dpr);
   const r=this.renderer=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'});
   r.setPixelRatio(this.dpr);r.outputColorSpace=T.SRGBColorSpace;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=.92;
@@ -291,6 +290,10 @@ export class HeartScene {
  }
 
  // ---------- public controls ----------
+ setLevel(id:string,instant=false){this.setDepth(id as Depth,instant);}
+ setFlow(on:boolean){this.setBlood(on);}
+ setStep(){/* the heart shows its steps by lighting parts */}
+ setControl(name:string,v:number){if(name==='rate')this.setRate(v);}
  setDepth(d:Depth,instant=false){
   if(d===this.depth&&!this.next)return;
   const stage=d==='wall'||d==='cells'?d:'heart';
@@ -319,8 +322,8 @@ export class HeartScene {
  }
  private framedAt=0;private reframe:(()=>void)|null=null;
  /** Lights a part and, unless told not to, turns to it. */
- focus(id:Tappable|null,move=true){
-  this.focusId=id;if(move){this.framedAt=performance.now();this.reframe=id&&this.stage==='heart'&&this.parts.has(id as PartId)?()=>this.lookAt(id as PartId):()=>this.frame(500);}
+ focus(part:string|null,move=true){
+  const id=part as Tappable|null;this.focusId=id;if(move){this.framedAt=performance.now();this.reframe=id&&this.stage==='heart'&&this.parts.has(id as PartId)?()=>this.lookAt(id as PartId):()=>this.frame(500);}
   for(const p of this.parts.values())p.glowTarget=p.id===id?1:0;
   for(const m of this.wires?.group.children??[]){const u=((m as T.Mesh).material as T.ShaderMaterial).uniforms;if(u?.uPick)u.uPick.value=m.userData.id===id?1:0;}
   for(const m of this.micro.values())m.focus(id);
@@ -372,8 +375,8 @@ export class HeartScene {
   if(this.playing){
    this.clock+=dt;const period=60/this.rate;
    const [a,b]=soundTimes(this.rate);
-   if(!this.beatDone[0]&&this.clock>=a){this.beatDone[0]=true;this.events.onBeat(false,this.rate);}
-   if(!this.beatDone[1]&&this.clock>=b){this.beatDone[1]=true;this.events.onBeat(true,this.rate);}
+   if(!this.beatDone[0]&&this.clock>=a){this.beatDone[0]=true;this.events.onPulse?.(false);}
+   if(!this.beatDone[1]&&this.clock>=b){this.beatDone[1]=true;this.events.onPulse?.(true);}
    if(this.clock>=period){this.clock%=period;this.beatDone=[false,false];}
   }
   const beat=beatAt(this.clock,this.rate),amp=this.reduced?.4:1;

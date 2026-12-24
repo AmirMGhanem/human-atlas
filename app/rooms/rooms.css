@@ -1,0 +1,166 @@
+/* Organ rooms: each one a dark world in its organ's own colour. The organ gets the screen; one panel holds everything else. */
+.is-heart,.hr{--warm:#FF8A7A;--warm-ink:#2B0A07;--bg1:#3a1b1b;--bg2:#1c0e10;--bg3:#0d0809;--panel:40,24,24;--soft:var(--soft);--body:var(--body)}
+.is-eye{--warm:#7CC8F5;--warm-ink:#06202F;--bg1:#17303f;--bg2:#0d1821;--bg3:#070c11;--panel:20,33,44;--soft:#A3B9C6;--body:#DFE9EF}
+.is-ear{--warm:#BBA6F7;--warm-ink:#190E35;--bg1:#2b2342;--bg2:#161222;--bg3:#0a0910;--panel:32,27,48;--soft:#B3AAC9;--body:#E6E1F0}
+.is-kidney{--warm:#F5C04F;--warm-ink:#2C1D00;--bg1:#38290f;--bg2:#1b140a;--bg3:#0d0a06;--panel:40,31,18;--soft:#C7B796;--body:#EFE7D6}
+.is-lungs{--warm:#8EDCC0;--warm-ink:#04241A;--bg1:#17352d;--bg2:#0d1b17;--bg3:#070d0b;--panel:20,38,32;--soft:#A2BDB3;--body:#DDEBE5}
+.hr{position:fixed;inset:0;z-index:40;color:var(--text-primary);
+ background:radial-gradient(ellipse 80% 55% at 50% 38%,var(--bg1) 0%,var(--bg2) 55%,var(--bg3) 100%);animation:hr-in 420ms ease-out both}
+@keyframes hr-in{from{opacity:0}to{opacity:1}}
+.hr-stage{position:absolute;inset:0;opacity:0;transition:opacity 700ms ease-out}
+.hr.is-ready .hr-stage{opacity:1}
+.hr-veil{position:absolute;inset:0;background:var(--bg3);opacity:0;pointer-events:none}
+.hr-loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;padding:0 40px 160px;text-align:center;font-size:16px;color:var(--soft)}
+
+.hr-top{position:absolute;top:calc(env(safe-area-inset-top) + 10px);left:calc(env(safe-area-inset-left) + 12px);right:calc(env(safe-area-inset-right) + 12px);
+ display:flex;align-items:center;justify-content:space-between;gap:12px;pointer-events:none}
+.hr-top > *{pointer-events:auto}
+.hr-title{margin:0;font-size:17px;font-weight:650;text-align:center;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hr-round{flex:none;display:flex;align-items:center;justify-content:center;width:46px;height:46px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.12);
+ background:rgba(var(--panel),.72);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);color:var(--text-primary);touch-action:manipulation}
+.hr-round[aria-pressed="true"]{color:var(--warm);border-color:var(--warm)}
+.hr-round.is-small{width:44px;height:44px;margin:-8px -8px -8px 0;background:none;border:0;color:var(--soft)}
+:root[dir="rtl"] .hr-round.is-small{margin:-8px 0 -8px -8px}
+
+/* Depth rail: how far down you are, and a way to jump. */
+.hr-rail{position:absolute;inset-inline-end:calc(var(--sai-end) + 4px);top:calc(env(safe-area-inset-top) + 74px);display:flex;flex-direction:column}
+.hr-tick{display:flex;align-items:center;justify-content:flex-end;width:44px;height:44px;max-height:5.4vh;min-height:30px;padding:0 12px 0 0;border:0;background:none;touch-action:manipulation}
+:root[dir="rtl"] .hr-tick{padding:0 0 0 12px}
+.hr-tick span{display:block;height:4px;width:12px;border-radius:2px;background:rgba(255,255,255,.28);transition:width 240ms cubic-bezier(.2,.8,.2,1),background 240ms}
+.hr-tick.is-past span{background:color-mix(in srgb,var(--warm) 60%,transparent)}
+.hr-tick.is-now span{width:26px;background:var(--warm)}
+
+.hr-panel{position:absolute;left:calc(env(safe-area-inset-left) + 10px);right:calc(env(safe-area-inset-right) + 10px);bottom:calc(env(safe-area-inset-bottom) + 10px);
+ max-width:540px;margin:0 auto;display:flex;flex-direction:column;gap:8px}
+.hr-card,.hr-tabs{border:1px solid rgba(255,255,255,.1);background:rgba(var(--panel),.84);-webkit-backdrop-filter:blur(24px) saturate(1.2);backdrop-filter:blur(24px) saturate(1.2)}
+.hr-card{border-radius:22px;padding:18px;max-height:46vh;overflow-y:auto}
+.hr-body{display:flex;flex-direction:column;gap:10px;animation:hr-body 260ms ease-out both}
+@keyframes hr-body{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.hr-kicker{margin:0;font-size:13px;font-weight:600;color:var(--warm);font-variant-numeric:tabular-nums}
+.hr-name{margin:0;font-size:23px;font-weight:720;line-height:1.2;overflow-wrap:anywhere;text-wrap:balance}
+.hr-kicker + .hr-name{margin-top:-6px}
+.hr-text{margin:0;font-size:16px;line-height:1.45;color:var(--body);text-wrap:pretty}
+.hr-fine{margin:0;font-size:13px;line-height:1.42;color:var(--soft)}
+.hr-fine.is-nudge{color:#FFD9A0;animation:gm-nudge 260ms ease-out}
+.hr-part{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.hr-link{align-self:flex-start;min-height:44px;margin:-6px 0 -8px;padding:0;border:0;background:none;color:var(--warm);font:inherit;font-size:15px;font-weight:650}
+
+.hr-row{display:flex;align-items:center;gap:10px;margin-top:2px}
+.hr-btn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 18px;border-radius:15px;border:1px solid rgba(255,255,255,.16);
+ background:rgba(255,255,255,.07);color:var(--text-primary);font:inherit;font-size:16px;font-weight:650;touch-action:manipulation;transition:transform 120ms}
+.hr-btn:active{transform:scale(.97)}
+.hr-btn.is-primary{background:var(--warm);border-color:var(--warm);color:var(--warm-ink);font-weight:720}
+.hr-btn.is-icon{flex:0 0 56px;padding:0}
+.hr-btn.is-wide{width:100%}
+.hr-btn:disabled{opacity:.35}
+.hr-dots{flex:1 1 auto;min-width:0;display:flex;justify-content:center;gap:5px}
+.hr-dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.2);transition:background 200ms}
+.hr-dots .is-past{background:color-mix(in srgb,var(--warm) 55%,transparent)}.hr-dots .is-now{background:var(--warm)}
+
+.hr-legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0;font-size:13px;color:var(--soft)}
+.hr-legend span{display:inline-flex;align-items:center;gap:7px}
+.hr-legend span::before{content:'';width:10px;height:10px;border-radius:50%;background:var(--c)}
+
+.hr-bpm{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px}
+.hr-bpm strong{font-size:44px;font-weight:760;line-height:1;font-variant-numeric:tabular-nums}
+.hr-bpm span{font-size:14px;color:var(--soft)}
+.hr-bpm em{margin-inline-start:auto;font-style:normal;font-size:15px;font-weight:650;color:var(--warm)}
+.hr-ecg{display:block;width:100%;height:64px}
+.hr-range{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:-6px 0;background:none;touch-action:pan-y}
+.hr-range::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:rgba(255,255,255,.2)}
+.hr-range::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-12px;border-radius:50%;background:var(--warm);border:3px solid rgb(var(--panel));box-shadow:0 0 0 1px var(--warm)}
+
+.hr-options{display:flex;flex-direction:column;gap:8px}
+.hr-option{min-height:50px;padding:8px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:var(--text-primary);font:inherit;font-size:16px;font-weight:600;text-align:start;touch-action:manipulation}
+.hr-option.is-right{background:var(--warm);border-color:var(--warm);color:var(--warm-ink)}
+.hr-option.is-wrong{opacity:.4;text-decoration:line-through}
+.hr-yes{color:var(--warm)}
+.hr-done{align-items:center;text-align:center}.hr-done .hr-row{align-self:stretch}
+.hr-badge{display:flex;align-items:center;justify-content:center;width:76px;height:76px;border-radius:50%;background:var(--warm);color:var(--warm-ink);animation:hr-pop 520ms cubic-bezier(.2,1.5,.4,1) both}
+@keyframes hr-pop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+.hr-earned{margin:0;font-size:14px;font-weight:650;color:var(--warm)}
+
+.hr-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:5px;border-radius:20px}
+.hr-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;min-width:0;padding:0 4px;border:0;border-radius:15px;background:none;color:var(--soft);font:inherit;font-size:12px;font-weight:600;touch-action:manipulation}
+.hr-tab span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hr-tab[aria-selected="true"]{background:color-mix(in srgb,var(--warm) 18%,transparent);color:var(--warm)}
+.hr :is(button,input):focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+@media (min-width:600px) and (orientation:landscape){
+ .hr-panel{left:auto;right:calc(env(safe-area-inset-right) + 16px);width:min(380px,44vw);margin:0;bottom:calc(env(safe-area-inset-bottom) + 16px)}
+ :root[dir="rtl"] .hr-panel{right:auto;left:calc(env(safe-area-inset-left) + 16px)}
+ .hr-card{max-height:calc(100vh - 190px)}
+ .hr-rail{inset-inline-end:auto;inset-inline-start:calc(var(--sai-start) + 4px)}
+ .hr-tick,:root[dir="rtl"] .hr-tick{justify-content:flex-start;padding:0 12px}
+}
+/* Phone on its side: little height, so the buttons stay in view while the text scrolls behind them. */
+@media (orientation:landscape) and (max-height:500px){
+ .hr-panel{width:min(400px,48vw);bottom:calc(env(safe-area-inset-bottom) + 8px);gap:6px}
+ .hr-card{padding:12px 16px;max-height:calc(100vh - 140px)}.hr-body{gap:6px}.hr-name{font-size:19px}.hr-text{font-size:15px;line-height:1.35}.hr-fine{font-size:12px}
+ .hr-row{position:sticky;bottom:-12px;margin:0 -16px -12px;padding:6px 16px 12px;background:rgb(var(--panel))}
+ .hr-btn,.hr-option{min-height:44px}.hr-options{gap:6px}.hr-tab{min-height:44px;gap:1px}.hr-tabs{padding:3px}.hr-ecg{height:40px}.hr-bpm strong{font-size:30px}
+}
+/* Small phones: the heart keeps at least half the screen. */
+@media (max-height:700px) and (orientation:portrait){
+ .hr-card{padding:14px 16px;max-height:43vh}.hr-body{gap:7px}.hr-name{font-size:20px}.hr-text{font-size:15px;line-height:1.38}.hr-fine{font-size:12px}
+ .hr-btn{min-height:46px}.hr-btn.is-icon{flex-basis:50px}.hr-option{min-height:44px;font-size:15px}.hr-options{gap:6px}.hr-tab{min-height:46px}
+ .hr-bpm strong{font-size:34px}.hr-ecg{height:46px}
+}
+@media (prefers-reduced-motion:reduce){.hr,.hr-body,.hr-badge,.hr-fine.is-nudge{animation:none}.hr-stage{transition:none}}
+
+.hr-spacer{width:46px;height:46px}
+/* A one-line verdict on what the player just did. */
+.hr-state{margin:0;padding:10px 14px;border-radius:13px;font-size:15px;line-height:1.35;font-weight:600;background:rgba(255,255,255,.07);color:var(--body)}
+.hr-state.is-sharp,.hr-state.is-good{background:color-mix(in srgb,var(--warm) 18%,transparent);color:var(--warm)}
+/* Play-tab pieces shared by the rooms: a big readout, a labelled slider, a row of choices. */
+.hr-field{display:flex;flex-direction:column;gap:0}
+.hr-field > span{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;color:var(--body)}
+.hr-field > span em{font-style:normal;color:var(--warm);text-align:end}
+.hr-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:8px}
+.hr-row .hr-btn.is-primary{flex:1 1 auto;padding:0 12px;white-space:nowrap}
+.hr-choice{min-width:0;min-height:46px;padding:6px 6px;overflow-wrap:anywhere;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:var(--text-primary);font:inherit;font-size:15px;font-weight:600;touch-action:manipulation}
+.hr-choice[aria-pressed="true"]{background:color-mix(in srgb,var(--warm) 20%,transparent);border-color:var(--warm);color:var(--warm)}
+
+/* The section's home. The heart leads; the others sit two by two. */
+.rh{background:radial-gradient(ellipse 90% 45% at 50% 0%,#24262b 0%,#141518 60%,#0c0d0f 100%)}
+.rh-scroll{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:calc(env(safe-area-inset-top) + 14px) calc(env(safe-area-inset-right) + 16px) calc(env(safe-area-inset-bottom) + 24px) calc(env(safe-area-inset-left) + 16px)}
+.rh-scroll > *{max-width:980px;margin-inline:auto}
+.rh-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:18px}
+.rh-title{margin:0;font-size:32px;font-weight:760;line-height:1.12;text-wrap:balance}
+.rh-sub{margin:6px 0 0;font-size:16px;line-height:1.4;color:#BFC3C9;text-wrap:pretty}
+.rh .hr-round{background:rgba(60,62,68,.7)}
+.rh-grid{list-style:none;padding:0;margin-block:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rh-grid li:first-child{grid-column:1/-1}
+.rh-card{position:relative;display:flex;flex-direction:column;width:100%;height:100%;min-height:236px;padding:0;overflow:hidden;border-radius:24px;border:1px solid color-mix(in srgb,var(--warm) 26%,transparent);text-align:start;font:inherit;color:var(--text-primary);touch-action:manipulation;
+ background:radial-gradient(circle at 50% 32%,var(--bg1) 0%,var(--bg2) 75%);transition:transform 140ms}
+.rh-card:active{transform:scale(.98)}
+.rh-card:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.rh-img{display:block;width:100%;height:136px;margin-top:10px;object-fit:contain;pointer-events:none}
+.rh-text{display:flex;flex-direction:column;gap:3px;margin-top:auto;padding:8px 14px 14px}
+.rh-name{font-size:20px;font-weight:720;line-height:1.2}
+.rh-line{font-size:13.5px;line-height:1.36;color:var(--body);text-wrap:pretty}
+.rh-bar{display:flex;gap:4px;margin-top:8px}.rh-bar i{flex:1;max-width:22px;height:4px;border-radius:2px;background:rgba(255,255,255,.18)}.rh-bar .is-on{background:var(--warm)}
+.rh-done{display:inline-flex;align-items:center;gap:5px;margin-top:6px;font-size:13px;font-weight:680;color:var(--warm)}
+li:first-child > .rh-card{flex-direction:row;align-items:center;min-height:196px}
+li:first-child > .rh-card .rh-img{width:46%;height:184px;margin:6px 0 6px 6px}
+li:first-child > .rh-card .rh-text{flex:1;min-width:0;margin:0;padding:16px 18px 16px 8px}
+:root[dir="rtl"] li:first-child > .rh-card .rh-img{margin:6px 6px 6px 0}
+:root[dir="rtl"] li:first-child > .rh-card .rh-text{padding:16px 8px 16px 18px}
+li:first-child > .rh-card .rh-name{font-size:26px}li:first-child > .rh-card .rh-line{font-size:15px}
+.rh-note{margin:18px auto 0;font-size:12.5px;line-height:1.4;color:#9A9FA6;text-align:center}
+@media (min-width:720px){.rh-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.rh-img{height:180px}.rh-card{min-height:310px}li:first-child > .rh-card{min-height:280px}li:first-child > .rh-card .rh-img{height:262px}.rh-title{font-size:40px}}
+
+/* Ways in: above the dock on the main screen, and a card in the study home. */
+.he{--warm:#FF8A7A;--warm-ink:#2B0A07;--panel:70,28,27;display:flex;align-items:center;gap:12px;border:1px solid color-mix(in srgb,var(--warm) 55%,transparent);background:rgba(var(--panel),.94);color:var(--text-primary);font:inherit;text-align:start;touch-action:manipulation}
+.he.is-eye{--warm:#7CC8F5;--warm-ink:#06202F;--panel:20,44,60}.he.is-ear{--warm:#BBA6F7;--warm-ink:#190E35;--panel:46,37,74}.he.is-kidney{--warm:#F5C04F;--warm-ink:#2C1D00;--panel:62,46,18}.he.is-lungs{--warm:#8EDCC0;--warm-ink:#04241A;--panel:22,54,44}
+.he-icon{flex:none;display:flex;color:var(--warm);animation:he-beat 1.1s ease-in-out infinite}
+@keyframes he-beat{0%,45%,100%{transform:scale(1)}12%{transform:scale(1.16)}24%{transform:scale(1.02)}32%{transform:scale(1.09)}}
+.he-text{flex:1;min-width:0;display:flex;flex-direction:column}
+.he-title{font-size:15px;font-weight:680}
+.he-sub{font-size:12.5px;line-height:1.35;color:#DCCBC8}
+.he-new{flex:none;padding:3px 9px;border-radius:999px;background:var(--warm);color:var(--warm-ink);font-size:12px;font-weight:720}
+.he:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.he.is-dock{position:fixed;z-index:11;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 82px);width:min(360px,calc(100vw - 24px));box-sizing:border-box;min-height:56px;padding:8px 14px;border-radius:18px;box-shadow:0 6px 20px rgba(0,0,0,.35);animation:dk-in 260ms cubic-bezier(.2,.8,.2,1) both}
+.he.is-card{width:100%;box-sizing:border-box;min-height:72px;margin:0 0 10px;padding:14px 16px;border-radius:18px}
+.he.is-drawer{width:100%;box-sizing:border-box;min-height:56px;margin:0 0 14px;padding:10px 14px;border-radius:14px}
+@media (prefers-reduced-motion:reduce){.he-icon,.he.is-dock{animation:none}}
