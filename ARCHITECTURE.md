@@ -160,8 +160,9 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
   in six categories, names and descriptions in all 12 languages. Opening one shows its structures; reviewing, showing or adding it
   copies it into the student's own sets (found again by its structures, so a language change doesn't duplicate it).
 - **Study home** (`app/ui/StudyHome.tsx`, the list view of `StudySheet`): streak (`app/study/streak.ts`: consecutive active days
-  ending today or yesterday), cards due, today's challenge, "Find it" scene chips, your sets, ready-made sets. The main screen's
-  dock (`app/ui/Dock.tsx`) has "Daily challenge" and "Study"; it shows only with nothing selected, no sheet open and tips done.
+  ending today or yesterday), cards due, today's challenge, "Find it" scene chips, your sets, ready-made sets. The navigation
+  bar (`app/ui/NavBar.tsx`: Body, Organs, Daily, Study) stays over the body, the organs' home and this sheet, and steps aside for a
+  selection, a room, the game and flashcards.
 - **Find it** (`app/study/game.ts`, `app/ui/GamePanel.tsx`, `app/ui/gameStart.ts`, game actions in `store.ts`): a structure is named,
   the player taps it on the model. Three tries; a wrong tap says what was hit (other side / close / wrong) and flashes it; "Show me"
   reveals and frames it. `build-study` measures each candidate's visible size from fixed views (`data/study/findable.json`) so only
@@ -185,11 +186,26 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
   daily challenge never counts. Without a key, on the web, or before the plans load, nothing is limited. The last
   known Pro state is cached for offline launches.
 
-## Heart room (`app/rooms/`, 1.4)
+## Organ rooms: "Explore inside" (`app/rooms/`, 1.4)
 
-- A full-screen place of its own (`store.room`, lazy-loaded `HeartRoom.tsx`), opened from the button above the dock, the study home and
-  the drawer of any heart structure. Four tabs: **Dig** (seven levels: surface, vessels, chambers, valves, wiring, wall, cells),
-  **Blood** (eight-step tour), **Beat** (45–180 bpm with ECG, sound and haptics) and **Quiz** (ten stops along the blood's route).
+- A section of its own: the **Organs** tab of the navigation bar opens its home (`Rooms.tsx`), with a card per organ and how far the
+  player got. `store.room` is `'home'`, a room id or null; a room opened from the home closes back to it. Drawers of matching
+  structures link straight to their room (`roomFor` in `registry.ts`), and the study sheet links to the home.
+- Five rooms: heart, eye, ear, kidney, lungs. Each is a `RoomDef` (`def.ts`) run by one shared screen (`OrganRoom.tsx`) with four tabs:
+  **Dig** (seven levels, surface to cells), a **journey** in eight steps, a **play** tab of its own, and a **quiz** along the journey's route.
+- **Engine** (`stage.ts`): one WebGL context per open room, disposed on leaving. An `OrganModel` lists parts, levels (what is solid, glass
+  or hidden, and the view), a cut plane, a vertex deformation, moving `Effect`s and microscopic `MicroWorld`s. The heart predates it and
+  has its own scene (`heartScene.ts`) behind the same `OrganScene` interface.
+- **Models**: `scripts/build-heart.mjs` and `scripts/build-rooms.mjs` (`scripts/rooms/<room>.mjs`) write `public/atlas/male/rooms/`. Sources:
+  BodyParts3D, HRA (eye, kidney, lungs) and the Wimmer labyrinth (`data/ear/`), all CC BY 4.0 and named in the credits.
+- **To add a room**: id in `registry.ts` (`ROOMS`, `LEVELS`, name pattern), loader in `Rooms.tsx`, `<id>/{model,micro,room}`, a build
+  script, colours in `rooms.css`, strings in all languages, and its picture with `app-store/src/rooms-art.mjs`. `rooms.test.ts` checks the rest.
+- Progress (`progress.ts`): deepest level and best quiz score per room, in Preferences. Data options: `docs/organ-rooms.md`.
+- The microscope views are original and schematic; the rooms say so. The text was written for this app and has not yet been
+  checked by a clinician or anatomist.
+
+### The heart
+
 - **Model**: `scripts/build-heart.mjs` → `public/atlas/male/rooms/heart.glb` (16 tappable meshes, 80k triangles, 0.5 MB) and
   `heart.json` (chamber centres, valve openings, apex, wiring paths). The one-piece ventricular wall is split by nearest chamber.
 - **Scene** (`heartScene.ts`): its own WebGL context, disposed on leaving. All motion is one deformation field in the vertex
@@ -197,8 +213,6 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
   four-chamber plane, applied to undeformed positions so it travels with the tissue; back faces painted flat make cut walls look solid.
 - **Timing** (`beat.ts`): pure functions of seconds-into-beat and rate, shared by motion, blood, ECG, sound and haptics.
 - **Wiring, wall block and muscle cells** (`heartMicro.ts`) are original procedural 3D, schematic by design; the room says so.
-- Progress (`progress.ts`): deepest level and best quiz score, in Preferences. Data options for further rooms: `docs/organ-rooms.md`.
-- The text was written for this app and has not yet been checked by a clinician or anatomist.
 
 ## Camera (`app/camera-rig.ts`)
 
