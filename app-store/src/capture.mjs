@@ -12,6 +12,13 @@ async function openPanel(p){
 }
 const shots={
  heart:{run:p=>select(p,'FMA7088')},
+ // Inside the heart: cut open, blood moving (1.4).
+ room:{run:async p=>{
+  if(!pad)await p.addStyleTag({content:'.hr-top{top:62px!important}.hr-rail{top:126px!important}'});
+  await store(p,m=>m.useAtlas.getState().openRoom('heart'));await p.waitForSelector('.hr.is-ready',{timeout:30000});await settle(p,1500);
+  await p.evaluate(()=>document.querySelectorAll('.hr-tick')[2].click());await settle(p,1500);
+  await p.evaluate(()=>window.__heart.setBlood(true));await settle(p,3500);
+ }},
  brain:{run:p=>select(p,'FMA50801')},
  layers:{run:async p=>{
   await store(p,m=>{const s=m.useAtlas.getState();s.showAllLayers();s.toggleLayer('muscles');});

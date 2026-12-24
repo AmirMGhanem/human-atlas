@@ -32,7 +32,7 @@ app-store/
 1. **Privacy policy URL.** `08-privacy-policy-url.txt` points at `main`. Until this folder is merged to `main`, use
    `https://github.com/AmirMGhanem/human-atlas/blob/ios-app/app-store/privacy-policy.md` instead.
 2. **App Information:** name, subtitle, categories, age rating (11), privacy policy URL.
-3. **App Privacy:** answer per `12-app-privacy.txt` → "Data Not Collected".
+3. **App Privacy:** answer per `12-app-privacy.txt` → "Data Not Collected" (until a version sells Pro).
 4. **Pricing and Availability:** Free, all countries.
 5. **iOS App 1.0 page:**
    - Drag `screenshots/iphone-6.9/*.png` into *iPhone 6.9" Display* and `screenshots/ipad-13/*.png` into *iPad 13" Display*.

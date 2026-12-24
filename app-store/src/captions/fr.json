@@ -5,29 +5,29 @@
    "title": "Voyez l’intérieur\ndu corps humain.",
    "sub": "Plus de 2 000 structures en 3D. Faites-le tourner, zoomez, démontez-le."
   },
-  "02-daily": {
+  "02-heart": {
+   "title": "Entrez dans\nle cœur.",
+   "sub": "De la surface à une seule cellule. Suivez le sang, changez le rythme."
+  },
+  "03-daily": {
    "title": "Un nouveau défi\nchaque jour.",
    "sub": "Trouvez cinq structures sur le corps. Gardez votre série, partagez votre score."
   },
-  "03-card": {
+  "04-card": {
    "title": "Maîtrisez chaque\nmuscle.",
    "sub": "Origine, terminaison, innervation, vascularisation et action, sur le modèle."
   },
-  "04-home": {
+  "05-home": {
    "title": "Pensé pour\nvos examens.",
    "sub": "26 séries prêtes à l’emploi, vos séries et vos cartes du jour, au même endroit."
   },
-  "05-review": {
+  "06-review": {
    "title": "Testez-vous\nsur le corps.",
    "sub": "Nommez la structure, vérifiez la carte. Les ratées reviennent plus tôt."
   },
-  "06-explode": {
+  "07-explode": {
    "title": "Mettez-le\nen pièces.",
    "sub": "Éclatez le crâne, le cœur ou toute une région, puis touchez une pièce."
-  },
-  "07-tap": {
-   "title": "Touchez pour\napprendre.",
-   "sub": "Noms, termes latins et rôle de chaque structure."
   },
   "08-layers": {
    "title": "Le corps,\ncouche par couche.",

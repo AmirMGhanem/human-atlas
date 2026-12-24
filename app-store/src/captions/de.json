@@ -1,15 +1,45 @@
 {
  "setName": "Obere Extremität – Testat",
  "panels": {
-  "01-hero": {"title": "Der Mensch\nvon innen.", "sub": "Mehr als 2.000 Strukturen in 3D. Drehen, zoomen, zerlegen."},
-  "02-daily": {"title": "Jeden Tag eine\nneue Challenge.", "sub": "Finde fünf Strukturen am Körper. Halte deine Serie und teile dein Ergebnis."},
-  "03-card": {"title": "Kenne jeden\nMuskel.", "sub": "Ursprung, Ansatz, Innervation, Blutversorgung und Funktion, mit Pins am Modell."},
-  "04-home": {"title": "Gemacht für\ndie Prüfung.", "sub": "26 fertige Sets, deine eigenen Sets und was heute fällig ist, an einem Ort."},
-  "05-review": {"title": "Teste dich\nam Körper.", "sub": "Nenne die Struktur, prüfe die Karte. Was du nicht wusstest, kommt früher wieder."},
-  "06-explode": {"title": "Nimm ihn\nauseinander.", "sub": "Zerlege den Schädel, das Herz oder jede Region und tippe auf ein Teil."},
-  "07-tap": {"title": "Antippen und\nverstehen.", "sub": "Namen, lateinische Begriffe und die Funktion jeder Struktur."},
-  "08-layers": {"title": "Ebene für Ebene\nunter die Haut.", "sub": "Blende Haut, Muskeln oder Knochen aus und sieh, was darunter liegt."},
-  "09-languages": {"title": "12 Sprachen.", "sub": "Alle Strukturnamen und Muskelkarten in deiner Sprache, mit Latein daneben."},
-  "10-offline": {"title": "Offline\nund privat.", "sub": "Kein Konto, keine Werbung, keine Datenerfassung. Funktioniert überall."}
+  "01-hero": {
+   "title": "Der Mensch\nvon innen.",
+   "sub": "Mehr als 2.000 Strukturen in 3D. Drehen, zoomen, zerlegen."
+  },
+  "02-heart": {
+   "title": "Komm\nins Herz.",
+   "sub": "Von der Oberfläche bis zur Zelle. Folge dem Blut, ändere den Puls."
+  },
+  "03-daily": {
+   "title": "Jeden Tag eine\nneue Challenge.",
+   "sub": "Finde fünf Strukturen am Körper. Halte deine Serie und teile dein Ergebnis."
+  },
+  "04-card": {
+   "title": "Kenne jeden\nMuskel.",
+   "sub": "Ursprung, Ansatz, Innervation, Blutversorgung und Funktion, mit Pins am Modell."
+  },
+  "05-home": {
+   "title": "Gemacht für\ndie Prüfung.",
+   "sub": "26 fertige Sets, deine eigenen Sets und was heute fällig ist, an einem Ort."
+  },
+  "06-review": {
+   "title": "Teste dich\nam Körper.",
+   "sub": "Nenne die Struktur, prüfe die Karte. Was du nicht wusstest, kommt früher wieder."
+  },
+  "07-explode": {
+   "title": "Nimm ihn\nauseinander.",
+   "sub": "Zerlege den Schädel, das Herz oder jede Region und tippe auf ein Teil."
+  },
+  "08-layers": {
+   "title": "Ebene für Ebene\nunter die Haut.",
+   "sub": "Blende Haut, Muskeln oder Knochen aus und sieh, was darunter liegt."
+  },
+  "09-languages": {
+   "title": "12 Sprachen.",
+   "sub": "Alle Strukturnamen und Muskelkarten in deiner Sprache, mit Latein daneben."
+  },
+  "10-offline": {
+   "title": "Offline\nund privat.",
+   "sub": "Kein Konto, keine Werbung, keine Datenerfassung. Funktioniert überall."
+  }
  }
 }

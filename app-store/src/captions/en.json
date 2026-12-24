@@ -1,15 +1,45 @@
 {
  "setName": "Upper limb – midterm",
  "panels": {
-  "01-hero": {"title": "See inside\nthe human body.", "sub": "More than 2,000 structures in 3D. Turn it, zoom in, take it apart."},
-  "02-daily": {"title": "A new challenge\nevery day.", "sub": "Find five structures on the body. Keep your streak and share your score."},
-  "03-card": {"title": "Know every\nmuscle.", "sub": "Origin, insertion, nerve, blood supply and action, with pins on the model."},
-  "04-home": {"title": "Built for\nexam prep.", "sub": "26 ready-made sets, your own sets and what's due today, in one place."},
-  "05-review": {"title": "Quiz yourself\non the body.", "sub": "Name the structure, check the card. The ones you miss come back sooner."},
-  "06-explode": {"title": "Take it\napart.", "sub": "Explode the skull, the heart or any region, then tap a piece to learn it."},
-  "07-tap": {"title": "Tap any part\nto learn it.", "sub": "Names, Latin terms and what each structure does."},
-  "08-layers": {"title": "Peel back the body,\nlayer by layer.", "sub": "Fade skin, muscle or bone to see what lies beneath."},
-  "09-languages": {"title": "12 languages.", "sub": "Every structure name and muscle card in your language, with Latin alongside."},
-  "10-offline": {"title": "Offline\nand private.", "sub": "No account, no ads, nothing collected. Works anywhere."}
+  "01-hero": {
+   "title": "See inside\nthe human body.",
+   "sub": "More than 2,000 structures in 3D. Turn it, zoom in, take it apart."
+  },
+  "02-heart": {
+   "title": "Step inside\nthe heart.",
+   "sub": "Dig from the surface to a single cell. Follow the blood, change the beat."
+  },
+  "03-daily": {
+   "title": "A new challenge\nevery day.",
+   "sub": "Find five structures on the body. Keep your streak and share your score."
+  },
+  "04-card": {
+   "title": "Know every\nmuscle.",
+   "sub": "Origin, insertion, nerve, blood supply and action, with pins on the model."
+  },
+  "05-home": {
+   "title": "Built for\nexam prep.",
+   "sub": "26 ready-made sets, your own sets and what's due today, in one place."
+  },
+  "06-review": {
+   "title": "Quiz yourself\non the body.",
+   "sub": "Name the structure, check the card. The ones you miss come back sooner."
+  },
+  "07-explode": {
+   "title": "Take it\napart.",
+   "sub": "Explode the skull, the heart or any region, then tap a piece to learn it."
+  },
+  "08-layers": {
+   "title": "Peel back the body,\nlayer by layer.",
+   "sub": "Fade skin, muscle or bone to see what lies beneath."
+  },
+  "09-languages": {
+   "title": "12 languages.",
+   "sub": "Every structure name and muscle card in your language, with Latin alongside."
+  },
+  "10-offline": {
+   "title": "Offline\nand private.",
+   "sub": "No account, no ads, nothing collected. Works anywhere."
+  }
  }
 }

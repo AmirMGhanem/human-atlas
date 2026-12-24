@@ -5,29 +5,29 @@
    "title": "Mira el interior\ndel cuerpo humano.",
    "sub": "Más de 2000 estructuras en 3D. Gíralo, amplíalo y desármalo."
   },
-  "02-daily": {
+  "02-heart": {
+   "title": "Entra en\nel corazón.",
+   "sub": "De la superficie a una sola célula. Sigue la sangre, cambia el ritmo."
+  },
+  "03-daily": {
    "title": "Un reto nuevo\ncada día.",
    "sub": "Encuentra 5 estructuras en el cuerpo. Mantén tu racha y comparte tu resultado."
   },
-  "03-card": {
+  "04-card": {
    "title": "Conoce cada\nmúsculo.",
    "sub": "Origen, inserción, inervación, irrigación y acción, con marcadores en el modelo."
   },
-  "04-home": {
+  "05-home": {
    "title": "Hecha para\ntus exámenes.",
    "sub": "26 listas preparadas, tus listas y las tarjetas para hoy, en un solo lugar."
   },
-  "05-review": {
+  "06-review": {
    "title": "Ponte a prueba\nen el cuerpo.",
    "sub": "Nombra la estructura y comprueba la tarjeta. Las que fallas vuelven antes."
   },
-  "06-explode": {
+  "07-explode": {
    "title": "Desármalo\npieza a pieza.",
    "sub": "Separa el cráneo, el corazón o cualquier región y toca una pieza para conocerla."
-  },
-  "07-tap": {
-   "title": "Toca una parte\ny apréndela.",
-   "sub": "Nombres, términos en latín y la función de cada estructura."
   },
   "08-layers": {
    "title": "Descubre el cuerpo\ncapa a capa.",

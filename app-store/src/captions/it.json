@@ -1,15 +1,45 @@
 {
  "setName": "Arto superiore – parziale",
  "panels": {
-  "01-hero": {"title": "Guarda dentro\nil corpo umano.", "sub": "Oltre 2.000 strutture in 3D. Ruotalo, ingrandiscilo, smontalo."},
-  "02-daily": {"title": "Una nuova sfida\nogni giorno.", "sub": "Trova cinque strutture sul corpo. Mantieni la serie e condividi il punteggio."},
-  "03-card": {"title": "Conosci ogni\nmuscolo.", "sub": "Origine, inserzione, nervo, vascolarizzazione, azione e segnaposto sul modello."},
-  "04-home": {"title": "Pensato per\ngli esami.", "sub": "26 set pronti, i tuoi set e le carte da ripassare oggi, tutto in un posto."},
-  "05-review": {"title": "Mettiti alla prova\nsul corpo.", "sub": "Di' il nome, controlla la carta. Quelle che sbagli tornano prima."},
-  "06-explode": {"title": "Smontalo\npezzo per pezzo.", "sub": "Esplodi il cranio, il cuore o qualsiasi regione, poi tocca un pezzo."},
-  "07-tap": {"title": "Tocca una parte\ne scoprila.", "sub": "Nomi, termini latini e la funzione di ogni struttura."},
-  "08-layers": {"title": "Scopri il corpo\nstrato per strato.", "sub": "Sfuma cute, muscoli o ossa per vedere cosa c'è sotto."},
-  "09-languages": {"title": "12 lingue.", "sub": "Ogni nome e ogni scheda dei muscoli nella tua lingua, con il latino a fianco."},
-  "10-offline": {"title": "Offline\ne privato.", "sub": "Nessun account, nessuna pubblicità, nessun dato raccolto. Funziona ovunque."}
+  "01-hero": {
+   "title": "Guarda dentro\nil corpo umano.",
+   "sub": "Oltre 2.000 strutture in 3D. Ruotalo, ingrandiscilo, smontalo."
+  },
+  "02-heart": {
+   "title": "Entra\nnel cuore.",
+   "sub": "Dalla superficie a una singola cellula. Segui il sangue, cambia il ritmo."
+  },
+  "03-daily": {
+   "title": "Una nuova sfida\nogni giorno.",
+   "sub": "Trova cinque strutture sul corpo. Mantieni la serie e condividi il punteggio."
+  },
+  "04-card": {
+   "title": "Conosci ogni\nmuscolo.",
+   "sub": "Origine, inserzione, nervo, vascolarizzazione, azione e segnaposto sul modello."
+  },
+  "05-home": {
+   "title": "Pensato per\ngli esami.",
+   "sub": "26 set pronti, i tuoi set e le carte da ripassare oggi, tutto in un posto."
+  },
+  "06-review": {
+   "title": "Mettiti alla prova\nsul corpo.",
+   "sub": "Di' il nome, controlla la carta. Quelle che sbagli tornano prima."
+  },
+  "07-explode": {
+   "title": "Smontalo\npezzo per pezzo.",
+   "sub": "Esplodi il cranio, il cuore o qualsiasi regione, poi tocca un pezzo."
+  },
+  "08-layers": {
+   "title": "Scopri il corpo\nstrato per strato.",
+   "sub": "Sfuma cute, muscoli o ossa per vedere cosa c'è sotto."
+  },
+  "09-languages": {
+   "title": "12 lingue.",
+   "sub": "Ogni nome e ogni scheda dei muscoli nella tua lingua, con il latino a fianco."
+  },
+  "10-offline": {
+   "title": "Offline\ne privato.",
+   "sub": "Nessun account, nessuna pubblicità, nessun dato raccolto. Funziona ovunque."
+  }
  }
 }

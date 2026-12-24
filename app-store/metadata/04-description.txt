@@ -2,6 +2,9 @@ Body Explorer is a 3D atlas of the human body that fits in your pocket. Turn it,
 
 More than 2,000 individually selectable structures, from the largest bones to the smallest nerve branches, all rendered in real time on your iPhone or iPad.
 
+INSIDE THE HEART
+Go through seven levels, from the surface to the chambers, valves, wiring and single muscle cells. Follow the blood through a beating heart, change the heart rate and watch the ECG, then take the quiz: you are the blood, so where do you go next?
+
 A DAILY CHALLENGE
 Every day there are five new structures to find on the 3D body, the same for everyone. Tap each one in three tries or fewer, keep your streak going, and share your result with classmates without giving the answers away.
 

@@ -1,4 +1,8 @@
-App Store Connect → App Privacy → Edit  (from 1.4, because of the Pro subscription via RevenueCat)
+1.4 ships with Pro switched off (no RevenueCat key in the build), so the answer stays "Data Not Collected". Change nothing.
+Use the answers below only for the first version that sells Pro, together with a new privacy policy.
+
+----------------------------------------------------------------
+App Store Connect → App Privacy → Edit  (first version with the Pro subscription via RevenueCat)
 
 Do you or your third-party partners collect data from this app?
 → Yes, we collect data from this app.
