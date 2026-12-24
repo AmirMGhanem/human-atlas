@@ -223,9 +223,11 @@ export const IT: Locale = {
  "share.message": {"one": "“{name}”: 1 struttura da studiare in Body Explorer.\nApri Studio → Importa un set e incolla questo messaggio, oppure il codice:\n{code}\n\nScarica l’app: {url}", "many": "“{name}”: {n} strutture da studiare in Body Explorer.\nApri Studio → Importa un set e incolla questo messaggio, oppure il codice:\n{code}\n\nScarica l’app: {url}", "other": "“{name}”: {n} strutture da studiare in Body Explorer.\nApri Studio → Importa un set e incolla questo messaggio, oppure il codice:\n{code}\n\nScarica l’app: {url}"},
  "share.copied": "Copiato. Incollalo in un messaggio.",
 
- "dock.label": "Studio",
- "dock.daily": "Sfida del giorno",
- "dock.study": "Studio",
+ "nav.label": "Sezioni",
+ "nav.body": "Corpo",
+ "nav.organs": "Organi",
+ "nav.daily": "Sfida",
+ "nav.study": "Studio",
  "dock.streak": {"one": "{n} giorno di fila", "many": "{n} giorni di fila", "other": "{n} giorni di fila"},
 
  "home.streak": {"one": "giorno di fila", "many": "giorni di fila", "other": "giorni di fila"},

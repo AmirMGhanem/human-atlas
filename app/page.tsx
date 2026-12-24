@@ -17,7 +17,7 @@ import {applyPack, loadPack} from './names';
 import {loadStudyData} from './study/data';
 import {layersFor} from './study/game';
 import GamePanel from './ui/GamePanel';
-import Dock from './ui/Dock';
+import NavBar from './ui/NavBar';
 import {cardFor, loadCards} from './study/cards';
 import {useStudy} from './study/sets';
 import {markerBus} from './ui/Pins';
@@ -195,7 +195,7 @@ export default function Home(){
   {index&&!review&&!game&&<InfoDrawer card={card}/>}
   {index&&!review&&!game&&<Pins/>}
   {index&&!review&&!game&&<TopBar away={away}/>}
-  {index&&!review&&!game&&!selection&&!showingSet&&!sheet&&progress===null&&settings.tipsSeen&&!room&&<><RoomsEntry place="dock"/><Dock/></>}
+  {index&&!review&&!game&&!showingSet&&progress===null&&settings.tipsSeen&&(room==='home'||!room&&(sheet==='study'||!sheet&&!selection))&&<NavBar/>}
   {index&&<ReviewPanel/>}
   {index&&<GamePanel/>}
   <StudySheet/>

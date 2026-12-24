@@ -7,9 +7,9 @@ import './rooms.css';
 
 const ICON:Record<RoomId,LucideIcon>={heart:HeartPulse,eye:Eye,ear:Ear,kidney:Bean,lungs:Wind};
 
-/** The door to the organ rooms: above the dock and in the study home (the whole section), and in the drawer of anything
+/** A door to the organ rooms besides the navigation bar: in the study home (the whole section), and in the drawer of anything
  *  that belongs to one of the organs (straight into that room). */
-export default function RoomsEntry({place,room}:{place:'dock'|'card'|'drawer';room?:RoomId}){
+export default function RoomsEntry({place,room}:{place:'card'|'drawer';room?:RoomId}){
  const t=useT(),seen=useAtlas(s=>s.settings.roomsSeen),open=useAtlas(s=>s.openRoom),Icon=ICON[room??'heart'];
  return (
   <button type="button" className={`he is-${place}${room?` is-${room}`:''}`} onClick={()=>{open(room??'home');haptic.medium();}}>

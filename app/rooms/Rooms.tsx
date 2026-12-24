@@ -1,5 +1,5 @@
 import {lazy, Suspense, useEffect, useState} from 'react';
-import {Check, X} from 'lucide-react';
+import {Check} from 'lucide-react';
 import {useAtlas} from '../store';
 import {useT, type Key} from '../i18n';
 import {haptic} from '../ui/haptics';
@@ -33,11 +33,11 @@ function RoomsHome(){
   window.addEventListener('keydown',key);return()=>window.removeEventListener('keydown',key);
  },[open]);
  return (
-  <section className="hr rh" role="dialog" aria-modal="true" aria-label={t('rooms.title')}>
+  <section className="hr rh" aria-label={t('rooms.title')}>
    <div className="rh-scroll">
     <header className="rh-head">
-     <div><h2 className="rh-title">{t('rooms.title')}</h2><p className="rh-sub">{t('rooms.sub')}</p></div>
-     <button type="button" className="hr-round" aria-label={t('rooms.close')} onClick={()=>{open(null);haptic.light();}}><X size={22} aria-hidden="true"/></button>
+     <h2 className="rh-title">{t('rooms.title')}</h2>
+     <p className="rh-sub">{t('rooms.sub')}</p>
     </header>
     <ul className="rh-grid">
      {ROOMS.map(id=>{

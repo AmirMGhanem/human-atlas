@@ -223,9 +223,11 @@ export const ZH: Locale = {
  "share.message": "“{name}”：在 Body Explorer 中学习 {n} 个结构。\n打开“学习”→“导入学习集”，粘贴这条消息或以下代码：\n{code}\n\n下载 App：{url}",
  "share.copied": "已拷贝。粘贴到消息中即可。",
 
- "dock.label": "学习",
- "dock.daily": "每日挑战",
- "dock.study": "学习",
+ "nav.label": "主要板块",
+ "nav.body": "人体",
+ "nav.organs": "器官",
+ "nav.daily": "每日",
+ "nav.study": "学习",
  "dock.streak": {"other": "连续 {n} 天"},
 
  "home.streak": {"other": "连续天数"},

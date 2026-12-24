@@ -217,9 +217,11 @@ export const EN = {
  'share.message': {one: '“{name}”: 1 structure to study in Body Explorer.\nOpen Study → Import a set and paste this message, or the code:\n{code}\n\nGet the app: {url}', other: '“{name}”: {n} structures to study in Body Explorer.\nOpen Study → Import a set and paste this message, or the code:\n{code}\n\nGet the app: {url}'},
  'share.copied': 'Copied. Paste it into a message.',
 
- 'dock.label': 'Study',
- 'dock.daily': 'Daily challenge',
- 'dock.study': 'Study',
+ 'nav.label': 'Main sections',
+ 'nav.body': 'Body',
+ 'nav.organs': 'Organs',
+ 'nav.daily': 'Daily',
+ 'nav.study': 'Study',
  'dock.streak': {one: '{n}-day streak', other: '{n}-day streak'},
 
  'home.streak': {one: 'day in a row', other: 'days in a row'},

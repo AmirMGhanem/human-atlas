@@ -123,9 +123,9 @@
 
 /* The section's home. The heart leads; the others sit two by two. */
 .rh{background:radial-gradient(ellipse 90% 45% at 50% 0%,#24262b 0%,#141518 60%,#0c0d0f 100%)}
-.rh-scroll{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:calc(env(safe-area-inset-top) + 14px) calc(env(safe-area-inset-right) + 16px) calc(env(safe-area-inset-bottom) + 24px) calc(env(safe-area-inset-left) + 16px)}
+.rh-scroll{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:calc(env(safe-area-inset-top) + 14px) calc(env(safe-area-inset-right) + 16px) calc(env(safe-area-inset-bottom) + 96px) calc(env(safe-area-inset-left) + 16px)}
 .rh-scroll > *{max-width:980px;margin-inline:auto}
-.rh-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:18px}
+.rh-head{margin-bottom:18px}
 .rh-title{margin:0;font-size:32px;font-weight:760;line-height:1.12;text-wrap:balance}
 .rh-sub{margin:6px 0 0;font-size:16px;line-height:1.4;color:#BFC3C9;text-wrap:pretty}
 .rh .hr-round{background:rgba(60,62,68,.7)}
@@ -148,7 +148,7 @@ li:first-child > .rh-card .rh-text{flex:1;min-width:0;margin:0;padding:16px 18px
 :root[dir="rtl"] li:first-child > .rh-card .rh-text{padding:16px 8px 16px 18px}
 li:first-child > .rh-card .rh-name{font-size:26px}li:first-child > .rh-card .rh-line{font-size:15px}
 .rh-note{margin:18px auto 0;font-size:12.5px;line-height:1.4;color:#9A9FA6;text-align:center}
-@media (min-width:720px){.rh-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.rh-img{height:180px}.rh-card{min-height:310px}li:first-child > .rh-card{min-height:280px}li:first-child > .rh-card .rh-img{height:262px}.rh-title{font-size:40px}}
+@media (min-width:720px){.rh-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.rh-img{height:230px}.rh-card{min-height:350px}.rh-name{font-size:24px}.rh-line{font-size:16px}.rh-text{padding:10px 20px 20px}li:first-child > .rh-card{min-height:280px}li:first-child > .rh-card .rh-img{height:262px}li:first-child > .rh-card .rh-name{font-size:34px}li:first-child > .rh-card .rh-line{font-size:18px}.rh-title{font-size:40px}}
 
 /* Ways in: above the dock on the main screen, and a card in the study home. */
 .he{--warm:#FF8A7A;--warm-ink:#2B0A07;--panel:70,28,27;display:flex;align-items:center;gap:12px;border:1px solid color-mix(in srgb,var(--warm) 55%,transparent);background:rgba(var(--panel),.94);color:var(--text-primary);font:inherit;text-align:start;touch-action:manipulation}
@@ -160,7 +160,6 @@ li:first-child > .rh-card .rh-name{font-size:26px}li:first-child > .rh-card .rh-
 .he-sub{font-size:12.5px;line-height:1.35;color:#DCCBC8}
 .he-new{flex:none;padding:3px 9px;border-radius:999px;background:var(--warm);color:var(--warm-ink);font-size:12px;font-weight:720}
 .he:focus-visible{outline:2px solid #fff;outline-offset:2px}
-.he.is-dock{position:fixed;z-index:11;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 82px);width:min(360px,calc(100vw - 24px));box-sizing:border-box;min-height:56px;padding:8px 14px;border-radius:18px;box-shadow:0 6px 20px rgba(0,0,0,.35);animation:dk-in 260ms cubic-bezier(.2,.8,.2,1) both}
 .he.is-card{width:100%;box-sizing:border-box;min-height:72px;margin:0 0 10px;padding:14px 16px;border-radius:18px}
 .he.is-drawer{width:100%;box-sizing:border-box;min-height:56px;margin:0 0 14px;padding:10px 14px;border-radius:14px}
-@media (prefers-reduced-motion:reduce){.he-icon,.he.is-dock{animation:none}}
+@media (prefers-reduced-motion:reduce){.he-icon{animation:none}}

@@ -223,9 +223,11 @@ export const DE: Locale = {
  "share.message": {"one": "„{name}“: {n} Struktur zum Lernen in Body Explorer.\nÖffne Lernen → Set importieren und füge diese Nachricht oder den Code ein:\n{code}\n\nHol dir die App: {url}", "other": "„{name}“: {n} Strukturen zum Lernen in Body Explorer.\nÖffne Lernen → Set importieren und füge diese Nachricht oder den Code ein:\n{code}\n\nHol dir die App: {url}"},
  "share.copied": "Kopiert. Füge es in eine Nachricht ein.",
 
- "dock.label": "Lernen",
- "dock.daily": "Tages-Challenge",
- "dock.study": "Lernen",
+ "nav.label": "Bereiche",
+ "nav.body": "Körper",
+ "nav.organs": "Organe",
+ "nav.daily": "Täglich",
+ "nav.study": "Lernen",
  "dock.streak": {"one": "{n} Tag in Folge", "other": "{n} Tage in Folge"},
 
  "home.streak": {"one": "Tag in Folge", "other": "Tage in Folge"},

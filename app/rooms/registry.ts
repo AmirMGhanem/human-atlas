@@ -16,7 +16,7 @@ const LUNGS=/\b(lung|bronch\w*|trachea|pulmonary (artery|vein)|diaphragm|broncho
 /** The room a structure belongs to, if any, for the button in its details. */
 export function roomFor(name:string,system?:string):RoomId|null{
  if(system==='cardiac')return 'heart';
- if(EYE.test(name)&&!/of (forearm|liver)/i.test(name))return 'eye';
+ if(EYE.test(name)&&!/plexus/i.test(name))return 'eye';
  if(EAR.test(name))return 'ear';
  if(KIDNEY.test(name)&&!/impression|surface|suprarenal/i.test(name))return 'kidney';
  if((LUNGS.test(name)||system==='respiratory')&&!/impression|surface|laryn|nasal|pharyn/i.test(name))return 'lungs';

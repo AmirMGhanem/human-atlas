@@ -223,9 +223,11 @@ export const TR: Locale = {
  "share.message": {"one": "“{name}”: Body Explorer'da çalışılacak 1 yapı.\nÇalış → Set içe aktar'ı aç ve bu mesajı ya da şu kodu yapıştır:\n{code}\n\nUygulamayı indir: {url}", "other": "“{name}”: Body Explorer'da çalışılacak {n} yapı.\nÇalış → Set içe aktar'ı aç ve bu mesajı ya da şu kodu yapıştır:\n{code}\n\nUygulamayı indir: {url}"},
  "share.copied": "Kopyalandı. Bir mesaja yapıştırabilirsin.",
 
- "dock.label": "Çalış",
- "dock.daily": "Günün görevi",
- "dock.study": "Çalış",
+ "nav.label": "Bölümler",
+ "nav.body": "Vücut",
+ "nav.organs": "Organlar",
+ "nav.daily": "Günlük",
+ "nav.study": "Çalış",
  "dock.streak": {"one": "{n} günlük seri", "other": "{n} günlük seri"},
 
  "home.streak": {"one": "gün üst üste", "other": "gün üst üste"},

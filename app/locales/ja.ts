@@ -223,9 +223,11 @@ export const JA: Locale = {
  "share.message": "「{name}」：Body Explorerで学習できる{n}個の構造です。\n「学習」→「セットを読み込む」を開いて、このメッセージかコードを貼り付けてください：\n{code}\n\nアプリはこちら：{url}",
  "share.copied": "コピーしました。メッセージに貼り付けてください。",
 
- "dock.label": "学習",
- "dock.daily": "デイリーチャレンジ",
- "dock.study": "学習",
+ "nav.label": "メインメニュー",
+ "nav.body": "からだ",
+ "nav.organs": "臓器",
+ "nav.daily": "今日",
+ "nav.study": "学習",
  "dock.streak": {"other": "{n}日連続"},
 
  "home.streak": {"other": "日連続"},
