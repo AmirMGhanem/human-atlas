@@ -23,9 +23,9 @@ export const MODEL:OrganModel={
   'artery-branches':{color:'#d8402f',kind:'vessel',roughness:.4},'vein-branches':{color:'#5474bd',kind:'vessel',roughness:.4},
  },
  view:{yaw:-.25,pitch:.08,margin:1,on:['capsule']},
- cut:{normal:[0,0,1],from:.56,to:.0},
+ cut:{normal:[0,0,1],from:.8,to:.0},
  levels:[
-  {id:'surface',look:{cortex:0,'artery-branches':0,'vein-branches':0},view:{yaw:-.42,pitch:.1,margin:1,box:[[-1.05,-1.2,-.4],[.54,1.1,.4]]}},
+  {id:'surface',look:{cortex:0},view:{yaw:-.42,pitch:.1,margin:1,box:[[-1.05,-1.2,-.4],[.54,1.1,.4]]}},
   {id:'blood',look:{...gone,capsule:.14,pyramids:.16,'minor-calyces':0,'major-calyces':0,pelvis:.16,ureter:.16},view:{yaw:-.3,pitch:.08,margin:.98,box:[[-.85,-1.1,-.4],[.54,1.1,.4]]}},
   {id:'cut',cut:1,look:{'artery-branches':0,'vein-branches':0},view:{yaw:-.12,pitch:.06,margin:.98,box:[[-.72,-1.1,-.4],[.54,1.1,.2]]}},
   {id:'drainage',look:{...gone,capsule:.1,pyramids:.2,papillae:1,artery:0,vein:0,'artery-branches':0,'vein-branches':0},view:{yaw:-.3,pitch:.06,margin:.98,box:[[-.95,-1.2,-.3],[.54,1.05,.3]]}},

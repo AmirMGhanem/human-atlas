@@ -2,7 +2,7 @@
 // opening (hilum) at -x and the long cut through both poles and the hilum facing +z.
 // The data has only the main vessels, so the branches between and over the pyramids are generated here: original and
 // schematic, but laid on the real pyramids (interlobar beside them, arcuate over their bases, interlobular out to the cortex).
-import {boxOf,merge,r4,source,withNormals,write} from './lib.mjs';
+import {filter,boxOf,merge,r4,source,withNormals,write} from './lib.mjs';
 const s=source('hra'),X=[.70154857,-.04649058,-.71110353],Y=[-.26729698,.9078466,-.32305863],Z=[.66059211,.41671715,.62447169],C=[.07787912,.95027451,.4198171],S=16.45205;
 const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],add=(a,b,k=1)=>[a[0]+b[0]*k,a[1]+b[1]*k,a[2]+b[2]*k],sub=(a,b)=>add(a,b,-1),len=a=>Math.hypot(...a),norm=a=>a.map(v=>v/(len(a)||1)),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],mix=(a,b,t)=>add(a,sub(b,a),t);
 const M=[X,Y,Z];
@@ -19,7 +19,7 @@ function round(g){
  const out=P.map((p,i)=>{if(rim[i].length)return rim[i].length===2?add(add(p.map(v=>v*.75),P[rim[i][0]],.125),P[rim[i][1]],.125):p;const n=nb[i].size,b=n===3?3/16:3/(8*n);let q=p.map(v=>v*(1-n*b));for(const j of nb[i])q=add(q,P[j],b);return q;});
  for(const e of edge.values()){e.i=out.length;out.push(e.o.length===2?add(mix(P[e.a],P[e.b],.5).map(v=>v*.75),mix(P[e.o[0]],P[e.o[1]],.5),.25):mix(P[e.a],P[e.b],.5));}
  const at=(a,b)=>edge.get(Math.min(a,b)+'_'+Math.max(a,b)).i,idx=[];for(const [a,b,c] of T){const x=at(a,b),y=at(b,c),z=at(c,a);idx.push(a,x,z,b,y,x,c,z,y,x,y,z);}
- return withNormals(Float32Array.from(out.flat()),Uint32Array.from(idx));
+ return filter(withNormals(Float32Array.from(out.flat()),Uint32Array.from(idx)),()=>true);
 }
 /** Smooth points along a Catmull-Rom curve. */
 const curve=(pts,n)=>{const out=[];for(let i=0;i<=n;i++){const u=i/n*(pts.length-1),k=Math.min(pts.length-2,Math.floor(u)),t=u-k,[a,b,c,d]=[pts[k-1]??add(pts[k],sub(pts[k],pts[k+1])),pts[k],pts[k+1],pts[k+2]??add(pts[k+1],sub(pts[k+1],pts[k]))];

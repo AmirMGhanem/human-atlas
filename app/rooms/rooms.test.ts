@@ -7,14 +7,23 @@ import {EYE} from './eye/room';
 import {EAR} from './ear/room';
 import {KIDNEY} from './kidney/room';
 import {LUNGS} from './lungs/room';
+import type {OrganModel} from './stage';
+import {MODEL as eye} from './eye/model';
+import {MODEL as ear} from './ear/model';
+import {MODEL as kidney} from './kidney/model';
+import {MODEL as lungs} from './lungs/model';
 
 const DEFS:Record<RoomId,RoomDef>={heart:HEART,eye:EYE,ear:EAR,kidney:KIDNEY,lungs:LUNGS};
+const MODELS:Partial<Record<RoomId,OrganModel>>={eye,ear,kidney,lungs};
 const has=(k:string)=>k in EN;
 describe.each(ROOMS.map(id=>[id,DEFS[id]] as const))('%s room',(id,def)=>{
  it('has its levels, and words for each',()=>{
   expect(def.id).toBe(id);expect(def.levels).toHaveLength(LEVELS[id]);
   for(const l of def.levels){expect(has(`${id}.depth.${l}`),l).toBe(true);expect(has(`${id}.depth.${l}Body`),l).toBe(true);}
-  for(const l of [...def.cutLevels,...Object.values(def.behind),...Object.values(def.stepLevel??{}),...Object.values(def.quizLevel??{})])expect(def.levels).toContain(l);
+  // The other tabs may also use scenes of their own that aren't levels you dig through.
+  const scenes=MODELS[id]?.levels.map(l=>l.id)??def.levels;
+  for(const l of def.levels)expect(scenes).toContain(l);
+  for(const l of [...def.cutLevels,...Object.values(def.behind),...Object.values(def.stepLevel??{}),...Object.values(def.quizLevel??{})])expect(scenes).toContain(l);
   for(const k of ['name','card','enter','title','tab.journey','tab.play','quizTitle','quizBody','quizBadge',...(def.cutLevels.length?['cut']:[]),...(def.sound?['soundOn','soundOff']:[])])expect(has(`${id}.${k}`),k).toBe(true);
  });
  it('tells the whole journey',()=>{

@@ -50,7 +50,7 @@ export async function write(name,groups,extra={}){
  const io=new NodeIO().registerExtensions(ALL_EXTENSIONS);await MeshoptEncoder.ready;io.registerDependencies({'meshopt.encoder':MeshoptEncoder});
  const doc=new Document().setLogger(new Logger(Logger.Verbosity.WARN)),buffer=doc.createBuffer(),scene=doc.createScene(name);let tris=0;
  for(const [id,g] of Object.entries(groups)){
-  if(!g.idx.length)throw new Error(`empty part ${name}/${id}`);tris+=g.idx.length/3;
+  if(!g.idx.length)throw new Error(`empty part ${name}/${id}`);if(!g.pos.every(Number.isFinite))throw new Error(`invalid point in ${name}/${id}`);tris+=g.idx.length/3;
   const acc=(type,array,norm=false)=>doc.createAccessor().setType(type).setArray(array).setNormalized(norm).setBuffer(buffer);
   scene.addChild(doc.createNode(id).setMesh(doc.createMesh(id).addPrimitive(doc.createPrimitive().setAttribute('POSITION',acc('VEC3',g.pos)).setAttribute('NORMAL',acc('VEC3',g.nor,true)).setIndices(acc('SCALAR',g.idx)))));}
  await doc.transform(reorder({encoder:MeshoptEncoder,target:'size'}),quantize({pattern:/^(POSITION|NORMAL)$/,quantizePosition:14,quantizeNormal:10}));

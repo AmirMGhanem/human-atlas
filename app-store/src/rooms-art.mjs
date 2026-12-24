@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import {launch,openApp,settle} from './lib.mjs';
 const out=fileURLToPath(new URL('../../public/rooms/',import.meta.url));fs.mkdirSync(out,{recursive:true});
 // The level that shows the organ at its best, and whether its journey is running.
-const LOOK={heart:{level:0},eye:{level:0},ear:{level:3},kidney:{level:2},lungs:{level:2}};
+const LOOK={heart:{level:0},eye:{level:0},ear:{level:3},kidney:{level:0},lungs:{level:2}};
 const b=await launch();
 for(const id of process.argv.slice(2).length?process.argv.slice(2):Object.keys(LOOK)){
  const p=await openApp(b,{w:700,h:700,dpr:2,language:'en'}),o=LOOK[id];
