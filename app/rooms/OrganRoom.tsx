@@ -173,7 +173,7 @@ export default function OrganRoom({def,reduceMotion,dpr}:{def:RoomDef;reduceMoti
        <p className="hr-text">{t('rooms.quizScore',{k:quiz.score,n:QUIZ.length})}</p>
        <p className="hr-earned">{t(k('quizBadge'))}</p>
        <div className="hr-row">
-        <button type="button" className="hr-btn" onClick={()=>pickTab('journey')}>{t(k('quizBlood'))}</button>
+        <button type="button" className="hr-btn" onClick={()=>pickTab('journey')}>{t(k('quizJourney'))}</button>
         <button type="button" className="hr-btn is-primary" onClick={()=>{setQuiz(NEW_QUIZ);haptic.medium();}}>{t(k('quizAgain'))}</button>
        </div>
       </div>
