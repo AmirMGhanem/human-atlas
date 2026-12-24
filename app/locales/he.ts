@@ -66,6 +66,8 @@ export const HE: Locale = {
  "status.error": "שגיאה: {detail}",
 
  "drawer.close": "סגור פרטים",
+ "say.normal": "השמעת ההגייה של {name}",
+ "say.slow": "השמעה איטית של {name}",
  "drawer.expand": "הרחב פרטים",
  "drawer.collapse": "צמצם פרטים",
  "drawer.hierarchy": "היררכיה",

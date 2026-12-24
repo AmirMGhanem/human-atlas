@@ -19,6 +19,7 @@
 		9582B6832FE993A70072D4E8 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9582B6822FE993A50072D4E8 /* SceneDelegate.swift */; };
 		A1C0DE022FE993A70072D4E8 /* GameCenterPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C0DE012FE993A50072D4E8 /* GameCenterPlugin.swift */; };
 		A1C0DE122FE993A70072D4E8 /* SearchPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C0DE112FE993A50072D4E8 /* SearchPlugin.swift */; };
+		A1C0DE222FE993A70072D4E8 /* SpeechPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C0DE212FE993A50072D4E8 /* SpeechPlugin.swift */; };
 		A1C0DE142FE993A70072D4E8 /* AppActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C0DE132FE993A50072D4E8 /* AppActions.swift */; };
 		A1C0DE302FE993A70072D4E8 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A1C0DE202FE993A50072D4E8 /* Localizable.strings */; };
 		A1C0DE312FE993A70072D4E8 /* AppShortcuts.strings in Resources */ = {isa = PBXBuildFile; fileRef = A1C0DE212FE993A50072D4E8 /* AppShortcuts.strings */; };
@@ -40,6 +41,7 @@
 		A1C0DE032FE993A50072D4E8 /* App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
 		958DCC722DB07C7200EA8C5F /* debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = debug.xcconfig; path = ../debug.xcconfig; sourceTree = SOURCE_ROOT; };
 		A1C0DE112FE993A50072D4E8 /* SearchPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchPlugin.swift; sourceTree = "<group>"; };
+		A1C0DE212FE993A50072D4E8 /* SpeechPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechPlugin.swift; sourceTree = "<group>"; };
 		A1C0DE132FE993A50072D4E8 /* AppActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppActions.swift; sourceTree = "<group>"; };
 		A1C0DE402FE993A50072D4E8 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		A1C0DE412FE993A50072D4E8 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
@@ -102,6 +104,7 @@
 				9582B6822FE993A50072D4E8 /* SceneDelegate.swift */,
 				A1C0DE012FE993A50072D4E8 /* GameCenterPlugin.swift */,
 				A1C0DE112FE993A50072D4E8 /* SearchPlugin.swift */,
+				A1C0DE212FE993A50072D4E8 /* SpeechPlugin.swift */,
 				A1C0DE132FE993A50072D4E8 /* AppActions.swift */,
 				A1C0DE202FE993A50072D4E8 /* Localizable.strings */,
 				A1C0DE212FE993A50072D4E8 /* AppShortcuts.strings */,
@@ -218,6 +221,7 @@
 				9582B6832FE993A70072D4E8 /* SceneDelegate.swift in Sources */,
 				A1C0DE022FE993A70072D4E8 /* GameCenterPlugin.swift in Sources */,
 				A1C0DE122FE993A70072D4E8 /* SearchPlugin.swift in Sources */,
+				A1C0DE222FE993A70072D4E8 /* SpeechPlugin.swift in Sources */,
 				A1C0DE142FE993A70072D4E8 /* AppActions.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

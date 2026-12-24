@@ -4,8 +4,9 @@ import {explodeTarget, useAtlas, type Selection} from '../store';
 import {SYSTEMS, type SystemId} from '../anatomy';
 import {breadcrumb, explanationFor, systemsOf, type Crumb} from '../atlas-index';
 import {dirOf} from '../languages';
-import {localizeExplanation, useConceptName, useLanguage, useSystemName, useT} from '../i18n';
+import {localizeExplanation, useConceptName, useLanguage, useNameLanguage, useSystemName, useT} from '../i18n';
 import {haptic} from './haptics';
+import SayIt from './SayIt';
 import MuscleCard from './MuscleCard';
 import type {CardView} from '../study/cards';
 import {entitled} from '../entitlements';
@@ -52,6 +53,7 @@ export default function InfoDrawer({card}:{card:CardView|null}){
  const t=useT();
  const lang=useLanguage();
  const conceptName=useConceptName();
+ const nameLanguage=useNameLanguage();
  const systemName=useSystemName();
  const rtl=dirOf(lang)==='rtl';
 
@@ -150,7 +152,10 @@ export default function InfoDrawer({card}:{card:CardView|null}){
    )}
 
    <header className="id-head">
-    <h2 id={titleId} className="id-title">{conceptName(concept)}</h2>
+    <div className="id-name">
+     <h2 id={titleId} className="id-title">{conceptName(concept)}</h2>
+     <SayIt key={concept.id} name={conceptName(concept)} language={nameLanguage(concept)}/>
+    </div>
     <button type="button" className="id-close" aria-label={t('drawer.close')} onClick={()=>clearSelection()}>
      <X size={22}/>
     </button>

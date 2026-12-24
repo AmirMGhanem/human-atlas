@@ -66,6 +66,8 @@ export const JA: Locale = {
  "status.error": "{detail}",
 
  "drawer.close": "詳細を閉じる",
+ "say.normal": "「{name}」の発音を聞く",
+ "say.slow": "「{name}」をゆっくり聞く",
  "drawer.expand": "詳細を広げる",
  "drawer.collapse": "詳細をたたむ",
  "drawer.hierarchy": "階層",

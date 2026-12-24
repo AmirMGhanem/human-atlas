@@ -4,8 +4,9 @@ import {useAtlas} from '../store';
 import {useStudy} from '../study/sets';
 import {AGAIN_GAP, type Grade} from '../study/leitner';
 import {cardFor, factText} from '../study/cards';
-import {useConceptName, useLanguage, useSetLabel, useT} from '../i18n';
+import {useConceptName, useLanguage, useNameLanguage, useSetLabel, useT} from '../i18n';
 import {haptic} from './haptics';
+import SayIt from './SayIt';
 import {goodMoment} from '../rating';
 import './study.css';
 
@@ -16,6 +17,7 @@ export default function ReviewPanel(){
  const t=useT();
  const lang=useLanguage();
  const conceptName=useConceptName();
+ const nameLanguage=useNameLanguage();
  const index=useAtlas(s=>s.index);
  const cards=useAtlas(s=>s.cards);
  const review=useAtlas(s=>s.review);
@@ -92,7 +94,10 @@ export default function ReviewPanel(){
     ):(
      <>
       <div className="rv-card">
-       <h2 id={titleId} className="rv-title">{concept?conceptName(concept):''}</h2>
+       <div className="rv-name">
+        <h2 id={titleId} className="rv-title">{concept?conceptName(concept):''}</h2>
+        {concept&&<SayIt key={concept.id} name={conceptName(concept)} language={nameLanguage(concept)}/>}
+       </div>
        {showLatin&&concept?.latin&&<p className="rv-latin"><bdi dir="ltr">{concept.latin}</bdi></p>}
        {view&&(
         <dl className="rv-facts">

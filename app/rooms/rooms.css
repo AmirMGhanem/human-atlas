@@ -43,6 +43,7 @@
 .hr-fine{margin:0;font-size:13px;line-height:1.42;color:var(--soft)}
 .hr-fine.is-nudge{color:#FFD9A0;animation:gm-nudge 260ms ease-out}
 .hr-part{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.hr-said{--say:var(--warm);flex:1;min-width:0;display:flex;align-items:flex-start;gap:4px}.hr-said .hr-name{min-width:0}.hr-said .say{margin-block:-8px}
 .hr-link{align-self:flex-start;min-height:44px;margin:-6px 0 -8px;padding:0;border:0;background:none;color:var(--warm);font:inherit;font-size:15px;font-weight:650}
 
 .hr-row{display:flex;align-items:center;gap:10px;margin-top:2px}

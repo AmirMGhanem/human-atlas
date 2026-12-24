@@ -66,6 +66,8 @@ export const PT: Locale = {
  "status.error": "{detail}",
 
  "drawer.close": "Fechar detalhes",
+ "say.normal": "Ouvir como se diz {name}",
+ "say.slow": "Ouvir {name} devagar",
  "drawer.expand": "Expandir detalhes",
  "drawer.collapse": "Recolher detalhes",
  "drawer.hierarchy": "Hierarquia",

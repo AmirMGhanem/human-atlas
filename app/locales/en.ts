@@ -61,6 +61,8 @@ export const EN = {
  'status.error': '{detail}',
 
  'drawer.close': 'Close details',
+ 'say.normal': 'Hear how to say {name}',
+ 'say.slow': 'Hear {name} slowly',
  'drawer.expand': 'Expand details',
  'drawer.collapse': 'Collapse details',
  'drawer.hierarchy': 'Hierarchy',

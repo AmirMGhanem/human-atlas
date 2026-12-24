@@ -35,6 +35,7 @@ class AppViewController: CAPBridgeViewController {
         bridge?.registerPluginInstance(RatingPlugin())
         bridge?.registerPluginInstance(GameCenterPlugin())
         bridge?.registerPluginInstance(SearchPlugin())
+        bridge?.registerPluginInstance(SpeechPlugin())
         if #available(iOS 16.4, *) { BodyExplorerShortcuts.updateAppShortcutParameters() }
     }
 }

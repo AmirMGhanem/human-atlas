@@ -67,6 +67,13 @@ export function useConceptName(){
  },[lang,names]);
 }
 
+/** The language a concept's name is shown in: English while its pack has no term for it. Decides the voice (speech.ts). */
+export function useNameLanguage(){
+ const lang=useLanguage();
+ const names=useAtlas(s=>s.names?.lang===lang?s.names.map:null);
+ return useCallback((c:{id?:string}):Language=>c.id==='body'||c.id?.startsWith('system:')||(c.id&&names?.has(c.id))?lang:'en',[lang,names]);
+}
+
 /** The name of a student's set. Names the app gave itself (a ready-made set's, or the one for game misses) are stored in
  *  the language of that moment, so they are shown in the current one; names the student typed stay as they are. */
 export function setLabel(lang:Language,name:string,ready:readonly Pick<ReadySet,'name'>[]=[]):string{

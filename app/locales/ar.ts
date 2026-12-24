@@ -66,6 +66,8 @@ export const AR: Locale = {
  "status.error": "{detail}",
 
  "drawer.close": "إغلاق التفاصيل",
+ "say.normal": "الاستماع إلى نطق {name}",
+ "say.slow": "الاستماع ببطء إلى {name}",
  "drawer.expand": "توسيع التفاصيل",
  "drawer.collapse": "طي التفاصيل",
  "drawer.hierarchy": "التسلسل الهرمي",

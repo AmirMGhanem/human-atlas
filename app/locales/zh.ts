@@ -66,6 +66,8 @@ export const ZH: Locale = {
  "status.error": "{detail}",
 
  "drawer.close": "关闭详情",
+ "say.normal": "听“{name}”的发音",
+ "say.slow": "慢速听“{name}”",
  "drawer.expand": "展开详情",
  "drawer.collapse": "收起详情",
  "drawer.hierarchy": "层级",

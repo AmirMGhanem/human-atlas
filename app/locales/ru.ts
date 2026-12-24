@@ -66,6 +66,8 @@ export const RU: Locale = {
  "status.error": "{detail}",
 
  "drawer.close": "Закрыть сведения",
+ "say.normal": "Послушать произношение: {name}",
+ "say.slow": "Послушать медленно: {name}",
  "drawer.expand": "Развернуть сведения",
  "drawer.collapse": "Свернуть сведения",
  "drawer.hierarchy": "Иерархия",

@@ -2,9 +2,10 @@ import {useCallback, useEffect, useRef, useState, type CSSProperties} from 'reac
 import {ArrowDown, ArrowUp, ChevronLeft, ChevronRight, Layers, RotateCcw, Sparkles, Volume2, VolumeX, X} from 'lucide-react';
 import {useAtlas} from '../store';
 import {useStudy} from '../study/sets';
-import {useT, type Key} from '../i18n';
+import {useLanguage, useT, type Key} from '../i18n';
 import {EN} from '../locales/en';
 import {haptic} from '../ui/haptics';
+import SayIt from '../ui/SayIt';
 import {roomKey, type RoomDef, type RoomSound} from './def';
 import type {OrganScene} from './stage';
 import {useRooms} from './progress';
@@ -237,11 +238,11 @@ function Level({def,depth,level,cut,onCut,go}:{def:RoomDef;depth:string;level:nu
 }
 
 function PartCard({room,id,name,onBack}:{room:string;id:string;name:string;onBack:()=>void}){
- const t=useT(),[more,setMore]=useState(false);
+ const t=useT(),lang=useLanguage(),[more,setMore]=useState(false);
  return (
   <div className="hr-body" role="status">
    <div className="hr-part">
-    <h3 className="hr-name">{name}</h3>
+    <div className="hr-said"><h3 className="hr-name">{name}</h3><SayIt name={name} language={lang}/></div>
     <button type="button" className="hr-round is-small" aria-label={t('rooms.back')} onClick={onBack}><X size={18} aria-hidden="true"/></button>
    </div>
    <p className="hr-text">{t(`${room}.${id}.text` as Key)}</p>

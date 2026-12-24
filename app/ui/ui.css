@@ -88,7 +88,8 @@
 .id-grab-bar{width:36px;height:4px;border-radius:2px;background:var(--text-muted);opacity:.6}
 .id-head{display:flex;align-items:flex-start;gap:8px;padding-inline-start:16px;padding-inline-end:6px;flex:none}
 .id.is-wide .id-head{padding-top:14px}
-.id-title{flex:1;min-width:0;margin:0;padding-top:12px;font-size:18px;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
+.id-name{flex:1;min-width:0;display:flex;align-items:flex-start;gap:4px}
+.id-title{min-width:0;margin:0;padding-top:12px;font-size:18px;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
 .id-close{
  flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;
  border:0;background:transparent;color:var(--text-muted);border-radius:12px;touch-action:manipulation;

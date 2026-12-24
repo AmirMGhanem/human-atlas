@@ -66,6 +66,8 @@ export const TR: Locale = {
  "status.error": "{detail}",
 
  "drawer.close": "Ayrıntıları kapat",
+ "say.normal": "Söylenişini dinle: {name}",
+ "say.slow": "Yavaş dinle: {name}",
  "drawer.expand": "Ayrıntıları genişlet",
  "drawer.collapse": "Ayrıntıları daralt",
  "drawer.hierarchy": "Hiyerarşi",

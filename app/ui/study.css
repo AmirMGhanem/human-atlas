@@ -94,6 +94,7 @@
  max-height:46vh;overflow-y:auto;
 }
 .rv-title{margin:0;font-size:21px;font-weight:650;line-height:1.25}
+.rv-name{display:flex;align-items:flex-start;gap:4px}.rv-name .rv-title{min-width:0;overflow-wrap:anywhere}.rv-name .say{margin-block:-7px}
 .rv-latin{margin:2px 0 0;font-size:14px;font-style:italic;color:var(--text-muted)}
 .rv-hint{margin:6px 0 0;font-size:14px;line-height:1.45;color:var(--text-muted)}
 .rv-facts{display:grid;grid-template-columns:78px minmax(0,1fr);gap:6px 10px;margin:10px 0 0;font-size:14px;line-height:1.38}
