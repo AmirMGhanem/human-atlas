@@ -1,15 +1,17 @@
 import {useRun} from '../exam/run';
 import {useEffect, useId, useRef, useState, type ReactNode} from 'react';
 import {Capacitor} from '@capacitor/core';
-import {usePro} from '../pro';
+import {manageOpened, restore, usePro} from '../pro';
+import {subLine} from '../shop';
+import {dateText} from '../exam/use';
 import {openPro} from '../offer';
 import {enableReminders, remindersAllowed} from '../reminders';
-import {ChevronRight, Settings, Star, X} from 'lucide-react';
+import {ChevronRight, ExternalLink, LoaderCircle, RotateCcw, Settings, Star, X} from 'lucide-react';
 import {Check} from 'lucide-react';
 import {useAtlas, type Language, type MotionPref, type Quality} from '../store';
-import {useT} from '../i18n';
+import {useLanguage, useT} from '../i18n';
 import {LANGUAGES} from '../languages';
-import {RATE_URL} from '../links';
+import {MANAGE_URL, RATE_URL} from '../links';
 import {haptic} from './haptics';
 import './settings.css';
 
@@ -112,22 +114,32 @@ function SegmentedRow<T extends string>({label,description,help,value,options,on
  );
 }
 
-/** Pro status, or what it adds; opens the Pro screen. Where Pro is a gift it only says so, and it is hidden where purchases
+/** The subscription: what Pro adds, or the plan and what happens next with it, and the ways to manage and restore it.
+ *  Where Pro is a gift it only says so, unless this person pays for a subscription bought elsewhere. Hidden where purchases
  *  can't be made (web, no key). */
 function ProSection(){
- const t=useT();
- const {pro,gift,available}=usePro();
- if(!pro&&!gift&&!available)return null;
- if(gift)return <Section title={t('pro.title')}><p className="st-row st-label">{t('pro.gift')}</p></Section>;
+ const t=useT(),lang=useLanguage(),{pro,gift,available,sub,busy}=usePro();
+ const [said,setSaid]=useState<string|null>(null);
+ if(!pro&&!gift&&!available&&!sub)return null;
+ const line=sub&&subLine(sub),paid=!!sub||pro;
+ const status=<span className="st-row-text">
+  <span className="st-label">{t(sub?.plan==='annual'?'pro.annual':sub?.plan==='monthly'?'pro.monthly':'pro.have')}</span>
+  {line&&<span className={`st-desc${line.key==='pro.sub.billing'?' is-warn':''}`}>{t(line.key,line.date?{date:dateText(lang,line.date,{day:'numeric',month:'long',year:'numeric'})}:undefined)}</span>}
+ </span>;
+ const again=async()=>{setSaid(null);haptic.light();const r=await restore();setSaid(t(r===true?'pro.restored':r===false?'pro.nothingToRestore':'pro.unavailable'));};
  return (
   <Section title={t('pro.title')}>
-   <button type="button" className="st-link" onClick={()=>openPro('settings')}>
-    <span className="st-row-text">
-     <span className="st-label">{pro?t('pro.active'):t('pro.see')}</span>
-     {!pro&&<span className="st-desc">{t('pro.settingsDesc')}</span>}
-    </span>
+   {gift&&<p className="st-row st-label">{t('pro.gift')}</p>}
+   {paid&&(gift||!pro?<div className="st-row">{status}</div>:<button type="button" className="st-link" onClick={()=>openPro('settings')}>{status}<ChevronRight size={18} aria-hidden="true" className="ico-flip"/></button>)}
+   {!paid&&!gift&&available&&<button type="button" className="st-link" onClick={()=>openPro('settings')}>
+    <span className="st-row-text"><span className="st-label">{t('pro.see')}</span><span className="st-desc">{t('pro.settingsDesc')}</span></span>
     <ChevronRight size={18} aria-hidden="true" className="ico-flip"/>
-   </button>
+   </button>}
+   {paid&&<a className="st-link" href={MANAGE_URL} target="_blank" rel="noreferrer" onClick={manageOpened}><span className="st-label">{t('pro.manage')}</span><ExternalLink size={17} aria-hidden="true"/></a>}
+   {!gift&&<button type="button" className="st-link" disabled={!!busy} aria-busy={busy==='restore'} onClick={()=>void again()}>
+    <span className="st-row-text"><span className="st-label">{t('pro.restore')}</span><span role="status" className="st-desc">{said}</span></span>
+    {busy==='restore'?<LoaderCircle size={18} aria-hidden="true" className="st-spin"/>:<RotateCcw size={17} aria-hidden="true"/>}
+   </button>}
   </Section>
  );
 }

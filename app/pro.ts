@@ -1,6 +1,6 @@
 import {create} from 'zustand';
 import {Preferences} from '@capacitor/preferences';
-import {shop, type BuyResult, type Holding, type Plan, type Shop} from './shop';
+import {shop, type BuyResult, type Holding, type Plan, type Shop, type Sub} from './shop';
 
 // Body Explorer Pro: one entitlement, sold as a yearly subscription (with a free trial) or a monthly one. What it unlocks is
 // decided in entitlements.ts, when it may be offered in offer.ts. If purchases can't be offered (no key in this build, the
@@ -9,7 +9,7 @@ import {shop, type BuyResult, type Holding, type Plan, type Shop} from './shop';
 // In Israel Pro is a gift: everything is open and no price or offer is ever shown. The App Store account's country decides.
 
 export type {BuyResult, Plan} from './shop';
-const CACHE='body-explorer.pro',COUNTRY='body-explorer.store-country';
+const CACHE='body-explorer.pro',SUB='body-explorer.pro-sub',COUNTRY='body-explorer.store-country';
 
 /** Where the offer was opened from, so it can speak about that. */
 export type From='exam'|'map'|'plan'|'rooms'|'outfits'|'settings';
@@ -21,6 +21,8 @@ interface ProState {
  gift:boolean;
  /** End of a running free trial (ms). */
  trialEnds:number|null;
+ /** The subscription, as last known; also set while a failed payment has paused Pro. */
+ sub:Sub|null;
  /** Purchases can be made in this build and the plans have loaded. */
  available:boolean;
  /** Still finding out (first load). */
@@ -30,7 +32,7 @@ interface ProState {
  /** The Pro screen is open. */
  showing:From|null;
 }
-export const usePro=create<ProState>()(()=>({pro:false,gift:false,trialEnds:null,available:false,loading:true,plans:[],busy:null,showing:null}));
+export const usePro=create<ProState>()(()=>({pro:false,gift:false,trialEnds:null,sub:null,available:false,loading:true,plans:[],busy:null,showing:null}));
 
 /** ISR on current iOS, IL from older store answers. */
 export const isGift=(country:string|null)=>country==='ISR'||country==='IL';
@@ -39,7 +41,8 @@ const listeners=new Set<(h:Holding)=>void>();
 /** Told whenever the store reports what this person has (used for the trial reminder). */
 export const onHolding=(f:(h:Holding)=>void)=>{listeners.add(f);return ()=>{listeners.delete(f);};};
 function apply(h:Holding){
- usePro.setState({pro:h.pro,trialEnds:h.trialEnds});
+ usePro.setState({pro:h.pro,trialEnds:h.trialEnds,sub:h.sub});
+ void Preferences.set({key:SUB,value:JSON.stringify(h.sub)});
  void Preferences.set({key:CACHE,value:h.pro?'1':'0'});
  for(const l of listeners)l(h);
 }
@@ -53,17 +56,26 @@ async function loadCountry():Promise<boolean>{
  return changed;
 }
 
+function readSub(v:string|null):Sub|null{
+ try{const s=JSON.parse(v??'null') as Sub|null;return s&&['trial','renews','ends','billing'].includes(s.state)?s:null;}catch{return null;}
+}
+let managing=false;
+/** Apple's subscription page was opened: what changed there is read when the app comes back. */
+export const manageOpened=()=>{managing=true;};
+
 /** Connects to the store once at startup. */
 export async function initPro(){
  if(started)return;started=true;
- const [cached,country]=await Promise.all([CACHE,COUNTRY].map(key=>Preferences.get({key}).then(r=>r.value,()=>null)));
- known=country;usePro.setState({pro:cached==='1',gift:isGift(country)});
+ const [cached,country,sub]=await Promise.all([CACHE,COUNTRY,SUB].map(key=>Preferences.get({key}).then(r=>r.value,()=>null)));
+ known=country;usePro.setState({pro:cached==='1',gift:isGift(country),sub:readSub(sub)});
  till=shop();
- if(!till){usePro.setState({loading:false,gift:false});return;}
+ if(!till){usePro.setState({loading:false,gift:false,sub:null});return;}
  try{await till.open(apply);apply(await till.holding());}catch{/* offline: keep the cached answer */}
  await loadPlans();
  // The account can change while the app is in the background.
- document.addEventListener('visibilitychange',()=>{if(!document.hidden)void loadCountry().then(changed=>{if(changed)return loadPlans();});});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)return;
+  if(managing){managing=false;void till!.refresh().then(apply).catch(()=>{});}
+  void loadCountry().then(changed=>{if(changed)return loadPlans();});});
 }
 
 /** Loads the country and then the plans (again, e.g. after coming back online). Prices come last and only once it is known

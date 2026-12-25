@@ -10,7 +10,7 @@ import {EMPTY, repair, useExam} from './store';
 import {examsLeft, nextFreeExam, planOpen, roomsLeft, FREE_ROOMS} from '../entitlements';
 import {mayOffer} from '../offer';
 import {isGift, usePro} from '../pro';
-import {holdingOf} from '../shop';
+import {holdingOf, subLine} from '../shop';
 import {trialReminderAt} from '../reminders';
 
 const free={pro:false,gift:false,available:true},pro={...free,pro:true},gift={...free,gift:true,available:false},noShop={...free,available:false};
@@ -59,12 +59,36 @@ describe('when Pro is offered',()=>{
  it('knows Israel by its App Store country',()=>{expect(isGift('ISR')).toBe(true);expect(isGift('IL')).toBe(true);expect(isGift('USA')).toBe(false);expect(isGift(null)).toBe(false);expect(usePro.getState().showing).toBeNull();});
 });
 
+describe('the subscription in Settings',()=>{
+ const end='2027-03-21T10:00:00Z',until=Date.parse(end),now=Date.parse('2027-03-10T10:00:00Z');
+ const e=(o:object)=>({periodType:'NORMAL',willRenew:true,expirationDate:end,billingIssueDetectedAt:null,productIdentifier:'com.burrowcode.bodyexplorer.pro.yearly',...o});
+ const read=(o:object,active=true)=>holdingOf({entitlements:{active:active?{pro:e(o)}:{},all:{pro:e(o)}}} as never,now);
+ it('says what happens next, from what the store reports',()=>{
+  expect(read({}).sub).toEqual({plan:'annual',state:'renews',until});
+  expect(read({periodType:'TRIAL'}).sub).toMatchObject({state:'trial',until});
+  expect(read({periodType:'TRIAL',willRenew:false}).sub).toMatchObject({state:'ends',until});
+  expect(read({willRenew:false,productIdentifier:'com.burrowcode.bodyexplorer.pro.monthly'}).sub).toEqual({plan:'monthly',state:'ends',until});
+ });
+ it('shows a failed payment, also once Pro is paused, but not for ever',()=>{
+  expect(read({willRenew:false,billingIssueDetectedAt:'2027-03-09T10:00:00Z'})).toMatchObject({pro:true,sub:{state:'billing'}});
+  expect(read({willRenew:false,billingIssueDetectedAt:'2027-03-01T10:00:00Z'},false)).toMatchObject({pro:false,sub:{state:'billing'}});
+  expect(read({willRenew:false,billingIssueDetectedAt:'2026-12-01T10:00:00Z'},false)).toMatchObject({pro:false,sub:null});
+  expect(read({willRenew:false},false)).toEqual({pro:false,trialEnds:null,sub:null});
+ });
+ it('never guesses a date',()=>{
+  expect(subLine({plan:'annual',state:'renews',until},now)).toEqual({key:'pro.sub.renews',date:until});
+  expect(subLine({plan:'annual',state:'renews',until},until+1)).toBeNull();
+  expect(subLine({plan:null,state:'ends',until:null},now)).toBeNull();
+  expect(subLine({plan:'annual',state:'billing',until},until+1)).toEqual({key:'pro.sub.billing',date:null});
+ });
+});
+
 describe('trial',()=>{
  const info=(e:object|null)=>({entitlements:{active:e?{pro:e}:{},all:{}}}) as never;
  it('is read from the entitlement',()=>{
   const end='2027-03-21T10:00:00Z';
-  expect(holdingOf(info(null))).toEqual({pro:false,trialEnds:null});
-  expect(holdingOf(info({periodType:'TRIAL',willRenew:true,expirationDate:end}))).toEqual({pro:true,trialEnds:Date.parse(end)});
+  expect(holdingOf(info(null))).toEqual({pro:false,trialEnds:null,sub:null});
+  expect(holdingOf(info({periodType:'TRIAL',willRenew:true,expirationDate:end}))).toMatchObject({pro:true,trialEnds:Date.parse(end)});
   expect(holdingOf(info({periodType:'TRIAL',willRenew:false,expirationDate:end})).trialEnds).toBeNull();
   expect(holdingOf(info({periodType:'NORMAL',willRenew:true,expirationDate:end})).trialEnds).toBeNull();
  });

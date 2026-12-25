@@ -23,7 +23,7 @@ export default function ExamHub(){
     <div className="ex-ask-row"><button type="button" className="pl-btn" onClick={()=>{useExam.getState().set({asked:true});haptic.light();}}>{t('remind.offerNo')}</button>
      <button type="button" className="pl-btn is-primary" onClick={()=>{open({kind:'plan'});haptic.light();}}>{t('ex.askYes')}</button></div></div>}
    {coming&&<button type="button" className="ex-count-card" onClick={()=>{open({kind:'plan'});haptic.light();}}>
-    <CalendarDays size={22} aria-hidden="true"/><b>{plan&&plan.left>0?t('ex.inDays',{n:plan.left}):t('ex.today')}</b><span>{plan&&plan.left>0&&free?(left?t('plan.tasks',{n:left}):t('study.allDone')):''}</span><ChevronRight size={19} className="ico-flip" aria-hidden="true"/></button>}
+    <CalendarDays size={22} aria-hidden="true"/><div><b>{plan&&plan.left>0?t('ex.inDays',{n:plan.left}):t('ex.today')}</b><small>{plan&&plan.left>0&&free?(left?t('plan.tasks',{n:left}):t('study.allDone')):''}</small></div><ChevronRight size={19} className="ico-flip" aria-hidden="true"/></button>}
    {next&&<div className="ex-next"><TaskRow task={next.task} done={false}/></div>}
    <ul className="ex-tiles">
     {tile({kind:'exam'},<span className="ex-hero-pin is-tiny"><b>1</b><i/></span>,t('ex.title'),t('ex.sub'))}

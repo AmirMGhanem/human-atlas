@@ -2,7 +2,7 @@ import {useEffect, useId, useMemo, useRef, useState} from 'react';
 import {BellRing, Check, X} from 'lucide-react';
 import {useAtlas} from '../store';
 import {useLanguage, useT} from '../i18n';
-import {buy, loadPlans, restore, usePro, type Plan} from '../pro';
+import {buy, loadPlans, manageOpened, restore, usePro, type Plan} from '../pro';
 import {closeOffer} from '../offer';
 import {MANAGE_URL, PRIVACY_URL, TERMS_URL} from '../links';
 import {FREE_ROOMS, nextFreeExam, examsLeft} from '../entitlements';
@@ -59,7 +59,7 @@ function ProScreen(){
      <ul className="pro-list">{(['pro.b1','pro.b2','pro.b3','pro.b4'] as const).map(k=><li key={k}><i aria-hidden="true"><Check size={15} strokeWidth={3.6}/></i>{t(k)}</li>)}</ul>
      {pro?<>
       {trialEnds&&<TrialNote ends={trialEnds} asked={bought}/>}
-      {!bought&&<a className="pl-btn pro-manage" href={MANAGE_URL} target="_blank" rel="noreferrer">{t('pro.manage')}</a>}
+      {!bought&&<a className="pl-btn pro-manage" onClick={manageOpened} href={MANAGE_URL} target="_blank" rel="noreferrer">{t('pro.manage')}</a>}
      </>:available&&plan?<div className="pro-plans" role="radiogroup" aria-label={t('pro.title')}>{plans.map(p=>(
       <button key={p.kind} type="button" role="radio" aria-checked={p.kind===plan.kind} className="pro-plan" onClick={()=>{setPick(p.kind);haptic.light();}}>
        <i aria-hidden="true"/><span><b>{t(p.kind==='annual'?'pro.annual':'pro.monthly')}</b>{p.kind==='annual'&&p.perMonth&&<small>{t('pro.annualEq',{price:p.perMonth})}</small>}</span>

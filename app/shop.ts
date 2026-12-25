@@ -17,7 +17,10 @@ export interface Plan {
  /** Free-trial length in days, when the plan has one and this Apple ID can still use it. */
  trialDays:number|null;
 }
-export interface Holding {pro:boolean;/** End of a running free trial (ms), null when there is none or it was cancelled. */trialEnds:number|null}
+/** The subscription behind Pro, as the App Store last told it.
+ *  trial = free until `until` and then paid · renews · ends = cancelled, runs until `until` · billing = Apple couldn't charge. */
+export interface Sub {plan:Plan['kind']|null;state:'trial'|'renews'|'ends'|'billing';until:number|null}
+export interface Holding {pro:boolean;/** End of a running free trial (ms), null when there is none or it was cancelled. */trialEnds:number|null;sub:Sub|null}
 export type BuyResult='done'|'cancelled'|'failed';
 export interface Shop {
  open:(onChange:(h:Holding)=>void)=>Promise<void>;
@@ -27,11 +30,25 @@ export interface Shop {
  plans:()=>Promise<Plan[]>;
  buy:(kind:Plan['kind'])=>Promise<{result:BuyResult;holding?:Holding}>;
  restore:()=>Promise<Holding>;
+ /** Asks the store again instead of using what the phone remembers (after managing the subscription). */
+ refresh:()=>Promise<Holding>;
 }
 
-export function holdingOf(info:Pick<CustomerInfo,'entitlements'>):Holding{
- const e=info.entitlements.active[ENTITLEMENT],ends=e?.periodType==='TRIAL'&&e.willRenew&&e.expirationDate?Date.parse(e.expirationDate):NaN;
- return {pro:!!e,trialEnds:Number.isFinite(ends)?ends:null};
+/** Apple tries to charge again for up to 60 days after a failed payment. */
+const RETRY_MS=60*864e5;
+export function holdingOf(info:Pick<CustomerInfo,'entitlements'>,now=Date.now()):Holding{
+ const e=info.entitlements.active[ENTITLEMENT],last=e??info.entitlements.all?.[ENTITLEMENT];
+ const time=(s:string|null|undefined)=>{const n=s?Date.parse(s):NaN;return Number.isFinite(n)?n:null;};
+ // Pro may already be off while Apple still tries to charge: that person has to find the way to fix it.
+ const failed=time(last?.billingIssueDetectedAt),billing=failed!==null&&(!!e||now-failed<RETRY_MS);
+ const until=time(last?.expirationDate),id=last?.productIdentifier??'';
+ const sub:Sub|null=last&&(e||billing)?{plan:/yearly|annual/.test(id)?'annual':/monthly/.test(id)?'monthly':null,until,state:billing?'billing':!last.willRenew?'ends':last.periodType==='TRIAL'?'trial':'renews'}:null;
+ return {pro:!!e,trialEnds:sub?.state==='trial'?until:null,sub};
+}
+/** What to say about a subscription. Without a date, or once it has passed and nothing newer is known, no date is guessed. */
+export function subLine(sub:Sub,now=Date.now()):{key:'pro.sub.trial'|'pro.sub.renews'|'pro.sub.ends'|'pro.sub.billing';date:number|null}|null{
+ if(sub.state==='billing')return {key:'pro.sub.billing',date:null};
+ return sub.until&&sub.until>now?{key:`pro.sub.${sub.state}`,date:sub.until}:null;
 }
 
 const DAYS:Record<string,number>={DAY:1,WEEK:7,MONTH:30,YEAR:365};
@@ -68,6 +85,7 @@ function revenueCat():Shop{
    catch(e){const err=e as {code?:string;userCancelled?:boolean|null};return {result:err?.userCancelled||err?.code===PURCHASES_ERROR_CODE.PURCHASE_CANCELLED_ERROR?'cancelled':'failed'};}
   },
   restore:async()=>holdingOf((await Purchases.restorePurchases()).customerInfo),
+  refresh:async()=>{await Purchases.invalidateCustomerInfoCache();return holdingOf((await Purchases.getCustomerInfo()).customerInfo);},
  };
 }
 

@@ -49,7 +49,7 @@ export class CameraRig {
 
  setSize(w:number,h:number){this.width=w;this.height=h;this.changed=true;}
  setInsets(i:Insets){this.insets=i;this.changed=true;}
- setBounds(box:T.Box3){this.bounds.copy(box).expandByScalar(.15);this.maxDistance=Math.max(4,box.getSize(new T.Vector3()).length()*3);}
+ setBounds(box:T.Box3){this.bounds.copy(box).expandByScalar(.15);this.maxDistance=Math.max(4,box.getSize(new T.Vector3()).length()*4.2);}
 
  /** Pose that fits a box in the area left free by UI insets, keeping the current viewing direction. */
  fit(box:T.Box3,yaw=this.pose.yaw,pitch=this.pose.pitch,margin=1.55):Pose{
