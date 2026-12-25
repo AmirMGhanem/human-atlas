@@ -1,6 +1,7 @@
 import {useEffect, useId, useRef, useState, type ReactNode} from 'react';
 import {Capacitor} from '@capacitor/core';
 import {usePro} from '../pro';
+import {openPro} from '../offer';
 import {enableReminders, remindersAllowed} from '../reminders';
 import {ChevronRight, Settings, Star, X} from 'lucide-react';
 import {Check} from 'lucide-react';
@@ -110,15 +111,16 @@ function SegmentedRow<T extends string>({label,description,help,value,options,on
  );
 }
 
-/** Pro status, or what it adds; opens the Pro sheet. Hidden where purchases can't be made (web, no key). */
+/** Pro status, or what it adds; opens the Pro screen. Where Pro is a gift it only says so, and it is hidden where purchases
+ *  can't be made (web, no key). */
 function ProSection(){
  const t=useT();
- const openSheet=useAtlas(s=>s.openSheet);
- const {pro,available}=usePro();
- if(!pro&&!available)return null;
+ const {pro,gift,available}=usePro();
+ if(!pro&&!gift&&!available)return null;
+ if(gift)return <Section title={t('pro.title')}><p className="st-row st-label">{t('pro.gift')}</p></Section>;
  return (
   <Section title={t('pro.title')}>
-   <button type="button" className="st-link" onClick={()=>openSheet('pro')}>
+   <button type="button" className="st-link" onClick={()=>openPro('settings')}>
     <span className="st-row-text">
      <span className="st-label">{pro?t('pro.active'):t('pro.see')}</span>
      {!pro&&<span className="st-desc">{t('pro.settingsDesc')}</span>}

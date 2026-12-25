@@ -43,9 +43,6 @@ interface StudyState {
  /** Days (local day numbers) with any study: a review, a game round or the daily challenge. Newest last. */
  activity:number[];
  markActive:(day?:number)=>void;
- /** Practice rounds started today (free users get a few a day; see entitlements.ts). */
- practice:{day:number;count:number};
- notePractice:(day?:number)=>void;
  /** When the app last asked for an App Store rating (day numbers), so it never asks too often. */
  ratingAsked:number[];
  noteRatingAsked:(day:number)=>void;
@@ -72,8 +69,7 @@ const newItem=(concept:string,note=''):StudyItem=>({concept,note:note.slice(0,MA
 export const useStudy=create<StudyState>()(persist((set,get)=>{
  const update=(id:string,fn:(s:StudySet)=>StudySet)=>set(st=>({sets:st.sets.map(s=>s.id===id?{...fn(s),updated:Date.now()}:s)}));
  return {
-  sets:[],lastSetId:null,hydrated:false,daily:null,dailyLog:[],activity:[],ratingAsked:[],firstDay:null,practice:{day:0,count:0},
-  notePractice:(day=today())=>get().hydrated&&set(st=>({practice:{day,count:(st.practice.day===day?st.practice.count:0)+1}})),
+  sets:[],lastSetId:null,hydrated:false,daily:null,dailyLog:[],activity:[],ratingAsked:[],firstDay:null,
   // Writes wait for hydration: persist would otherwise save the empty defaults over the stored sets.
   saveDaily:(rec,total)=>get().hydrated&&set(st=>{
    const done=rec.answers.length>=total;
@@ -118,7 +114,7 @@ export const useStudy=create<StudyState>()(persist((set,get)=>{
  };
 },{
  name:KEY,version:1,storage:createJSONStorage(()=>nativeStorage),
- partialize:s=>({sets:s.sets,lastSetId:s.lastSetId,daily:s.daily,dailyLog:s.dailyLog,activity:s.activity,ratingAsked:s.ratingAsked,firstDay:s.firstDay,practice:s.practice}),
+ partialize:s=>({sets:s.sets,lastSetId:s.lastSetId,daily:s.daily,dailyLog:s.dailyLog,activity:s.activity,ratingAsked:s.ratingAsked,firstDay:s.firstDay}),
  // Version 1 is the first stored shape; later versions add their upgrade steps here.
  migrate:(saved,version)=>migrateStudy(saved,version) as never,
  // Repair on every load too, not only on version changes: a half-written or hand-edited store must never crash the app.
@@ -127,7 +123,7 @@ export const useStudy=create<StudyState>()(persist((set,get)=>{
 }));
 
 /** Upgrades stored data from any earlier version and repairs anything malformed rather than failing to load. */
-export function migrateStudy(saved:unknown,version:number):Pick<StudyState,'sets'|'lastSetId'|'daily'|'dailyLog'|'activity'|'ratingAsked'|'firstDay'|'practice'>{
+export function migrateStudy(saved:unknown,version:number):Pick<StudyState,'sets'|'lastSetId'|'daily'|'dailyLog'|'activity'|'ratingAsked'|'firstDay'>{
  void version;
  const raw=(saved??{}) as Record<string,unknown>;
  const sets=Array.isArray(raw.sets)?raw.sets.filter(isSet).map(repairSet):[];
@@ -136,10 +132,9 @@ export function migrateStudy(saved:unknown,version:number):Pick<StudyState,'sets
  const d=raw.daily as DailyRecord|undefined;
  const daily=d&&Number.isInteger(d.day)&&Array.isArray(d.answers)?{day:d.day,answers:d.answers.filter(answer).map(a=>({id:a.id,found:a.found,tries:num(a.tries,1),ms:Math.max(0,num(a.ms)),...(num(a.points)>0?{points:num(a.points)}:{})})),tries:Math.max(0,num(d.tries))}:null;
  const dailyLog=Array.isArray(raw.dailyLog)?(raw.dailyLog as StudyState['dailyLog']).filter(l=>l&&Number.isInteger(l.day)).map(l=>({day:l.day,found:num(l.found),total:num(l.total,5),ms:num(l.ms)})).slice(-KEEP_DAYS):[];
- return {sets,lastSetId:typeof raw.lastSetId==='string'?raw.lastSetId:null,daily,dailyLog,activity:days(raw.activity),ratingAsked:days(raw.ratingAsked),firstDay:Number.isInteger(raw.firstDay)?raw.firstDay as number:null,practice:practiceOf(raw.practice)};
+ return {sets,lastSetId:typeof raw.lastSetId==='string'?raw.lastSetId:null,daily,dailyLog,activity:days(raw.activity),ratingAsked:days(raw.ratingAsked),firstDay:Number.isInteger(raw.firstDay)?raw.firstDay as number:null};
 }
 const isSet=(s:unknown):s is StudySet=>!!s&&typeof (s as StudySet).id==='string'&&Array.isArray((s as StudySet).items);
-const practiceOf=(v:unknown)=>{const p=v as {day?:unknown;count?:unknown}|null;return p&&Number.isInteger(p.day)&&Number.isInteger(p.count)?{day:p.day as number,count:Math.max(0,p.count as number)}:{day:0,count:0};};
 const num=(v:unknown,d=0)=>typeof v==='number'&&Number.isFinite(v)?v:d;
 function repairSet(s:StudySet):StudySet{
  const seen=new Set<string>();

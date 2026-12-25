@@ -17,12 +17,12 @@ const SCENES_OF:Record<Exclude<Topic,'all'>,Scene[]>={muscles:['muscles'],bones:
 export const inTopic=(topic:Topic,f:Findable)=>topic==='all'||SCENES_OF[topic].includes(f.scene);
 
 /** What the player chose before starting. `set` plays one study set or ready-made set instead of a topic. */
-export interface Setup {topic:Topic;set?:{kind:'set'|'ready';id:string};level:'mixed'|Level;count:number;/** Seconds per question; 0 = no limit. */seconds:number;ask:'both'|Kind}
+export interface Setup {topic:Topic;/** Exactly these structures (weak spots). Never remembered as a mode's last setup. */ids?:string[];set?:{kind:'set'|'ready';id:string};level:'mixed'|Level;count:number;/** Seconds per question; 0 = no limit. */seconds:number;ask:'both'|Kind}
 export const COUNTS=[5,10,20] as const;
 export const SECONDS=[0,30,15] as const;
 export const DEFAULT_SETUP:Setup={topic:'all',level:'easy',count:10,seconds:0,ask:'both'};
 /** Rush and Survival scores are only comparable when everyone plays the same thing: every topic, both question types. */
-export const ranked=(mode:Mode,s:Setup)=>(mode==='rush'||mode==='survival')&&s.topic==='all'&&!s.set&&s.ask==='both';
+export const ranked=(mode:Mode,s:Setup)=>(mode==='rush'||mode==='survival')&&s.topic==='all'&&!s.set&&!s.ids&&s.ask==='both';
 
 export const RUSH_MS=90_000;
 export const HEARTS=3;

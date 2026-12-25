@@ -74,7 +74,7 @@ export const usePlay=create<PlayState>()(persist((set,get)=>({
    bestCombo:Math.max(s.bestCombo,r.bestCombo),rounds:s.rounds+1,right:s.right+right,
    rushRight:r.mode==='rush'?Math.max(s.rushRight,right):s.rushRight,survivalRight:r.mode==='survival'?Math.max(s.survivalRight,right):s.survivalRight,
    flawless:s.flawless||((r.mode==='find'||r.mode==='name')&&r.complete&&r.total>=10&&r.answers.every(a=>a.found&&a.tries<=1))};
-  if(r.answers.length)next.history=[{at:now,mode:r.mode,score:r.score,right,total:r.answers.length,stars:stars(r.mode,r.answers,r.total),topic:r.setup?.set?'set' as const:r.setup?.topic??'all',
+  if(r.answers.length)next.history=[{at:now,mode:r.mode,score:r.score,right,total:r.answers.length,stars:stars(r.mode,r.answers,r.total),topic:r.setup?.set||r.setup?.ids?'set' as const:r.setup?.topic??'all',
    missed:[...new Set(r.answers.filter(a=>!a.found).map(a=>a.id))].slice(0,20)},...s.history].slice(0,KEEP_ROUNDS);
   const badges=earned(next);next.badges=[...s.badges,...badges];
   set(next);

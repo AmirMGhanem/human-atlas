@@ -6,8 +6,6 @@ import {setText} from '../study/data';
 import {useLanguage, useSetLabel, useT} from '../i18n';
 import {haptic} from '../ui/haptics';
 import {toast} from '../ui/Toast';
-import {practiceLeft} from '../entitlements';
-import {usePro} from '../pro';
 import {COUNTS, DEFAULT_SETUP, ranked, SECONDS, TOPICS, type PlayMode, type Setup} from './engine';
 import {usePlay} from './progress';
 import {MIN_ROUND, playableOf, roundSize, setupSize, startPlay} from './start';
@@ -22,8 +20,7 @@ const MAX_SETS_SHOWN=8;
 export default function SetupScreen({mode,set}:{mode:PlayMode;set?:Setup['set']}){
  const t=useT(),lang=useLanguage(),setLabel=useSetLabel(),open=useAtlas(s=>s.openPlay),study=useAtlas(s=>s.study),sets=useStudy(s=>s.sets);
  const best=usePlay(s=>s.best[mode]),soundOn=usePlay(s=>s.sound),setSound=usePlay(s=>s.setSound);
- useStudy(s=>s.practice);usePro(s=>s.pro||!s.available);
- const left=practiceLeft(),endless=mode==='rush'||mode==='survival';
+ const endless=mode==='rush'||mode==='survival';
  const own=useMemo(()=>sets.filter(s=>roundSize(playableOf(s.items.map(i=>i.concept)))>=MIN_ROUND).slice(0,MAX_SETS_SHOWN),[sets,study]);
  const [s,setS]=useState<Setup>(()=>{
   const last=usePlay.getState().setups[mode]??DEFAULT_SETUP;
@@ -40,7 +37,7 @@ export default function SetupScreen({mode,set}:{mode:PlayMode;set?:Setup['set']}
  const ready=s.set?.kind==='ready'?study?.sets.find(x=>x.id===s.set!.id):undefined;
  const start=()=>{
   unlockSound();const r=startPlay(mode,eff);
-  if(r===true)haptic.medium();else if(r===false)toast(t('game.unavailable'));
+  if(r)haptic.medium();else toast(t('game.unavailable'));
  };
  return (
   <section className={`pl ps is-${mode}`} aria-labelledby="ps-title">
@@ -85,7 +82,6 @@ export default function SetupScreen({mode,set}:{mode:PlayMode;set?:Setup['set']}
     {endless&&<p className={`ps-ranked${ranked(mode,eff)?' is-on':''}`}><Trophy size={16} aria-hidden="true"/>{ranked(mode,eff)?t('setup.ranked'):t('setup.unranked')}</p>}
    </div>
    <div className="ps-foot">
-    {left!==null&&<p className="ps-left">{t('pro.left',{n:left})}</p>}
     <button type="button" className="pl-go" onClick={start} disabled={size<MIN_ROUND}>
      <PlayIcon size={22} fill="currentColor" aria-hidden="true"/>{t('play.start')}
      {mode==='rush'&&<span className="pl-go-meta"><Timer size={17} aria-hidden="true"/>{t('setup.seconds',{n:90})}</span>}

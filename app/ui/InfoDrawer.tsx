@@ -9,7 +9,6 @@ import {haptic} from './haptics';
 import SayIt from './SayIt';
 import MuscleCard from './MuscleCard';
 import type {CardView} from '../study/cards';
-import {entitled} from '../entitlements';
 import './ui.css';
 import RoomsEntry from '../rooms/RoomsEntry';
 import {roomFor} from '../rooms/registry';
@@ -272,7 +271,7 @@ export default function InfoDrawer({card}:{card:CardView|null}){
        <Expand size={18}/>{t('explode.start')}
       </button>
      )}
-     {entitled('studySets')&&concept.id!=='body'&&!concept.id.startsWith('system:')&&(
+     {concept.id!=='body'&&!concept.id.startsWith('system:')&&(
       <button type="button" className="id-action" onClick={()=>{setAdding(concept.id);haptic.light();}}>
        <BookmarkPlus size={18}/>{t('add.button')}
       </button>

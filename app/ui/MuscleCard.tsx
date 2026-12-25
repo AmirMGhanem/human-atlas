@@ -2,7 +2,6 @@ import {useId} from 'react';
 import {Crosshair} from 'lucide-react';
 import {useAtlas} from '../store';
 import {factText, type CardView} from '../study/cards';
-import {entitled} from '../entitlements';
 import {useLanguage, useT} from '../i18n';
 import {reportCard} from '../links';
 import './study.css';
@@ -15,7 +14,6 @@ export default function MuscleCard({view}:{view:CardView}){
  const lang=useLanguage();
  const frameOn=useAtlas(s=>s.frameOn);
  const titleId=useId();
- if(!entitled('muscleCards'))return null;
  const {card,sides}=view;
  const bonesOf=(end:'origin'|'insertion')=>sides.flatMap(s=>s[end].bones);
  const rows:{key:'origin'|'insertion'|'nerve'|'artery'|'action';label:string;text:string;parts:number[]}[]=[

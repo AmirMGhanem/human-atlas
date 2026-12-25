@@ -1,105 +1,99 @@
 import {create} from 'zustand';
-import {Capacitor} from '@capacitor/core';
 import {Preferences} from '@capacitor/preferences';
-import {Purchases, PURCHASES_ERROR_CODE, type CustomerInfo, type PurchasesPackage} from '@revenuecat/purchases-capacitor';
+import {shop, type BuyResult, type Holding, type Plan, type Shop} from './shop';
 
-// Body Explorer Pro, through RevenueCat (which talks to StoreKit and keeps the receipt). One entitlement, "pro", sold as a
-// monthly or a yearly subscription (the yearly one with a free trial, set up in App Store Connect).
-// Pro unlocks unlimited "Find it" practice; everything else stays free. If purchases can't be offered (no key in this
-// build, the web version, offline before the first load) nothing is limited: nobody is blocked without a way to buy.
+// Body Explorer Pro: one entitlement, sold as a yearly subscription (with a free trial) or a monthly one. What it unlocks is
+// decided in entitlements.ts, when it may be offered in offer.ts. If purchases can't be offered (no key in this build, the
+// web version, offline before the first load) nothing is limited: nobody is blocked without a way to buy.
+//
+// In Israel Pro is a gift: everything is open and no price or offer is ever shown. The App Store account's country decides.
 
-export const ENTITLEMENT='pro';
-const KEY=(import.meta.env.VITE_RC_IOS_KEY as string|undefined)??'';
-const CACHE='body-explorer.pro';
+export type {BuyResult, Plan} from './shop';
+const CACHE='body-explorer.pro',COUNTRY='body-explorer.store-country';
 
-export interface Plan {
- kind:'annual'|'monthly';
- /** Price per period as the App Store formats it ("$9.99", "9,99 €"). */
- price:string;
- /** The yearly price spread per month, for comparison. */
- perMonth:string|null;
- /** Free-trial length in days, when the plan has one and this Apple ID can still use it. */
- trialDays:number|null;
- pkg:PurchasesPackage;
-}
+/** Where the offer was opened from, so it can speak about that. */
+export type From='exam'|'map'|'plan'|'rooms'|'outfits'|'settings';
 
 interface ProState {
- /** The user has Pro (from RevenueCat, or the last known answer while offline). */
+ /** The user has Pro (from the store, or the last known answer while offline). */
  pro:boolean;
+ /** Everything in Pro is free in this country. */
+ gift:boolean;
+ /** End of a running free trial (ms). */
+ trialEnds:number|null;
  /** Purchases can be made in this build and the plans have loaded. */
  available:boolean;
  /** Still finding out (first load). */
  loading:boolean;
  plans:Plan[];
  busy:'buy'|'restore'|null;
+ /** The Pro screen is open. */
+ showing:From|null;
+}
+export const usePro=create<ProState>()(()=>({pro:false,gift:false,trialEnds:null,available:false,loading:true,plans:[],busy:null,showing:null}));
+
+/** ISR on current iOS, IL from older store answers. */
+export const isGift=(country:string|null)=>country==='ISR'||country==='IL';
+
+const listeners=new Set<(h:Holding)=>void>();
+/** Told whenever the store reports what this person has (used for the trial reminder). */
+export const onHolding=(f:(h:Holding)=>void)=>{listeners.add(f);return ()=>{listeners.delete(f);};};
+function apply(h:Holding){
+ usePro.setState({pro:h.pro,trialEnds:h.trialEnds});
+ void Preferences.set({key:CACHE,value:h.pro?'1':'0'});
+ for(const l of listeners)l(h);
 }
 
-export const usePro=create<ProState>()(()=>({pro:false,available:false,loading:true,plans:[],busy:null}));
-
-const hasPro=(info:CustomerInfo|null|undefined)=>!!info?.entitlements.active[ENTITLEMENT];
-function apply(info:CustomerInfo){
- const pro=hasPro(info);
- usePro.setState({pro});
- void Preferences.set({key:CACHE,value:pro?'1':'0'});
+let till:Shop|null=null,started=false,known:string|null=null;
+/** Asks the App Store for the account's country; true when it changed. The last answer is kept for when it can't say. */
+async function loadCountry():Promise<boolean>{
+ const c=await till!.country().catch(()=>null),changed=!!c&&c!==known;
+ if(changed){known=c;void Preferences.set({key:COUNTRY,value:c!});}
+ const gift=isGift(known);usePro.setState(gift?{gift,plans:[],available:false,showing:null}:{gift});
+ return changed;
 }
 
-const DAYS:Record<string,number>={DAY:1,WEEK:7,MONTH:30,YEAR:365};
-function planOf(kind:Plan['kind'],pkg:PurchasesPackage|null):Plan|null{
- if(!pkg)return null;
- const p=pkg.product,intro=p.introPrice;
- const trialDays=intro&&intro.price===0?intro.periodNumberOfUnits*(DAYS[intro.periodUnit]??0)*Math.max(1,intro.cycles):null;
- let perMonth:string|null=null;
- if(kind==='annual'){
-  try{perMonth=new Intl.NumberFormat(undefined,{style:'currency',currency:p.currencyCode}).format(Math.floor(p.price/12*100)/100);}catch{perMonth=null;}
- }
- return {kind,price:p.priceString,perMonth,trialDays:trialDays||null,pkg};
-}
-
-let started=false;
-/** Connects to RevenueCat once at startup. */
+/** Connects to the store once at startup. */
 export async function initPro(){
  if(started)return;started=true;
- const cached=await Preferences.get({key:CACHE}).catch(()=>null);
- if(cached?.value==='1')usePro.setState({pro:true});
- if(!Capacitor.isNativePlatform()||!KEY){usePro.setState({loading:false});return;}
- try{
-  await Purchases.configure({apiKey:KEY});
-  await Purchases.addCustomerInfoUpdateListener(apply);
-  apply((await Purchases.getCustomerInfo()).customerInfo);
- }catch{/* offline: keep the cached answer */}
+ const [cached,country]=await Promise.all([CACHE,COUNTRY].map(key=>Preferences.get({key}).then(r=>r.value,()=>null)));
+ known=country;usePro.setState({pro:cached==='1',gift:isGift(country)});
+ till=shop();
+ if(!till){usePro.setState({loading:false,gift:false});return;}
+ try{await till.open(apply);apply(await till.holding());}catch{/* offline: keep the cached answer */}
  await loadPlans();
+ // The account can change while the app is in the background.
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)void loadCountry().then(changed=>{if(changed)return loadPlans();});});
 }
 
-/** Loads the plans (again, e.g. after coming back online). */
+/** Loads the country and then the plans (again, e.g. after coming back online). Prices come last and only once it is known
+ *  that this isn't a gift country, so they can't be seen there even for a moment. */
 export async function loadPlans(){
- if(!Capacitor.isNativePlatform()||!KEY){usePro.setState({loading:false});return;}
+ if(!till){usePro.setState({loading:false});return;}
  usePro.setState({loading:true});
+ await loadCountry();
+ if(usePro.getState().gift){usePro.setState({loading:false});return;}
  try{
-  const current=(await Purchases.getOfferings()).current;
-  const plans=[planOf('annual',current?.annual??null),planOf('monthly',current?.monthly??null)].filter((p):p is Plan=>!!p);
+  const plans=await till.plans();
+  // The store didn't name the country, but it charges in shekels.
+  if(!known&&plans.some(p=>p.currency==='ILS')){usePro.setState({gift:true,plans:[],available:false,loading:false});return;}
   usePro.setState({plans,available:plans.length>0,loading:false});
  }catch{usePro.setState({available:false,loading:false});}
 }
 
-export type BuyResult='done'|'cancelled'|'failed';
 export async function buy(plan:Plan):Promise<BuyResult>{
- if(usePro.getState().busy)return 'cancelled';
+ if(!till||usePro.getState().busy)return 'cancelled';
  usePro.setState({busy:'buy'});
- try{
-  const r=await Purchases.purchasePackage({aPackage:plan.pkg});
-  apply(r.customerInfo);
-  return hasPro(r.customerInfo)?'done':'failed';
- }catch(e){
-  const err=e as {code?:string;userCancelled?:boolean|null};
-  return err?.userCancelled||err?.code===PURCHASES_ERROR_CODE.PURCHASE_CANCELLED_ERROR?'cancelled':'failed';
- }finally{usePro.setState({busy:null});}
+ try{const r=await till.buy(plan.kind);if(r.holding)apply(r.holding);return r.result;}
+ catch{return 'failed';}
+ finally{usePro.setState({busy:null});}
 }
 
-/** Restores an earlier purchase on this Apple ID. Resolves to whether Pro is active afterwards. */
+/** Restores an earlier purchase on this Apple ID. Resolves to whether Pro is active afterwards, null when it failed. */
 export async function restore():Promise<boolean|null>{
- if(!Capacitor.isNativePlatform()||!KEY)return null;
+ if(!till)return null;
  usePro.setState({busy:'restore'});
- try{const r=await Purchases.restorePurchases();apply(r.customerInfo);return hasPro(r.customerInfo);}
+ try{const h=await till.restore();apply(h);return h.pro;}
  catch{return null;}
  finally{usePro.setState({busy:null});}
 }

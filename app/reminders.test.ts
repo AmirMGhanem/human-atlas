@@ -2,8 +2,6 @@ import {describe,expect,it,vi} from 'vitest';
 // No device storage under Node.
 vi.mock('@capacitor/preferences',()=>({Preferences:{get:async()=>({value:null}),set:async()=>{},remove:async()=>{}}}));
 import {parseTime,reminderPlan} from './reminders';
-import {practiceLeft,FREE_PRACTICE} from './entitlements';
-import {usePro} from './pro';
 import {today} from './study/leitner';
 
 describe('daily reminder schedule',()=>{
@@ -26,21 +24,5 @@ describe('daily reminder schedule',()=>{
  it('falls back to the default for a malformed time',()=>{
   expect(parseTime('25:99')).toEqual([19,0]);
   expect(parseTime('7:05')).toEqual([7,5]);
- });
-});
-
-describe('free practice rounds',()=>{
- const st=(day:number,count:number)=>({practice:{day,count}}) as never;
- it('is unlimited while purchases are unavailable or with Pro',()=>{
-  usePro.setState({pro:false,available:false});
-  expect(practiceLeft(st(5,99),5)).toBeNull();
-  usePro.setState({pro:true,available:true});
-  expect(practiceLeft(st(5,99),5)).toBeNull();
- });
- it('counts today only, never below zero',()=>{
-  usePro.setState({pro:false,available:true});
-  expect(practiceLeft(st(5,1),5)).toBe(FREE_PRACTICE-1);
-  expect(practiceLeft(st(4,3),5)).toBe(FREE_PRACTICE);
-  expect(practiceLeft(st(5,9),5)).toBe(0);
  });
 });

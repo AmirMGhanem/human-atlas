@@ -6,7 +6,11 @@ import {today} from './study/leitner';
 import {DAILY_COUNT, dailyNumber} from './study/game';
 import {streakOf} from './study/streak';
 import {translate} from './i18n';
+import {localeOf} from './languages';
 import {openTarget} from './open';
+import {onHolding, usePro} from './pro';
+import {openPro} from './offer';
+import {useExam} from './exam/store';
 
 // The daily challenge reminder: local notifications the phone schedules itself (no server, nothing leaves the device).
 // Two weeks are scheduled ahead and rebuilt whenever something changes (launch, coming back to the app, finishing the
@@ -71,14 +75,42 @@ async function doSync(){
  })}).catch(()=>{});
 }
 
+// ---------- before a free trial ends ----------
+const TRIAL_ID=7200,TRIAL_LEAD=2;
+/** Ten in the morning two days before the trial ends, or null when that has passed. Apple charges in the last 24 hours, so
+ *  this leaves time to decide. */
+export function trialReminderAt(ends:number,now=Date.now()):Date|null{
+ const e=new Date(ends),at=new Date(e.getFullYear(),e.getMonth(),e.getDate()-TRIAL_LEAD,10,0,0);
+ return at.getTime()>now+60_000?at:null;
+}
+/** Schedules the reminder while a trial runs and the student asked for it; takes it away otherwise. */
+export async function syncTrialReminder(){
+ if(!native())return;
+ // The store can answer before the student's choice has been read.
+ if(!useExam.getState().hydrated){const off=useExam.subscribe(s=>{if(s.hydrated){off();void syncTrialReminder();}});return;}
+ await LocalNotifications.cancel({notifications:[{id:TRIAL_ID}]}).catch(()=>{});
+ const ends=usePro.getState().trialEnds,at=ends?trialReminderAt(ends):null;
+ if(!at||!useExam.getState().trialReminder||!await remindersAllowed())return;
+ const lang=useAtlas.getState().settings.language,date=new Intl.DateTimeFormat(localeOf(lang),{day:'numeric',month:'long',numberingSystem:'latn'} as Intl.DateTimeFormatOptions).format(ends!);
+ await LocalNotifications.schedule({notifications:[{id:TRIAL_ID,title:translate(lang,'pro.remindTitle'),body:translate(lang,'pro.remindBody',{date}),schedule:{at,allowWhileIdle:true},extra:{kind:'trial'}}]}).catch(()=>{});
+}
+/** Asks iOS for permission if needed, then sets the reminder. False when notifications are off. */
+export async function remindTrial():Promise<boolean>{
+ const ok=await allow();useExam.getState().set({trialReminder:ok});await syncTrialReminder();return ok;
+}
+
+async function allow():Promise<boolean>{
+ if(!native())return false;
+ let p=await LocalNotifications.checkPermissions().catch(()=>null);
+ if(p&&p.display!=='granted'&&p.display!=='denied')p=await LocalNotifications.requestPermissions().catch(()=>null);
+ return p?.display==='granted';
+}
+
 /** Asks iOS for permission (once; afterwards iOS answers from Settings) and turns the reminder on if allowed. */
 export async function enableReminders():Promise<boolean>{
  const set=useAtlas.getState().setSetting;
  set('reminderAsked',true);
- if(!native())return false;
- let p=await LocalNotifications.checkPermissions().catch(()=>null);
- if(p&&p.display!=='granted'&&p.display!=='denied')p=await LocalNotifications.requestPermissions().catch(()=>null);
- const ok=p?.display==='granted';
+ const ok=await allow();
  set('reminder',ok);
  await syncReminders();
  return ok;
@@ -98,6 +130,7 @@ export function initReminders(){
  let lastLang=useAtlas.getState().settings.language,lastOn=useAtlas.getState().settings.reminder,lastTime=useAtlas.getState().settings.reminderTime;
  useAtlas.subscribe(s=>{
   const {language,reminder,reminderTime}=s.settings;
+  if(language!==lastLang)void syncTrialReminder();
   if(language!==lastLang||reminder!==lastOn||reminderTime!==lastTime){lastLang=language;lastOn=reminder;lastTime=reminderTime;void syncReminders();}
  });
  let lastDone=-1,hydrated=useStudy.getState().hydrated;
@@ -107,8 +140,9 @@ export function initReminders(){
  });
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)void syncReminders();});
  void LocalNotifications.addListener('localNotificationActionPerformed',e=>{
-  if((e.notification.extra as {kind?:string}|undefined)?.kind!=='daily')return;
-  openTarget('daily');
+  const kind=(e.notification.extra as {kind?:string}|undefined)?.kind;
+  if(kind==='daily')openTarget('daily');else if(kind==='trial')openPro('settings');
  });
+ onHolding(()=>void syncTrialReminder());
  void syncReminders();
 }

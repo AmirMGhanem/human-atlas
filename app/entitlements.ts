@@ -1,27 +1,36 @@
 import {usePro} from './pro';
-import {useStudy} from './study/sets';
+import {useExam} from './exam/store';
 import {today} from './study/leitner';
 
-// The single seam for the paid tier. Pro (1.4) unlocks one thing: unlimited "Find it" practice. Everything else, the
-// daily challenge included, is free, and the other features keep their checks so a future Pro can grow here.
-// While purchases can't be offered (no key, web, offline before the first load) nothing is limited.
+// The single seam for the paid tier. Free is for exploring and playing; Pro is for people with a test. What was free before
+// Pro stays free. Nothing at all is limited while Pro can't be bought (no key, web, offline before the first load) and in
+// countries where it is a gift.
 
-export type Feature='muscleCards'|'studySets'|'review'|'unlimitedPractice';
+/** Practical exams a month, handed in. */
+export const FREE_EXAMS=1;
+/** Weak spots shown on the map. */
+export const FREE_SPOTS=3;
+/** Days of a study plan, counted from the day it was made. */
+export const FREE_PLAN_DAYS=3;
+/** Play-together rooms a day. Joining is always free. */
+export const FREE_ROOMS=3;
 
-/** Features Pro covers today. */
-export const PRO_FEATURES:readonly Feature[]=['unlimitedPractice'];
-/** Free practice rounds per day (the daily challenge doesn't count). */
-export const FREE_PRACTICE=3;
+type Access=Pick<ReturnType<typeof usePro.getState>,'pro'|'gift'|'available'>;
+/** Everything is open: Pro, a gift, or no way to buy it. */
+export const unlimited=(p:Access=usePro.getState())=>p.pro||p.gift||!p.available;
 
-export function entitled(feature:Feature):boolean{
- if(!PRO_FEATURES.includes(feature))return true;
- const {pro,available}=usePro.getState();
- return pro||!available;
+export const sameMonth=(a:Date,b:Date)=>a.getFullYear()===b.getFullYear()&&a.getMonth()===b.getMonth();
+/** Exams left this calendar month; null = unlimited. */
+export function examsLeft(p:Access=usePro.getState(),exams:readonly {at:number}[]=useExam.getState().exams,now=new Date()):number|null{
+ return unlimited(p)?null:Math.max(0,FREE_EXAMS-exams.filter(e=>sameMonth(new Date(e.at),now)).length);
 }
+/** The day the next free exam comes. */
+export const nextFreeExam=(now=new Date())=>new Date(now.getFullYear(),now.getMonth()+1,1);
 
-/** Free practice rounds left today; null when practice is unlimited (Pro, or purchases unavailable). */
-export function practiceLeft(st=useStudy.getState(),day=today()):number|null{
- if(entitled('unlimitedPractice'))return null;
- const used=st.practice.day===day?st.practice.count:0;
- return Math.max(0,FREE_PRACTICE-used);
+/** Whether a day of the plan is open. */
+export const planOpen=(day:number,start:number|null,p:Access=usePro.getState())=>unlimited(p)||start!==null&&day-start<FREE_PLAN_DAYS;
+
+/** Rooms this person can still create today; null = unlimited. */
+export function roomsLeft(p:Access=usePro.getState(),rooms:{day:number;codes:readonly string[]}=useExam.getState().rooms,day=today()):number|null{
+ return unlimited(p)?null:Math.max(0,FREE_ROOMS-(rooms.day===day?rooms.codes.length:0));
 }

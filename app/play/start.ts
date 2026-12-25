@@ -1,6 +1,5 @@
 import {useAtlas} from '../store';
 import {useStudy} from '../study/sets';
-import {practiceLeft} from '../entitlements';
 import {today} from '../study/leitner';
 import {DAILY_COUNT, dailyPick, sideless, type Findable} from '../study/game';
 import {displayName} from '../atlas-index';
@@ -10,11 +9,11 @@ import {usePlay} from './progress';
 // Starting a round from anywhere (Play, a study set, "Play again"). The daily round always uses English names for its
 // pick, so everyone gets the same five structures whatever their language.
 
-const nameOf=(id:string)=>useAtlas.getState().index?.concept(id)?.name??id;
+export const nameOf=(id:string)=>useAtlas.getState().index?.concept(id)?.name??id;
 
 let mirrors:{of:unknown;map:Map<string,string>}|null=null;
 /** What the engine needs to know about structures, from the loaded atlas. */
-function world():World{
+export function world():World{
  const {index,names,settings}=useAtlas.getState(),local=names?.lang===settings.language?names.map:null;
  if(index&&mirrors?.of!==index)mirrors={of:index,map:new Map(index.atlas.concepts.map(c=>[c.name.toLowerCase(),c.id]))};
  return {
@@ -57,22 +56,21 @@ export const MIN_ROUND=3;
 /** What a setup draws from, before its difficulty. */
 export function sourcePool(s:Setup):Findable[]{
  const study=useAtlas.getState().study;if(!study)return [];
+ if(s.ids)return playableOf(s.ids);
  if(!s.set)return study.pool.filter(f=>inTopic(s.topic,f));
  const {kind,id}=s.set;
  return playableOf(kind==='set'?useStudy.getState().sets.find(x=>x.id===id)?.items.map(i=>i.concept)??[]:study.sets.find(x=>x.id===id)?.items??[]);
 }
 /** How many different structures a setup can ask about. A chosen set is played whole, whatever the difficulty. */
-export const setupSize=(s:Setup)=>roundSize(poolFor(sourcePool(s),{topic:'all',level:s.set?'mixed':s.level}));
+export const setupSize=(s:Setup)=>roundSize(poolFor(sourcePool(s),{topic:'all',level:s.set||s.ids?'mixed':s.level}));
 
-/** Starts a round. 'limit' = today's free rounds are used up: the Pro sheet is opened instead. */
-export function startPlay(mode:PlayMode,setup:Setup):boolean|'limit'{
+/** Starts a round. */
+export function startPlay(mode:PlayMode,setup:Setup):boolean{
  const st=useAtlas.getState(),study=st.study;if(!study||!useStudy.getState().hydrated||!usePlay.getState().hydrated)return false;
- if(practiceLeft()===0){if(st.game)st.endGame();st.openSheet('pro');return 'limit';}
  const w=world(),pool=sourcePool(setup);
- const questions=makeRound(mode,setup.set?{...setup,topic:'all',level:'mixed'}:setup,pool,w,Math.random,setup.set?distinct([...pool,...study.pool],w):study.pool);
+ const questions=makeRound(mode,setup.set||setup.ids?{...setup,topic:'all',level:'mixed'}:setup,pool,w,Math.random,setup.set||setup.ids?distinct([...pool,...study.pool],w):study.pool);
  if(!questions.length)return false;
- usePlay.getState().setSetup(mode,setup);
+ if(!setup.ids)usePlay.getState().setSetup(mode,setup);
  st.startGame({mode,day:today(),setup,questions,countdown:true});
- useStudy.getState().notePractice();
  return true;
 }

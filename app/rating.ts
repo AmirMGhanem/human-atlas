@@ -1,6 +1,8 @@
 import {Capacitor, registerPlugin} from '@capacitor/core';
 import {useAtlas} from './store';
 import {useStudy} from './study/sets';
+import {usePro} from './pro';
+import {useRun} from './exam/run';
 import {today} from './study/leitner';
 
 // Asks for an App Store rating, following Apple's advice: after something went well, at a pause, never in the middle of
@@ -40,7 +42,7 @@ export function goodMoment(){
  const end=()=>{clearTimeout(timer);off();stop=null;};
  const ask=()=>{
   if(Date.now()>until){end();return;}
-  if(!isPause(useAtlas.getState())||document.hidden)return;
+  if(!isPause(useAtlas.getState())||usePro.getState().showing||useRun.getState().run||document.hidden)return;
   end();
   // Only a question that was really put counts towards the 120 days.
   useStudy.getState().noteRatingAsked(today());

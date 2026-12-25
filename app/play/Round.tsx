@@ -2,6 +2,9 @@ import {useEffect, useId, useRef, useState} from 'react';
 import {ArrowRight, Check, Flame, Heart, Pause, Play as PlayIcon, RotateCcw, Timer, Volume2, VolumeX, X} from 'lucide-react';
 import {useAtlas, type Game} from '../store';
 import {useStudy} from '../study/sets';
+import {today} from '../study/leitner';
+import {learnFrom} from '../exam/use';
+import {useExam} from '../exam/store';
 import {dailyNumber, found, MAX_TRIES, type Answer} from '../study/game';
 import {useConceptName, useLanguage, useT} from '../i18n';
 import {goodMoment, isGoodRound} from '../rating';
@@ -38,6 +41,7 @@ export default function Round(){
   if(g.from>=g.queue.length){setOutcome({rid:g.rid,o:null});return;}
   const o=usePlay.getState().finish({mode:g.mode,setup:g.setup,answers:g.answers,total:g.queue.length,score:g.score,bestCombo:g.bestCombo,complete:g.answers.length>=g.queue.length});
   setOutcome({rid:g.rid,o});void syncScores();
+  learnFrom(g.answers);if(g.setup?.ids)useExam.getState().set({practised:today()});
   // rating.ts may ask for a rating later, once the player has left the results.
   if(isGoodRound(o,found(g.answers)))goodMoment();
  },[done,rid]);

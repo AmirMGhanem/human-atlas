@@ -5,6 +5,7 @@ import {usePlay} from './play/progress';
 import {MODES, DEFAULT_SETUP, type PlayMode} from './play/engine';
 import {startDaily, startPlay} from './play/start';
 import {pathTo} from './search';
+import {useRun} from './exam/run';
 
 // Opens the place something outside the app asked for: a result in iPhone search, a Siri or Shortcuts action, the
 // Games app, or a link (bodyexplorer://organ/heart, used by in-app events). A target is one short string: 'daily' · a game mode · 'organ:<room>' · 'set:<ready-made set>' ·
@@ -43,7 +44,9 @@ export function openTarget(raw:string){
 }
 
 function show(t:Target){
- const st=useAtlas.getState();
+ const st=useAtlas.getState(),run=useRun.getState().run;
+ if(run?.phase==='run')return;
+ useRun.setState({run:null});
  if(st.game){if(st.game.phase!=='done')return;st.endGame(null);}
  // Flashcards save after every card, so leaving them loses nothing.
  if(st.review)st.endReview();

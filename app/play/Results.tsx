@@ -60,7 +60,7 @@ export default function Results({game,outcome}:{game:Game;outcome:Outcome|null})
   for(const id of missed)useStudy.getState().addItem(set,id);
   setSaved(true);haptic.medium();toast(t('play.missesSaved',{name}));
  };
- const again=()=>{unlockSound();if(game.setup&&game.mode!=='daily'&&startPlay(game.mode,game.setup)===true)haptic.medium();};
+ const again=()=>{unlockSound();if(game.setup&&game.mode!=='daily'&&startPlay(game.mode,game.setup))haptic.medium();};
 
  return (
   <section className={`pl rs is-${game.mode}`} aria-labelledby="rs-title">

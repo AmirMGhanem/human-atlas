@@ -74,7 +74,7 @@ export const EXPLODE_CLOSE_MS=450;
 /** Screen space covered by floating UI (CSS px). The camera frames selections in what remains. */
 export interface Insets {right:number;bottom:number;left:number;top:number}
 
-export type Sheet='settings'|'credits'|'search'|'study'|'pro';
+export type Sheet='settings'|'credits'|'search'|'study';
 
 /** A round of the game (rules in play/engine.ts). Daily: the day's five structures (progress is also saved in the study
  *  store, so a round can be resumed). `phase`: ready = 3-2-1, nothing given away yet · ask = answering · found = right ·
@@ -109,7 +109,7 @@ const QUESTION_CAP_MS=5*60_000;
 export interface Review {setId:string;queue:string[];done:number;total:number;revealed:boolean}
 
 /** Where the Study page is: its home, one body region's sets, one of the student's sets, or a ready-made set. */
-export type StudyPlace={kind:'home'}|{kind:'region';category:SetCategory}|{kind:'set';id:string}|{kind:'ready';id:string};
+export type StudyPlace={kind:'home'}|{kind:'region';category:SetCategory}|{kind:'set';id:string}|{kind:'ready';id:string}|{kind:'exam'}|{kind:'map'}|{kind:'plan'};
 export type PlayPlace='home'|'boards'|'badges'|'history'|{setup:PlayMode;set?:Setup['set']};
 
 interface State {
@@ -278,7 +278,8 @@ export const useAtlas=create<State>()(persist((set,get)=>({
   const ms=performance.now()-g.paused!;
   return {game:{...g,paused:null,started:g.started+ms,endsAt:g.endsAt===null?null:g.endsAt+ms}};
  }),
- endGame:(to='home')=>set(s=>({game:null,play:to,resetNonce:s.resetNonce+1})),
+ // A round of weak spots was started from Study and goes back there.
+ endGame:(to='home')=>set(s=>({game:null,...(to==='home'&&s.game?.setup?.ids?{play:null,sheet:'study' as const}:{play:to}),resetNonce:s.resetNonce+1})),
  play:null,
  openPlay:play=>set({play,room:null,sheet:null,selection:null,showingSet:null}),
  // on ↔ faded; an isolated-off layer comes back on.

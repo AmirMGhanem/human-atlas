@@ -8,6 +8,11 @@ import {FRAGMENT_HEAD,MAX_MODESTY_BOXES,MODESTY_DISCARD,VERTEX_HEAD,vertexBody,t
 import {Stats} from './stats';
 
 const ACCENT=new T.Color('#4DD0E1');
+/** What the player knows, on the body (weak-spots map). Lightness differs too, so the three read without red and green. */
+export type Tint='weak'|'learning'|'known';
+export const TINTS:Record<Tint,string>={weak:'#e5383b',learning:'#ffc24a',known:'#1f9d78'};
+/** State texture G for each tint; below the .25 that means "context" to the shader. */
+const TINT_G:Record<Tint,number>={weak:16,learning:32,known:48};
 /** Opacity of structures dimmed around a selection, and of layers toggled to "faded". */
 export const DIM_ALPHA=.35,FADED_ALPHA=.14;
 
@@ -20,6 +25,8 @@ export interface PartView {layer:(system:SystemId)=>LayerState;selected:Readonly
  /** Supporting structures for the selection (a muscle card's attachment bones): drawn solid with a warm tint whatever
   *  their layer, never dimmed by the selection. */
  context?:ReadonlySet<number>|null;
+ /** Parts coloured by how well they are known: drawn solid and tappable whatever their layer. */
+ tint?:ReadonlyMap<number,Tint>|null;
  /** When false, parts flagged `intimate: hide` are not drawn or tappable, and `mask` parts are clipped by the modesty boxes. */
  showIntimate:boolean}
 export interface ViewerEvents {
@@ -32,6 +39,10 @@ export interface ViewerEvents {
 }
 /** A point to track on screen (a muscle's origin or insertion). `parts`: structures that may cover it without hiding it. */
 export interface Marker {id:string;pos:[number,number,number];part:number;parts:readonly number[]}
+/** A place for a pin on a structure, and the side it is seen from. */
+export interface Spot {part:number;pos:[number,number,number];yaw:number;pitch:number;parts:number[]}
+/** Never closer than this (metres): a pinned structure needs its neighbours around it. */
+const SPOT_MIN=.75;
 export interface MarkerScreen {id:string;x:number;y:number;visible:boolean}
 
 // Each system has: LOD0 + LOD1 opaque meshes (draw parts with opacity 1), a ghost depth pre-pass and a ghost colour
@@ -123,11 +134,11 @@ export class Viewer {
   const color=SYSTEMS.find(s=>s.id===system)?.color??'#aebbb8';
   const m=new T.MeshStandardMaterial({color,metalness:.04,roughness:.58,side:T.DoubleSide});
   m.onBeforeCompile=shader=>{
-   Object.assign(shader.uniforms,this.uniforms,{accent:{value:ACCENT}});
+   Object.assign(shader.uniforms,this.uniforms,{accent:{value:ACCENT},tintWeak:{value:new T.Color(TINTS.weak)},tintLearning:{value:new T.Color(TINTS.learning)},tintKnown:{value:new T.Color(TINTS.known)}});
    shader.vertexShader=VERTEX_HEAD+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n'+vertexBody('transformed'));
-   shader.fragmentShader='uniform vec3 accent;\n'+FRAGMENT_HEAD+shader.fragmentShader
+   shader.fragmentShader='uniform vec3 accent;uniform vec3 tintWeak;uniform vec3 tintLearning;uniform vec3 tintKnown;\n'+FRAGMENT_HEAD+shader.fragmentShader
     .replace('#include <clipping_planes_fragment>','#include <clipping_planes_fragment>\nif(vPart.r<.5||vPart.b<.996)discard;\n'+MODESTY_DISCARD)
-    .replace('#include <color_fragment>','#include <color_fragment>\nfloat sel=step(.75,vPart.g);float ctx=step(.25,vPart.g)-sel;diffuseColor.rgb=mix(diffuseColor.rgb,accent*.42,sel*.9);diffuseColor.rgb=mix(diffuseColor.rgb,vec3(1.,.74,.36),ctx*.38);')
+    .replace('#include <color_fragment>','#include <color_fragment>\nfloat sel=step(.75,vPart.g);float ctx=step(.25,vPart.g)-sel;diffuseColor.rgb=mix(diffuseColor.rgb,accent*.42,sel*.9);diffuseColor.rgb=mix(diffuseColor.rgb,vec3(1.,.74,.36),ctx*.38);float tg=vPart.g*255.;if(tg>8.&&tg<56.)diffuseColor.rgb=mix(diffuseColor.rgb,tg<24.?tintWeak:tg<40.?tintLearning:tintKnown,.86);')
     // Fresnel rim so overlapping structures separate; brighter and cyan on the selection.
     .replace('#include <opaque_fragment>','float rimF=pow(1.-clamp(abs(dot(normal,normalize(vViewPosition))),0.,1.),3.);\noutgoingLight+=mix(vec3(.16,.17,.19),accent*.4,sel)*rimF;\n#include <opaque_fragment>');
   };
@@ -185,12 +196,12 @@ export class Viewer {
    // Hidden intimate parts stay hidden even when a selection includes them (e.g. stepping out to a region).
    // Cover parts close the skin where the genital skin was cut out; they only exist while that skin is hidden.
    const banned=view.showIntimate?p.intimate==='cover':p.intimate==='hide';
-   const layer=view.layer(p.system),selected=!banned&&!!sel?.has(i),inFocus=!banned&&!!focus?.has(i),inContext=!banned&&!selected&&!!view.context?.has(i);
+   const layer=view.layer(p.system),selected=!banned&&!!sel?.has(i),inFocus=!banned&&!!focus?.has(i),tint=banned||selected?undefined:view.tint?.get(i),inContext=!banned&&!selected&&(!!view.context?.has(i)||!!tint);
    const visible=!banned&&(layer!=='off'||selected||inFocus||inContext)&&!(skinSolid&&p.system!=='integumentary');
    const base=layer==='on'?1:FADED_ALPHA;
    const alpha=selected||inFocus||inContext?1:focus?Math.min(base,FADED_ALPHA):sel?Math.min(base,DIM_ALPHA):base;
    const pickable=!banned&&(focus?inFocus:selected||inContext||layer==='on');
-   d[i*4]=visible?255:0;d[i*4+1]=selected?255:inContext?110:0;d[i*4+2]=Math.round(alpha*255);d[i*4+3]=pickable?255:0;
+   d[i*4]=visible?255:0;d[i*4+1]=selected?255:tint?TINT_G[tint]:inContext?110:0;d[i*4+2]=Math.round(alpha*255);d[i*4+3]=pickable?255:0;
    const f=flags.get(p.system)??{opaque:false,ghost:false,pickable:false};
    if(visible&&alpha>=.996)f.opaque=true;if(visible&&alpha<.996)f.ghost=true;if(pickable)f.pickable=true;flags.set(p.system,f);
   });
@@ -273,6 +284,58 @@ export class Viewer {
   c.lookAt(x,y,z);c.near=Math.max(.002,pose.distance*.02);c.far=pose.distance+6;c.updateProjectionMatrix();c.updateMatrixWorld();
   return this.picker.frame(this.renderer,c,w,h);
  }
+ /** Where to stick a pin into a structure so it can be seen: looks at it from all around with the layers as they are now,
+  *  takes the side showing most of it and the point deepest inside its outline. Null when it can't be seen. */
+ spot(parts:readonly number[],turns=12):Spot|null{
+  if(!this.ready)return null;
+  const box=this.boxOf(parts),want=new Set(parts.map(p=>p+1)),N=176;let best:{pose:{target:[number,number,number];yaw:number;pitch:number;distance:number};ids:Uint16Array;n:number}|null=null;
+  const distance=Math.max(this.rig.fit(box).distance,SPOT_MIN),c=box.getCenter(new T.Vector3());
+  for(const pitch of turns>8?[0,.45,-.45]:[0])for(let k=0;k<turns;k++){
+   const yaw=k/turns*Math.PI*2,pose={target:[c.x,c.y,c.z] as [number,number,number],yaw,pitch,distance},ids=this.idFrame(pose,N,N);
+   let n=0;for(const id of ids)if(want.has(id))n++;
+   // Level views are easier to read than tilted ones.
+   const score=n*(pitch?.75:1);if(n&&(!best||score>best.n))best={pose,ids,n:score};
+  }
+  this.dirty=true;if(!best)return null;
+  const {ids,pose}=best,at=deepest(ids,want,N);if(at<0)return null;
+  const part=ids[at]-1,pos=this.surface(part,pose,((at%N)+.5)/N*2-1,(Math.floor(at/N)+.5)/N*2-1);
+  return pos?{part,pos,yaw:pose.yaw,pitch:pose.pitch,parts:[...parts]}:null;
+ }
+ /** Flies to the side a spot was found on, close enough to see its surroundings. */
+ frameSpot(s:Spot,dur=this.motionMs){
+  const pose=this.rig.fit(this.boxOf(s.parts),s.yaw,s.pitch);pose.distance=Math.max(pose.distance,SPOT_MIN);this.rig.flyTo(pose,dur);
+ }
+ /** The point of a part's surface under a normalised screen position of a pose. */
+ private surface(part:number,pose:{target:[number,number,number];yaw:number;pitch:number;distance:number},nx:number,ny:number):[number,number,number]|null{
+  const m=this.systems.get(this.atlas.parts[part].system);if(!m)return null;
+  const c=new T.PerspectiveCamera(this.camera.fov,1,.01,50),cp=Math.cos(pose.pitch),[x,y,z]=pose.target;
+  c.position.set(x+pose.distance*cp*Math.sin(pose.yaw),y+pose.distance*Math.sin(pose.pitch),z+pose.distance*cp*Math.cos(pose.yaw));c.lookAt(x,y,z);c.updateMatrixWorld();c.updateProjectionMatrix();
+  const mesh=m.full,inv=mesh.matrix.clone().invert(),origin=c.position.clone(),dir=new T.Vector3(nx,ny,.5).unproject(c).sub(origin).normalize();
+  const ray=new T.Ray(origin,dir).applyMatrix4(inv),g=mesh.geometry,index=g.index!,pos=g.getAttribute('position'),id=g.getAttribute('_meshid');
+  const a=new T.Vector3(),b=new T.Vector3(),d=new T.Vector3(),hit=new T.Vector3();let near=Infinity,out:T.Vector3|null=null;
+  for(let i=0;i<index.count;i+=3){
+   const ia=index.getX(i);if(id.getX(ia)!==part)continue;
+   a.fromBufferAttribute(pos,ia);b.fromBufferAttribute(pos,index.getX(i+1));d.fromBufferAttribute(pos,index.getX(i+2));
+   if(ray.intersectTriangle(a,b,d,false,hit)){const l=hit.distanceToSquared(ray.origin);if(l<near){near=l;out=hit.clone();}}
+  }
+  if(!out)return null;out.applyMatrix4(mesh.matrix);return [out.x,out.y,out.z];
+ }
+ /** A picture of the standing body in some view, w×h pixels, with a see-through background. Drawn and copied between two
+  *  frames, so nothing changes on screen. */
+ picture(view:PartView,w:number,h:number):string|null{
+  if(!this.ready||!this.systems.size)return null;
+  const before=this.view,src=this.renderer.domElement,k=Math.min(src.width/w,src.height/h),out=document.createElement('canvas');out.width=w;out.height=h;
+  const cam=new T.PerspectiveCamera(this.camera.fov,src.width/src.height,.01,50),c=this.body.getCenter(new T.Vector3()),tall=this.body.max.y-this.body.min.y;
+  // The picture is cut from the middle of the canvas; the body fills its height.
+  const d=tall*1.04/2/Math.tan(T.MathUtils.degToRad(this.camera.fov/2))*(src.height/(h*k))+.15;
+  cam.position.set(c.x+d*Math.sin(.3),c.y,c.z+d*Math.cos(.3));cam.lookAt(c);cam.updateMatrixWorld();
+  this.setView(view);
+  for(const m of this.systems.values()){m.full.visible=m.opaque;if(m.low)m.low.visible=false;}
+  this.renderer.render(this.scene,cam);
+  out.getContext('2d')!.drawImage(src,(src.width-w*k)/2,(src.height-h*k)/2,w*k,h*k,0,0,w,h);
+  this.setView(before);this.renderer.render(this.scene,this.camera);
+  return out.toDataURL('image/png');
+ }
  setLod(lod:'full'|'low'|'auto'){this.lod=lod;this.applyVisibility();}
  set spin(v:boolean){this.rig.spin=v;}
  /** Camera animation length; 0 when the user prefers reduced motion (also disables orbit momentum). */
@@ -350,4 +413,12 @@ export class Viewer {
  }
 }
 
+/** The wanted pixel furthest from any other: the middle of the widest visible patch. */
+function deepest(ids:Uint16Array,want:ReadonlySet<number>,n:number):number{
+ const d=new Uint8Array(n*n);let best=-1,bd=0;
+ // Two passes of a city-block distance transform.
+ for(let i=0;i<n*n;i++){if(!want.has(ids[i]))continue;d[i]=Math.min(254,1+Math.min(i%n?d[i-1]:0,i>=n?d[i-n]:0));}
+ for(let i=n*n-1;i>=0;i--){if(!d[i])continue;d[i]=Math.min(d[i],1+Math.min(i%n<n-1?d[i+1]:0,i<n*(n-1)?d[i+n]:0));if(d[i]>bd){bd=d[i];best=i;}}
+ return best;
+}
 const vec=(a:number[])=>new T.Vector3(a[0],a[1],a[2]);

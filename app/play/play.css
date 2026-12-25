@@ -80,7 +80,6 @@
 .ps-ranked{display:flex;align-items:flex-start;gap:8px;margin:0;font-size:14px;line-height:1.4;color:#A9B4BC}
 .ps-ranked svg{flex:none;margin-top:1px}.ps-ranked.is-on{color:var(--c)}
 .ps-foot{position:absolute;left:0;right:0;bottom:0;padding:22px max(18px,calc((100vw - 620px)/2)) calc(env(safe-area-inset-bottom) + 14px);background:linear-gradient(transparent,#070B0F 26%)}
-.ps-left{margin:0 0 8px;text-align:center;font-size:13px;color:#A9B4BC}
 
 /* ---------- Round ---------- */
 .rd{position:fixed;inset:0;z-index:14;pointer-events:none}

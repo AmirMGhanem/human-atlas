@@ -10,7 +10,10 @@ import {cardFor, factText} from '../study/cards';
 import {listed} from '../play/format';
 import {MIN_ROUND, playableOf, roundSize} from '../play/start';
 import {systemsOf} from '../atlas-index';
-import {localeOf} from '../languages';
+import {localeOf, type Language} from '../languages';
+import ExamHome from '../exam/ExamHome';
+import ExamHub from '../exam/ExamHub';
+import PlanPage from '../exam/PlanPage';
 import {useConceptName, useLanguage, useSetLabel, useT} from '../i18n';
 import {haptic} from './haptics';
 import {toast} from './Toast';
@@ -37,8 +40,8 @@ function useArt(){
 }
 
 /** Starts the next few cards of a set: what is due, or everything again when nothing is. */
-function learn(set:StudySet,has:(c:string)=>boolean){
- const due=dueIn(set,has,today()),q=(due.length?due:queue(usable(set,has),'all',today())).slice(0,SESSION).map(i=>i.concept);
+function learn(set:StudySet,has:(c:string)=>boolean,n=SESSION){
+ const due=dueIn(set,has,today()),q=(due.length?due:queue(usable(set,has),'all',today())).slice(0,n).map(i=>i.concept);
  if(!q.length)return;haptic.medium();useAtlas.getState().startReview(set.id,q);
 }
 /** The student's own copy of a ready-made set, made the first time they learn it. */
@@ -46,6 +49,12 @@ function take(ready:ReadySet,name:string,has:(c:string)=>boolean):StudySet{
  const st=useStudy.getState(),own=ownCopy(ready,st.sets,has);if(own)return own;
  const id=st.importSet({name,items:ready.items.filter(has).map(concept=>({concept,note:''}))});
  return useStudy.getState().sets.find(s=>s.id===id)!;
+}
+
+/** Starts the next cards of a ready-made set, as the study plan asks. */
+export function learnReady(id:string,lang:Language,n=SESSION){
+ const {study,index}=useAtlas.getState(),r=study?.sets.find(s=>s.id===id);if(!r||!index)return;
+ const has=(c:string)=>!!index.concept(c);learn(take(r,setText(r.name,lang),has),has,n);
 }
 
 /** Studying, as a page of its own: what to do now, the student's sets, and ready-made sets by body region. */
@@ -63,6 +72,9 @@ export default function StudyPage(){
  if(lost)return null;
  if(at.kind==='region')return <Region key={at.category} category={at.category}/>;
  if(at.kind==='home')return <Home/>;
+ if(at.kind==='exam')return <ExamHome/>;
+ if(at.kind==='plan')return <PlanPage/>;
+ if(at.kind==='map')return null;
  return <SetPage key={at.id} set={set} ready={ready??study?.sets.find(r=>set&&ownCopy(r,[set],has))??null}/>;
 }
 
@@ -100,6 +112,7 @@ function Home(){
      <ol aria-hidden="true">{lastWeek(activity,day).map(d=><li key={d.day} className={`${d.on?'is-on':''}${d.day===day?' is-today':''}`}><i>{d.on&&<Check size={15} strokeWidth={3.4}/>}</i>{letters.format(new Date(d.day*864e5))}</li>)}</ol>
      <p>{streak>0?<><Flame size={18} aria-hidden="true"/>{t('game.streak',{n:streak})}</>:t('study.noStreak')}</p>
     </div>
+    <ExamHub/>
     <h3 className="sy-h">{t('home.mySets')}</h3>
     <ul className="sy-list">
      {sets.map(s=><li key={s.id}><SetRow img={art(s)} name={setLabel(s.name)} items={s.items} onOpen={()=>open({kind:'set',id:s.id})}/></li>)}
