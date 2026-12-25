@@ -1,1 +1,2 @@
-src/node_modules/
+__pycache__/
+src/node_modules

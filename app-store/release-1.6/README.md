@@ -5,6 +5,7 @@
 | `store-text.json` | Description, promotional text and What's New for the 14 store locales. Names, subtitles and keywords are in `../search-1.6/text.json`. |
 | `review-notes.txt` | Notes for App Review. |
 | `privacy-and-age.md` | App Privacy answers (by hand) and why the age rating stays. |
+| `pro-screen-for-review.png` | The review screenshot both subscriptions need. Prices in it are the US ones, from a stand-in shop. |
 | `check.py` | Lengths, links, prices, claims that 1.6 made untrue, and the screenshots. |
 | `publish.py` | Creates 1.6 in App Store Connect and fills it in. |
 
@@ -23,6 +24,7 @@ translations were written by AI and have not been read by native speakers.
 2. The same with `--write` does it and reads everything back; `--verify` only compares. Building the page twice is harmless.
 3. By hand in App Store Connect, because the API can't or because it is the owner's decision:
    - App Privacy: `privacy-and-age.md`, just before submitting.
-   - Monetization → Subscriptions: both must say "Ready to Submit" (they need a review screenshot). Then "Add for Review" on
+   - Monetization → Subscriptions: both must say "Ready to Submit" (upload
+     `pro-screen-for-review.png` as the review screenshot of each). Then "Add for Review" on
      the group and on both subscriptions, into the same submission as 1.6: Apple takes the first ones only with a version.
    - Version 1.6 → Add for Review → Submit.
