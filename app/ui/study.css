@@ -7,6 +7,8 @@
 .mc-group{font-weight:500;letter-spacing:0;text-transform:none}
 .mc-list{margin:0;padding:0;display:flex;flex-direction:column}
 .mc-row{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--border)}
+/* Longer words for insertion and nerve. */
+:is(:lang(ru),:lang(it)) .mc-row{grid-template-columns:122px minmax(0,1fr)}
 .mc-row:first-child{border-top:0;padding-top:2px}
 .mc-dt{display:flex;align-items:flex-start;gap:6px;padding-top:2px;font-size:12px;line-height:1.35;color:var(--text-muted)}
 .mc-dot{flex:none;width:8px;height:8px;margin-top:3px;border-radius:50%;background:var(--origin)}
@@ -98,6 +100,7 @@
 .rv-latin{margin:2px 0 0;font-size:14px;font-style:italic;color:var(--text-muted)}
 .rv-hint{margin:6px 0 0;font-size:14px;line-height:1.45;color:var(--text-muted)}
 .rv-facts{display:grid;grid-template-columns:78px minmax(0,1fr);gap:6px 10px;margin:10px 0 0;font-size:14px;line-height:1.38}
+:lang(ru) .rv-facts{grid-template-columns:92px minmax(0,1fr)}
 .rv-facts dt{font-size:12px;padding-top:2px;color:var(--text-muted)}
 .rv-facts dd{margin:0}
 .rv-grades{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}

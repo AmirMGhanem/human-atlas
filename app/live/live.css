@@ -99,7 +99,7 @@
 .is-p1 .pod-block{height:124px;background:#8A5E0C;color:#FFE7B0;animation-delay:420ms}.is-p2 .pod-block{height:92px;background:#4A5963;animation-delay:210ms}.is-p3 .pod-block{height:72px;background:#6B4226}
 @keyframes pod-rise{from{transform:scaleY(.05);opacity:0}}
 .pod-stand .is-me > b{color:var(--c)}
-.pod-rest{margin-bottom:14px;text-align:start}
+.bd-list.pod-rest{margin-bottom:14px;text-align:start}
 .pod-confetti{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none}
 .pod-confetti i{position:absolute;top:-24px;left:var(--x);width:9px;height:15px;border-radius:2px;background:hsl(var(--h) 88% 64%);animation:pod-fall 2.9s var(--d) cubic-bezier(.3,.1,.6,1) both}
 @keyframes pod-fall{from{transform:rotate(var(--r))}85%{opacity:1}to{transform:translateY(105vh) rotate(calc(var(--r) + 720deg));opacity:0}}
