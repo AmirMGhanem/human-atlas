@@ -14,7 +14,7 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
         SceneDelegateProxy.shared.scene(scene, willConnectTo: session, options: connectionOptions)
         // A search result or a link can be what launches the app.
-        connectionOptions.userActivities.forEach { OpenRequests.shared.send(searchResult: $0) }
+        connectionOptions.userActivities.forEach { OpenRequests.shared.send(activity: $0) }
         connectionOptions.urlContexts.forEach { OpenRequests.shared.send(link: $0.url) }
     }
 
@@ -24,7 +24,7 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     }
 
     func scene(_ scene: UIScene, continue userActivity: NSUserActivity) {
-        if OpenRequests.shared.send(searchResult: userActivity) { return }
+        if OpenRequests.shared.send(activity: userActivity) { return }
         SceneDelegateProxy.shared.scene(scene, continue: userActivity)
     }
 }
