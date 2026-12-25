@@ -38,7 +38,7 @@ export interface Outcome {score:number;xp:number;before:number;after:number;star
 interface PlayState extends Saved {
  hydrated:boolean;
  /** Books a finished round and says what it earned. */
- finish:(r:{mode:Mode;setup:Setup|null;answers:readonly Answer[];total:number;score:number;bestCombo:number;complete:boolean},now?:number)=>Outcome;
+ finish:(r:{mode:Mode;setup:Setup|null;answers:readonly Answer[];total:number;score:number;bestCombo:number;complete:boolean;/** Extra XP, for winning a live room. */bonus?:number},now?:number)=>Outcome;
  /** Badges earned elsewhere (organ rooms, streaks): returns the new ones. */
  checkBadges:()=>Badge[];
  setSetup:(mode:PlayMode,s:Setup)=>void;
@@ -65,7 +65,7 @@ const storage:StateStorage={
 export const usePlay=create<PlayState>()(persist((set,get)=>({
  ...EMPTY,hydrated:false,
  finish:(r,now=Date.now())=>{
-  const s=get(),right=r.answers.filter(a=>a.found).length,xp=right||r.complete?xpFor(r.mode,r.score):0,counts=ranked(r.mode,r.setup??DEFAULT_SETUP);
+  const s=get(),right=r.answers.filter(a=>a.found).length,xp=right||r.complete?xpFor(r.mode,r.score)+(r.bonus??0):0,counts=ranked(r.mode,r.setup??DEFAULT_SETUP);
   const previous=s.best[r.mode]??null,week=weekOf(now),m=r.mode as 'rush'|'survival';
   const next:Saved={...s,xp:s.xp+xp,week:{week,xp:weekXp(s,now)+xp},
    best:{...s.best,[r.mode]:Math.max(previous??0,r.score)},
@@ -98,13 +98,13 @@ export function repairPlay(saved:unknown):Saved{
  const nums=<K extends string>(v:unknown,keys:readonly K[])=>Object.fromEntries(keys.filter(k=>n0(obj(v)[k])).map(k=>[k,n0(obj(v)[k])])) as Partial<Record<K,number>>;
  const setups:Saved['setups']={};
  for(const m of MODES){const s=obj(r.setups)[m];if(s)setups[m]=repairSetup(s);}
- return {xp:n0(r.xp),week:{week:n0(obj(r.week).week),xp:n0(obj(r.week).xp)},best:nums(r.best,['daily',...MODES] as const),rankedBest:nums(r.rankedBest,['rush','survival'] as const),pending:nums(r.pending,['rush','survival'] as const),
+ return {xp:n0(r.xp),week:{week:n0(obj(r.week).week),xp:n0(obj(r.week).xp)},best:nums(r.best,['daily','live',...MODES] as const),rankedBest:nums(r.rankedBest,['rush','survival'] as const),pending:nums(r.pending,['rush','survival'] as const),
   bestCombo:n0(r.bestCombo),rushRight:n0(r.rushRight),survivalRight:n0(r.survivalRight),rounds:n0(r.rounds),right:n0(r.right),flawless:r.flawless===true,
   badges:Array.isArray(r.badges)?BADGES.filter(b=>(r.badges as unknown[]).includes(b)):[],history:Array.isArray(r.history)?r.history.map(repairPast).filter((x):x is Past=>!!x).slice(0,KEEP_ROUNDS):[],setups,sound:r.sound!==false,signedIn:r.signedIn===true,country:typeof r.country==='string'?r.country:null};
 }
 function repairPast(v:unknown):Past|null{
  const p=(v??{}) as Partial<Past>;
- if(!n0(p.at)||!(p.mode==='daily'||MODES.includes(p.mode as PlayMode)))return null;
+ if(!n0(p.at)||!(p.mode==='daily'||p.mode==='live'||MODES.includes(p.mode as PlayMode)))return null;
  return {at:n0(p.at),mode:p.mode!,score:n0(p.score),right:n0(p.right),total:n0(p.total),stars:Math.min(3,n0(p.stars)),topic:p.topic==='set'||TOPICS.includes(p.topic as Topic)?p.topic!:'all',
   missed:Array.isArray(p.missed)?p.missed.filter(x=>typeof x==='string'):[]};
 }

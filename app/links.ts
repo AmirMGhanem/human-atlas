@@ -11,6 +11,9 @@ export const APP_LINK='https://apps.apple.com/app/id6823626044';
 export const RATE_URL=`${APP_LINK}?action=write-review`;
 export const SUPPORT_URL=`${SITE}/support/`;
 export const PRIVACY_URL=`${SITE}/privacy/`;
+/** Live rooms: the server, and the page an invitation opens (the app itself where it is installed). */
+export const LIVE_URL=`${SITE}/api/rooms`;
+export const joinUrl=(code:string)=>`${SITE}/j/${code}`;
 /** The support form, filled in for one structure (always its English name, so it can be answered). What follows # stays on
  *  the phone until the student sends the form. */
 export const reportCard=(name:string)=>`${SUPPORT_URL}#anatomy=${encodeURIComponent(name)}`;

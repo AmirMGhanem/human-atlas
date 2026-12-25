@@ -2,6 +2,7 @@ import {useExam} from './exam/store';
 import {useRun} from './exam/run';
 import {usePro, type From} from './pro';
 import {useAtlas} from './store';
+import {useLive} from './live/client';
 import {useStudy} from './study/sets';
 import {today} from './study/leitner';
 
@@ -22,7 +23,7 @@ export function useMayOffer():boolean{
  return mayOffer({pro,gift,available,day:today(),firstDay,closed});
 }
 
-const playing=()=>{const s=useAtlas.getState(),run=useRun.getState().run;return !!s.game&&s.game.phase!=='done'||!!run&&run.phase==='run';};
+const playing=()=>{const s=useAtlas.getState(),run=useRun.getState().run;return !!s.game&&s.game.phase!=='done'||!!run&&run.phase==='run'||useLive.getState().status!=='off';};
 /** Opens the Pro screen because the student tapped something that belongs to it. */
 export function openPro(from:From){
  const p=usePro.getState();

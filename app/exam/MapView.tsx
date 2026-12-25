@@ -32,7 +32,7 @@ export default function MapView({viewer,known}:{viewer:RefObject<Viewer|null>;kn
  const t=useT(),lang=useLanguage(),conceptName=useConceptName(),index=useAtlas(s=>s.index)!,study=useAtlas(s=>s.study),{openStudy,setInsets}=useAtlas.getState();
  const access=usePro(),all=unlimited(access),spots=useWeakSpots(known),shown=all?spots:spots.slice(0,FREE_SPOTS),more=spots.length-shown.length;
  const [filter,setFilter]=useState<Known|null>(null),[tapped,setTapped]=useState<{key:string;id:string}|null>(null),[big,setBig]=useState(false);
- const panel=useRef<HTMLDivElement>(null),head=useRef<HTMLElement>(null),pins=useRef<(HTMLDivElement|null)[]>([]);
+ const moved=useRef(false),panel=useRef<HTMLDivElement>(null),head=useRef<HTMLElement>(null),pins=useRef<(HTMLDivElement|null)[]>([]);
  const n=useMemo(()=>{const c={weak:0,learning:0,known:0};for(const l of known.values())c[l]++;return c;},[known]);
  const areas=useMemo(()=>(study?.sets??[]).map(a=>({a,s:areaState(a,known,nameOf)})).filter(x=>x.s.weak+x.s.learning+x.s.known>0).sort((x,y)=>y.s.weak-x.s.weak||y.s.learning-x.s.learning),[study,known]);
  const label=(id:string)=>{const c=index.concept(id);return c?conceptName(c):'';};
@@ -42,11 +42,11 @@ export default function MapView({viewer,known}:{viewer:RefObject<Viewer|null>;kn
  useEffect(()=>{useMapOnly.setState({only:all?(only?new Set([...known].filter(([,l])=>l===only).map(([k])=>k)):null):new Set(topKeys.split('|'))});},[all,only,known,topKeys]);
  useEffect(()=>()=>useMapOnly.setState({only:null}),[]);
  useEffect(()=>{
-  const el=panel.current;if(!el)return;
-  const apply=()=>{const r=el.getBoundingClientRect(),side=r.left>innerWidth/2||r.right<innerWidth/2;
+  const el=panel.current;if(!el)return;let id=0;
+  // The body is fitted again as the panel grows, until the student has moved to a spot.
+  const apply=()=>{clearTimeout(id);id=window.setTimeout(()=>{if(!moved.current)viewer.current?.resetView(0);},40);const r=el.getBoundingClientRect(),side=r.left>innerWidth/2||r.right<innerWidth/2;
    setInsets(side?{top:16,bottom:16,left:r.right<innerWidth/2?r.right+12:0,right:r.left>innerWidth/2?innerWidth-r.left+12:0}:{bottom:Math.min(innerHeight*.5,innerHeight-r.top)+10,left:0,right:0,top:(head.current?.getBoundingClientRect().bottom??0)+4});};
   const ro=new ResizeObserver(apply);ro.observe(el);window.addEventListener('resize',apply);apply();
-  const id=setTimeout(()=>viewer.current?.resetView(0),30);
   return()=>{clearTimeout(id);ro.disconnect();window.removeEventListener('resize',apply);setInsets({bottom:0,left:0,right:0,top:0});viewer.current?.resetView(0);};
  },[setInsets,viewer]);
  // Numbered pins on the three worst.
@@ -68,7 +68,7 @@ export default function MapView({viewer,known}:{viewer:RefObject<Viewer|null>;kn
  },[index,known,all,topKeys]);
  useEffect(()=>{const key=(e:KeyboardEvent)=>{if(e.key==='Escape')openStudy();};document.addEventListener('keydown',key);return()=>document.removeEventListener('keydown',key);},[openStudy]);
 
- const show=(id:string,key:string)=>{setTapped({key,id});setBig(false);const parts=index.concept(id)?.parts??[],at=viewer.current?.spot(parts,8);if(at)viewer.current?.frameSpot(at);haptic.light();};
+ const show=(id:string,key:string)=>{moved.current=true;setTapped({key,id});setBig(false);const parts=index.concept(id)?.parts??[],at=viewer.current?.spot(parts,8);if(at)viewer.current?.frameSpot(at);haptic.light();};
  const empty=!known.size;
  return (
   <section className={`sy mp${big?' is-big':''}`} aria-labelledby="mp-title">

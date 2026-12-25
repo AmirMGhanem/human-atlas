@@ -23,10 +23,24 @@ final class OpenRequests {
         return true
     }
 
-    /// Passes on a link of the app's own: bodyexplorer://daily, bodyexplorer://organ/heart, bodyexplorer://set/arm-muscles.
+    /// Whatever the app is asked to continue with: a search result, or a link to the website that belongs to the app.
+    @discardableResult
+    func send(activity: NSUserActivity) -> Bool {
+        if activity.activityType == NSUserActivityTypeBrowsingWeb, let url = activity.webpageURL { return send(link: url) }
+        return send(searchResult: activity)
+    }
+
+    /// Passes on a link of the app's own: bodyexplorer://daily, bodyexplorer://organ/heart, bodyexplorer://set/arm-muscles, bodyexplorer://join/K7QF.
     /// False if it is some other link. app/open.ts ignores anything it doesn't know.
     @discardableResult
     func send(link url: URL) -> Bool {
+        // An invitation to a live room: https://bodyexplorer.net/j/K7QF (Associated Domains).
+        if url.scheme?.lowercased() == "https", url.host?.lowercased() == "bodyexplorer.net" {
+            let path = url.pathComponents.filter { $0 != "/" }
+            guard path.count == 2, path[0] == "j" else { return false }
+            send("join:" + path[1])
+            return true
+        }
         guard url.scheme?.lowercased() == "bodyexplorer", let place = url.host else { return false }
         send(([place] + url.pathComponents.filter { $0 != "/" }).joined(separator: ":"))
         return true

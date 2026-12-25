@@ -51,7 +51,7 @@ function Item({p}:{p:ReturnType<typeof pastRounds>[number]}){
   setSaved(true);haptic.medium();toast(t('play.missesSaved',{name}));
  };
  const row=<>
-  <span className="hi-art" aria-hidden="true"><img src={artOf(p.mode==='daily'?'find':p.mode)} alt=""/></span>
+  <span className="hi-art" aria-hidden="true"><img src={artOf(p.mode)} alt=""/></span>
   <span className="hi-text"><b>{t(`mode.${p.mode}`)}</b><span>{listed([t('game.score',{k:p.right,n:p.total}),...(p.mode!=='daily'&&p.topic!=='all'?[t(p.topic==='set'?'history.set':`topic.${p.topic}`)]:[])],lang)}</span></span>
   <span className="hi-end">{score!==null&&<span className="hi-score">{compact(score,lang)}</span>}
    <span className="hi-stars" role="img" aria-label={t('play.stars',{n:p.stars})}>{[0,1,2].map(i=><Star key={i} size={14} fill="currentColor" className={i<p.stars?'is-lit':''}/>)}</span></span>

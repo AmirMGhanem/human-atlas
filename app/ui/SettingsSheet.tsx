@@ -1,3 +1,4 @@
+import {useRun} from '../exam/run';
 import {useEffect, useId, useRef, useState, type ReactNode} from 'react';
 import {Capacitor} from '@capacitor/core';
 import {usePro} from '../pro';
@@ -166,7 +167,7 @@ export default function SettingsSheet(){
 
  const open=sheet==='settings';
  // A round owns the top of the screen (close, title, reset); settings wait until it ends.
- const inGame=useAtlas(s=>!!s.game);
+ const inExam=useRun(s=>!!s.run),inGame=useAtlas(s=>!!s.game||s.sheet==='study'&&s.studyAt.kind==='map')||inExam;
  const titleId=useId();
  const gearRef=useRef<HTMLButtonElement>(null);
  const sheetRef=useRef<HTMLDivElement>(null);

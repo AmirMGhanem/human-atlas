@@ -19,6 +19,9 @@ import SetupScreen from './SetupScreen';
 import Boards from './Boards';
 import Badges from './Badges';
 import History from './History';
+import LiveSection, {MyAvatar} from '../live/LiveSection';
+import {Avatar} from '../live/Avatar';
+import {useLive} from '../live/client';
 import './play.css';
 
 /** The Play section: its home, or the setup, leaderboards or badges opened from it. */
@@ -27,16 +30,20 @@ export default function PlaySection(){
  // New players are asked for Game Center here, where the leaderboards live, never at launch.
  useEffect(()=>{void signIn();},[]);
  useEffect(()=>{
-  const key=(e:KeyboardEvent)=>{if(e.key==='Escape'&&!e.defaultPrevented)open(place==='home'?null:'home');};
+  const key=(e:KeyboardEvent)=>{if(e.key==='Escape'&&!e.defaultPrevented&&useLive.getState().status==='off')open(place==='home'?null:'home');};
   window.addEventListener('keydown',key);return()=>window.removeEventListener('keydown',key);
  },[open,place]);
  if(!place)return null;
+ if(place==='live')return <LiveSection/>;
  if(place==='boards')return <Boards/>;
  if(place==='badges')return <Badges/>;
  if(place==='history')return <History/>;
  if(typeof place==='object')return <SetupScreen key={place.setup} mode={place.setup} set={place.set}/>;
  return <Home/>;
 }
+
+/** Three friends for the card that invites to play together. */
+const CROWD=['390000120120','592100003014','130402010042'];
 
 function Home(){
  const t=useT(),lang=useLanguage(),open=useAtlas(s=>s.openPlay),study=useAtlas(s=>s.study);
@@ -51,6 +58,7 @@ function Home(){
     <header className="pl-head">
      <h2 className="pl-title">{t('play.title')}</h2>
      {streak>0&&<span className="pl-streak"><Flame size={18} aria-hidden="true"/>{t('game.streak',{n:streak})}</span>}
+     <MyAvatar className="pl-me-small"/>
     </header>
     <LevelBar/>
     <button type="button" className={`pl-daily${done?' is-done':''}`} onClick={playDaily}>
@@ -60,6 +68,10 @@ function Home(){
       <span className="pl-marks" aria-hidden="true">{queue.map((id,i)=>{const a=answers[i];return <i key={id} className={a?(a.found?(a.tries<=1?'is-first':'is-later'):'is-missed'):''}/>;})}</span>
      </span>
      <span className="pl-pill">{done?<><Check size={18} aria-hidden="true"/>{t('home.seeResults')}</>:<><PlayIcon size={17} fill="currentColor" aria-hidden="true"/>{answers.length?t('home.resume'):t('home.play')}</>}</span>
+    </button>
+    <button type="button" className="pl-together" onClick={()=>{open('live');haptic.light();}}>
+     <span className="pl-together-text"><b>{t('mode.live')}</b><span>{t('mode.live.line')}</span></span>
+     <span className="pl-crowd" aria-hidden="true">{CROWD.map(c=><Avatar key={c} code={c}/>)}</span>
     </button>
     <div className="pl-links">
      <button type="button" className="pl-link" onClick={()=>{open('boards');haptic.light();}}>

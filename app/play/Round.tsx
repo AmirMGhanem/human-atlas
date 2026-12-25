@@ -9,13 +9,14 @@ import {dailyNumber, found, MAX_TRIES, type Answer} from '../study/game';
 import {useConceptName, useLanguage, useT} from '../i18n';
 import {goodMoment, isGoodRound} from '../rating';
 import {haptic} from '../ui/haptics';
-import {HEARTS, multiplier} from './engine';
+import {HEARTS, multiplier, type PlayMode} from './engine';
 import {usePlay, type Outcome} from './progress';
 import {restSound, sound, unlockSound} from './sound';
 import {syncScores} from './gamecenter';
 import {startDaily, startPlay} from './start';
 import {compact} from './format';
 import Results from './Results';
+import LiveRound from '../live/LiveRound';
 import './play.css';
 
 /** How long a right answer stays before the next question comes by itself. */
@@ -48,6 +49,7 @@ export default function Round(){
  const on=!!game;
  useEffect(()=>on?()=>restSound():undefined,[on]);
  if(!game||!index)return null;
+ if(game.mode==='live')return <LiveRound/>;
  if(done)return outcome?.rid===game.rid?<Results key={game.rid} game={game} outcome={outcome.o}/>:null;
  return <Playing key={game.rid} game={game}/>;
 }
@@ -155,7 +157,7 @@ function Countdown(){
 }
 
 /** The question's clock, or the whole round's in Rush. Runs outside React's render to stay smooth. */
-function Clock({game}:{game:Game}){
+export function Clock({game}:{game:Game}){
  const bar=useRef<HTMLElement>(null),label=useRef<HTMLSpanElement>(null),box=useRef<HTMLDivElement>(null),t=useT();
  const rush=game.endsAt!==null,on=rush||game.limit>0,running=game.paused===null&&(rush||game.phase==='ask');
  const end=rush?game.endsAt!:game.started+game.limit,total=rush?90_000:game.limit;
@@ -197,13 +199,13 @@ function Marks({game}:{game:Game}){
 }
 export const dotClass=(a:Answer)=>a.found?(a.tries<=1?'is-first':'is-later'):'is-missed';
 
-function Tries({tries}:{tries:number}){
+export function Tries({tries}:{tries:number}){
  const t=useT(),left=MAX_TRIES-tries;
  return <span className="gm-tries" role="img" aria-label={t('game.triesLeft',{n:left})}>{Array.from({length:MAX_TRIES},(_,i)=><span key={i} className={`gm-try${i<left?' is-left':''}`}/>)}</span>;
 }
 
 /** What the last tap was: the other side, a neighbouring piece, or something else (named, so a wrong tap teaches). */
-function Feedback({game}:{game:Game}){
+export function Feedback({game}:{game:Game}){
  const t=useT(),conceptName=useConceptName(),index=useAtlas(s=>s.index),v=game.last;
  if(!v||v.kind==='correct'||v.kind==='miss')return game.at===game.from&&!game.tries?<p className="gm-hint">{t('game.hint')}</p>:null;
  const tapped=index?.concept(v.tapped),that=tapped?conceptName(tapped):'';
@@ -212,7 +214,7 @@ function Feedback({game}:{game:Game}){
 
 function PauseScreen({game}:{game:Game}){
  const t=useT(),{gamePause,gameFinish,endGame}=useAtlas.getState(),soundOn=usePlay(s=>s.sound),setSound=usePlay(s=>s.setSound);
- const again=()=>{unlockSound();if(game.mode==='daily')startDaily();else if(game.setup)startPlay(game.mode,game.setup);};
+ const again=()=>{unlockSound();if(game.mode==='daily')startDaily();else if(game.setup)startPlay(game.mode as PlayMode,game.setup);};
  return (
   <div className="rd-pause" role="dialog" aria-modal="true" aria-label={t('play.paused')}>
    <div className="rd-pause-box">
