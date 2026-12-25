@@ -103,6 +103,8 @@ export const ES: Locale = {
  "settings.quality.balanced": "Equilibrada",
  "settings.quality.high": "Alta",
  "settings.about": "Información",
+ "settings.rate": "Valorar Body Explorer",
+ "settings.rateDesc": "Cuenta lo que opinas en la App Store.",
  "settings.credits": "Créditos y licencias",
  "settings.reset": "Restablecer ajustes",
  "settings.disclaimer": "Body Explorer es una referencia educativa, no una herramienta diagnóstica ni clínica.",

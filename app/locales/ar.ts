@@ -103,6 +103,8 @@ export const AR: Locale = {
  "settings.quality.balanced": "متوازنة",
  "settings.quality.high": "عالية",
  "settings.about": "حول",
+ "settings.rate": "قيّم Body Explorer",
+ "settings.rateDesc": "شارك رأيك في App Store.",
  "settings.credits": "شكر وتراخيص",
  "settings.reset": "إعادة ضبط الإعدادات",
  "settings.disclaimer": "Body Explorer مرجع تعليمي، وليس أداة تشخيصية أو سريرية.",

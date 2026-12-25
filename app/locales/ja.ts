@@ -103,6 +103,8 @@ export const JA: Locale = {
  "settings.quality.balanced": "バランス",
  "settings.quality.high": "高画質",
  "settings.about": "情報",
+ "settings.rate": "Body Explorerを評価",
+ "settings.rateDesc": "App Storeで感想をお聞かせください。",
  "settings.credits": "クレジットとライセンス",
  "settings.reset": "設定をリセット",
  "settings.disclaimer": "Body Explorerは学習用の参考資料であり、診断や臨床のためのツールではありません。",

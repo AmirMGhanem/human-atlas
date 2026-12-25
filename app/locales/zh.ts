@@ -103,6 +103,8 @@ export const ZH: Locale = {
  "settings.quality.balanced": "均衡",
  "settings.quality.high": "高",
  "settings.about": "关于",
+ "settings.rate": "为 Body Explorer 评分",
+ "settings.rateDesc": "在 App Store 上说说你的看法。",
  "settings.credits": "致谢与许可",
  "settings.reset": "重置设置",
  "settings.disclaimer": "Body Explorer 是一款教学参考工具，不可用于诊断或临床。",

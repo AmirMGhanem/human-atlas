@@ -4,7 +4,7 @@ vi.mock('@capacitor/preferences',()=>({Preferences:{get:async()=>({value:null}),
 import {buildIndex} from './atlas-index';
 import {openTarget, parseTarget} from './open';
 import {searchItems, versionOf} from './spotlight';
-import {isGoodRound, isPause} from './rating';
+import {isGoodRound, isPause, ratingAllowed} from './rating';
 import {useAtlas} from './store';
 import {useStudy} from './study/sets';
 import {usePlay} from './play/progress';
@@ -87,6 +87,14 @@ describe('when to ask for a rating',()=>{
   expect(isGoodRound({...o,isBest:true},9)).toBe(false);
   expect(isGoodRound({...o,isBest:true,previous:400},9)).toBe(true);
   expect(isGoodRound({...o,stars:0,badges:['first']},2)).toBe(false);
+ });
+ it('from the second day of use, then not again for 120 days',()=>{
+  const st=(activity:number[],ratingAsked:number[]=[])=>({firstDay:activity[0]??null,activity,ratingAsked}) as never;
+  expect(ratingAllowed(st([]),100)).toBe(false);
+  expect(ratingAllowed(st([100]),100)).toBe(false);
+  expect(ratingAllowed(st([100,101]),101)).toBe(true);
+  expect(ratingAllowed(st([100,101],[101]),220)).toBe(false);
+  expect(ratingAllowed(st([100,101],[101]),221)).toBe(true);
  });
  it('only at a pause: not over results, flashcards, an organ, settings or a round’s setup',()=>{
   const s=blank as never as Parameters<typeof isPause>[0];

@@ -5,11 +5,12 @@ import {today} from './study/leitner';
 
 // Asks for an App Store rating, following Apple's advice: after something went well, at a pause, never in the middle of
 // a task and never as the answer to a button. So a good result is only remembered (goodMoment); the question comes once
-// the player has left the results by themselves and nothing else is open. Never in the first three days, only after three
-// days of use, at most once every 120 days. iOS applies its own limit on top (three times a year) and may show nothing.
+// the player has left the results by themselves and nothing else is open. Never on the first day, but from the second day
+// of use on: most people come back only once or twice, so waiting longer means never asking. At most once every 120 days.
+// iOS applies its own limit on top (three times a year) and may show nothing. Settings also has a link to write a review.
 
 const Rating=registerPlugin<{request:()=>Promise<void>}>('Rating');
-const MIN_DAYS_IN=3,GAP_DAYS=120,MIN_STUDY_DAYS=3;
+const MIN_DAYS_IN=1,GAP_DAYS=120,MIN_STUDY_DAYS=2;
 
 export function ratingAllowed(st=useStudy.getState(),day=today()):boolean{
  if(st.firstDay===null||day-st.firstDay<MIN_DAYS_IN)return false;

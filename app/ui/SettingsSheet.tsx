@@ -2,11 +2,12 @@ import {useEffect, useId, useRef, useState, type ReactNode} from 'react';
 import {Capacitor} from '@capacitor/core';
 import {usePro} from '../pro';
 import {enableReminders, remindersAllowed} from '../reminders';
-import {ChevronRight, Settings, X} from 'lucide-react';
+import {ChevronRight, Settings, Star, X} from 'lucide-react';
 import {Check} from 'lucide-react';
 import {useAtlas, type Language, type MotionPref, type Quality} from '../store';
 import {useT} from '../i18n';
 import {LANGUAGES} from '../languages';
+import {RATE_URL} from '../links';
 import {haptic} from './haptics';
 import './settings.css';
 
@@ -253,6 +254,13 @@ export default function SettingsSheet(){
        </Section>
 
        <Section title={t('settings.about')}>
+        <a className="st-link" href={RATE_URL} target="_blank" rel="noreferrer">
+         <span className="st-row-text">
+          <span className="st-label">{t('settings.rate')}</span>
+          <span className="st-desc">{t('settings.rateDesc')}</span>
+         </span>
+         <Star size={18} aria-hidden="true"/>
+        </a>
         <button type="button" className="st-link" onClick={()=>openSheet('credits')}>
          {t('settings.credits')}
          <ChevronRight size={18} aria-hidden="true" className="ico-flip"/>

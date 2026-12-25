@@ -98,6 +98,8 @@ export const EN = {
  'settings.quality.balanced': 'Balanced',
  'settings.quality.high': 'High',
  'settings.about': 'About',
+ 'settings.rate': 'Rate Body Explorer',
+ 'settings.rateDesc': 'Tell others what you think, on the App Store.',
  'settings.credits': 'Credits & Licenses',
  'settings.reset': 'Reset settings',
  'settings.disclaimer': 'Body Explorer is an educational reference, not a diagnostic or clinical tool.',

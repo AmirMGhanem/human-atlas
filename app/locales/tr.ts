@@ -103,6 +103,8 @@ export const TR: Locale = {
  "settings.quality.balanced": "Dengeli",
  "settings.quality.high": "Yüksek",
  "settings.about": "Hakkında",
+ "settings.rate": "Body Explorer’ı değerlendir",
+ "settings.rateDesc": "Düşünceni App Store’da paylaş.",
  "settings.credits": "Katkıda Bulunanlar ve Lisanslar",
  "settings.reset": "Ayarları sıfırla",
  "settings.disclaimer": "Body Explorer bir eğitim kaynağıdır; tanı ya da klinik amaçlı bir araç değildir.",

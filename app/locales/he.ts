@@ -103,6 +103,8 @@ export const HE: Locale = {
  "settings.quality.balanced": "מאוזן",
  "settings.quality.high": "גבוה",
  "settings.about": "אודות",
+ "settings.rate": "דירוג Body Explorer",
+ "settings.rateDesc": "ספרו מה דעתכם ב-App Store.",
  "settings.credits": "קרדיטים ורישיונות",
  "settings.reset": "איפוס הגדרות",
  "settings.disclaimer": "Body Explorer הוא מדריך חינוכי בלבד, ואינו כלי אבחון או כלי קליני.",

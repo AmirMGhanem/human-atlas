@@ -103,6 +103,8 @@ export const RU: Locale = {
  "settings.quality.balanced": "Баланс",
  "settings.quality.high": "Высокая",
  "settings.about": "О приложении",
+ "settings.rate": "Оценить Body Explorer",
+ "settings.rateDesc": "Поделитесь мнением в App Store.",
  "settings.credits": "Авторы и лицензии",
  "settings.reset": "Сбросить настройки",
  "settings.disclaimer": "Body Explorer — учебный справочник, а не средство диагностики или клинической работы.",
