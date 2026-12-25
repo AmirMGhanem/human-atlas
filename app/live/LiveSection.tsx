@@ -103,8 +103,10 @@ function Lobby({room}:{room:RoomState}){
  useEffect(()=>{if(trouble==='name')toast(t('live.err.name'));},[trouble,t]);
  const change=(p:Partial<RoomState['setup']>)=>{say({t:'setup',setup:{...room.setup,...p}});haptic.light();};
  const invite=async()=>{
-  haptic.light();const text=t('live.inviteText',{code:room.code}).replace(/[\u2066-\u2069]/g,''),url=joinUrl(room.code);
-  try{if(Capacitor.isNativePlatform())await Share.share({text,url});else if(navigator.share)await navigator.share({text,url});else await copy(`${text} ${url}`,t('share.copied'));}catch{/* closed the share sheet */}
+  haptic.light();const text=t('live.inviteText',{code:room.code}).replace(/[\u2066-\u2069]/g,'');
+  // One message with the link in it: handed over separately, some apps keep only the words or only the link.
+  const message=`${text}\n${joinUrl(room.code)}`;
+  try{if(Capacitor.isNativePlatform())await Share.share({text:message});else if(navigator.share)await navigator.share({text:message});else await copy(message,t('share.copied'));}catch{/* closed the share sheet */}
  };
  const n=room.players.length,free=n>=MAX_PLAYERS?0:Math.max(1,4-n);
  return (
