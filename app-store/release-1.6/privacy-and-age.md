@@ -1,19 +1,10 @@
 # App Privacy and age rating for 1.6
 
-The API can't change App Privacy, so these answers are typed in by hand. They belong to the app, not to a version, and show at
-once: change them just before 1.6 is submitted, after 1.5 is out. Reasons for the room data are in
-[`../search-1.6/app-privacy.md`](../search-1.6/app-privacy.md), for Pro in [`../metadata/12-app-privacy.txt`](../metadata/12-app-privacy.txt).
+## App Privacy
 
-## App Privacy → Edit
-
-1. Do you or your third-party partners collect data from this app? **Yes, we collect data from this app**
-2. Exactly three data types:
-   - Identifiers → **User ID** (nickname in a room, RevenueCat's random id)
-   - User Content → **Gameplay Content** (avatar and answers in a room)
-   - Purchases → **Purchase History** (whether Pro is active)
-3. The same answers for each: used for **App Functionality** only, linked to the user's identity **No**, used for tracking **No**.
-
-The product page then says "Data Not Linked to You: Purchases, Identifiers, User Content".
+The API can't change it, so the answers are typed in by hand: they are in [`../search-1.6/app-privacy.md`](../search-1.6/app-privacy.md)
+(User ID, Gameplay Content, Purchase History, Coarse Location). They belong to the app, not to a version, and show at once: change
+them just before 1.6 is submitted, after 1.5 is out.
 
 ## Age rating
 

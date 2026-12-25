@@ -1,23 +1,20 @@
-Body Explorer is a 3D anatomy atlas for education. No account or sign-in is needed. The body, organs, games, study tools and exams work offline. Three things use the internet: rooms to play together (our server, bodyexplorer.net), Apple's Game Center, and buying Pro (App Store, through RevenueCat).
+Body Explorer is a 3D anatomy atlas for education. No account or sign-in. Everything works offline except Game Center, rooms to play together (our server, bodyexplorer.net) and buying Pro.
 
-NEW IN 1.6
+SUBSCRIPTION (new): Body Explorer Pro, monthly or yearly (7 free days).
+Where: Settings (gear, top right) > Body Explorer Pro > See Pro. Prices, renewal terms, Restore purchases, Terms of Use and Privacy Policy are on that screen. Subscribers find their plan, Manage subscription and Restore purchases in Settings.
+Free for everyone: the body, organs, games, study sets, flashcards, joining rooms; one practical exam a month, the three weakest spots, the first three days of the study plan, creating three rooms a day. Pro removes these limits and adds four avatar items marked "Pro".
+Israel: everything in Pro is free there, so with an Israeli App Store account the app shows no price and no purchase. Please review with an account of another country. If prices can't be loaded, the app limits nothing.
 
-1. Play together: Play > Play together > type any nickname > Create a room.
-   With one device you can see the room, its code, the QR code, the invitation, the setup and the avatar editor (tap your avatar). A game needs 2 to 10 players: on a second iPhone or iPad choose Play together, type the four-character code, tap Join, then tap Start on the first device. The devices can be on any network.
-   Rooms are private to people with the code and are listed nowhere. There is no chat. The only free text is the nickname (up to 14 characters): the server refuses offensive words and links. The person who opened the room can remove a player with the X next to the avatar. Problems can be reported at support@bodyexplorer.net. A room, with nicknames, avatars and answers, is deleted when the last player leaves, or after at most 30 minutes without activity. Avatars are drawings inside the app, no photos.
+PLAY TOGETHER (new): Play > Play together > type a nickname > Create a room. On a second device: Play together, type the four-character code, Join. Then tap Start on the first one (2 to 10 players). The two devices can be on any network. With only one device you can still see the room, its code, the QR code, the invitation, the game setup and the avatar editor (tap your avatar), but a game needs a second player. A room is private to people with its code and is deleted when the last player leaves or after 30 minutes without activity. There is no chat; the only free text is the nickname (14 characters), filtered on the server for offensive words and links. The person who opened the room can remove a player (X on the avatar); problems can be reported at support@bodyexplorer.net. Avatars are drawings from the app, no photos.
 
-2. Practical exam: Study > Practical exam > Start the exam. Name the structure each pin marks, then Hand in. One exam a month is free. The result leads to the weak-spots map and, with an exam date, to a study plan.
+EXAM (new, under Study): "Practical exam" puts numbered pins on the 3D body; choose each name, tap the counter at the top, then Hand in. "Weak spots" colors the body by what the user knows. "Study plan" asks for an exam date and lists what to do each day.
 
-3. Body Explorer Pro, an auto-renewing subscription (monthly or yearly; the yearly plan has a 7-day free trial). To see it: Settings (gear, top right) > "See Pro". Restore, terms and privacy are on the same screen. Pro adds unlimited exams, the full weak-spots map, the full study plan, unlimited room creation (free: 3 a day; joining is always free) and a few avatar outfits. Everything that was free in earlier versions stays free.
-   If the App Store account's country is Israel, all Pro features are free and no prices or purchase screen are shown. Please review purchases with an account from another country.
+ALSO: Tap any structure for its details; the speaker says its name. The bottom bar has Body, Organs, Play and Study. Game Center sign-in can be declined; games work the same. The app adds its structures to iPhone search, and offers Shortcuts for the daily challenge and the organs.
 
-4. A speaker button next to names says them aloud with the iPhone's own voices. Body parts, organs and study sets can be found in iPhone search, and Siri/Shortcuts can start the daily challenge or open an organ.
+Organs: heart rate, ECG, urine volume, breathing and pitch are illustrations. The app measures nothing and does not use HealthKit, the camera, the microphone or any sensor.
 
-THE REST OF THE APP
+Notifications are local: a daily reminder, off until turned on, and one reminder before a free trial ends, only if asked for. Permission is asked only then. Apple's rating prompt may appear after a good result, at most once every 120 days and not on the first day.
 
-- Tap any structure to see its name, Latin term and explanation. The bar at the bottom has Body, Organs, Play and Study; it hides while a structure is selected.
-- Organs: pulse, ECG, breathing and pitch are illustrations. The app measures nothing and does not use HealthKit, the camera, the microphone or any sensor. It gives no medical advice.
-- Game Center can be declined; all games work without it. Weekly leaderboards start on Monday 28 December 2026, 00:00 UTC.
-- Reminders are local notifications, off until the user turns them on.
-- Settings > "Show intimate anatomy" is off by default. When on, the untextured model shows external genitalia for educational completeness.
-- 3D data: BodyParts3D, Human Reference Atlas and Human Bony Labyrinth (all CC BY 4.0), credited in Settings > Credits & Licenses.
+Settings > "Show intimate anatomy" is off by default. When on, the untextured model shows external genitalia for educational completeness.
+
+3D data: BodyParts3D, Human Reference Atlas, Human Bony Labyrinth (CC BY 4.0), credited in Settings > Credits & Licenses.
