@@ -148,6 +148,7 @@
 @media (prefers-reduced-motion:reduce){.avs,.avs *{animation-duration:1ms!important;transition-duration:1ms!important}.pod-confetti{display:none}.lv-spin,.is-p1 .pod-face{animation:none!important}
  /* The bar is a clock, not decoration. */ .rd .lr-next i{animation-duration:6000ms!important}}
 
-.avs-pro{position:absolute;right:-6px;bottom:-5px;padding:3px 8px;border-radius:999px;background:#86E3A1;color:#062B14;box-shadow:0 0 0 3px #10181E;font-size:12px;font-weight:820}
+.avs-item.is-locked:has(.avs-pro) .av{filter:none}
+.avs-pro{position:absolute;right:0;bottom:-5px;padding:3px 8px;border-radius:999px;background:#86E3A1;color:#062B14;box-shadow:0 0 0 3px #10181E;font-size:12px;font-weight:820}
 .avs-how{flex-wrap:wrap}.avs-how > span{flex:1;min-width:0}.avs-how .pl-btn{flex:none;min-height:44px}
-.lh-limit{margin-top:-4px;margin-bottom:18px;color:#FFDDA6}
+.lh-limit{margin:14px 4px 0;font-size:15px;color:#FFDDA6}

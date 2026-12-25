@@ -21,6 +21,7 @@ import {goodMoment} from '../rating';
 import {FREE_ROOMS, roomsLeft} from '../entitlements';
 import {learnFrom} from '../exam/use';
 import {useExam} from '../exam/store';
+import {openPro} from '../offer';
 import {usePro} from '../pro';
 import {Avatar} from './Avatar';
 import AvatarSheet from './AvatarSheet';
@@ -74,7 +75,7 @@ function Hub(){
     </div>
     {trouble&&!wrongName&&<p className="lh-trouble" role="alert">{trouble==='offline'||trouble==='lost'?<WifiOff size={19} aria-hidden="true"/>:null}<span>{t(`live.err.${trouble}`)}</span></p>}
     {seatOpen(seat)&&!busy&&<button type="button" className="pl-btn lh-back" onClick={()=>go(()=>joinRoom(seat!.code))}><RotateCcw size={18} aria-hidden="true"/>{t('live.back',{code:seat!.code})}</button>}
-    <button type="button" className="pl-go lh-create" disabled={busy} onClick={()=>go(()=>{const l=usePlay.getState().setups.find;void createRoom({topic:l&&!l.set?l.topic:'all',level:l?.level??DEFAULT_SETUP.level,count:l?.count??DEFAULT_SETUP.count});})}>
+    <button type="button" className="pl-go lh-create" disabled={busy} onClick={()=>left===0?openPro('rooms'):go(()=>{const l=usePlay.getState().setups.find;void createRoom({topic:l&&!l.set?l.topic:'all',level:l?.level??DEFAULT_SETUP.level,count:l?.count??DEFAULT_SETUP.count});})}>
      {busy?<><LoaderCircle size={22} className="lv-spin" aria-hidden="true"/>{t('live.connecting')}</>:<><Plus size={24} strokeWidth={3} aria-hidden="true"/>{t('live.create')}</>}
     </button>
     {left===0&&<p className="lh-note lh-limit">{t('pro.whyRooms',{n:FREE_ROOMS})}</p>}

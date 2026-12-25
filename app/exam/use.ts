@@ -29,12 +29,14 @@ export function useKnown(on=true):ReadonlyMap<string,Known>{
 
 /** Structures that can be asked about, by key: both sides of each. */
 export function useByKey():ReadonlyMap<string,string[]>{
- const study=useAtlas(s=>s.study);
+ const study=useAtlas(s=>s.study),index=useAtlas(s=>s.index);
  return useMemo(()=>{
   const m=new Map<string,string[]>();
+  // Names come from the index, which can arrive after the study data.
+  if(!index)return m;
   for(const f of study?.findable.values()??[]){const k=keyOf(nameOf(f.id));m.set(k,[...m.get(k)??[],f.id]);}
   return m;
- },[study]);
+ },[study,index]);
 }
 
 /** Colours for the body: every part of every structure there is something to say about. Weak wins where they overlap. */

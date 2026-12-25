@@ -53,7 +53,9 @@ export default function MapView({viewer,known}:{viewer:RefObject<Viewer|null>;kn
  useEffect(()=>{
   const v=viewer.current;if(!v)return;
   const id=setTimeout(()=>{
-   const m=shown.slice(0,3).flatMap((s,i)=>{const parts=index.concept(s.id)?.parts??[],at=v.spot(parts,8);return at?[{id:`spot-${i}`,pos:at.pos,part:at.part,parts}]:[];});
+   const m=shown.slice(0,3).flatMap((s,i)=>{const own=index.concept(s.id)?.parts??[];
+    // Most structures come in pairs: the pins take turns between the two sides, so they don't cover each other.
+    const side=own.filter(p=>{const b=index.atlas.parts[p].bounds;return (b[0][0]+b[1][0])*(i%2?1:-1)>0;}),parts=side.length?side:own,at=v.spot(parts,8);return at?[{id:`spot-${i}`,pos:at.pos,part:at.part,parts}]:[];});
    v.setMarkers(m.length?m:null);
   },60);
   return()=>{clearTimeout(id);v.setMarkers(null);};

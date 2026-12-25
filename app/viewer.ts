@@ -288,17 +288,18 @@ export class Viewer {
   *  takes the side showing most of it and the point deepest inside its outline. Null when it can't be seen. */
  spot(parts:readonly number[],turns=12):Spot|null{
   if(!this.ready)return null;
-  const box=this.boxOf(parts),want=new Set(parts.map(p=>p+1)),N=176;let best:{pose:{target:[number,number,number];yaw:number;pitch:number;distance:number};ids:Uint16Array;n:number}|null=null;
+  const box=this.boxOf(parts),want=new Set(parts.map(p=>p+1)),N=176;let best:{pose:{target:[number,number,number];yaw:number;pitch:number;distance:number};n:number}|null=null;
   const distance=Math.max(this.rig.fit(box).distance,SPOT_MIN),c=box.getCenter(new T.Vector3());
   for(const pitch of turns>8?[0,.45,-.45]:[0])for(let k=0;k<turns;k++){
    const yaw=k/turns*Math.PI*2,pose={target:[c.x,c.y,c.z] as [number,number,number],yaw,pitch,distance},ids=this.idFrame(pose,N,N);
    let n=0;for(const id of ids)if(want.has(id))n++;
    // Level views are easier to read than tilted ones.
-   const score=n*(pitch?.75:1);if(n&&(!best||score>best.n))best={pose,ids,n:score};
+   const score=n*(pitch?.75:1);if(n&&(!best||score>best.n))best={pose,n:score};
   }
   this.dirty=true;if(!best)return null;
-  const {ids,pose}=best,at=deepest(ids,want,N);if(at<0)return null;
-  const part=ids[at]-1,pos=this.surface(part,pose,((at%N)+.5)/N*2-1,(Math.floor(at/N)+.5)/N*2-1);
+  // Once more from the chosen side as finely as the screen shows it, so the pin also hits thin tendons and vessels.
+  const {pose}=best,F=704,ids=this.idFrame(pose,F,F),at=deepest(ids,want,F);if(at<0)return null;
+  const part=ids[at]-1,pos=this.surface(part,pose,((at%F)+.5)/F*2-1,(Math.floor(at/F)+.5)/F*2-1);
   return pos?{part,pos,yaw:pose.yaw,pitch:pose.pitch,parts:[...parts]}:null;
  }
  /** Flies to the side a spot was found on, close enough to see its surroundings. */
@@ -373,9 +374,10 @@ export class Viewer {
    const x=(v.x+1)/2*w,y=(1-v.y)/2*h,onScreen=v.z<1&&x>=0&&x<=w&&y>=0&&y<=h;
    // At rest, a pin is hidden when something other than its own muscle and bones is drawn in front of it.
    if(atRest&&this.ready&&onScreen&&(this.markersStale||!this.markerVisible.has(m.id))){
-    const hit=this.picker.pick(this.renderer,this.camera,x,y,w,h);
-    // See-through (dimmed or faded) structures in front don't hide a pin; only solid ones do.
-    this.markerVisible.set(m.id,hit<0||m.parts.includes(hit)||this.stateData[hit*4+2]<254);
+    // See-through (dimmed or faded) structures in front don't hide a pin; only solid ones do. A thin tendon or vessel
+    // may pass a few pixels beside the tip.
+    const at=(dx:number,dy:number)=>this.picker.pick(this.renderer,this.camera,x+dx,y+dy,w,h),hit=at(0,0);
+    this.markerVisible.set(m.id,hit<0||m.parts.includes(hit)||this.stateData[hit*4+2]<254||[[0,6],[0,-6],[6,0],[-6,0],[4,4],[-4,4],[4,-4],[-4,-4]].some(([dx,dy])=>m.parts.includes(at(dx,dy))));
    }
    return {id:m.id,x,y,visible:onScreen&&(this.markerVisible.get(m.id)??true)};
   });
