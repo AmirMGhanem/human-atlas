@@ -41,6 +41,7 @@ for(const [dir,cfg] of Object.entries(DEVICES)){
  await page.evaluate(l=>{document.documentElement.lang=l;document.documentElement.classList.toggle('rtl',['ar','he'].includes(l));},LANG);
  await page.evaluate(c=>window.build(c),{...cfg,panels});
  await page.evaluate(()=>Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode())]));
+ await page.evaluate(()=>window.fit?.());
  for(const [i,p] of PANELS.entries()){
   const first=Math.floor(i/PER)*PER;
   await page.evaluate(x=>{document.body.style.transform=`translateX(${-x}px)`;},first*cfg.W);

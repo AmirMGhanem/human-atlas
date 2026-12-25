@@ -87,6 +87,11 @@ window.build=cfg=>{
   const h=el('h1','',{},c);h.textContent=p.title;if(p.tag)el('span','tag',{},h).textContent=p.tag;el('p','',{},c).textContent=p.sub;
  });
 };
+/** Headlines are two lines: a longer one gets smaller instead of wrapping. Needs the fonts. */
+window.fit=()=>{for(const c of document.querySelectorAll('.copy')){
+ const h=c.querySelector('h1');
+ for(let k=0;k<12&&h.offsetHeight>2.5*parseFloat(getComputedStyle(h).lineHeight);k++)c.style.setProperty('--h',`${parseFloat(c.style.getPropertyValue('--h'))*.97}px`);
+}};
 </script>
 </body>
 </html>
