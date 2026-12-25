@@ -5,41 +5,42 @@
    "title": "İnsan vücudunun\niçini gör.",
    "sub": "3B'de 2.000'den fazla yapı. Döndür, yakınlaştır, parçalarına ayır."
   },
-  "02-quiz": {
+  "02-exam": {
+   "title": "Sınavına\nhazırlan.",
+   "sub": "3B vücutta iğneler, tek saat, ipucu yok. Ayda bir sınav ücretsiz, Pro ile sınırsız."
+  },
+  "03-together": {
+   "title": "Arkadaşlarınla\ncanlı oyna.",
+   "sub": "2 ila 10 oyuncu. Aynı soru, aynı an."
+  },
+  "04-quiz": {
    "title": "Parlayan yapı\nhangisi?",
    "sub": "Konuyu, zorluğu ve süreyi seç. Sonra zamanla yarış."
   },
-  "03-organs": {
+  "05-organs": {
    "title": "Beş organın\niçine gir.",
    "sub": "Kalp, göz, kulak, böbrek ve akciğerler. Her biri yedi katman derin."
   },
-  "04-play": {
-   "title": "Anatomiyi\noynayarak öğren.",
-   "sub": "Dört oyun, günün görevi, seviyeler ve rozetler."
-  },
-  "05-heart": {
+  "06-heart": {
    "title": "Kanla birlikte\nyol al.",
    "sub": "Kalbi kesip aç, her atışı izle ve temposunu değiştir."
   },
-  "06-study": {
+  "07-study": {
    "title": "Kendini\nvücutta sına.",
    "sub": "Yapının adını söyle, kartı kontrol et. Bilemediklerin daha erken gelir."
   },
-  "07-boards": {
-   "title": "Sıralamada\nzirveye çık.",
-   "sub": "Arkadaşlarınla, ülkende ve tüm dünyada yarış."
+  "08-weak": {
+   "title": "Zayıf\nnoktalarını gör.",
+   "sub": "Kırmızı, sarı, yeşil: bildiklerin, vücut üzerinde.",
+   "tag": "Pro"
   },
-  "08-eye": {
-   "title": "Işığı gözün\niçinde izle.",
-   "sub": "Yakına ve uzağa odaklan, ışığı değiştir, gözlük tak."
+  "09-avatar": {
+   "title": "Avatarını\nhazırla.",
+   "sub": "Forma, önlük, stetoskop. Bazı aksesuarlar oynayarak kazanılır."
   },
-  "09-card": {
+  "10-card": {
    "title": "Her kası\ntanı.",
    "sub": "Origo, insersiyo, sinir, kanlanma ve işlev; modelde iğnelerle."
-  },
-  "10-offline": {
-   "title": "Çevrimdışı\nve gizli.",
-   "sub": "Hesap yok, reklam yok, hiçbir veri toplanmaz. Her yerde çalışır."
   }
  }
 }

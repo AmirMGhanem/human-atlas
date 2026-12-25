@@ -35,6 +35,8 @@
    box-shadow:0 0 0 2px rgba(255,255,255,.13) inset,0 60px 140px rgba(0,0,0,.75),0 0 120px rgba(95,227,240,.10)}
  .device img{position:absolute;display:block;object-fit:cover}
  .island{position:absolute;background:#000;border-radius:999px}
+ /* Marks a screen that belongs to the subscription. */
+ .tag{display:inline-block;margin-inline-start:.45em;padding:.16em .62em .2em;border-radius:999px;background:#86e3a1;color:#062b14;font:500 calc(var(--p)*.92)/1.2 'Instrument Sans',sans-serif;letter-spacing:.01em;vertical-align:.42em}
  .hero{position:absolute}
  .hero-glow{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(95,227,240,.28),transparent 65%);filter:blur(30px)}
 </style>
@@ -82,7 +84,7 @@ window.build=cfg=>{
    if(d.island)el('div','island',{left:`${(d.w-d.island[0])/2}px`,top:`${d.b+d.island[2]}px`,width:`${d.island[0]}px`,height:`${d.island[1]}px`},frame);
   }
   const c=el('div','copy',{left:`${x0+type.x}px`,top:`${type.y}px`,width:`${W-2*type.x}px`,'--h':`${type.h}px`,'--p':`${type.p}px`,'--pw':`${type.pw}px`});
-  el('h1','',{},c).textContent=p.title;el('p','',{},c).textContent=p.sub;
+  const h=el('h1','',{},c);h.textContent=p.title;if(p.tag)el('span','tag',{},h).textContent=p.tag;el('p','',{},c).textContent=p.sub;
  });
 };
 </script>

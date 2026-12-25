@@ -12,7 +12,7 @@ const rl=name=>`renders/${process.argv[2]&&process.argv[2]!=='en'?process.argv[2
 // Order matters: the first three show in search results.
 const LANG=process.argv[2]??'en';
 const CAP=JSON.parse(fs.readFileSync(here(`captions/${LANG}.json`),'utf8')).panels;
-const SHOT={'01-hero':null,'02-quiz':'quiz','03-organs':'organs','04-play':'play','05-heart':'room','06-study':'review','07-boards':'boards','08-eye':'eye','09-card':'card','10-offline':'vessels'};
+const SHOT={'01-hero':null,'02-exam':'exam','03-together':'podium','04-quiz':'quiz','05-organs':'organs','06-heart':'room','07-study':'review','08-weak':'weak','09-avatar':'avatar','10-card':'card'};
 const PANELS=Object.entries(SHOT).map(([id,shot])=>({id,...(shot?{shot}:{}),...CAP[id]}));
 const DIR=LANG==='en'?'':`${LANG}/`;
 
@@ -61,4 +61,8 @@ await b.close();
 // App Store Connect rejects screenshots with an alpha channel.
 execFileSync('python3',['-c',`import glob
 from PIL import Image
-for f in glob.glob('${here('../screenshots')}/**/*.png',recursive=True): Image.open(f).convert('RGB').save(f)`]);
+for f in glob.glob('${here('../screenshots')}/${DIR}i*/*.png'): Image.open(f).convert('RGB').save(f)`]);
+// The other languages aren't committed and only get uploaded: as JPEG they take a fifth of the space.
+if(DIR)execFileSync('python3',['-c',`import glob,os
+from PIL import Image
+for f in glob.glob('${here('../screenshots')}/${DIR}i*/*.png'): Image.open(f).save(f[:-4]+'.jpg',quality=94,subsampling=0);os.remove(f)`]);

@@ -5,41 +5,42 @@
    "title": "Mira el interior\ndel cuerpo humano.",
    "sub": "Más de 2000 estructuras en 3D. Gíralo, amplíalo y desármalo."
   },
-  "02-quiz": {
+  "02-exam": {
+   "title": "Practica para\ntu examen.",
+   "sub": "Alfileres en un cuerpo 3D, un reloj y ninguna pista. Un examen gratis al mes, ilimitados con Pro."
+  },
+  "03-together": {
+   "title": "Juega en vivo\ncon amigos.",
+   "sub": "De 2 a 10 jugadores. La misma pregunta, en el mismo momento."
+  },
+  "04-quiz": {
    "title": "¿Qué es\nlo que brilla?",
    "sub": "Elige tema, dificultad y tiempo. Y gánale al reloj."
   },
-  "03-organs": {
+  "05-organs": {
    "title": "Entra en\ncinco órganos.",
    "sub": "Corazón, ojo, oído, riñón y pulmones. Siete niveles en cada uno."
   },
-  "04-play": {
-   "title": "Aprende anatomía\njugando.",
-   "sub": "Cuatro juegos, un reto diario, niveles e insignias."
-  },
-  "05-heart": {
+  "06-heart": {
    "title": "Viaja con\nla sangre.",
    "sub": "Abre el corazón, sigue cada latido y cambia su ritmo."
   },
-  "06-study": {
+  "07-study": {
    "title": "Ponte a prueba\nen el cuerpo.",
    "sub": "Nombra la estructura y comprueba la tarjeta. Las que fallas vuelven antes."
   },
-  "07-boards": {
-   "title": "Sube en la\nclasificación.",
-   "sub": "Compite con tus amigos, tu país y el mundo."
+  "08-weak": {
+   "title": "Mira tus\npuntos débiles.",
+   "sub": "Rojo, amarillo, verde: lo que sabes, en el cuerpo.",
+   "tag": "Pro"
   },
-  "08-eye": {
-   "title": "Sigue la luz\npor el ojo.",
-   "sub": "Enfoca de cerca y de lejos, cambia la luz, prueba unas gafas."
+  "09-avatar": {
+   "title": "Crea tu\navatar.",
+   "sub": "Pijama quirúrgico, bata, fonendoscopio. Algunos accesorios se ganan jugando."
   },
-  "09-card": {
+  "10-card": {
    "title": "Conoce cada\nmúsculo.",
    "sub": "Origen, inserción, inervación, irrigación y acción, con marcadores en el modelo."
-  },
-  "10-offline": {
-   "title": "Sin conexión\ny privada.",
-   "sub": "Sin cuenta, sin anuncios, sin recopilar datos. Funciona en cualquier lugar."
   }
  }
 }

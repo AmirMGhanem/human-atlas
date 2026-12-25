@@ -5,41 +5,42 @@
    "title": "Guarda dentro\nil corpo umano.",
    "sub": "Oltre 2.000 strutture in 3D. Ruotalo, ingrandiscilo, smontalo."
   },
-  "02-quiz": {
+  "02-exam": {
+   "title": "Preparati\nall'esame.",
+   "sub": "Spilli su un corpo 3D, un cronometro, nessun aiuto. Un esame gratis al mese, illimitati con Pro."
+  },
+  "03-together": {
+   "title": "Gioca dal vivo\ncon gli amici.",
+   "sub": "Da 2 a 10 giocatori. Stessa domanda, stesso momento."
+  },
+  "04-quiz": {
    "title": "Cosa si è\nilluminato?",
    "sub": "Scegli argomento, difficoltà e tempo. Poi batti il cronometro."
   },
-  "03-organs": {
+  "05-organs": {
    "title": "Entra in\ncinque organi.",
    "sub": "Cuore, occhio, orecchio, rene e polmoni, ognuno con sette livelli."
   },
-  "04-play": {
-   "title": "L'anatomia\nè un gioco.",
-   "sub": "Quattro giochi, una sfida al giorno, livelli e badge."
-  },
-  "05-heart": {
+  "06-heart": {
    "title": "Viaggia con\nil sangue.",
    "sub": "Apri il cuore a metà, segui ogni battito e cambia il ritmo."
   },
-  "06-study": {
+  "07-study": {
    "title": "Mettiti alla prova\nsul corpo.",
    "sub": "Di' il nome, controlla la scheda. Quelle che sbagli tornano prima."
   },
-  "07-boards": {
-   "title": "Scala la\nclassifica.",
-   "sub": "Sfida gli amici, il tuo Paese e il mondo intero."
+  "08-weak": {
+   "title": "Guarda i tuoi\npunti deboli.",
+   "sub": "Rosso, giallo, verde: quello che sai, sul corpo.",
+   "tag": "Pro"
   },
-  "08-eye": {
-   "title": "Segui la luce\nnell’occhio.",
-   "sub": "Metti a fuoco vicino e lontano, cambia la luce, prova gli occhiali."
+  "09-avatar": {
+   "title": "Crea il tuo\navatar.",
+   "sub": "Divisa, camice, stetoscopio. Alcuni accessori si guadagnano giocando."
   },
-  "09-card": {
+  "10-card": {
    "title": "Conosci ogni\nmuscolo.",
    "sub": "Origine, inserzione, nervo, vascolarizzazione, azione e segnaposto sul modello."
-  },
-  "10-offline": {
-   "title": "Offline\ne privato.",
-   "sub": "Nessun account, nessuna pubblicità, nessun dato raccolto. Funziona ovunque."
   }
  }
 }

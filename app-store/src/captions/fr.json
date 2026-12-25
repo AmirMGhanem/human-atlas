@@ -5,41 +5,42 @@
    "title": "Voyez l’intérieur\ndu corps humain.",
    "sub": "Plus de 2 000 structures en 3D. Faites-le tourner, zoomez, démontez-le."
   },
-  "02-quiz": {
+  "02-exam": {
+   "title": "Préparez\nvotre examen.",
+   "sub": "Des épingles sur un corps en 3D, un chrono, aucun indice. Un examen gratuit par mois, illimités avec Pro."
+  },
+  "03-together": {
+   "title": "Jouez en direct\nentre amis.",
+   "sub": "De 2 à 10 joueurs. La même question, au même moment."
+  },
+  "04-quiz": {
    "title": "Qu’est-ce qui\ns’allume ?",
    "sub": "Choisissez thème, difficulté et temps. Puis battez le chrono."
   },
-  "03-organs": {
+  "05-organs": {
    "title": "Entrez dans\ncinq organes.",
    "sub": "Cœur, œil, oreille, rein et poumons, chacun sur sept niveaux."
   },
-  "04-play": {
-   "title": "L’anatomie\nen jouant.",
-   "sub": "Quatre jeux, un défi du jour, des niveaux et des badges."
-  },
-  "05-heart": {
+  "06-heart": {
    "title": "Voyagez avec\nle sang.",
    "sub": "Ouvrez le cœur, suivez chaque battement et changez son rythme."
   },
-  "06-study": {
+  "07-study": {
    "title": "Testez-vous\nsur le corps.",
    "sub": "Nommez la structure, vérifiez la carte. Les ratées reviennent plus tôt."
   },
-  "07-boards": {
-   "title": "Grimpez au\nclassement.",
-   "sub": "Mesurez-vous à vos amis, à votre pays et au monde entier."
+  "08-weak": {
+   "title": "Voyez vos\npoints faibles.",
+   "sub": "Rouge, jaune, vert : ce que vous savez, sur le corps.",
+   "tag": "Pro"
   },
-  "08-eye": {
-   "title": "Suivez la\nlumière.",
-   "sub": "Regardez de près ou de loin, changez l’éclairage, essayez des lunettes."
+  "09-avatar": {
+   "title": "Créez votre\navatar.",
+   "sub": "Blouse, stéthoscope, lunettes. Certains accessoires se gagnent en jouant."
   },
-  "09-card": {
+  "10-card": {
    "title": "Maîtrisez chaque\nmuscle.",
    "sub": "Origine, terminaison, innervation, vascularisation et action, sur le modèle."
-  },
-  "10-offline": {
-   "title": "Hors ligne\net privé.",
-   "sub": "Pas de compte, pas de publicité, aucune donnée collectée. Marche partout."
   }
  }
 }

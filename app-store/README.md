@@ -23,6 +23,7 @@ app-store/
 │   ├── 11-age-rating.txt          App Information → Age Rating questionnaire answers
 │   ├── 12-app-privacy.txt         App Privacy questionnaire answers
 │   └── 13-review-notes.txt        version page → App Review Information → Notes
+├── release-1.6/                   the 1.6 page: text in 14 locales, review notes, and the script that uploads it all
 ├── search-1.6/                    name, subtitle and keywords for 1.6, with reasons, ranks and scripts
 ├── drafts/                        in-app events and a screenshot test, not in App Store Connect
 ├── privacy-policy.md              the page 08-privacy-policy-url.txt points to
@@ -45,6 +46,8 @@ app-store/
 6. In *Pricing and Availability*, turn off "Make this app available on Apple silicon Macs" (iPad on Mac isn't a target).
 7. **Add for Review → Submit.**
 
+For 1.6 use `release-1.6/README.md` instead: a script does all of this in every language.
+
 The icon isn't uploaded here: App Store Connect takes it from the build, so it ships with the next Codemagic build.
 
 ## Regenerating
@@ -54,6 +57,7 @@ The art is rendered by the app's own viewer in headless Chrome, so it always mat
 ```sh
 cd app-store/src && npm i
 # in another shell, from the repo root: npm run build (once), then ./node_modules/.bin/vite --port 3099
+# another port: APP_URL=http://localhost:3097/
 APP_ROOT=$(cd ../.. && pwd) npm run capture    # raw app screens + hero/icon art → renders/
 npm run compose                                 # store screenshots + icon → ../screenshots, ../icon
 ```
@@ -69,7 +73,9 @@ Run them against the dev server, never a release build.
 
 Copy edits: panel headlines and sub-lines are in `captions/<L>.json`, one file per listing language (the panel order is
 `SHOT` in `compose.mjs`). `./render-all.sh [languages…]` captures and composes every language: English lands in
-`../screenshots/iphone-6.9` and `../screenshots/ipad-13`, the others in `../screenshots/<L>/` (gitignored, ~25 MB each).
+`../screenshots/iphone-6.9` and `../screenshots/ipad-13`, the others in `../screenshots/<L>/` (gitignored, JPEG, ~10 MB each). Don't edit files
+while it runs: the dev server reloads the app in the middle of a capture. Rooms and Pro are staged without the server and the
+shop (`live()` and `student()` in `capture.mjs`); player names are invented.
 
 ## Languages (1.3)
 

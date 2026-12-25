@@ -7,7 +7,7 @@ export async function launch(){
 }
 
 /** Opens the app at a device size and resolves once all systems are loaded. */
-export async function openApp(browser,{w,h,dpr,url='http://localhost:3099/',transparent=false,hideUi=false,body='male',language='en',init=null}){
+export async function openApp(browser,{w,h,dpr,url=process.env.APP_URL||'http://localhost:3099/',transparent=false,hideUi=false,body='male',language='en',init=null}){
  const page=await browser.newPage();
  if(init)await page.evaluateOnNewDocument(...init);
  await page.evaluateOnNewDocument((body,language)=>localStorage.setItem('body-explorer.settings',JSON.stringify({state:{settings:{body,language,tipsSeen:true,studySeen:true}},version:2})),body,language);
@@ -28,6 +28,9 @@ export async function openApp(browser,{w,h,dpr,url='http://localhost:3099/',tran
 }
 
 export const settle=(page,ms=900)=>new Promise(r=>setTimeout(r,ms));
+
+/** One of the app's own modules, the same copy the page runs (dev server only): its stores aren't all on window. */
+export const mod=(page,file)=>page.evaluateHandle(f=>import(performance.getEntriesByType('resource').map(r=>r.name).find(n=>n.split('?')[0].endsWith(f))),file);
 
 /** Runs fn(useAtlas) in the page (dev builds expose the store as window.__store). */
 export async function store(page,fn,arg){

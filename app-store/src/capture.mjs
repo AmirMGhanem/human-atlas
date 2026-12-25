@@ -1,5 +1,5 @@
 // Captures real app screens (UI included) for the store screenshots.
-import {launch,openApp,store,settle} from './lib.mjs';
+import {launch,openApp,store,settle,mod} from './lib.mjs';
 import {scene,ALL_ON} from './scene.mjs';
 import fs from 'node:fs';
 const [out,device,only,lang='en']=process.argv.slice(2);
@@ -30,7 +30,50 @@ const gameCenter=[region=>{
  const entries=P.map(([name,score],i)=>({id:name,rank:i+1,name,score,me:i===3}));
  window.__gameCenter={signIn:async()=>({signedIn:true,name:'Alex',region}),submit:async()=>{},award:async()=>{},photo:async()=>({url:null}),load:async()=>({entries,me:entries[3],total:900})};
 },REGION[lang]];
+// Invented players of a live room, each with an avatar from the app (see app/live/look.ts).
+const ROOM=[['Alex','221102100121'],['Mia','053000040163'],['Leila','29a000100176'],['Kenji','110501011012'],['Omar','510240370135'],['Sofia','144101022384']];
+/** Shows a room without the server: the state the server would send, put straight into the app's own store. */
+async function live(p,phase,n,more={}){
+ await safeTop(p);await p.addStyleTag({content:'.pod-rest{margin-bottom:14px!important}'});await playing(p);
+ const client=await mod(p,'/live/client.ts'),me=await mod(p,'/live/me.ts');
+ await p.evaluate(async(client,me,P,phase,more)=>{
+  const s=window.__store.getState(),by=n=>s.index.atlas.concepts.find(c=>c.name===n)?.id,score=[8420,7910,7365,6240,5180,4470];
+  me.useMe.setState({name:P[0][0],look:P[0][1]});
+  const players=P.map(([name,av],i)=>({id:i+1,name,av,on:true,score:phase==='lobby'?0:score[i],rank:i+1,was:i+1,right:10-i,done:true}));
+  const log=['right deltoid','right sartorius','right brachialis','right rectus femoris','right trapezius'].map(by).filter(Boolean).map((id,i)=>[id,1,i===3?0:1,3200+i*400,i===3?0:940-i*35]);
+  client.useLive.setState({status:'in',code:'K7RM',trouble:null,until:performance.now()+1e7,room:{code:'K7RM',phase,setup:{topic:'muscles',level:'medium',count:10},host:1,you:1,game:1,at:0,total:10,left:1e7,players,...(phase==='done'?{log,best:4}:{}),...more}});
+  s.openPlay('live');
+ },client,me,ROOM.slice(0,n),phase,more);
+}
+/** A student in the middle of term: what they know, an exam date, a few days of learning. */
+async function student(p,pro){
+ await p.waitForFunction(()=>!!window.__store.getState().study&&window.__exam.getState().hydrated,{timeout:20000});
+ await p.evaluate(pro=>{
+  const day=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5),know={},put=(l,h)=>l.split(',').forEach(k=>{know[k]={h,d:day-1};});
+  put('sternocleidomastoid,brachioradialis,vastus medialis','000');put('soleus,tibialis anterior,flexor carpi radialis,extensor digitorum','10');
+  put('deltoid,trapezius,brachialis,serratus anterior,rectus femoris,external oblique,gastrocnemius,rectus abdominis','01');put('biceps brachii,triceps brachii,gluteus maximus,sartorius,femur,humerus,pectoralis major,vastus lateralis,adductor longus,gracilis','011');
+  window.__store.getState().setSetting('roomsSeen',true);
+  window.__exam.setState({know,date:new Date((day+23)*864e5).toISOString().slice(0,10),scope:[],planStart:day,asked:true});if(pro)window.__pro.setState({pro:true,available:true});
+ },pro);
+}
 const shots={
+ // New in 1.6: the practical exam, live rooms (podium, lobby, avatar) and the weak-spots map as Pro shows it.
+ exam:{run:async p=>{
+  await p.addStyleTag({content:pad?'.rd-panel{bottom:190px!important}':'.rd-top{top:62px!important}.rd-panel{bottom:64px!important}'});await student(p,false);
+  await p.evaluate(name=>{
+   const s=window.__store.getState(),by=n=>s.index.atlas.concepts.find(c=>c.name===n)?.id,E=name;
+   const st=n=>({id:by(n[0]),choices:n.map(by).filter(Boolean).sort()}),stations=Array.from({length:20},()=>st(E));
+   window.__store.setState({sheet:null,play:null,room:null,selection:null});
+   window.__run.setState({run:{id:1,scope:'all',stations,picked:stations.map((x,i)=>i<=6?x.id:null),at:6,started:Date.now(),endsAt:Date.now()+682e3,phase:'run',result:null}});
+  },['arch of aorta','ascending aorta','pulmonary trunk','brachiocephalic artery']);await settle(p,4000);
+ }},
+ podium:{run:async p=>{await live(p,'done',5);await settle(p,3800);}},
+ lobby:{run:async p=>{await live(p,'lobby',6);await settle(p,1500);}},
+ avatar:{run:async p=>{await live(p,'lobby',3);await settle(p,800);await p.click('.lb-players .lv-me');await settle(p,1200);}},
+ weak:{run:async p=>{
+  if(!pad)await p.addStyleTag({content:'.mp-top{top:62px!important}'});await student(p,true);
+  await p.evaluate(()=>window.__store.getState().openStudy({kind:'map'}));await settle(p,3500);
+ }},
  heart:{run:p=>select(p,'FMA7088')},
  // The organ rooms (1.4): the section's home, the heart cut open with blood moving, light crossing the eye, the air sacs.
  organs:{run:async p=>{
