@@ -1,24 +1,16 @@
 # Body Explorer privacy policy
 
-_Last updated: 24 December 2026 (version 1.5)_
+The policy is published at https://bodyexplorer.net/privacy/. Its text lives in the website repository (`content/en/privacy.html`);
+this file only says what the app does, so that a change here is not forgotten there.
 
-We do not collect, store or share any personal data. Leaderboards are optional and are run by Apple's Game Center.
+_Last checked: 25 December 2026 (version 1.6)_
 
-- **No account with us.** You never create a profile with Body Explorer.
-- **Game Center (optional).** The first time you open Play, iOS may offer to sign you in to Apple's Game Center. If you are signed in,
-  your scores, your badges and the country board you join are sent to Apple, and your Game Center name and picture can be seen by other
-  players on the leaderboards. The app shows you other players' names, pictures and scores but does not keep them, and nothing is sent
-  to us. Apple's privacy policy applies to Game Center. Without it, everything except the leaderboards works the same. In the
-  leaderboards you can choose another country or none.
-- **Everything else works offline.** All anatomy models, names and licences are bundled inside the app. Apart from Game Center, the app
-  does not contact any server.
-- **No analytics, advertising or tracking.** Nothing in the app sends usage data, ads or crash reports.
-- **Everything stays on your device.** Your study sets, notes, progress, streak and settings are stored on your device and are
-  removed when you delete the app.
-- **Daily reminder.** If you turn it on, the reminder is a local notification scheduled by your phone. No server is involved.
-
-Because no data is collected, there is nothing to access, export or delete on our side.
-
-If this policy ever changes, the new version will be published at this address before the change takes effect.
+- **No account, no analytics, no advertising, no tracking.**
+- **On the device only:** study sets, notes, progress, history, settings, the nickname and avatar until a room is joined.
+- **Game Center (optional):** scores, badges and the chosen country board go to Apple.
+- **Playing together (optional, from 1.6):** the nickname, the avatar code, the answers and their times go to `bodyexplorer.net/api/rooms`
+  (Cloudflare). Seen by the people in the room, deleted when the last player leaves, about 10 minutes after everyone is gone, or
+  after 30 minutes without activity. No logs, no statistics. IP addresses are used for about a minute against abuse and not kept.
+- **Daily reminder:** a local notification. No server.
 
 Contact: support@bodyexplorer.net

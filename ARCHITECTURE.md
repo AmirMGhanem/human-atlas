@@ -7,7 +7,7 @@ Living document — updated as each piece lands.
 - **Web app**: Vite + React 19 + TypeScript + three.js 0.159, entry `web/main.tsx` → `app/page.tsx`.
 - **Native shell**: Capacitor 8, iOS only (`ios/`), iPhone + iPad (`TARGETED_DEVICE_FAMILY = 1,2`), iOS 15+.
   - Swift Package Manager, not CocoaPods. `cap sync ios` runs locally without Xcode.
-  - Offline-only: `capacitor.config.ts` has no `server.url`; the WebView loads bundled `dist/` from `capacitor://localhost`.
+  - Offline except Game Center and live rooms: `capacitor.config.ts` has no `server.url`; the WebView loads bundled `dist/` from `capacitor://localhost`.
 - **State**: Zustand (selection, layers) — being introduced.
 
 ## Local commands
@@ -207,6 +207,26 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
 - Art: `app-store/src/modes-art.mjs` (mode pictures) and `badges.mjs` (medals; the 1024 px copies in `app-store/badges`
   are the Game Center achievement images).
 - Signing: the App ID has the Game Center capability; `codemagic.yaml` fetches the active profile on every build.
+
+## Playing together (`app/live/`, 1.6)
+
+Rooms of 2 to 10 players at `bodyexplorer.net/api/rooms`. The server is in the website repository (`worker-rooms/`: a Cloudflare
+Worker and one Durable Object per room). It draws the questions, keeps the clock and the score, and sends every player the whole
+room after each change; there are no partial updates to miss.
+
+- `client.ts`: the connection, and nothing else decides when it opens or closes. `createRoom` is the only way a room is made (a
+  limit would go there; "play again" stays in the same room). A lost connection is retried for 90 seconds with a key that gives the
+  same seat back; the seat is also kept in storage, so the app can be closed and opened again.
+- `follow()` in `client.ts` turns each room state into the normal `Game` (mode `live`), so the viewer, taps and choices work as in
+  every other mode. Answers are judged on the phone for an instant reaction and sent through `bridge.ts`; the room's word counts.
+- `LiveSection.tsx` (way in, lobby, podium) belongs to Play; `LiveRound.tsx` is the question over the body.
+- `look.ts` lists what an avatar is made of: 12 slots, one base-36 character each. **Append options, never insert or reorder**: the
+  character is the position. `LOCKS` says what is earned by level or badge. `Avatar.tsx` draws it.
+- Questions are ids, so every player reads them in their own language. `scripts/build-live-pool.mjs` makes the server's list; run it
+  again and deploy the Worker when structures change, and only ask what every supported app version knows.
+- `PROTOCOL` must match the server's. Raise it only when an old app could not cope; it then asks people to update.
+- Invitations: `https://bodyexplorer.net/j/<code>` (Associated Domains, `SearchPlugin.swift`) and `bodyexplorer://join/<code>` both
+  become `join:<code>` in `open.ts`.
 
 ## Being found: iPhone search, Siri, links (1.6)
 

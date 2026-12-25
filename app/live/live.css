@@ -137,7 +137,7 @@
  .lb-code p b{width:56px;height:62px;font-size:36px}.lb-code{margin-bottom:16px}.lh-me{padding:14px;gap:14px}.lv-me:not(.lb-face):not(.pl-me-small){width:88px;height:88px}
  .lr .lv-row{min-height:42px}.lv-row .bd-face{width:32px;height:32px}.pl-crowd .av{width:48px;height:48px}.avs-tabs button{font-size:11.5px}
 }
-@media (max-height:480px){.avs-stage{padding:0 20px 8px}.avs-face{width:84px;height:84px}.avs-tabs button{min-height:44px;flex-direction:row}.lr-board li:nth-child(n+4){display:none}}
+@media (max-height:480px){.rd.lr .rd-clock{top:calc(env(safe-area-inset-top) + 100px)}.avs-stage{padding:0 20px 8px}.avs-face{width:84px;height:84px}.avs-tabs button{min-height:44px;flex-direction:row}.lr-board li:nth-child(n+4){display:none}}
 @media (min-width:900px) and (min-height:700px){
  .avs{align-items:center}.avs-box{border-radius:30px;height:min(820px,86%)}
  .pl-together{padding:26px 28px;margin-top:18px}.pl-together-text b{font-size:28px}.pl-together-text span{font-size:17px}.pl-crowd .av{width:84px;height:84px}
