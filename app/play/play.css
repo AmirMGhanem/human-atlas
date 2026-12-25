@@ -9,7 +9,7 @@
 .pl-scroll{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;box-sizing:border-box;
  padding:calc(env(safe-area-inset-top) + 18px) max(18px,calc((100vw - 620px)/2)) calc(env(safe-area-inset-bottom) + 108px)}
 .pl-title{margin:0;font-family:var(--round);font-size:32px;font-weight:800;line-height:1.12;letter-spacing:-.01em;text-wrap:balance}
-.pl-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pl-head{display:flex;align-items:center;gap:12px}.pl-head .pl-title{flex:1;min-width:0}
 .pl-streak{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 12px;border-radius:999px;background:rgba(255,183,77,.15);color:#FFC46B;font-size:14px;font-weight:700;white-space:nowrap}
 
 /* The pressable face: every button that starts or advances something. */

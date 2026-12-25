@@ -7,6 +7,7 @@ import type {CardIndex} from './study/cards';
 import {deviceLanguage,isLanguage,type Language} from './languages';
 import type {SetCategory, StudyData} from './study/data';
 import {judge,judgeIndex,level,MAX_TRIES,type Answer,type JudgeIndex,type Level,type Verdict} from './study/game';
+import {answers as live} from './live/bridge';
 import {comboOf,HEARTS,limitOf,points,RUSH_MS,scoreOf,type Mode,type PlayMode,type Question,type Setup} from './play/engine';
 
 // The whole app's mutable state. Viewer subscribes and renders; UI reads and calls actions. Keep it small.
@@ -110,7 +111,7 @@ export interface Review {setId:string;queue:string[];done:number;total:number;re
 
 /** Where the Study page is: its home, one body region's sets, one of the student's sets, or a ready-made set. */
 export type StudyPlace={kind:'home'}|{kind:'region';category:SetCategory}|{kind:'set';id:string}|{kind:'ready';id:string};
-export type PlayPlace='home'|'boards'|'badges'|'history'|{setup:PlayMode;set?:Setup['set']};
+export type PlayPlace='home'|'live'|'boards'|'badges'|'history'|{setup:PlayMode;set?:Setup['set']};
 
 interface State {
  index:AtlasIndex|null;
@@ -242,6 +243,7 @@ export const useAtlas=create<State>()(persist((set,get)=>({
   const g=get().game,ix=judgeOf(get().index);if(!g||!ix||g.phase!=='ask'||g.paused!==null||g.questions[g.at].kind!=='find')return null;
   const v=judge(ix,g.queue[g.at],part);
   if(v.kind==='miss')return v;
+  if(g.mode==='live')live.send({t:'tap',p:part});
   if(v.kind==='correct'){set({game:right(g,v,levelIn(get().study,g))});return v;}
   // In Survival a wrong tap costs a heart; elsewhere it uses up one of three tries.
   const tries=g.tries+1,hearts=g.mode==='survival'?g.hearts-1:g.hearts;
@@ -251,11 +253,14 @@ export const useAtlas=create<State>()(persist((set,get)=>({
  },
  gameChoose:id=>{
   const g=get().game;if(!g||g.phase!=='ask'||g.paused!==null||g.questions[g.at].kind!=='name')return;
+  if(g.mode==='live')live.send({t:'pick',id});
   if(id===g.queue[g.at]){set({game:{...right(g,{kind:'correct'},levelIn(get().study,g)),picked:id}});return;}
   set({game:{...missed(g,{kind:'wrong',tapped:id},1),picked:id,hearts:g.mode==='survival'?g.hearts-1:g.hearts}});
  },
  gameReveal:()=>{
   const g=get().game;if(!g||g.phase!=='ask'||g.paused!==null)return;
+  // Out of time in a live round: the server knows by itself, and an answer on its way may still count there.
+  if(g.mode==='live'&&performance.now()<g.started+g.limit-50)live.send({t:'pass'});
   set(s=>({game:{...missed(g,null,g.tries),hearts:g.mode==='survival'?g.hearts-1:g.hearts},frameNonce:s.frameNonce+1}));
  },
  gameTimeout:()=>{

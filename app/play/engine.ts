@@ -3,9 +3,9 @@ import {level, rng, sideless, type Answer, type Findable, type Level, type Scene
 // The game's rules, free of UI and storage: what a round is made of, how it scores, and how scores become stars,
 // XP and levels. The store (../store.ts) runs a round; progress.ts remembers the results.
 
-/** daily: the day's five · find: tap the named structure · name: pick the name of the lit one · rush: as many as
+/** daily: the day's five · live: a room with friends (app/live), scored by the server · find: tap the named structure · name: pick the name of the lit one · rush: as many as
  *  possible in 90 seconds · survival: three hearts, and it gets harder. */
-export type Mode='daily'|'find'|'name'|'rush'|'survival';
+export type Mode='daily'|'live'|'find'|'name'|'rush'|'survival';
 export const MODES=['find','name','rush','survival'] as const;
 export type PlayMode=typeof MODES[number];
 export type Kind='find'|'name';
@@ -28,6 +28,9 @@ export const RUSH_MS=90_000;
 export const HEARTS=3;
 /** Survival's clock per question. */
 export const SURVIVAL_MS:Record<Kind,number>={find:25_000,name:12_000};
+/** A live room's clock per question; the server has the same numbers and the last word. */
+export const LIVE_MS:Record<Kind,number>={find:25_000,name:12_000};
+export const limitOfLive=(kind:Kind)=>LIVE_MS[kind];
 export const limitOf=(mode:Mode,kind:Kind,s:Setup|null)=>mode==='survival'?SURVIVAL_MS[kind]:mode==='find'||mode==='name'?(s?.seconds??0)*1000:0;
 
 // ---------- making a round ----------
@@ -126,7 +129,8 @@ export function stars(mode:Mode,answers:readonly Answer[],total:number):number{
 
 // ---------- XP and levels ----------
 export const DAILY_BONUS=50;
-export const xpFor=(mode:Mode,score:number)=>Math.ceil(score/10)+(mode==='daily'?DAILY_BONUS:0);
+/** Live rooms give up to 1,000 points a question, about four times as many as the other modes, for about the same XP. */
+export const xpFor=(mode:Mode,score:number)=>mode==='live'?Math.ceil(score/40):Math.ceil(score/10)+(mode==='daily'?DAILY_BONUS:0);
 /** Total XP at which a level begins: 0, 100, 300, 600, 1000… each level takes 100 more than the last. */
 export const xpAt=(lv:number)=>50*lv*(lv-1);
 export const levelOf=(xp:number)=>Math.floor((1+Math.sqrt(1+Math.max(0,xp)/12.5))/2);

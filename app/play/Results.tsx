@@ -10,7 +10,7 @@ import {isMissesSet, useConceptName, useLanguage, useT} from '../i18n';
 import {haptic} from '../ui/haptics';
 import {toast} from '../ui/Toast';
 import {drawCard, shareCard} from '../ui/shareCard';
-import {levelOf, rankOf, stars} from './engine';
+import {levelOf, rankOf, stars, type PlayMode} from './engine';
 import type {Outcome} from './progress';
 import {LevelBar} from './PlayHome';
 import {BadgeArt} from './Badges';
@@ -51,7 +51,7 @@ export default function Results({game,outcome}:{game:Game;outcome:Outcome|null})
    if(r==='shared'){setShared(true);return;}if(r==='cancelled')return;
    return copy(text);
   }
-  const text=`${t('play.challenge',{score:compact(game.score,lang),mode:t(`mode.${game.mode}`)})}\n${APP_LINK}`.replace(/[\u2066-\u2069]/g,'');
+  const text=`${t('play.challenge',{score:compact(game.score,lang),mode:t(`mode.${game.mode as PlayMode}`)})}\n${APP_LINK}`.replace(/[\u2066-\u2069]/g,'');
   try{if(Capacitor.isNativePlatform())await Share.share({text});else if(navigator.share)await navigator.share({text});else return copy(text);setShared(true);}catch{/* closed the share sheet */}
  };
  const copy=async(text:string)=>{try{await navigator.clipboard.writeText(text);toast(t('share.copied'));setShared(true);}catch{/* nothing else to try */}};
@@ -60,7 +60,7 @@ export default function Results({game,outcome}:{game:Game;outcome:Outcome|null})
   for(const id of missed)useStudy.getState().addItem(set,id);
   setSaved(true);haptic.medium();toast(t('play.missesSaved',{name}));
  };
- const again=()=>{unlockSound();if(game.setup&&game.mode!=='daily'&&startPlay(game.mode,game.setup)===true)haptic.medium();};
+ const again=()=>{unlockSound();if(game.setup&&game.mode!=='daily'&&startPlay(game.mode as PlayMode,game.setup)===true)haptic.medium();};
 
  return (
   <section className={`pl rs is-${game.mode}`} aria-labelledby="rs-title">
@@ -97,7 +97,7 @@ export default function Results({game,outcome}:{game:Game;outcome:Outcome|null})
     <div className="rs-more">
      {daily?<button type="button" className="pl-btn" onClick={()=>{endGame();haptic.light();}}>{t('play.moreModes')}</button>
       :<><button type="button" className="pl-btn" onClick={share}>{shared?<Check size={18} aria-hidden="true"/>:<Share2 size={18} aria-hidden="true"/>}{t('play.challengeBtn')}</button>
-       <button type="button" className="pl-btn" onClick={()=>{endGame(null);if(game.mode!=='daily')openPlay({setup:game.mode,set:game.setup?.set});haptic.light();}}><SlidersHorizontal size={18} aria-hidden="true"/>{t('play.change')}</button></>}
+       <button type="button" className="pl-btn" onClick={()=>{endGame(null);if(game.mode!=='daily')openPlay({setup:game.mode as PlayMode,set:game.setup?.set});haptic.light();}}><SlidersHorizontal size={18} aria-hidden="true"/>{t('play.change')}</button></>}
     </div>
    </div>
   </section>
