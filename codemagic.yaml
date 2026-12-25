@@ -79,6 +79,8 @@ workflows:
       node: 22
       xcode: latest
       ios_signing: *ios_signing
+      groups:
+        - revenuecat      # VITE_RC_IOS_KEY, RevenueCat's public App Store key. Without it the app offers no purchases.
       vars:
         <<: *vars
         VITE_STATS: "0"   # no stats overlay or dev buttons (read by vite at build time)

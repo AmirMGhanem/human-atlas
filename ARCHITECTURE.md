@@ -184,12 +184,20 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
   Settings. Tapping it opens today's challenge.
 - **Share image** (`app/ui/shareCard.ts`, 1.4): a 1080×1350 canvas card (squares, score, time, streak, in the
   player's language) shared through `@capacitor/share` with the text grid; the plain text share is the fallback.
-- **Body Explorer Pro** (`app/pro.ts`, `app/ui/ProSheet.tsx`, 1.4): RevenueCat (`@revenuecat/purchases-capacitor`),
-  entitlement `pro`, offering with `$rc_annual` (7-day free trial) and `$rc_monthly` packages; products
-  `com.burrowcode.bodyexplorer.pro.yearly` / `.monthly`. The public SDK key comes from `VITE_RC_IOS_KEY` at build time.
-  Pro unlocks unlimited "Find it" practice; free users get `FREE_PRACTICE` (3) rounds a day (`entitlements.ts`), the
-  daily challenge never counts. Without a key, on the web, or before the plans load, nothing is limited. The last
-  known Pro state is cached for offline launches.
+- **Body Explorer Pro** (`app/pro.ts`, `app/shop.ts`, `app/offer.ts`, `app/ui/ProSheet.tsx`, 1.6): RevenueCat
+  (`@revenuecat/purchases-capacitor`), entitlement `pro`, current offering with `$rc_annual` (7-day free trial) and `$rc_monthly`.
+  The public SDK key is `VITE_RC_IOS_KEY`, a secret in Codemagic's group `revenuecat`, used only by `ios-release`.
+  - `entitlements.ts` is the one place for what is free: one exam a calendar month, three weak spots, three plan days, three
+    rooms a day. Without a key, on the web, or before the plans load, nothing is limited. The last known state is cached.
+  - Israel: the App Store country (`getStorefront`, cached) opens everything. Prices are asked for only after the country is
+    known, so nobody there sees one, unless they already have a subscription, which Settings shows so it can be cancelled.
+  - `offer.ts` decides when Pro may show itself: not on the first day, not in a game, exam or room, and not for 7 days after it
+    was closed. A tap on something locked always opens it.
+  - Settings shows the plan and its state (`holdingOf`, `subLine`), and asks RevenueCat afresh after Apple's page was opened.
+  - Browser tests set `window.__purchases` before the app starts (not in release builds).
+- **Exam features** (`app/exam/`, 1.6): `practical.ts` (making and marking an exam), `knowledge.ts` (weak, learning, known, from
+  exams, games and cards), `planner.ts` (the days up to the exam), `store.ts` (kept in `body-explorer.exam`), `run.ts` (the running
+  exam). `viewer.spot()` finds the side and point where a pin on a structure can be seen.
 
 ## The game: "Play" (`app/play/`, 1.5)
 

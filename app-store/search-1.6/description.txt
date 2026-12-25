@@ -1,45 +1,35 @@
-Quiz yourself on a real 3D body. Study with cards that light up on the model. Take guided journeys inside five organs, with the blood, the light, a sound, a drop of water or a breath.
+Learn anatomy on a real 3D body, and find out if you really know it. Tap any structure, study with cards that light up on the model, sit a practical exam with pins on the body, and play live against your friends.
 
-Body Explorer is a 3D atlas of the human body that fits in your pocket. Turn it, zoom in, peel it back layer by layer, and tap any structure to learn what it is.
+More than 2,000 selectable structures, from the largest bones to the smallest nerve branches, in real time on your iPhone or iPad. Turn the body, zoom in, peel it back layer by layer.
 
-More than 2,000 individually selectable structures, from the largest bones to the smallest nerve branches, all rendered in real time on your iPhone or iPad.
+SIT A PRACTICAL EXAM
+Numbered pins on the 3D body, one clock, no hints. Hand it in to see your score, every answer and your weakest area. The weak-spots map colors the body by what you know, and a study plan tells you what to do each day until your exam.
 
-EXPLORE INSIDE FIVE ORGANS
-Step inside the heart, eye, ear, kidney and lungs. Each one goes seven levels deep, from the surface down to its cells, and any part you tap tells you what it does. Follow the blood, the light, a sound, a drop of water or a breath on its way through. Change the heart rate, try on glasses, play a note, drink more water or breathe deeper, and watch what happens. Then take the quiz, where you are the traveller.
+STUDY
+26 ready-made sets, from the rotator cuff and the forearm flexors to the cranial bones and the major vessels, or build your own. Learn up to ten flashcards at a time on the 3D body; the ones you miss come back sooner. Every muscle has a card with its origin, insertion, nerve, blood supply and action, and pins show where it attaches.
 
 PLAY
-Four ways to test yourself. Find it: tap the named structure on the 3D body. Name it: pick what is lit up. Rush: as many as you can in 90 seconds. Survival: three hearts, and it keeps getting harder. Choose the topic, difficulty and time, chain answers for combos, earn badges, and climb the leaderboards against your friends, your country and the world. And every day there are five new structures, the same for everyone.
+Find it, Name it, 90-second Rush, or Survival with three hearts. Earn badges, climb the leaderboards, and meet five new structures every day, the same for everyone.
 
 PLAY TOGETHER
-Open a room and invite friends with a link, a QR code or four characters. From 2 to 10 players get the same questions at the same moment, everyone in their own language, and quick answers earn more points. No account needed: choose a nickname and put together an avatar, from scrubs and stethoscope to a skull on your shoulder.
+Open a room and invite friends with a link, a QR code or four characters. From 2 to 10 players get the same questions at the same moment, everyone in their own language. Choose a nickname and put together an avatar, from scrubs and stethoscope to a skull on your shoulder.
 
-READY-MADE SETS
-26 sets built for exam prep, from the rotator cuff and the forearm flexors to the cranial bones, the heart and the major vessels. Pick a body region and start.
+EXPLORE INSIDE FIVE ORGANS
+Step inside the heart, eye, ear, kidney and lungs, seven levels deep. Follow the blood, the light, a sound, a drop of water or a breath on its way through. Change the heart rate, try on glasses or breathe deeper, and watch what happens.
 
-STUDY FOR YOUR EXAM
-Every muscle has a card with its origin, insertion, nerve, blood supply and action. Pins show where it attaches, and the bones it attaches to light up on the model.
-The Study tab shows what to do now. Learn up to ten flashcards at a time on the 3D body: a structure lights up, you name it, and the ones you miss come back sooner. Build your own sets, and add notes and an exam date.
-
-TAP TO LEARN
-Tap any part to see and hear its name, with its Latin term and a short explanation of what it does. Step out to the region it sits in, or step in to the parts it contains.
-
-TAKE IT APART
-Explode the skull, the heart or any part of the body and watch its pieces drift apart.
-
-FIND ANYTHING
-Search all 3,400 structures by name in your language, in English or in Latin, and fly straight to them. Search an attachment, such as "greater tubercle", to find the muscles that attach there.
-
-PEEL BACK THE LAYERS
-Skin, muscles, arteries, veins, nerves, bones, ligaments and organs each have their own layer. Fade any of them to see what lies beneath, or hold a layer to see it on its own.
+FIND, HEAR, TAKE APART
+Search all 3,400 structures in your language, in English or in Latin, or right from iPhone search. Hear how to say a name. Fade any layer to see what lies beneath, or explode the skull or the heart and watch the pieces drift apart.
 
 12 LANGUAGES
-English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hebrew, Chinese and Japanese, with every structure name and muscle card translated and Latin terms alongside. Arabic and Hebrew use a right-to-left layout.
+English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hebrew, Chinese and Japanese, with every name and muscle card translated.
 
-Intimate anatomy is hidden by default and can be turned on in Settings.
+BODY EXPLORER PRO
+The body, all organs, every game, study sets, flashcards and joining rooms are free. So are one practical exam a month, your three weakest spots, the first three days of your plan and three rooms a day. Pro adds unlimited exams, the full map with one-tap practice, the whole plan, unlimited rooms and a few extra outfits.
+Pro is a monthly or yearly subscription; the yearly one starts with 7 free days for new subscribers. Payment is charged to your Apple Account. It renews automatically unless cancelled at least 24 hours before the current period ends. Manage or cancel it in your App Store account settings.
+Terms: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy: https://bodyexplorer.net/privacy/
 
-OFFLINE AND PRIVATE
-No account, no ads, no tracking. Your progress, sets and notes stay on your device, and it works on a plane or in a lecture hall. Two optional things need a connection: leaderboards, through Apple’s Game Center, and playing together. For a room, your nickname, avatar and answers go to our server and are deleted with the room.
+PRIVATE, AND OFFLINE
+No account, no ads, no tracking. Your progress and notes stay on your device, and it works on a plane. Only leaderboards, playing together and buying Pro need a connection.
 
-Built on open scientific data: BodyParts3D (© The Database Center for Life Science), the Human Reference Atlas 3D organs and the Human Bony Labyrinth data set, all CC BY 4.0. Full credits are in Settings.
-
-Body Explorer is for education and general reference. It is not medical advice.
+Data: BodyParts3D (© The Database Center for Life Science), Human Reference Atlas and Human Bony Labyrinth, CC BY 4.0. Intimate anatomy is hidden by default. For education, not medical advice.

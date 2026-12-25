@@ -5,8 +5,7 @@ For version 1.6. Nothing here is in App Store Connect yet, and `../metadata/` st
 - `text.json`: name, subtitle and keywords for the 14 store locales.
 - `check.py`: lengths (30/30/100), all locales present, no word twice in a locale, no other apps' names.
 - `baseline-2026-12-24.json`: our place for 49 searches in 12 countries, and the text of 1.5.
-- `whats-new.txt`, `description.txt` (English), `review-notes.txt`: drafts for 1.6 with live rooms. Without Pro: if 1.6 also sells
-  Pro, adjust the description, the review notes and `app-privacy.md`.
+- `whats-new.txt`, `description.txt` (English), `review-notes.txt`: drafts for 1.6 with live rooms, the exam features and Pro.
 - `app-privacy.md`: what to answer under App Privacy, and why.
 - `rank.py`: runs the same searches again and shows the change.
 
