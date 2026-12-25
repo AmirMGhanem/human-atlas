@@ -137,6 +137,8 @@ const shots={
  // Muscle card with attachment pins (1.2). The drawer scrolls to the card on a phone.
  card:{run:async p=>{
   await select(p,'FMA32544');
+  // Two languages have labels longer than the app's fixed column (study.css: .mc-row, .rv-facts).
+  if(['ru','it'].includes(lang))await p.addStyleTag({content:'.mc-row{grid-template-columns:122px minmax(0,1fr)!important}'});
   await p.evaluate(()=>{const b=document.querySelector('.id-body');const c=document.querySelector('.mc');if(b&&c)b.scrollTop=c.offsetTop-b.offsetTop-8;});
   await settle(p,900);
  }},
@@ -148,6 +150,7 @@ const shots={
  // Review on the model, answer revealed (1.2).
  review:{run:async p=>{
   const id=await seedSet(p);
+  if(lang==='ru')await p.addStyleTag({content:'.rv-facts{grid-template-columns:92px minmax(0,1fr)!important}'});
   // On a device the review bar sits below the status bar; give the capture the same top inset so it clears the island.
   if(!pad)await p.addStyleTag({content:'.rv-top{top:62px!important}'});
   await p.evaluate(id=>window.__store.getState().startReview(id,window.__study.getState().sets.find(s=>s.id===id).items.map(i=>i.concept).reverse()),id);await settle(p,2200);
