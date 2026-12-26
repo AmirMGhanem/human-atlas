@@ -238,7 +238,7 @@ export class OrganStage implements OrganScene {
 }
 
 /** Un-quantized copy in room space, so every part shares one coordinate system in the shader. */
-function plain(g:T.BufferGeometry,m:T.Matrix4){
+export function plain(g:T.BufferGeometry,m:T.Matrix4){
  const out=new T.BufferGeometry(),pos=g.getAttribute('position'),nor=g.getAttribute('normal'),P=new Float32Array(pos.count*3),N=new Float32Array(pos.count*3),v=new T.Vector3(),nm=new T.Matrix3().getNormalMatrix(m);
  for(let i=0;i<pos.count;i++){v.fromBufferAttribute(pos,i).applyMatrix4(m).toArray(P,i*3);v.fromBufferAttribute(nor,i).applyMatrix3(nm).normalize().toArray(N,i*3);}
  out.setAttribute('position',new T.BufferAttribute(P,3));out.setAttribute('normal',new T.BufferAttribute(N,3));out.setIndex(g.getIndex());return out;

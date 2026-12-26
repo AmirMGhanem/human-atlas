@@ -29,6 +29,7 @@ describe('opening what search or Siri asked for',()=>{
  it('knows its own targets and nothing else',()=>{
   expect(parseTarget('organ:heart')).toEqual({kind:'organ',room:'heart'});
   expect(parseTarget('rush')).toEqual({kind:'game',mode:'rush'});
+  expect(parseTarget('move')).toEqual({kind:'move'});
   for(const s of ['','organ:','organ:spleen','https://x.y','pro'])expect(parseTarget(s),s).toBeNull();
  });
  it('waits for a cold start, and the last request wins',()=>{

@@ -30,7 +30,7 @@
 }
 @keyframes nv-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .nv-btn{
- flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:0 4px;
+ flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:0 1px;
  border:0;border-radius:19px;background:none;color:#B9BDC3;font:inherit;touch-action:manipulation;transition:background 160ms,color 160ms;
 }
 .nv-btn[aria-current]{background:rgba(77,208,225,.15);color:var(--accent)}

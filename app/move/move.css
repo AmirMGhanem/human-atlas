@@ -1,0 +1,36 @@
+/* The Move section: the organ rooms' panel in a cool slate, so the muscles' own colours carry the meaning. */
+.is-move{--warm:#5FD4E3;--warm-ink:#04222A;--bg1:#26353f;--bg2:#131c22;--bg3:#090d10;--panel:24,34,42;--soft:#A9BAC5;--body:#E0E9EF}
+.is-move .hr-stage::after{content:'';position:absolute;inset:0 0 auto;height:calc(env(safe-area-inset-top) + 104px);background:linear-gradient(rgba(9,13,16,.94) 30%,rgba(9,13,16,0));pointer-events:none}
+.mv-switch{display:flex;gap:3px;padding:4px;border-radius:23px;border:1px solid rgba(255,255,255,.12);background:rgba(var(--panel),.78);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);min-width:0}
+.mv-switch button{min-height:38px;min-width:72px;padding:0 16px;border:0;border-radius:19px;background:none;color:var(--soft);font:inherit;font-size:15px;font-weight:650;white-space:nowrap;touch-action:manipulation;transition:background 160ms,color 160ms;position:relative}
+/* A finger-sized target around the slim button. */
+.mv-switch button::after{content:'';position:absolute;inset:-6px -2px}
+.mv-switch button[aria-pressed="true"]{background:var(--warm);color:var(--warm-ink)}
+
+/* The ring on the hand. It only shows where to hold; the hand itself listens. */
+.mv-grip{position:absolute;left:0;top:0;width:0;height:0;pointer-events:none;will-change:transform;transition:opacity 200ms}
+.mv-grip::before,.mv-grip::after{content:'';position:absolute;left:-29px;top:-29px;width:58px;height:58px;box-sizing:border-box;border-radius:50%}
+.mv-grip::before{border:2.5px solid rgba(255,255,255,.88);background:rgba(255,255,255,.1);transition:transform 180ms cubic-bezier(.2,.8,.2,1),background 180ms}
+.mv-grip.is-held::before{transform:scale(1.16);background:rgba(95,212,227,.26);border-color:var(--warm)}
+.mv-grip::after{border:2px solid rgba(255,255,255,.7);animation:mv-ping 1.9s ease-out infinite}
+.mv-grip.is-known::after{display:none}
+@keyframes mv-ping{0%{transform:scale(1);opacity:.8}80%,100%{transform:scale(1.65);opacity:0}}
+.mv-grip span{position:absolute;left:0;top:40px;width:max-content;max-width:150px;box-sizing:border-box;transform:translateX(-50%);padding:7px 13px;border-radius:16px;background:rgba(255,255,255,.95);color:#0d1519;font-size:14px;font-weight:680;line-height:1.25;text-align:center;animation:mv-hint 500ms 700ms ease-out both}
+.mv-grip[data-move="turn"] span{left:42px;top:0;max-width:116px;transform:translateY(-50%)}
+@keyframes mv-hint{from{opacity:0}to{opacity:1}}
+
+.mv-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.mv-tip{font-size:13px;color:var(--soft);text-align:end}
+/* All of a layer's texts share one place, so the panel (and the arm above it) stays still while the arm moves. */
+.mv-say{display:grid;margin:0;font-size:16px;line-height:1.42;color:var(--body);text-wrap:pretty}
+.mv-say span{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity 200ms}
+.mv-say .is-on{visibility:visible;opacity:1}
+.mv-body .hr-legend{gap:3px 18px}.mv-body .hr-legend small{flex-basis:100%;font-size:12px}
+.mv-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.mv-options .hr-option{padding:8px 12px;font-size:15px;line-height:1.25;overflow-wrap:break-word;hyphens:auto}
+.mv-card .rh-img{object-fit:contain}
+@media (orientation:landscape) and (max-height:500px){.mv-say{font-size:15px;line-height:1.35}.hr-top .mv-switch{margin-inline-end:auto;margin-inline-start:0}}
+@media (max-height:700px) and (orientation:portrait){.mv-say{font-size:15px;line-height:1.36}}
+@media (prefers-reduced-motion:reduce){.mv-grip::after,.mv-grip span{animation:none}.mv-say span{transition:none}}
+.is-move .hr-done .hr-row .hr-btn{flex:1 1 0;min-width:0;padding:4px 10px;white-space:normal;line-height:1.2}
+.mv-card.is-quiz::after{content:'?';position:absolute;inset-inline-end:14px;top:14px;width:38px;height:38px;border-radius:50%;background:var(--warm);color:var(--warm-ink);font-size:23px;font-weight:780;line-height:38px;text-align:center}

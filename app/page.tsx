@@ -24,6 +24,7 @@ import {initGameCenter} from './play/gamecenter';
 import {openTarget} from './open';
 import {initSpotlight} from './spotlight';
 import NavBar from './ui/NavBar';
+import {useMove} from './move/state';
 import {cardFor, loadCards} from './study/cards';
 import {useStudy} from './study/sets';
 import {markerBus} from './ui/Pins';
@@ -46,6 +47,7 @@ import {initReminders} from './reminders';
 
 // Loaded when first opened: each room has its own 3D scene.
 const Rooms=lazy(()=>import('./rooms/Rooms'));
+const MoveSection=lazy(()=>import('./move/MoveSection'));
 
 // Dev stats + perf toggles stay on until the release build sets VITE_STATS=0.
 const STATS=import.meta.env.VITE_STATS!=='0';
@@ -63,7 +65,7 @@ export default function Home(){
  const host=useRef<HTMLDivElement>(null),viewer=useRef<Viewer|null>(null);
  const index=useAtlas(s=>s.index),layers=useAtlas(s=>s.layers),selection=useAtlas(s=>s.selection),insets=useAtlas(s=>s.insets);
  const cards=useAtlas(s=>s.cards),review=useAtlas(s=>s.review),showingSet=useAtlas(s=>s.showingSet);
- const game=useAtlas(s=>s.game),study=useAtlas(s=>s.study),sheet=useAtlas(s=>s.sheet),room=useAtlas(s=>s.room),play=useAtlas(s=>s.play),studyAt=useAtlas(s=>s.studyAt);
+ const game=useAtlas(s=>s.game),study=useAtlas(s=>s.study),sheet=useAtlas(s=>s.sheet),room=useAtlas(s=>s.room),moveAt=useMove(s=>s.at),play=useAtlas(s=>s.play),studyAt=useAtlas(s=>s.studyAt);
  const run=useRun(s=>s.run),examOn=!!run,mapOn=sheet==='study'&&studyAt.kind==='map'&&!examOn;
  // Purchases, reminders, Game Center and iPhone search start once, beside the anatomy load (all no-ops off the device).
  useEffect(()=>{void initPro();initReminders();initGameCenter(openTarget);initSpotlight();},[]);
@@ -237,7 +239,7 @@ export default function Home(){
   {index&&!busy&&<InfoDrawer card={card}/>}
   {index&&!busy&&<Pins/>}
   {index&&!busy&&<TopBar away={away}/>}
-  {index&&!busy&&!showingSet&&splashGone&&settings.tipsSeen&&(room==='home'||play==='home'||!room&&!play&&(sheet==='study'?studyAt.kind==='home':!sheet&&!selection))&&<NavBar/>}
+  {index&&!busy&&!showingSet&&splashGone&&settings.tipsSeen&&(room==='home'||room==='move'&&moveAt==='home'||play==='home'||!room&&!play&&(sheet==='study'?studyAt.kind==='home':!sheet&&!selection))&&<NavBar/>}
   {index&&<ReviewPanel/>}
   {index&&run&&<ExamScreen run={run} viewer={viewer}/>}
   {index&&mapOn&&<MapView viewer={viewer} known={known}/>}
@@ -251,7 +253,7 @@ export default function Home(){
   <SettingsSheet/>
   <CreditsSheet/>
   {index&&play&&!game&&!examOn&&<PlaySection/>}
-  {room&&<Suspense fallback={<div className="hr"/>}><Rooms room={room} reduceMotion={reduceMotion} dpr={Math.min(2,dpr)}/></Suspense>}
+  {room&&<Suspense fallback={<div className="hr"/>}>{room==='move'?<MoveSection reduceMotion={reduceMotion} dpr={Math.min(2,dpr)}/>:<Rooms room={room} reduceMotion={reduceMotion} dpr={Math.min(2,dpr)}/>}</Suspense>}
   <ProSheet/>
   {STATS&&<div className="dev-tools">
    <button onClick={()=>setSpin(s=>!s)}>{spin?'Stop':'Spin'}</button>

@@ -55,6 +55,8 @@ export interface Settings {
  studySeen:boolean;
  /** The organ rooms were opened once; until then their button says they're new. */
  roomsSeen:boolean;
+ /** The Move section was opened once. */
+ moveSeen:boolean;
  /** Daily challenge reminder (local notification) and its time, "HH:MM". */
  reminder:boolean;
  reminderTime:string;
@@ -67,7 +69,7 @@ export interface Settings {
  factSeen:number;
 }
 // First launch follows the device language (Info.plist declares every supported language, so WKWebView reports it).
-export const DEFAULT_SETTINGS:Settings={body:'male',showIntimate:false,showLatin:true,haptics:true,motion:'system',quality:'balanced',language:deviceLanguage(),tipsSeen:false,studySeen:false,roomsSeen:false,reminder:false,reminderTime:'19:00',reminderAsked:false,factReminder:false,factTime:'09:00',factAsked:false,factSeen:0};
+export const DEFAULT_SETTINGS:Settings={body:'male',showIntimate:false,showLatin:true,haptics:true,motion:'system',quality:'balanced',language:deviceLanguage(),tipsSeen:false,studySeen:false,roomsSeen:false,moveSeen:false,reminder:false,reminderTime:'19:00',reminderAsked:false,factReminder:false,factTime:'09:00',factAsked:false,factSeen:0};
 
 /** Selected concept plus the hierarchy path it was reached by (root 'body' → concept). */
 export interface Selection {concept:string;path:string[]}
@@ -204,11 +206,11 @@ interface State {
  resetSettings:()=>void;
  /** Which full-screen sheet is open over the viewer, if any. */
  sheet:Sheet|null;
- /** An organ room is open: a full-screen world of its own over the body. */
- room:RoomId|'home'|null;
+ /** An organ room or the Move section is open: a full-screen world of its own over the body. */
+ room:RoomId|'home'|'move'|null;
  /** From the section's home, closing a room goes back there. */
  roomBack:boolean;
- openRoom:(room:RoomId|'home'|null)=>void;
+ openRoom:(room:RoomId|'home'|'move'|null)=>void;
  openSheet:(sheet:Sheet|null)=>void;
 }
 
@@ -217,7 +219,7 @@ export const useAtlas=create<State>()(persist((set,get)=>({
 
  setIndex:index=>set({index}),
  openRoom:room=>set(s=>room===null&&s.roomBack&&s.room!=='home'?{room:'home',roomBack:false}
-  :{play:null,room,roomBack:!!room&&room!=='home'&&s.room==='home',sheet:null,settings:room?{...s.settings,roomsSeen:true}:s.settings}),
+  :{play:null,room,roomBack:!!room&&room!=='home'&&room!=='move'&&s.room==='home',sheet:null,settings:room==='move'?{...s.settings,moveSeen:true}:room?{...s.settings,roomsSeen:true}:s.settings}),
  setCards:cards=>set({cards}),
  setNames:names=>set({names}),
  setTexts:t=>set(t),

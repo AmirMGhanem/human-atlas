@@ -2,25 +2,13 @@
 // opening (hilum) at -x and the long cut through both poles and the hilum facing +z.
 // The data has only the main vessels, so the branches between and over the pyramids are generated here: original and
 // schematic, but laid on the real pyramids (interlobar beside them, arcuate over their bases, interlobular out to the cortex).
-import {filter,boxOf,merge,r4,source,withNormals,write} from './lib.mjs';
+import {filter,boxOf,merge,r4,round,source,withNormals,write} from './lib.mjs';
 const s=source('hra'),X=[.70154857,-.04649058,-.71110353],Y=[-.26729698,.9078466,-.32305863],Z=[.66059211,.41671715,.62447169],C=[.07787912,.95027451,.4198171],S=16.45205;
 const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],add=(a,b,k=1)=>[a[0]+b[0]*k,a[1]+b[1]*k,a[2]+b[2]*k],sub=(a,b)=>add(a,b,-1),len=a=>Math.hypot(...a),norm=a=>a.map(v=>v/(len(a)||1)),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],mix=(a,b,t)=>add(a,sub(b,a),t);
 const M=[X,Y,Z];
 const read=id=>{const g=s.read('VH_F_'+id);for(let i=0;i<g.pos.length;i+=3){const p=[g.pos[i],g.pos[i+1],g.pos[i+2]],n=[g.nor[i],g.nor[i+1],g.nor[i+2]];for(let k=0;k<3;k++){g.pos[i+k]=(dot(p,M[k])-C[k])*S;g.nor[i+k]=Math.round(dot(n,M[k]));}}return g;};
 const all=re=>s.ids(new RegExp('^VH_F_'+re)).map(i=>read(i.slice(5)));
 const centre=g=>{const [a,b]=boxOf(g);return mix(a,b,.5);};
-/** One step of Loop subdivision on welded vertices: rounder outlines, same shape. */
-function round(g){
- const key=new Map(),P=[],map=[];for(let i=0;i<g.pos.length;i+=3){const p=[g.pos[i],g.pos[i+1],g.pos[i+2]],k=p.map(v=>v.toFixed(5)).join();if(!key.has(k)){key.set(k,P.length);P.push(p);}map.push(key.get(k));}
- const T=[];for(let i=0;i<g.idx.length;i+=3){const t=[map[g.idx[i]],map[g.idx[i+1]],map[g.idx[i+2]]];if(new Set(t).size===3)T.push(t);}
- const edge=new Map(),nb=P.map(()=>new Set());
- for(const t of T)for(let i=0;i<3;i++){const a=t[i],b=t[(i+1)%3],c=t[(i+2)%3],k=Math.min(a,b)+'_'+Math.max(a,b);nb[a].add(b);nb[b].add(a);if(!edge.has(k))edge.set(k,{a,b,o:[]});edge.get(k).o.push(c);}
- const rim=P.map(()=>[]);for(const e of edge.values())if(e.o.length!==2){rim[e.a].push(e.b);rim[e.b].push(e.a);}
- const out=P.map((p,i)=>{if(rim[i].length)return rim[i].length===2?add(add(p.map(v=>v*.75),P[rim[i][0]],.125),P[rim[i][1]],.125):p;const n=nb[i].size,b=n===3?3/16:3/(8*n);let q=p.map(v=>v*(1-n*b));for(const j of nb[i])q=add(q,P[j],b);return q;});
- for(const e of edge.values()){e.i=out.length;out.push(e.o.length===2?add(mix(P[e.a],P[e.b],.5).map(v=>v*.75),mix(P[e.o[0]],P[e.o[1]],.5),.25):mix(P[e.a],P[e.b],.5));}
- const at=(a,b)=>edge.get(Math.min(a,b)+'_'+Math.max(a,b)).i,idx=[];for(const [a,b,c] of T){const x=at(a,b),y=at(b,c),z=at(c,a);idx.push(a,x,z,b,y,x,c,z,y,x,y,z);}
- return filter(withNormals(Float32Array.from(out.flat()),Uint32Array.from(idx)),()=>true);
-}
 /** Smooth points along a Catmull-Rom curve. */
 const curve=(pts,n)=>{const out=[];for(let i=0;i<=n;i++){const u=i/n*(pts.length-1),k=Math.min(pts.length-2,Math.floor(u)),t=u-k,[a,b,c,d]=[pts[k-1]??add(pts[k],sub(pts[k],pts[k+1])),pts[k],pts[k+1],pts[k+2]??add(pts[k+1],sub(pts[k+1],pts[k]))];
  out.push([0,1,2].map(j=>.5*(2*b[j]+(c[j]-a[j])*t+(2*a[j]-5*b[j]+4*c[j]-d[j])*t*t+(3*b[j]-a[j]-3*c[j]+d[j])*t*t*t)));}return out;};
