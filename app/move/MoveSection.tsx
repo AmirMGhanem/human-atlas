@@ -10,7 +10,7 @@ import SayIt from '../ui/SayIt';
 import {restSound, sound, unlockSound} from '../play/sound';
 import {ArmScene, LEGEND, type Layer, type Move, type State} from './scene';
 import type {ArmData, Role} from './kinematics';
-import {answer, NEW_QUIZ, next, QUIZ, SAY, sayAt, sayKey, spotOf, type QuizState} from './words';
+import {answer, NEW_QUIZ, next, QUIZ, SAY, sayAt, sayKey, spotOf, SPOTS, type QuizState} from './words';
 import {useMove, type MoveAt} from './state';
 import '../rooms/rooms.css';
 import './move.css';
@@ -108,7 +108,7 @@ function Arm({at,reduceMotion,dpr}:{at:Exclude<MoveAt,'home'>;reduceMotion:boole
 
  const go=(to:MoveAt)=>{if(to===at)return;if(to==='quiz')unlockSound();haptic.light();open(to);};
  const advance=()=>{const n=next(quiz);if(n.done){useMove.getState().noteQuiz(n.score);useStudy.getState().markActive();sound.done();}haptic.light();setQuiz(n);};
- const spot=t(`move.at.${spotOf(move,state.at,state.lowering)}` as Key),saying=sayAt(move,layer,state.at,state.lowering);
+ const here=spotOf(move,state.at,state.lowering),spot=t(`move.at.${here}` as Key),saying=sayAt(move,layer,state.at,state.lowering);
 
  return (
   <section className={`hr is-move${ready?' is-ready':''}`} role="dialog" aria-modal="true" aria-label={t(quizOn?'move.quiz':move==='bend'?'move.bend':'move.turn')}>
@@ -151,7 +151,7 @@ function Arm({at,reduceMotion,dpr}:{at:Exclude<MoveAt,'home'>;reduceMotion:boole
       </div>
      )):picked?<MuscleInfo id={picked} move={move} at={state.at} muscles={muscles} onBack={()=>setPicked(null)}/>:(
       <div className="hr-body mv-body">
-       <div className="mv-head"><h3 className="hr-name" aria-live="polite">{spot}</h3>{layer==='muscles'&&<span className="mv-tip">{t('move.tapMuscle')}</span>}</div>
+       <div className="mv-head"><h3 className="hr-name mv-spot" aria-live="polite">{SPOTS[move].map(s=><span key={s} className={s===here?'is-on':undefined} aria-hidden={s!==here}>{t(`move.at.${s}` as Key)}</span>)}</h3>{layer==='muscles'&&<span className="mv-tip">{t('move.tapMuscle')}</span>}</div>
        <input className="hr-range" type="range" min={0} max={1} step={.01} value={state.at} aria-label={t(move==='bend'?'move.sliderBend':'move.sliderTurn')} aria-valuetext={spot} onChange={e=>{setKnown(true);scene.current?.setAt(Number(e.target.value));}}/>
        <p className="mv-say">{SAY[move][layer].map(s=><span key={s} className={s===saying?'is-on':undefined} aria-hidden={s!==saying}>{t(sayKey(move,layer,s))}</span>)}</p>
        <p className="hr-legend">{KEYS[move][layer].map(k=><span key={k} style={{'--c':LEGEND[k]} as CSSProperties}>{t(legendText(move,k))}</span>)}<small>{t('move.note')}</small></p>

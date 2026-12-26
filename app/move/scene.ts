@@ -112,9 +112,9 @@ export class ArmScene {
   g.setAttribute('_w',new T.BufferAttribute(w,4));
   let mid:Float32Array|undefined;
   if(m?.role){mid=new Float32Array(n*3);const B=m.mid.length-1;for(let i=0;i<n;i++){const x=w[i*4+3]*B,b=Math.min(B-1,Math.floor(x)),f=x-b;for(let k=0;k<3;k++)mid[i*3+k]=m.mid[b][k]*(1-f)+m.mid[b+1][k]*f;}g.setAttribute('aMid',new T.BufferAttribute(mid,3));}
-  if(id==='hand'){const b=new T.Box3().setFromBufferAttribute(g.getAttribute('position') as T.BufferAttribute),c=b.getCenter(new T.Vector3());this.palm=[c.x,c.y+.012,c.z];}
+  if(id==='hand'){const a=g.getAttribute('position'),c=[0,0,0];for(let i=0;i<a.count;i++){c[0]+=a.getX(i)/a.count;c[1]+=a.getY(i)/a.count;c[2]+=a.getZ(i)/a.count;}this.palm=[c[0],c[1],c[2]];}
   const color=new T.Color(m?(m.role?COLOR.muscle:COLOR.other):BONES[id]??COLOR.bone),grow={value:0};
-  const opts={color,roughness:kind==='bone'||kind==='far'?.7:.5,metalness:0,side:kind==='role'||kind==='muscle'?T.DoubleSide:T.FrontSide,transparent:true};
+  const opts={color,roughness:kind==='bone'||kind==='far'?.7:.5,metalness:0,side:kind==='role'||kind==='muscle'?T.DoubleSide:T.FrontSide,transparent:true,forceSinglePass:true};
   const mat=kind==='role'?new T.MeshPhysicalMaterial({...opts,clearcoat:.28,clearcoatRoughness:.42}):new T.MeshStandardMaterial(opts);
   const own=m?.role?{uArm:{value:m.arm},uLen:{value:m.length},uSpan:{value:m.span?1:0},uGrow:grow}:{};
   mat.onBeforeCompile=s=>{

@@ -20,17 +20,18 @@
 @keyframes mv-hint{from{opacity:0}to{opacity:1}}
 
 .mv-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
-.mv-tip{font-size:13px;color:var(--soft);text-align:end}
+.mv-tip{flex:none;max-width:45%;font-size:13px;color:var(--soft);text-align:end}
 /* All of a layer's texts share one place, so the panel (and the arm above it) stays still while the arm moves. */
-.mv-say{display:grid;margin:0;font-size:16px;line-height:1.42;color:var(--body);text-wrap:pretty}
-.mv-say span{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity 200ms}
-.mv-say .is-on{visibility:visible;opacity:1}
+.mv-say,.mv-spot{display:grid}
+.mv-say{margin:0;font-size:16px;line-height:1.42;color:var(--body);text-wrap:pretty}
+.mv-say span,.mv-spot span{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity 200ms}
+.mv-say .is-on,.mv-spot .is-on{visibility:visible;opacity:1}
 .mv-body .hr-legend{gap:3px 18px}.mv-body .hr-legend small{flex-basis:100%;font-size:12px}
 .mv-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .mv-options .hr-option{padding:8px 12px;font-size:15px;line-height:1.25;overflow-wrap:break-word;hyphens:auto}
 .mv-card .rh-img{object-fit:contain}
 @media (orientation:landscape) and (max-height:500px){.mv-say{font-size:15px;line-height:1.35}.hr-top .mv-switch{margin-inline-end:auto;margin-inline-start:0}}
 @media (max-height:700px) and (orientation:portrait){.mv-say{font-size:15px;line-height:1.36}}
-@media (prefers-reduced-motion:reduce){.mv-grip::after,.mv-grip span{animation:none}.mv-say span{transition:none}}
+@media (prefers-reduced-motion:reduce){.mv-grip::after,.mv-grip span{animation:none}.mv-say span,.mv-spot span{transition:none}}
 .is-move .hr-done .hr-row .hr-btn{flex:1 1 0;min-width:0;padding:4px 10px;white-space:normal;line-height:1.2}
 .mv-card.is-quiz::after{content:'?';position:absolute;inset-inline-end:14px;top:14px;width:38px;height:38px;border-radius:50%;background:var(--warm);color:var(--warm-ink);font-size:23px;font-weight:780;line-height:38px;text-align:center}

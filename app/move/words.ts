@@ -11,6 +11,7 @@ export function spotOf(move:Move,at:number,lowering:boolean):Spot{
  if(move==='bend')return lowering?'lowering':at<.14?'straight':'bent';
  return at<.22?'front':at>.78?'back':'half';
 }
+export const SPOTS:Record<Move,readonly Spot[]>={bend:['straight','bent','lowering'],turn:['front','half','back']};
 /** Texts a layer can show during a movement, in order; the panel keeps room for the longest. */
 export const SAY:Record<Move,Record<Layer,readonly string[]>>={
  bend:{muscles:['straight','bent','lowering'],bones:['all'],blood:['all'],warmth:['all']},
