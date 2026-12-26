@@ -1,0 +1,802 @@
+{
+ "structures": {
+  "gluteus maximus": {
+   "about": "Gluteus maximus is the largest muscle in the body and gives the buttock its shape. Its thick fibres slope down and outwards from the back of the pelvis to the iliotibial tract, a strong band along the outer thigh, and to the femur. It straightens the hip, which brings the bent thigh back in line with the trunk. Its power helps to keep the trunk upright.",
+   "remember": "Maximus means the largest: it covers the back part of medius, and medius covers minimus.",
+   "know": "Its large size is a typical human feature, linked with our upright posture.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gluteus_maximus",
+    "https://en.wikipedia.org/wiki/Gluteus_medius",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "gluteus medius": {
+   "about": "Broad and thick, gluteus medius lies on the outer surface of the pelvis, with its back third hidden under gluteus maximus. Its fibres narrow to a tendon on the greater trochanter, the bony point at the side of the hip. It moves the thigh out to the side. Its everyday job is to keep the pelvis level when you stand on one leg, which happens at every step.",
+   "remember": "Think of standing on one leg: medius and minimus on that side hold the pelvis level.",
+   "know": "If the muscle or its nerve is not working well, the pelvis may drop to the other side in single-leg standing, known as Trendelenburg's sign.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gluteus_medius",
+    "https://en.wikipedia.org/wiki/Gluteus_minimus",
+    "https://en.wikipedia.org/wiki/Trendelenburg%27s_sign"
+   ]
+  },
+  "gluteus minimus": {
+   "about": "Gluteus minimus is the smallest and deepest of the three gluteal muscles, a fan-shaped sheet directly under gluteus medius. It narrows to a tendon at the front of the greater trochanter and also sends fibres to the capsule of the hip joint. It works with medius to move the thigh outwards and to support the body on one leg.",
+   "remember": "Minimus is the smallest and the deepest: remove maximus, then medius, and you reach it.",
+   "know": "The superior gluteal nerve and vessels run between medius and minimus and help you to find the layer.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gluteus_minimus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "tensor fasciae latae": {
+   "about": "This short muscle lies at the front and side of the hip, between gluteus medius and sartorius. It runs into the iliotibial tract, a long band of connective tissue that passes down the outer thigh to the tibia. By tightening this band, it helps to steady the knee and hip when you stand, walk or run. It also helps to bend the hip and move the thigh outwards.",
+   "remember": "The name tells its action: it tenses the fascia lata, the broad sheet of tissue around the thigh.",
+   "know": "Gluteus maximus pulls on the same band from behind.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "piriformis": {
+   "about": "Piriformis is a flat, pyramid-shaped muscle deep to gluteus maximus. It starts on the front of the sacrum, leaves the pelvis through the greater sciatic foramen, a large opening at the back, and ends on the greater trochanter. With the hip straight it turns the thigh outwards; with the hip bent it moves the thigh to the side.",
+   "remember": "Use piriformis as the landmark of the deep buttock: the sciatic nerve usually appears just below it.",
+   "know": "In a minority of people, all or part of the sciatic nerve passes through the muscle instead of below it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Piriformis_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "gemellus superior": {
+   "about": "Gemellus superior is a small, narrow muscle in the deep buttock, lying along the upper edge of the obturator internus tendon. It runs from the ischial spine, a point on the back of the hip bone, and blends with that tendon on the way to the femur. It adds a little force to outward turning of the thigh and helps to keep the head of the femur steady in its socket.",
+   "remember": "Gemellus means little twin: the two gemelli lie one above and one below the same tendon.",
+   "know": "It is smaller than its twin, gemellus inferior.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gemelli_muscles"
+   ]
+  },
+  "obturator internus": {
+   "about": "Obturator internus begins inside the pelvis, covering much of its side wall and the membrane that closes the obturator foramen. Its tendon leaves through the lesser sciatic foramen, bends sharply around the ischium and crosses the back of the hip joint to the femur. It turns the straight thigh outwards, moves the bent thigh to the side and steadies the hip joint.",
+   "remember": "Internus lies on the inner face of the obturator membrane, externus on the outer face.",
+   "know": "Where the tendon turns, the bone is covered with smooth cartilage and a bursa, a small cushion that reduces friction.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Obturator_internus_muscle",
+    "https://en.wikipedia.org/wiki/Obturator_externus_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+   ]
+  },
+  "gemellus inferior": {
+   "about": "Lying along the lower edge of the obturator internus tendon, gemellus inferior is the larger of the two gemelli. It starts at the top of the ischial tuberosity, the bone you sit on, and joins the tendon on its way to the greater trochanter. Together with its twin it supports obturator internus in turning the thigh outwards and steadying the hip joint.",
+   "remember": "Order from top to bottom: gemellus superior, obturator internus tendon, gemellus inferior, then quadratus femoris.",
+   "know": "The twins do not share a nerve: the superior one is supplied with obturator internus, the inferior one with quadratus femoris.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gemelli_muscles",
+    "https://en.wikipedia.org/wiki/Quadratus_femoris_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+   ]
+  },
+  "quadratus femoris": {
+   "about": "Quadratus femoris is a flat, four-sided muscle at the back of the hip, below gemellus inferior and above adductor magnus. Its fibres run almost straight across from the ischial tuberosity to the back of the femur. It is a strong outward rotator of the thigh, and it helps to hold the head of the femur in its socket.",
+   "remember": "Quadratus means square: it is the block-shaped one at the bottom of the lateral rotators.",
+   "know": "Do not confuse it with quadriceps femoris, the large four-part muscle at the front of the thigh.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quadratus_femoris_muscle",
+    "https://en.wikipedia.org/wiki/Quadriceps"
+   ]
+  },
+  "obturator externus": {
+   "about": "Obturator externus is a flat, triangular muscle on the outer surface of the front of the pelvis, over the membrane that closes the obturator foramen. Its tendon passes behind the neck of the femur to a small pit near the greater trochanter. It turns the thigh outwards and works as a short postural muscle that steadies the hip joint.",
+   "remember": "It is supplied by the obturator nerve, like the adductors, while obturator internus has its own nerve.",
+   "know": "Books place it in different groups: sometimes with the inner thigh muscles, sometimes with the deep muscles of the buttock.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Obturator_externus_muscle",
+    "https://en.wikipedia.org/wiki/Obturator_internus_muscle"
+   ]
+  },
+  "psoas major": {
+   "about": "Psoas major is a long, spindle-shaped muscle beside the lumbar spine, deep in the back of the abdomen. It runs down over the front of the pelvis, joins iliacus and ends on the lesser trochanter of the femur. It lifts the thigh when you step or climb, and helps to raise the trunk when you sit up from lying down. The nerves of the lumbar plexus lie within it.",
+   "remember": "It links the spine directly with the femur; iliacus, its partner, starts on the pelvis.",
+   "know": "Many people, but not all, also have a small extra muscle beside it, psoas minor.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Psoas_major_muscle",
+    "https://en.wikipedia.org/wiki/Iliopsoas",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5991928/"
+   ]
+  },
+  "iliacus": {
+   "about": "Iliacus is a flat, triangular muscle that fills the iliac fossa, the smooth hollow on the inside of the hip bone. It narrows as it runs down, joins psoas major at about the level of the groin and ends with it on the femur. The two are often named together as iliopsoas, the strongest flexor of the hip. They are important for standing, walking and running.",
+   "remember": "Iliacus is named after the ilium, the large upper part of the hip bone, where it starts.",
+   "know": "Unlike psoas major, iliacus acts only on the hip and not on the spine.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iliacus_muscle",
+    "https://en.wikipedia.org/wiki/Iliopsoas",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+   ]
+  },
+  "sartorius": {
+   "about": "Sartorius is the longest muscle in the body, a slim band that crosses the front of the thigh from the outer hip to the inner side of the knee. It passes over two joints, so it helps to bend both the hip and the knee and to turn the thigh outwards. All these actions are fairly weak, and sartorius mostly assists stronger muscles.",
+   "remember": "Sitting cross-legged combines all its actions, and its old French name, couturier, means tailor.",
+   "know": "Its upper part forms the outer border of the femoral triangle, where the femoral artery, vein and nerve lie.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sartorius_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "rectus femoris": {
+   "about": "Rectus femoris runs straight down the middle of the front of the thigh and covers most of the other parts of quadriceps. It is the only one of the four that starts on the pelvis, so it crosses the hip as well as the knee. It lifts the thigh and straightens the knee, a combination you use when walking, running or kicking.",
+   "remember": "Rectus means straight: it takes a straight course down the thigh.",
+   "know": "When the knee is already straight, the muscle is shortened and bends the hip less strongly.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rectus_femoris_muscle",
+    "https://en.wikipedia.org/wiki/Quadriceps",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "vastus lateralis": {
+   "about": "Vastus lateralis is the largest and most powerful part of quadriceps and forms the outer side of the thigh. It starts high on the femur and along the ridge at its back, then wraps forwards to the outer border of the kneecap. Like the other vasti, it straightens the knee, for example when you rise from a chair or climb stairs.",
+   "remember": "Lateralis lies on the outer side, medialis on the inner side and intermedius between them.",
+   "know": "It is a common site for injections into muscle, especially in infants.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vastus_lateralis_muscle",
+    "https://en.wikipedia.org/wiki/Quadriceps",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "vastus intermedius": {
+   "about": "Vastus intermedius lies against the front and outer side of the femur, hidden beneath rectus femoris. It forms the deep layer of the quadriceps tendon, which attaches to the kneecap. It starts on the femur and does not reach the hip joint, so its single action is to straighten the knee.",
+   "remember": "You will not see it until rectus femoris is lifted away: intermedius is the deep middle one.",
+   "know": "Its edge with vastus medialis is hard to separate, because the two muscles often blend.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vastus_intermedius_muscle",
+    "https://en.wikipedia.org/wiki/Quadriceps"
+   ]
+  },
+  "vastus medialis": {
+   "about": "On the inner side of the thigh, vastus medialis runs down to the inner border of the kneecap and joins the shared quadriceps tendon. It starts along almost the whole length of the femur. With the rest of quadriceps it straightens the knee, and it helps to keep the kneecap in its groove as it glides.",
+   "remember": "Teardrop muscle is another name for it; medialis tells you that it lies on the inner side.",
+   "know": "Its lowest fibres run more obliquely and are often called vastus medialis obliquus, although it is debated whether they are a separate part.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vastus_medialis",
+    "https://en.wikipedia.org/wiki/Quadriceps",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+   ]
+  },
+  "pectineus": {
+   "about": "Pectineus is a flat, four-sided muscle at the top of the inner thigh, running from the pubis to the back of the upper femur. It lies beside adductor longus and forms part of the floor of the femoral triangle, just behind the femoral vessels. It bends the hip and draws the thigh inwards, as when you cross your legs.",
+   "remember": "Pecten is Latin for comb; pectineus is the highest and most forward of the inner thigh muscles.",
+   "know": "It sits between two groups: its place is with the adductors, but its main nerve is usually the femoral nerve.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pectineus_muscle",
+    "https://en.wikipedia.org/wiki/Adductor_longus_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "adductor longus": {
+   "about": "Adductor longus is the most forward of the three adductor muscles that carry that name. It fans out from the pubis to the middle of the ridge on the back of the femur, lying in front of adductor brevis and magnus. It pulls the thigh towards the midline and helps to bend the hip. Its inner edge lies next to gracilis.",
+   "remember": "It forms the inner border of the femoral triangle; sartorius forms the outer border.",
+   "know": "It is one of the muscles that can be strained in sports-related groin injuries.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Adductor_longus_muscle",
+    "https://en.wikipedia.org/wiki/Sartorius_muscle"
+   ]
+  },
+  "adductor brevis": {
+   "about": "Behind pectineus and adductor longus lies adductor brevis, a short, triangular muscle that widens from the pubis to the upper femur. Adductor magnus lies behind it. It draws the thigh inwards and gives some help in bending the hip. The adductors also balance the body from side to side when you stand on an unsteady surface.",
+   "remember": "Think of a sandwich: brevis lies between longus in front and magnus behind.",
+   "know": "The two branches of the obturator nerve pass on either side of it, one in front and one behind.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Adductor_brevis_muscle"
+   ]
+  },
+  "adductor magnus": {
+   "about": "Adductor magnus is a large triangular muscle that forms a deep wall between the inner and back parts of the thigh. Its adductor part spreads out along the back of the femur and pulls the thigh inwards. Its hamstring part runs almost straight down from the ischial tuberosity, the bone you sit on, to a small bump above the inner knee, and helps to straighten the hip.",
+   "remember": "Two parts, two nerves: obturator nerve for the adductor part, sciatic nerve for the hamstring part.",
+   "know": "Because of its origin, nerve and action, the hamstring part is often counted with the hamstrings.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Adductor_magnus_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+   ]
+  },
+  "gracilis": {
+   "about": "Gracilis is a long, thin strap on the innermost side of the thigh, just under the skin. It is broad at the pubis and narrow at the knee, where its tendon curves forwards to the inner surface of the tibia. It pulls the thigh inwards and helps to bend the knee. It is the only muscle of the inner thigh group that crosses the knee.",
+   "remember": "Gracilis is Latin for slender, a good description of this strap-like muscle.",
+   "know": "Surgeons often use it as a graft, because it can be moved together with its blood supply.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gracilis_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+    "https://www.ncbi.nlm.nih.gov/books/NBK538229/"
+   ]
+  },
+  "long head of biceps femoris": {
+   "about": "The long head of biceps femoris runs down the back of the thigh from the ischial tuberosity to the outer side of the knee. It shares its starting tendon with semitendinosus. Because it crosses two joints, it can both straighten the hip and bend the knee. When the knee is bent, it also turns the lower leg outwards.",
+   "remember": "Biceps is the hamstring on the outer side; feel its tendon behind the outer edge of a bent knee.",
+   "know": "In walking, the hamstrings are most important for slowing the lower leg as the knee straightens.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Biceps_femoris_muscle",
+    "https://en.wikipedia.org/wiki/Hamstring"
+   ]
+  },
+  "short head of biceps femoris": {
+   "about": "The short head of biceps femoris lies deep to the long head and starts on the back of the femur, not on the pelvis. It joins the long head in a tendon that goes to the head of the fibula. As it crosses only the knee, it bends the knee and turns the bent lower leg outwards, but it does not move the hip.",
+   "remember": "Short head, one joint: it is the only part of the hamstring group that does not cross the hip.",
+   "know": "It has a different nerve from the long head, so some anatomists do not count it as a true hamstring.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Biceps_femoris_muscle",
+    "https://en.wikipedia.org/wiki/Hamstring"
+   ]
+  },
+  "semitendinosus": {
+   "about": "Semitendinosus lies on the inner side of the back of the thigh, on top of semimembranosus. Its muscle belly ends a little below mid-thigh and continues as a long, cord-like tendon to the inner surface of the tibia. It straightens the hip, bends the knee and turns the bent lower leg inwards. It also helps to control the trunk when you lean forwards.",
+   "remember": "Its name refers to its long tendon: about half of the muscle looks like a cord.",
+   "know": "Its tendon meets those of sartorius and gracilis at the pes anserinus, named for its likeness to a goose's foot.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Semitendinosus_muscle",
+    "https://en.wikipedia.org/wiki/Hamstring"
+   ]
+  },
+  "semimembranosus": {
+   "about": "Semimembranosus is the innermost of the three hamstrings and lies deep to semitendinosus. It is wide and flat, and starts with a broad, sheet-like tendon. It ends mainly on the back of the inner side of the tibia, with extra fibres that strengthen the back of the knee joint. It straightens the hip, bends the knee and turns the bent lower leg inwards.",
+   "remember": "Semitendinosus has a cord-like tendon and lies on top; semimembranosus has a sheet-like tendon and lies beneath.",
+   "know": "One of its extra bands forms part of the oblique popliteal ligament behind the knee.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Semimembranosus_muscle",
+    "https://en.wikipedia.org/wiki/Hamstring"
+   ]
+  },
+  "tibialis anterior": {
+   "about": "Tibialis anterior is the thick muscle just to the outer side of the shin. Its tendon crosses the front of the ankle to the inner edge of the foot. It pulls the foot up, turns the sole inwards and helps to support the inner arch. In walking, it lifts the foot clear of the ground as the leg swings forwards and steadies the ankle as the foot lands.",
+   "remember": "Of the muscles at the front of the leg, it lies closest to the shin bone.",
+   "know": "Pull your foot up and its tendon stands out at the inner front of the ankle.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle",
+    "https://en.wikipedia.org/wiki/Arches_of_the_foot",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "extensor hallucis longus": {
+   "about": "A thin muscle between tibialis anterior and extensor digitorum longus, extensor hallucis longus is partly hidden by its neighbours. Its tendon runs along the inner side of the top of the foot to the last bone of the big toe. It lifts the big toe and helps to pull the whole foot up at the ankle.",
+   "remember": "Hallucis means of the big toe; its counterpart in the hand is pollicis, of the thumb.",
+   "know": "The main artery and nerve of the front of the leg run between this muscle and tibialis anterior.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Extensor_hallucis_longus_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Flexor_pollicis_longus_muscle"
+   ]
+  },
+  "extensor digitorum longus": {
+   "about": "Extensor digitorum longus lies along the outer part of the front of the leg. At the ankle its tendon passes under a strong band, then divides into four slips that run across the top of the foot to the four smaller toes. It straightens these toes and helps to raise the front of the foot at the ankle.",
+   "remember": "It serves toes two to five; the big toe has its own long extensor.",
+   "know": "Its tendons end in the toes much like those of extensor digitorum end in the fingers.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle",
+    "https://en.wikipedia.org/wiki/Extensor_digitorum_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "fibularis tertius": {
+   "about": "Fibularis tertius is a small muscle low on the front of the leg, next to extensor digitorum longus and sometimes fused with it. Its tendon ends on the base of the fifth metatarsal, not on a toe. It helps to pull the foot up and to turn the sole outwards, although its force is modest.",
+   "remember": "It has a fibularis name but lives in the front compartment, with the front compartment's nerve.",
+   "know": "Not everyone has it, and it is rarely found in other primates, so it has been linked with walking upright.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fibularis_tertius",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "fibularis longus": {
+   "about": "Fibularis longus runs down the outer side of the leg and covers fibularis brevis. Its long tendon curves behind the lateral malleolus, the outer ankle bump, then under the cuboid, and crosses the sole to the base of the first metatarsal. It turns the sole outwards and helps to point the foot down. Its tendon also works like a sling that supports the arches.",
+   "remember": "Longus crosses under the foot to the big toe side; brevis stops at the little toe side.",
+   "know": "Older books call it peroneus longus, from the Greek word for a brooch pin.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fibularis_longus",
+    "https://en.wikipedia.org/wiki/Fibularis_tertius",
+    "https://en.wikipedia.org/wiki/Arches_of_the_foot",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "fibularis brevis": {
+   "about": "Shorter and deeper than fibularis longus, this muscle lies against the lower outer side of the fibula. Its tendon passes behind the outer ankle bump and ends on the bony point at the base of the fifth metatarsal. It pulls the foot outwards and helps to point it down. With its partner, it steadies the leg on the foot, especially when you stand on one leg.",
+   "remember": "Follow the tendon to the bump halfway along the outer edge of the foot: that is where brevis ends.",
+   "know": "When the ankle is twisted inwards, the pull of this tendon can break off a piece of that bump.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fibularis_brevis",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "medial head of gastrocnemius": {
+   "about": "Gastrocnemius is the muscle that gives the calf its rounded shape, and its medial head forms the inner half. It starts on the back of the femur just above the inner side of the knee. The two heads join in the calcaneal tendon, also called the Achilles tendon, on the heel. The muscle lifts the heel and helps to bend the knee, and is most active in fast movements such as running and jumping.",
+   "remember": "The Greek name means belly of the leg, after the bulge of the calf.",
+   "know": "The two heads form the lower borders of the popliteal fossa, the diamond-shaped hollow behind the knee.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gastrocnemius_muscle",
+    "https://en.wikipedia.org/wiki/Popliteal_fossa",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "lateral head of gastrocnemius": {
+   "about": "The lateral head of gastrocnemius forms the outer half of the upper calf. It starts on the outer side of the lower femur, next to the small plantaris muscle, and joins the medial head on the way to the heel. As it crosses both knee and ankle, it bends the knee and points the foot down, giving push when you run or jump.",
+   "remember": "Gastrocnemius crosses the knee and soleus does not: that is the key difference between the two calf muscles.",
+   "know": "In some people, a small sesamoid bone called the fabella lies within this head, behind the knee.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gastrocnemius_muscle",
+    "https://en.wikipedia.org/wiki/Plantaris_muscle",
+    "https://en.wikipedia.org/wiki/Soleus_muscle"
+   ]
+  },
+  "soleus": {
+   "about": "Soleus is a wide, flat, powerful muscle beneath gastrocnemius. It starts below the knee, on the tibia and fibula, and joins the same tendon to the heel. It points the foot down, but its main everyday task is posture: it is active while you stand and stops the body from tipping forwards at the ankle. It has many slow fibres that resist fatigue.",
+   "remember": "Solea is Latin for sandal, a reminder of the flat shape of this muscle.",
+   "know": "Some anatomists count soleus and the two heads of gastrocnemius as one muscle, triceps surae.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Soleus_muscle",
+    "https://en.wikipedia.org/wiki/Gastrocnemius_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "plantaris": {
+   "about": "Plantaris has a small belly behind the knee and a very long, thin tendon that runs down between gastrocnemius and soleus. It usually ends at the heel beside or with the calcaneal tendon. It helps gastrocnemius to bend the knee and point the foot down, but its force is tiny. It may also give the nervous system information about position.",
+   "remember": "Short belly, very long tendon: its tendon is described as the longest in the body.",
+   "know": "The muscle is absent in roughly one person in ten.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Plantaris_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "popliteus": {
+   "about": "Popliteus is a small, flat muscle deep at the back of the knee. It runs from the outer side of the femur down and inwards to the back of the tibia. When you stand with the knee straight, the joint is locked by a slight twist. Popliteus undoes this twist by turning the femur outwards on the tibia, so that the knee can start to bend.",
+   "remember": "It is often called the key of the knee, because it unlocks the straight joint.",
+   "know": "Of the muscles at the back of the leg, it is the only one that acts just on the knee and not on the ankle.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Popliteus_muscle"
+   ]
+  },
+  "flexor hallucis longus": {
+   "about": "Flexor hallucis longus lies deep in the calf on the outer side, against the fibula. Its tendon runs behind the ankle, under a small shelf of the heel bone, and along the sole to the last bone of the big toe. It bends the big toe and presses it against the ground as you push off in walking. It also supports the inner arch.",
+   "remember": "It starts on the fibula side but ends in the big toe, so its tendon has to cross to the inner side.",
+   "know": "In the sole its tendon crosses that of flexor digitorum longus, and a slip of tendon connects the two.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexor_hallucis_longus_muscle",
+    "https://en.wikipedia.org/wiki/Arches_of_the_foot",
+    "https://en.wikipedia.org/wiki/Calcaneus"
+   ]
+  },
+  "flexor digitorum longus": {
+   "about": "On the inner side of the deep calf, flexor digitorum longus lies against the tibia. Its tendon passes behind the medial malleolus, the inner ankle bump, and divides in the sole into four tendons for the smaller toes. It curls these toes and helps to point the foot down. This grip of the toes helps you to balance on uneven ground.",
+   "remember": "The long flexor of the small toes starts on the tibia, that of the big toe on the fibula, so they cross in the sole.",
+   "know": "Each of its tendons passes through a split in the short flexor's tendon, just as the deep finger flexor does in the hand.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle",
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle",
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle"
+   ]
+  },
+  "tibialis posterior": {
+   "about": "Tibialis posterior is the most central muscle of the leg, lying deep in the calf between the tibia and fibula. Its tendon passes behind the inner ankle bump and spreads out under the foot, with its main attachment on the navicular. It turns the sole inwards and helps to point the foot down. It is also one of the most important supports of the inner arch.",
+   "remember": "Both tibialis muscles turn the sole inwards; the anterior one pulls the foot up, the posterior one points it down.",
+   "know": "If its tendon stops working properly, the inner arch can drop, which is one cause of flat foot in adults.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle",
+    "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle",
+    "https://en.wikipedia.org/wiki/Arches_of_the_foot"
+   ]
+  },
+  "extensor hallucis brevis": {
+   "about": "Extensor hallucis brevis is a small muscle on the top of the foot. It starts on the heel bone and runs diagonally forwards to the first bone of the big toe. It lies next to extensor digitorum brevis, and many anatomists see it as the innermost part of that muscle. It helps to lift the big toe at its base.",
+   "remember": "Brevis starts in the foot and ends on the first toe bone; longus starts in the leg and ends on the last.",
+   "know": "Most small muscles of the foot lie in the sole, so this one on top is an exception.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Extensor_hallucis_brevis_muscle",
+    "https://en.wikipedia.org/wiki/Extensor_hallucis_longus_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "abductor hallucis": {
+   "about": "Abductor hallucis lies just under the skin along the inner edge of the foot. It runs from the heel bone to the first bone of the big toe and forms much of the soft contour of that edge. It can move the big toe away from the others and bend it at the base. It also helps to support the inner arch of the foot.",
+   "remember": "Abductor means it moves the big toe away from the second toe, which is the midline of the foot.",
+   "know": "Its tendon joins the inner head of flexor hallucis brevis, near one of the two sesamoid bones of the big toe.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Abductor_hallucis_muscle",
+    "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_foot",
+    "https://en.wikipedia.org/wiki/Arches_of_the_foot"
+   ]
+  },
+  "flexor digitorum brevis": {
+   "about": "In the middle of the sole, flexor digitorum brevis lies directly above the plantar aponeurosis, the tough sheet that runs from heel to toes. It divides into four tendons for the smaller toes. Each tendon splits to let the long flexor tendon pass and ends on the middle bone of the toe. It bends these toes at their middle joints.",
+   "remember": "It is the foot's version of flexor digitorum superficialis: both split and stop at the middle phalanx.",
+   "know": "The slip to the little toe is missing in some people.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   ]
+  },
+  "abductor digiti minimi of foot": {
+   "about": "This muscle runs along the outer edge of the foot, from the heel bone to the first bone of the little toe. Its tendon glides under the base of the fifth metatarsal on the way. It moves the little toe outwards and helps to bend it at the base. Together with the other short muscles of the little toe, it helps to keep the outer arch in shape.",
+   "remember": "It mirrors abductor hallucis: one borders the sole on the little toe side, the other on the big toe side.",
+   "know": "It has a namesake in the hand that spreads the little finger.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Abductor_digiti_minimi_muscle_of_foot",
+    "https://en.wikipedia.org/wiki/Abductor_hallucis_muscle",
+    "https://en.wikipedia.org/wiki/Arches_of_the_foot"
+   ]
+  },
+  "flexor accessorius": {
+   "about": "Flexor accessorius, also called quadratus plantae, lies in the second layer of the sole. Its two heads come from the heel bone and end on the tendon of flexor digitorum longus, not on a bone of the toes. The long tendon enters the sole at an angle from the inner ankle. By pulling on it from behind, this muscle straightens the line of pull and helps to bend the toes.",
+   "remember": "Accessorius means helper: it assists the long flexor of the toes by pulling on its tendon.",
+   "know": "It is one of the few foot muscles that have no matching muscle in the hand.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quadratus_plantae_muscle",
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle"
+   ]
+  },
+  "first lumbrical of foot": {
+   "about": "The first lumbrical is the innermost of four slim muscles in the second layer of the sole. It starts on the long flexor tendon to the second toe and passes along the big toe side of that toe to the tendon sheet on its upper surface. It bends the second toe at its base while helping to straighten the joints beyond.",
+   "remember": "Lumbricals are counted from the big toe side, so the first one belongs to the second toe.",
+   "know": "It comes from a single tendon and is supplied by the medial plantar nerve, unlike the other three.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+   ]
+  },
+  "second lumbrical of foot": {
+   "about": "Lying between the long flexor tendons to the second and third toes, the second lumbrical starts from both of them. It runs forwards to the big toe side of the third toe and joins the tendon sheet on its upper surface. It bends the third toe at its base and helps to straighten its other joints.",
+   "remember": "Add one to the number: the second lumbrical moves the third toe.",
+   "know": "Like the lumbricals of the hand, it starts on a tendon instead of a bone.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot",
+    "https://en.wikipedia.org/wiki/Lumbricals_of_the_hand"
+   ]
+  },
+  "third lumbrical of foot": {
+   "about": "The third lumbrical fills the angle between the long flexor tendons to the third and fourth toes and takes fibres from both. Its thin tendon passes below the joint at the base of the fourth toe and then up its inner side to the extensor tendon sheet. This path explains its double action: it bends the base of the toe and helps to straighten the rest.",
+   "remember": "A tendon that passes below one joint and above the next ones bends the first and straightens the others.",
+   "know": "The number of lumbricals varies: one can be missing, and the third or fourth can be double.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+   ]
+  },
+  "fourth lumbrical of foot": {
+   "about": "The outermost of the four lumbricals, this slim muscle belongs to the little toe. It starts from the neighbouring long flexor tendons to the fourth and fifth toes and passes to the inner side of the little toe. There it joins the extensor tendon sheet. It bends the little toe at its base and helps to straighten the joints beyond.",
+   "remember": "All four lumbricals reach their toes on the inner side, the side facing the big toe.",
+   "know": "With the second and third lumbricals it shares the lateral plantar nerve.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+   ]
+  },
+  "medial head of flexor hallucis brevis": {
+   "about": "Flexor hallucis brevis is the short flexor of the big toe, and this is its inner head. It starts in the middle of the foot, runs under the first metatarsal and ends on the inner side of the first big toe bone, together with abductor hallucis. A small sesamoid bone lies in its tendon. It bends the big toe at its base and adds force as you push off.",
+   "remember": "Medial head joins abductor hallucis; lateral head joins adductor hallucis.",
+   "know": "The two sesamoid bones under the big toe sit in the tendons of this muscle, one in each.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexor_hallucis_brevis_muscle"
+   ]
+  },
+  "lateral head of flexor hallucis brevis": {
+   "about": "The lateral head is the outer half of the short flexor of the big toe. It lies beside the medial head, with the tendon of flexor hallucis longus running in the groove between them. It ends on the outer side of the first big toe bone with adductor hallucis, and its tendon contains a sesamoid bone. It bends the big toe at its base and helps to support the inner arch.",
+   "remember": "Find the long flexor tendon of the big toe: this head lies on the side towards the second toe.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexor_hallucis_brevis_muscle",
+    "https://en.wikipedia.org/wiki/Flexor_hallucis_longus_muscle"
+   ]
+  },
+  "oblique head of adductor hallucis": {
+   "about": "The oblique head of adductor hallucis is a thick, fleshy muscle deep in the sole. It fills the hollow under the middle metatarsals and slants forwards from their bases to the outer side of the big toe's first bone. It draws the big toe towards the second toe, and both heads share a single attachment on the big toe.",
+   "remember": "Oblique starts at the bases of the metatarsals; transverse starts near their heads.",
+   "know": "It ends together with the lateral head of flexor hallucis brevis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Adductor_hallucis_muscle"
+   ]
+  },
+  "transverse head of adductor hallucis": {
+   "about": "Narrow and flat, the transverse head runs across the front of the sole behind the toes. It starts on the ligaments at the bases of the third to fifth toes, not on bone, and ends with the oblique head on the big toe. It pulls the big toe towards the others and acts like a crosswise tie that helps to support the transverse arch.",
+   "remember": "Transverse means across: its fibres run from side to side under the heads of the metatarsals.",
+   "know": "Together the two heads resemble adductor pollicis in the hand, which also has an oblique and a transverse head.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Adductor_hallucis_muscle",
+    "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle",
+    "https://en.wikipedia.org/wiki/Arches_of_the_foot"
+   ]
+  },
+  "flexor digiti minimi brevis of foot": {
+   "about": "This small muscle lies under the fifth metatarsal, near the outer edge of the sole. It runs forwards from the base of that bone to the first bone of the little toe. It bends the little toe at its base, and works with the other short muscles of the little toe that support the outer arch.",
+   "remember": "It looks like one of the interossei, but it lies along the underside of the fifth metatarsal.",
+   "know": "The little toe has no long flexor of its own; its long tendon is one of the four from flexor digitorum longus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexor_digiti_minimi_brevis_muscle_of_foot",
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle",
+    "https://en.wikipedia.org/wiki/Arches_of_the_foot"
+   ]
+  },
+  "first plantar interosseous of foot": {
+   "about": "The three plantar interossei are the deepest small muscles of the sole, lying against the metatarsals. The first one runs along the inner side of the third metatarsal to the first bone of the third toe. It draws the third toe towards the second and helps to bend it at its base.",
+   "remember": "Plantar interossei start at the third toe, so the first one belongs to toe three.",
+   "know": "In the foot, side movements are measured from the second toe; in the hand, from the middle finger.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Plantar_interossei_muscles",
+    "https://en.wikipedia.org/wiki/Third_metatarsal_bone",
+    "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_foot"
+   ]
+  },
+  "second plantar interosseous of foot": {
+   "about": "Deep in the sole, the second plantar interosseous lies along the inner side of the fourth metatarsal and ends on the first bone of the fourth toe. Each plantar interosseous starts on one bone only, that of the toe it moves. This one draws the fourth toe towards the second and helps to bend it at its base.",
+   "remember": "Plantar interossei have one head and close the toes; dorsal interossei have two heads and spread them.",
+   "know": "Working with the dorsal interossei, they also help to support the arch across the front of the foot.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Plantar_interossei_muscles",
+    "https://en.wikipedia.org/wiki/Fourth_metatarsal_bone",
+    "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_foot",
+    "https://www.ncbi.nlm.nih.gov/books/NBK539705/"
+   ]
+  },
+  "third plantar interosseous of foot": {
+   "about": "The third plantar interosseous is the outermost of the group and belongs to the little toe. It runs along the inner side of the fifth metatarsal to the first bone of that toe. It draws the little toe in towards the others and helps to bend it at its base. Together with the dorsal interossei, it helps to control the toes during vigorous movement.",
+   "remember": "There are only three plantar interossei, for toes three, four and five.",
+   "know": "It opposes abductor digiti minimi, which moves the little toe outwards.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Plantar_interossei_muscles",
+    "https://en.wikipedia.org/wiki/Abductor_digiti_minimi_muscle_of_foot",
+    "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_foot"
+   ]
+  },
+  "hip bone": {
+   "about": "The hip bone is a large, curved bone that forms the side and front of the pelvis. It develops from three bones, the ilium above, the ischium below and behind, and the pubis in front, which fuse in the teenage years. All three meet in the acetabulum, the deep socket for the head of the femur. The hip bone passes the weight of the trunk to the lower limb.",
+   "remember": "When you sit, you rest on the ischium; the ridge you feel at the waist is the ilium.",
+   "know": "At the back, the hip bone joins the sacrum; at the front, the two hip bones meet at the pubic symphysis.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
+    "https://en.wikipedia.org/wiki/Hip_bone"
+   ]
+  },
+  "femur": {
+   "about": "The femur, or thigh bone, is the longest and strongest bone of the body. Its round head sits in the socket of the hip bone, and a narrow neck joins it to the shaft. Two bony projections, the greater and lesser trochanters, give attachment to hip muscles. At the knee, two rounded condyles rest on the tibia, with a smooth groove in front for the kneecap.",
+   "remember": "The greater trochanter is the bump you can feel at the side of the upper thigh.",
+   "know": "The femur makes up about a quarter of a person's height, so its length can help to estimate height from a skeleton.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Femur"
+   ]
+  },
+  "patella": {
+   "about": "The patella, or kneecap, is a rounded, triangular bone in front of the knee. It lies within the tendon of quadriceps, which makes it the largest sesamoid bone of the body. It glides in a groove on the femur, protects the tendon from rubbing and holds it further from the joint. This gives quadriceps better leverage when it straightens the knee.",
+   "remember": "The pointed end faces down: the patellar ligament runs from it to the tibia.",
+   "know": "The patella touches only the femur, never the tibia.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Patella"
+   ]
+  },
+  "tibia": {
+   "about": "The tibia, or shin bone, is the larger of the two bones of the leg and lies on the inner side. Its broad, flat top carries the femur at the knee, and its lower end rests on the talus at the ankle. It bears nearly all the weight that passes through the leg. The bump below the kneecap, the tibial tuberosity, anchors the tendon of quadriceps.",
+   "remember": "The tibia is the thick inner bone, the fibula the thin outer one.",
+   "know": "Its front edge and inner surface lie just under the skin, so you can feel them from knee to ankle.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Tibia"
+   ]
+  },
+  "fibula": {
+   "about": "Slender and almost hidden by muscles, the fibula lies on the outer side of the leg. Its upper end joins the tibia just below the knee and takes no part in the knee joint. Its lower end forms the lateral malleolus, the bump on the outer side of the ankle, which helps to hold the talus in place. It serves mainly for muscle attachment and carries little weight.",
+   "remember": "Only its two ends can be felt easily: the head below the outer knee and the bump at the outer ankle.",
+   "know": "Surgeons often use part of the fibula to rebuild other bones, for example the lower jaw.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Fibula"
+   ]
+  },
+  "talus": {
+   "about": "The talus connects the leg with the foot. Its upper surface fits between the tibia and fibula like a block in a fork and forms the ankle joint. Below, it rests on the calcaneus, and in front its rounded head meets the navicular. The body's weight passes through it before spreading to the heel and the front of the foot.",
+   "remember": "No muscle attaches to the talus: it is held and moved by the bones and ligaments around it.",
+   "know": "Its upper surface is wider in front, so the ankle is more stable with the foot pulled up than when standing on tiptoe.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Talus_bone"
+   ]
+  },
+  "calcaneus": {
+   "about": "The calcaneus, or heel bone, is the largest bone of the foot. It carries the talus on top and meets the cuboid in front, while its back end projects as the heel. The calcaneal tendon attaches there, so the bone works as a lever when you rise onto your toes. It also forms the rear support of the arches of the foot.",
+   "remember": "The name comes from the Latin word for heel.",
+   "know": "A small shelf on its inner side, the sustentaculum tali, helps to support the talus.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Calcaneus",
+    "https://en.wikipedia.org/wiki/Achilles_tendon"
+   ]
+  },
+  "navicular bone of foot": {
+   "about": "The navicular lies on the inner side of the foot, between the talus behind and the three cuneiforms in front. Its back surface is deeply hollowed to receive the head of the talus. As part of the inner arch, it links the rear and front of the foot. On its inner side is a bump called the tuberosity, where tibialis posterior has its main attachment.",
+   "remember": "Navicular means like a small boat, because of the hollow that holds the talus.",
+   "know": "Older books sometimes call the scaphoid the navicular of the hand; both names refer to a boat.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Navicular_bone",
+    "https://en.wikipedia.org/wiki/Arches_of_the_foot"
+   ]
+  },
+  "medial cuneiform bone": {
+   "about": "The medial cuneiform is the largest of the three cuneiform bones and lies on the inner edge of the foot. It has the navicular behind it and the first metatarsal in front, so it is part of the inner arch. Tibialis anterior and fibularis longus both attach to it, one arriving from the front of the leg and the other from under the sole.",
+   "remember": "Match the numbers: first cuneiform behind first metatarsal, on the big toe side.",
+   "know": "It meets four bones: the navicular, the intermediate cuneiform and the first two metatarsals.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Cuneiform_bones",
+    "https://en.wikipedia.org/wiki/Arches_of_the_foot"
+   ]
+  },
+  "intermediate cuneiform bone": {
+   "about": "The intermediate cuneiform sits between the other two cuneiforms, with the navicular behind it and the second metatarsal in front. It is a clear wedge, with its broad side facing up and its thin edge facing the sole. Wedges placed side by side like this form a curve, which helps to create the transverse arch of the foot.",
+   "remember": "Cuneiform means wedge-shaped, and this bone shows it best: wide on top, narrow below.",
+   "know": "It ends short of its neighbours, leaving a recess where the base of the second metatarsal is held firmly.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Cuneiform_bones",
+    "https://en.wikipedia.org/wiki/Second_metatarsal_bone"
+   ]
+  },
+  "lateral cuneiform bone": {
+   "about": "Placed near the centre of the foot, the lateral cuneiform lies between the intermediate cuneiform and the cuboid. The navicular is behind it and the third metatarsal in front. Like its neighbours, it is wider on top than below and helps to form the transverse arch. Part of tibialis posterior ends on its underside, and part of flexor hallucis brevis starts there.",
+   "remember": "Lateral means towards the little toe side: it is the cuneiform next to the cuboid.",
+   "know": "By size it comes between the other two: medial is the largest, intermediate the smallest.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Cuneiform_bones",
+    "https://www.ncbi.nlm.nih.gov/books/NBK557447/"
+   ]
+  },
+  "cuboid bone": {
+   "about": "The cuboid is a roughly cube-shaped bone on the outer side of the foot. The calcaneus lies behind it and the fourth and fifth metatarsals in front, so it is a key part of the outer arch. Its inner side meets the lateral cuneiform. A groove on its underside guides the tendon of fibularis longus on its way across the sole.",
+   "remember": "Cuboid means like a cube; find it on the little toe side, in front of the heel bone.",
+   "know": "The cuboid carries two metatarsals, in the same way as the hamate does in the hand.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Cuboid_bone",
+    "https://en.wikipedia.org/wiki/Arches_of_the_foot",
+    "https://en.wikipedia.org/wiki/Hamate_bone"
+   ]
+  },
+  "first metatarsal bone": {
+   "about": "The first metatarsal lies behind the big toe. It is the shortest of the five but by far the thickest and strongest. Its base meets the medial cuneiform, and its large head meets the first bone of the big toe and forms part of the ball of the foot. Under the head, two small sesamoid bones glide in grooves.",
+   "remember": "Short and stout means first; long and slim means one of the other four.",
+   "know": "Tibialis anterior and fibularis longus both reach its base, one from the inner side and one from below.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/First_metatarsal_bone"
+   ]
+  },
+  "second metatarsal bone": {
+   "about": "The second metatarsal is the longest of the five. Its base reaches further back than its neighbours and is held firmly in a recess between the three cuneiforms. This makes it a stable centre for the front half of the foot, and it is often compared to the keystone of an arch. Its head meets the first bone of the second toe.",
+   "remember": "The second metatarsal is the longest and the most firmly held.",
+   "know": "In many people the second metatarsal is long compared with the first, a normal variation known as Morton's toe.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Second_metatarsal_bone",
+    "https://en.wikipedia.org/wiki/Metatarsal_bones"
+   ]
+  },
+  "third metatarsal bone": {
+   "about": "In the middle of the row lies the third metatarsal, the second longest of the five. Its wedge-shaped base meets the lateral cuneiform and the metatarsals on each side. The slim shaft curves gently, hollow towards the sole and slightly arched on top. Small interosseous muscles, which move the toes sideways, start along both sides of it.",
+   "remember": "Third metatarsal, third cuneiform: they lie in one line with the third toe.",
+   "know": "It is counted as the last metatarsal of the inner arch; the fourth and fifth belong to the outer arch.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Third_metatarsal_bone",
+    "https://en.wikipedia.org/wiki/Metatarsal_bones",
+    "https://en.wikipedia.org/wiki/Arches_of_the_foot"
+   ]
+  },
+  "fourth metatarsal bone": {
+   "about": "The fourth metatarsal lies behind the fourth toe and is a little smaller than the third. Its base meets the cuboid and also touches the lateral cuneiform and the metatarsals beside it. Together with the fifth metatarsal, the cuboid and the calcaneus, it forms the low outer arch of the foot. Its head is part of the ball of the foot.",
+   "remember": "The cuboid carries the last two metatarsals, the fourth and the fifth.",
+   "know": "The fourth metacarpal is its match in the hand: it also shares its main wrist bone, the hamate, with the fifth.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Fourth_metatarsal_bone",
+    "https://en.wikipedia.org/wiki/Arches_of_the_foot",
+    "https://en.wikipedia.org/wiki/Hamate_bone"
+   ]
+  },
+  "fifth metatarsal bone": {
+   "about": "The fifth metatarsal runs along the outer edge of the foot behind the little toe. Its base meets the cuboid and extends outwards into a clear bump, the tuberosity, where fibularis brevis attaches. The bone is part of the low outer arch, and its head forms the outer end of the ball of the foot.",
+   "remember": "Feel the outer edge of your foot: the bump about halfway along is the base of the fifth metatarsal.",
+   "know": "Fractures near its base are common, and their names and healing depend on the exact place of the break.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Fifth_metatarsal_bone",
+    "https://en.wikipedia.org/wiki/Arches_of_the_foot"
+   ]
+  },
+  "proximal phalanx of big toe": {
+   "about": "This is the first of the two bones of the big toe. Its hollowed base meets the head of the first metatarsal, at the ball of the foot. Short muscles attach on both sides of the base and move the big toe towards or away from the second toe. Its other end meets the last bone of the big toe.",
+   "remember": "Hallux is the anatomical name for the big toe, and it has no middle phalanx.",
+   "know": "Like the thumb, the big toe has two phalanges while the other digits have three.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Phalanx_bone",
+    "https://en.wikipedia.org/wiki/Abductor_hallucis_muscle",
+    "https://en.wikipedia.org/wiki/Adductor_hallucis_muscle"
+   ]
+  },
+  "distal phalanx of big toe": {
+   "about": "The distal phalanx is the last bone of the big toe. It has a broad base for the joint with the proximal phalanx, and it widens at the tip to support the nail and the pad of the toe. The long flexor of the big toe attaches below and presses the tip down, while the long extensor attaches above and lifts it.",
+   "remember": "The two long muscles of the big toe end here; the short ones stop at the proximal phalanx.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Phalanx_bone",
+    "https://en.wikipedia.org/wiki/Flexor_hallucis_longus_muscle",
+    "https://en.wikipedia.org/wiki/Extensor_hallucis_longus_muscle",
+    "https://en.wikipedia.org/wiki/Flexor_hallucis_brevis_muscle"
+   ]
+  },
+  "proximal phalanx of second toe": {
+   "about": "The proximal phalanx is the first and longest bone of the second toe. Its hollowed base sits on the rounded head of the second metatarsal, just beyond the ball of the foot. The shaft is narrow from side to side, arched above and hollow below. Two dorsal interosseous muscles attach to its base, one on each side, and keep the toe in line.",
+   "remember": "The second toe is the midline of the foot, so other toes spread away from it or close towards it.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Phalanx_bone",
+    "https://en.wikipedia.org/wiki/Second_metatarsal_bone",
+    "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_foot"
+   ]
+  },
+  "middle phalanx of second toe": {
+   "about": "The middle phalanx of the second toe is a very short bone, broader for its size than the proximal phalanx. It lies between the two joints within the toe. Flexor digitorum brevis attaches to its sides and bends the toe at the first of these joints. On top, part of the long extensor tendon attaches to its base.",
+   "remember": "Middle finger bones are clearly long, but middle toe bones are short and stubby.",
+   "know": "The big toe has no middle phalanx, and in the little toe it is often fused with the distal one.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Phalanx_bone",
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle",
+    "https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle"
+   ]
+  },
+  "distal phalanx of second toe": {
+   "about": "The small bone at the tip of the second toe is its distal phalanx. It is flattened from top to bottom, with a broad base and a slightly widened end that supports the nail and the soft tip. Flexor digitorum longus attaches to its underside and curls the toe, and the outer strips of the long extensor tendon reach its upper side.",
+   "remember": "The long flexor ends on this last bone, the short flexor on the middle one.",
+   "know": "It has the same basic plan as the distal phalanx of a finger, only smaller and flatter.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://en.wikipedia.org/wiki/Phalanx_bone",
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle",
+    "https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle"
+   ]
+  }
+ },
+ "sets": {
+  "hip-muscles": {
+   "intro": "The hip muscles move the thigh and keep the pelvis steady while you stand and walk. Start at the back with the three gluteal muscles, from the largest and most superficial, gluteus maximus, down to gluteus minimus, and add tensor fasciae latae at the side. Next learn the six short lateral rotators from top to bottom: piriformis, gemellus superior, obturator internus, gemellus inferior and quadratus femoris, with obturator externus deeper in front. Finish at the front with psoas major and iliacus, the main hip flexors.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+    "https://en.wikipedia.org/wiki/Piriformis_muscle",
+    "https://en.wikipedia.org/wiki/Quadratus_femoris_muscle",
+    "https://en.wikipedia.org/wiki/Iliopsoas"
+   ]
+  },
+  "thigh-muscles": {
+   "intro": "The thigh is divided into three compartments, and each has a main job and a main nerve. The front group straightens the knee and is supplied by the femoral nerve: the four parts of quadriceps, with sartorius crossing over them. The inner group pulls the thigh inwards and is supplied mostly by the obturator nerve: pectineus, the three adductors and gracilis. Finish with the back group, the hamstrings, which bends the knee, straightens the hip and is supplied by the sciatic nerve.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+    "https://en.wikipedia.org/wiki/Quadriceps",
+    "https://en.wikipedia.org/wiki/Hamstring",
+    "https://en.wikipedia.org/wiki/Adductor_magnus_muscle"
+   ]
+  },
+  "leg-muscles": {
+   "intro": "In anatomy, the leg is the part between knee and ankle, and its muscles lie in three compartments. The front group pulls the foot up: tibialis anterior, the long toe extensors and fibularis tertius. The outer group, fibularis longus and brevis, turns the sole outwards. The back group points the foot down, so learn its superficial layer first, gastrocnemius, soleus and plantaris, and then the deep layer: popliteus, flexor digitorum longus, tibialis posterior and flexor hallucis longus.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+   ]
+  },
+  "foot-muscles": {
+   "intro": "These short muscles begin and end within the foot, move the toes and support the arches. Extensor hallucis brevis lies on the top of the foot, and the others fill the sole in four layers. Learn the layers from the skin inwards: first abductor hallucis, flexor digitorum brevis and abductor digiti minimi, then flexor accessorius and the lumbricals, then the short flexors of the big and little toes with adductor hallucis, and last the interossei. Most have a partner in the hand to compare them with.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+    "https://en.wikipedia.org/wiki/Sole_(foot)"
+   ]
+  },
+  "lower-limb-bones": {
+   "intro": "The bones of the lower limb are built to carry weight, from the hip bone down to the toes. Learn the large ones first: hip bone, femur, patella, tibia and fibula, paying attention to the joints at the hip, knee and ankle. Then follow the weight through the foot, from the talus to the calcaneus behind and to the navicular, cuneiforms and cuboid in front. Metatarsals and toes are numbered from the big toe side, and the big toe has two phalanges while the others have three.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+   ]
+  }
+ }
+}

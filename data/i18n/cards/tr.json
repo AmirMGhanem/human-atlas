@@ -411,7 +411,7 @@
   "insertion": "Femurun pektineal çizgisi, küçük trokanterin hemen altında",
   "nerve": "Femoral sinir (L2, L3); obturator sinirden de dal alabilir",
   "artery": "Medial sirkumfleks femoral ve obturator arterler",
-  "action": "Uyluğa addüksiyon ve fleksiyon yaptırır; iç rotasyona yardım eder"
+  "action": "Uyluğa addüksiyon ve fleksiyon yaptırır"
  },
  "piriformis": {
   "name": "Piriformis kası",
@@ -996,7 +996,7 @@
   "insertion": "Radius ön yüzünün distal dörtte biri",
   "nerve": "Anterior interosseöz sinir, median sinirden (C8, T1)",
   "artery": "Anterior interosseöz arter",
-  "action": "Ön kolun ana pronatörüdür; distal radius ve ulnayı bir arada tutar"
+  "action": "Pronator teres ile birlikte ön kola pronasyon yaptırır; distal radius ve ulnayı bir arada tutar"
  },
  "subscapularis": {
   "name": "Subscapularis kası",

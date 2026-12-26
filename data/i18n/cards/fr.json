@@ -411,7 +411,7 @@
   "insertion": "Ligne pectinée du fémur, juste sous le petit trochanter",
   "nerve": "Nerf fémoral (L2, L3) ; reçoit parfois une branche du nerf obturateur",
   "artery": "Artères circonflexe fémorale médiale et obturatrice",
-  "action": "Adduction et flexion de la cuisse ; participe à la rotation médiale"
+  "action": "Adduction et flexion de la cuisse"
  },
  "piriformis": {
   "name": "Muscle piriforme",
@@ -996,7 +996,7 @@
   "insertion": "Quart distal de la face antérieure du radius",
   "nerve": "Nerf interosseux antérieur, issu du nerf médian (C8, T1)",
   "artery": "Artère interosseuse antérieure",
-  "action": "Principal pronateur de l'avant-bras ; maintient unies les extrémités distales du radius et de l'ulna"
+  "action": "Pronation de l'avant-bras, avec le muscle rond pronateur ; maintient unies les extrémités distales du radius et de l'ulna"
  },
  "subscapularis": {
   "name": "Muscle subscapulaire",

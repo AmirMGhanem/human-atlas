@@ -1,0 +1,594 @@
+{
+ "structures": {
+  "atlas": {
+   "about": "The first neck vertebra is a simple ring that carries the skull. It has no body and no spinous process, only a front arch, a back arch and two thick side parts. On top, two curved hollows receive the rounded condyles of the skull, and nodding takes place at these joints. Below, it rests on the axis and turns with the head, and its transverse processes reach further out than those of the other neck vertebrae.",
+   "remember": "In Greek myth Atlas held up the heavens; this bone holds up the head.",
+   "know": "Nodding yes uses the joint above the atlas, while shaking the head for no uses the joint below it.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://en.wikipedia.org/wiki/Atlas_(anatomy)",
+    "https://en.wikipedia.org/wiki/Atlanto-occipital_joint"
+   ]
+  },
+  "axis": {
+   "about": "The second neck vertebra is easy to recognise by the dens, a peg of bone that points upwards from its body. The dens fits behind the front arch of the atlas, where a strong ligament holds it in place. The atlas and head turn around this peg like a wheel on an axle. Behind, the axis has a sturdy spinous process, which gives several neck muscles a firm hold.",
+   "remember": "Atlas nods yes, axis turns no.",
+   "know": "The atlas has no body of its own, because that part has fused with the axis below it.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://en.wikipedia.org/wiki/Axis_(anatomy)",
+    "https://en.wikipedia.org/wiki/Atlas_(anatomy)",
+    "https://en.wikipedia.org/wiki/Atlanto-axial_joint"
+   ]
+  },
+  "fourth cervical vertebra": {
+   "about": "C4 is a good example of a typical neck vertebra. Its body is small because it carries only the head and part of the neck. Its short spinous process usually splits into two tips, and each transverse process has a hole that lets the vertebral artery climb towards the brain. Its flat joint surfaces face mostly up and down, unlike those of the chest and lower back.",
+   "remember": "A hole in the transverse process means it is a neck vertebra: no other region has one.",
+   "know": "At about this level the common carotid artery divides into its two main branches.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://en.wikipedia.org/wiki/Cervical_vertebrae"
+   ]
+  },
+  "seventh cervical vertebra": {
+   "about": "At the base of the neck, C7 marks the change from neck to chest. Its spinous process is much longer than those of the vertebrae just above and easy to feel under the skin. It has holes in its transverse processes like other neck vertebrae, but the vertebral artery normally passes in front of them and enters the spine one level higher.",
+   "remember": "Its other name, vertebra prominens, means the vertebra that sticks out.",
+   "know": "Bend your head forwards and run a finger down the back of the neck: the prominent bump at its base is usually C7.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://en.wikipedia.org/wiki/Cervical_vertebrae",
+    "https://en.wikipedia.org/wiki/Vertebral_artery",
+    "https://en.wikipedia.org/wiki/Vertebra#Processes"
+   ]
+  },
+  "first thoracic vertebra": {
+   "about": "T1 is the first vertebra to carry a rib. Its body still resembles a neck vertebra, being broad from side to side, but it has the rib facets that mark the thoracic region. One full facet on each side receives the first rib, and a half facet below shares the second. Its thick, long spinous process points almost straight back instead of sloping down.",
+   "remember": "Neck-like body, but with rib facets: that combination means T1.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thoracic_vertebrae",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+   ]
+  },
+  "sixth thoracic vertebra": {
+   "about": "Halfway down the chest, T6 shows the typical thoracic pattern. Its body is roughly heart-shaped, with facets at the sides for the heads of the ribs and more on the transverse processes. The long spinous process slants steeply downwards and overlaps the vertebra below. The plates of its arch overlap too, like tiles on a roof, and help to protect the spinal cord.",
+   "remember": "Heart-shaped body and a long, sloping spine: think of the chest, where the heart is.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://en.wikipedia.org/wiki/Thoracic_vertebrae"
+   ]
+  },
+  "twelfth thoracic vertebra": {
+   "about": "T12 is a bridge between chest and lower back. It carries the last pair of ribs, with one full facet on each side, but its large body and short, blunt spinous process already look lumbar. Its upper joint surfaces are of the thoracic type, while its lower ones face sideways like those of the lumbar vertebrae. This means that the kind of movement changes at this level.",
+   "remember": "Thoracic above, lumbar below: T12 has one set of joints of each kind.",
+   "know": "Its transverse processes have no facets for ribs, so the twelfth rib touches only the body.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thoracic_vertebrae",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://en.wikipedia.org/wiki/Rib_cage"
+   ]
+  },
+  "first lumbar vertebra": {
+   "about": "L1 is the first vertebra below the rib cage. Its kidney-shaped body is wider than it is deep, and its short, broad spinous process points straight back. Lumbar vertebrae have neither rib facets nor holes in the transverse processes, so they are recognised by what is missing as well as by their size. In adults the spinal cord usually ends near this level, and only a bundle of nerve roots continues below.",
+   "remember": "No rib facet and no hole in the transverse process: it must be lumbar.",
+   "know": "The loose bundle of nerve roots below the end of the cord is called the cauda equina, Latin for horse's tail.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lumbar_vertebrae",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://en.wikipedia.org/wiki/Spinal_cord",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+   ]
+  },
+  "third lumbar vertebra": {
+   "about": "In the middle of the lower back sits L3, a typical lumbar vertebra. It has a massive body for bearing weight, strong pedicles and a thick, square spinous process. Its joint surfaces face inwards and outwards instead of up and down, which helps to determine how the lower back can move. Large muscles of the back attach to its processes.",
+   "remember": "Lumbar bodies are kidney-shaped, thoracic bodies are heart-shaped.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lumbar_vertebrae",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+   ]
+  },
+  "fifth lumbar vertebra": {
+   "about": "The last free vertebra passes the weight of the upper body on to the sacrum. Its body is clearly taller in front than behind, giving it a wedge shape that fits the angle between spine and pelvis. Its transverse processes are thick, while its spinous process is smaller than those above. Below it, a disc and a pair of joints connect it to the sacrum.",
+   "remember": "Wedge-shaped body, stout transverse processes, small spine: that is L5.",
+   "know": "The discs just above and just below L5 are the ones that most often herniate.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lumbar_vertebrae",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+   ]
+  },
+  "sacrum": {
+   "about": "Five vertebrae fuse to form this triangular bone, which is wedged between the two hip bones at the back of the pelvis. Its broad upper end carries the last lumbar vertebra, and its narrow lower end meets the coccyx. Rough surfaces at the sides form the sacroiliac joints, which pass the weight of the trunk on to the pelvis and legs. Paired openings at front and back let the sacral nerves leave the spine.",
+   "remember": "The name is short for the Latin os sacrum, meaning sacred bone.",
+   "know": "The five parts only begin to fuse in early adulthood, and ridges on the front still show where they were separate.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://en.wikipedia.org/wiki/Sacrum"
+   ]
+  },
+  "intervertebral disk of fourth lumbar vertebra": {
+   "about": "Between L4 and L5 lies a disc from the lower back, the region where the discs are thickest. Its outer part, the anulus fibrosus, is a tough ring of layered fibres, and its centre, the nucleus pulposus, is a soft, water-rich gel. The gel spreads the load evenly, while the ring holds everything together. As the disc changes shape, the vertebrae can tilt a little in every direction.",
+   "remember": "Anulus means ring and nucleus means kernel: a firm ring around a soft core.",
+   "know": "If the ring weakens, the core can bulge out and press on a nerve. L4/L5 is one of the most common places for this.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://en.wikipedia.org/wiki/Intervertebral_disc",
+    "https://en.wiktionary.org/wiki/nucleus"
+   ]
+  },
+  "manubrium": {
+   "about": "This broad, four-sided plate is the top part of the breastbone. The notch in its upper edge can be felt at the base of the throat, between the inner ends of the collarbones. Both collarbones and the first ribs are joined to it. Its lower edge meets the body of the sternum at a slight bend, the sternal angle, where the second ribs attach.",
+   "remember": "Manubrium is Latin for handle: it is the broad top end of a long, narrow bone.",
+   "know": "The sternal angle is a useful landmark for counting ribs, because the rib beside it is always number two.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "https://en.wikipedia.org/wiki/Sternum"
+   ]
+  },
+  "body of sternum": {
+   "about": "The long, flat middle part of the breastbone lies in front of the heart. Notches along its edges receive the cartilages of the second to seventh ribs, the second right at the top, where the body meets the manubrium. It begins as several separate pieces that join together during growth. The large chest muscles attach to its front surface.",
+   "remember": "From top to bottom: manubrium, body, xiphoid process.",
+   "know": "The body stays rich in red, blood-forming marrow in adults, so it can be used for taking marrow samples.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "https://en.wikipedia.org/wiki/Sternum",
+    "https://en.wikipedia.org/wiki/Bone_marrow"
+   ]
+  },
+  "xiphoid process": {
+   "about": "The small tip at the lower end of the breastbone varies a lot in shape: it may be pointed, forked or have a hole in it. It is made of cartilage in youth and slowly turns to bone, usually from around the age of 40. Parts of the diaphragm and the abdominal wall attach to it. It lies at about the level of the ninth thoracic vertebra.",
+   "remember": "Xiphos is Greek for sword: the xiphoid is the sword-shaped tip.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "https://en.wikipedia.org/wiki/Xiphoid_process",
+    "https://en.wikipedia.org/wiki/Thoracic_diaphragm"
+   ]
+  },
+  "first rib": {
+   "about": "The highest rib is short, broad and the most tightly curved of all. Unlike the others, it lies flat, with one surface facing up and one down. It joins T1 behind and the manubrium in front, forming a ring around the top of the chest. The large vessels to the arm cross its upper surface in shallow grooves, with the anterior scalene muscle attached between them.",
+   "remember": "On the first rib the vein lies in front of the anterior scalene and the artery behind it.",
+   "know": "You cannot easily feel it, because it is hidden behind the collarbone.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rib_cage",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "https://en.wikipedia.org/wiki/Scalene_muscles"
+   ]
+  },
+  "second rib": {
+   "about": "Much longer than the first but curved in a similar way, the second rib is a true rib with its own cartilage to the breastbone. It joins the sternum at the sternal angle, the slight ridge between manubrium and body. Behind, it meets the first and second thoracic vertebrae. The posterior scalene muscle attaches to its outer surface.",
+   "remember": "Find the sternal angle, slide sideways, and you are on rib two.",
+   "know": "As the first rib is hidden, the second is the highest you can feel. Counting ribs starts here.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rib_cage",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "https://en.wikipedia.org/wiki/Thoracic_vertebrae",
+    "https://en.wikipedia.org/wiki/Scalene_muscles"
+   ]
+  },
+  "sixth rib": {
+   "about": "The sixth rib shows all the features of a typical rib. Behind, its head meets the bodies of T5 and T6, and a small bump, the tubercle, meets the transverse process of T6. The shaft then bends sharply at the angle and sweeps round to the front, where a long cartilage connects it to the sternum. A groove along its lower edge shelters a vein, an artery and a nerve.",
+   "remember": "Vein, artery, nerve: that is the order in the groove from top to bottom.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "https://en.wikipedia.org/wiki/Rib_cage",
+    "https://en.wikipedia.org/wiki/Intercostal_space"
+   ]
+  },
+  "seventh rib": {
+   "about": "This is the last of the true ribs, so its cartilage still reaches the breastbone directly. It is usually the longest rib, and its cartilage is the longest too. From here down, the cartilages form the curved lower edge of the rib cage, because the cartilages of ribs eight to ten join on to it one after another. Its broad arc moves up and out when we breathe in.",
+   "remember": "Ribs one to seven are true, eight to twelve are false.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "https://en.wikipedia.org/wiki/Rib",
+    "https://en.wikipedia.org/wiki/Costal_cartilage",
+    "https://en.wikipedia.org/wiki/Rib_cage"
+   ]
+  },
+  "eighth rib": {
+   "about": "With the eighth rib the false ribs begin. It is long and well curved, like the seventh, but its cartilage does not reach the breastbone. Instead, it joins the cartilage of the rib above. This indirect link gives the lower rib cage more freedom to widen sideways during a breath in, a motion often compared to lifting the handle of a bucket.",
+   "remember": "False does not mean faulty: it only means there is no direct connection to the breastbone.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "https://en.wikipedia.org/wiki/Rib_cage",
+    "https://en.wikipedia.org/wiki/Rib"
+   ]
+  },
+  "tenth rib": {
+   "about": "The tenth is the lowest rib that normally still has a link to the front of the rib cage. Its cartilage joins that of the ninth rib. At the back, its head usually meets only one vertebra, T10, whereas ribs two to nine touch two. In some people the front link is missing, and the tenth rib then behaves like a floating rib.",
+   "remember": "Eight, nine and ten hold on to the rib above; eleven and twelve hold on to nothing in front.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "https://en.wikipedia.org/wiki/Rib_cage"
+   ]
+  },
+  "eleventh rib": {
+   "about": "One of the two floating ribs, the eleventh is fixed to the spine but ends freely in the muscles of the side of the abdomen. Its head has a single facet for T11, and it has neither a neck nor a tubercle. It has a slight angle and a shallow groove on its lower edge, which helps to tell it from the twelfth. A small cap of cartilage covers its tip.",
+   "remember": "Eleven still has a slight bend and a faint groove; twelve has neither.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "https://en.wikipedia.org/wiki/Rib_cage"
+   ]
+  },
+  "twelfth rib": {
+   "about": "The last rib is much shorter than the eleventh. It joins only T12 behind and ends freely in the muscles of the abdominal wall. Several muscles use it as an anchor, among them the diaphragm and the quadratus lumborum, which helps to hold it steady as we breathe. Together with the eleventh rib, it partly protects the upper end of the kidney.",
+   "remember": "Floating ribs float only in front: behind, they are firmly joined to the spine.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "https://en.wikipedia.org/wiki/Rib_cage",
+    "https://en.wikipedia.org/wiki/Quadratus_lumborum_muscle",
+    "https://en.wikipedia.org/wiki/Kidney",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "https://www.kenhub.com/en/library/anatomy/quadratus-lumborum-muscle"
+   ]
+  },
+  "first costal cartilage": {
+   "about": "A short, broad bar of hyaline cartilage, the smooth type also found on joint surfaces, connects the first rib to the manubrium. It slopes down slightly towards the breastbone, just below the inner end of the collarbone. Here the cartilage is united directly with the sternum, whereas the cartilages of the other true ribs meet it at small movable joints.",
+   "remember": "Costa is Latin for rib, so costal cartilage simply means rib cartilage.",
+   "know": "Costal cartilages make the chest wall springy, which helps the rib cage to move with each breath.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Costal_cartilage",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "https://en.wikipedia.org/wiki/Sternocostal_joints"
+   ]
+  },
+  "serratus posterior superior": {
+   "about": "Beneath the rhomboids, between the spine and the shoulder blade, lies this thin, flat muscle. Its fibres slope down and outwards to the upper ribs, ending in four finger-like slips. From its position it can raise these ribs, and it is traditionally listed as a helper in deep breathing. However, one review found no good evidence for this and suggested that it mainly senses position.",
+   "remember": "Serratus means saw-toothed, after the separate slips that look like teeth.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Serratus_posterior_superior_muscle",
+    "https://en.wikipedia.org/wiki/Serratus_posterior_inferior_muscle",
+    "https://en.wiktionary.org/wiki/serratus",
+    "https://www.kenhub.com/en/library/anatomy/serratus-posterior-muscles",
+    "https://doi.org/10.1002/ca.1039"
+   ]
+  },
+  "serratus posterior inferior": {
+   "about": "This broad, thin muscle lies where the chest meets the lower back, under the latissimus dorsi. Its fibres climb outwards from the spine to the lowest four ribs, the reverse of the slope of its upper partner. It can draw these ribs down and back, so it has long been described as a helper in breathing out with force. Measurements of muscle activity have not confirmed this, and it may mainly serve to sense position.",
+   "remember": "Superior slopes down to the ribs, inferior slopes up to the ribs.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Serratus_posterior_inferior_muscle",
+    "https://en.wikipedia.org/wiki/Serratus_posterior_superior_muscle",
+    "https://www.kenhub.com/en/library/anatomy/serratus-posterior-muscles",
+    "https://doi.org/10.1002/ca.1039"
+   ]
+  },
+  "splenius capitis": {
+   "about": "Broad and strap-like, this muscle wraps around the back of the neck, running from the midline up and out to the area behind the ear. It lies under the trapezius and the upper end of the sternocleidomastoid. When one side works, the face turns to that side, as in shaking the head. When both sides work, the head tips back.",
+   "remember": "Splenion is Greek for bandage, and this muscle covers the deeper neck muscles like one.",
+   "know": "It turns the face to its own side, whereas the sternocleidomastoid turns it to the opposite side.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Splenius_capitis_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+   ]
+  },
+  "splenius cervicis": {
+   "about": "Just below and beside the splenius capitis runs its narrower partner. It starts lower, in the upper chest region, and curls round to the top three neck vertebrae without reaching the skull. It therefore turns and bends the neck itself, and the head follows. With both sides active, it helps to straighten the neck after looking down and to hold it upright.",
+   "remember": "Capitis goes to the head, cervicis to the neck: the last word of the name gives the destination.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Splenius_cervicis_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+   ]
+  },
+  "iliocostalis lumborum": {
+   "about": "The outermost column of the erector spinae begins here, on a strong shared tendon at the back of the pelvis. Its fibres climb to the lower ribs, forming part of the thick ridge of muscle beside the lower spine. It helps to straighten the back, and one side alone bends the trunk sideways.",
+   "remember": "Ilio for the iliac crest and costalis for the ribs: from hip bone to ribs.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iliocostalis",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wikipedia.org/wiki/Erector_spinae_muscles",
+    "https://www.kenhub.com/en/library/anatomy/erector-spinae-muscles"
+   ]
+  },
+  "iliocostalis thoracis": {
+   "about": "This is the middle section of the outer erector column. It picks up on the lower six ribs, just to the inner side of where the lumbar section ends, and continues to the upper six ribs. Working in relay, these slips make a continuous band along the rib angles. It helps to hold the upper back upright and bends it to the side when one half works alone.",
+   "remember": "The iliocostalis works like a relay: lumbar, thoracic and cervical sections hand over at the ribs.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iliocostalis",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wikipedia.org/wiki/Erector_spinae_muscles"
+   ]
+  },
+  "iliocostalis cervicis": {
+   "about": "The top section of the outer erector column rises from the upper ribs to the lower half of the neck. It is much slimmer than the parts below. By pulling on the transverse processes, it helps to straighten the neck and tilts it to the side. It is the highest part of this column, because the iliocostalis has no section that reaches the skull.",
+   "remember": "The outer column stops at the neck: only longissimus and spinalis have a part called capitis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iliocostalis",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wikipedia.org/wiki/Erector_spinae_muscles",
+    "https://teachmeanatomy.info/back/muscles/intrinsic/"
+   ]
+  },
+  "longissimus thoracis": {
+   "about": "The largest part of the erector spinae lies between the iliocostalis and the spinalis. From the shared tendon over the sacrum it runs up the whole chest region, sending slips to both vertebrae and ribs. It is one of the main muscles that keep the trunk upright and straighten the back. You can see it as part of the long ridge on each side of the lower spine.",
+   "remember": "Longissimus is Latin for longest, and this is the longest column of the erector spinae.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Longissimus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wikipedia.org/wiki/Erector_spinae_muscles",
+    "https://teachmeanatomy.info/back/muscles/intrinsic/"
+   ]
+  },
+  "longissimus cervicis": {
+   "about": "Continuing the middle column upwards, this slender muscle joins the upper chest vertebrae to the neck vertebrae, from transverse process to transverse process. It lies to the inner side of the upper end of the longissimus thoracis. It helps to hold the neck upright and extends it when both sides work together. One side alone tilts the neck to the same side.",
+   "remember": "Longissimus runs mainly between transverse processes, while spinalis runs between spinous processes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Longissimus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wikipedia.org/wiki/Spinalis",
+    "https://teachmeanatomy.info/back/muscles/intrinsic/"
+   ]
+  },
+  "longissimus capitis": {
+   "about": "The top of the middle column ends on the skull, at the bony bump behind the ear, hidden under the splenius capitis and the sternocleidomastoid. It lies to the outer side of the semispinalis capitis. Both sides together tip the head back. One side alone tilts the head and turns the face towards that side, supporting the splenius capitis.",
+   "remember": "Three muscles meet at the mastoid process, from surface to depth: sternocleidomastoid, splenius capitis, longissimus capitis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Longissimus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wikipedia.org/wiki/Splenius_capitis_muscle",
+    "https://teachmeanatomy.info/back/muscles/intrinsic/"
+   ]
+  },
+  "spinalis thoracis": {
+   "about": "The innermost column of the erector spinae hugs the spinous processes. It bridges several vertebrae, from the upper lumbar region to the upper chest, and blends with the longissimus beside it and the semispinalis beneath it. When it shortens, it draws the spinous processes closer together and so helps to straighten the upper back.",
+   "remember": "Spinalis goes from spine to spine: it links spinous processes.",
+   "know": "From outside to inside, the three columns are iliocostalis, longissimus and spinalis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spinalis",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wikipedia.org/wiki/Erector_spinae_muscles",
+    "https://teachmeanatomy.info/back/muscles/intrinsic/"
+   ]
+  },
+  "semispinalis thoracis": {
+   "about": "Under the erector spinae, thin bundles of muscle with long tendons slant upwards and inwards from transverse processes to spinous processes. Each bundle crosses several vertebrae. This slanting pull extends the upper spine and turns it to the opposite side. It is the lowest of the three semispinalis muscles, and the group does not continue into the lower back.",
+   "remember": "Transversospinal muscles run up and in, from transverse to spinous processes, so they turn the trunk to the opposite side.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Semispinalis_muscles",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+   ]
+  },
+  "semispinalis cervicis": {
+   "about": "Thicker than its thoracic neighbour, this muscle climbs from the upper chest vertebrae to the spinous processes in the neck. Its largest bundle goes to the axis. It is covered by the semispinalis capitis. Both sides together straighten the neck, for example when we look up from a book, and one side alone turns it to the opposite side.",
+   "remember": "Look for the big bundle to the axis, the second neck vertebra.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Semispinalis_muscles",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wikipedia.org/wiki/Transversospinales"
+   ]
+  },
+  "semispinalis capitis": {
+   "about": "The two thick cords on either side of the midline at the back of the neck are largely formed by this muscle. It runs almost straight up to the back of the skull, beneath the trapezius and splenius. It is the largest of the three semispinalis muscles. Both sides together tip the head back, supported by the splenius capitis and the small muscles under the skull.",
+   "remember": "Splenius fibres run up and out, semispinalis capitis fibres run nearly straight up.",
+   "know": "The greater occipital nerve, which supplies the skin at the back of the scalp, passes through this muscle.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Semispinalis_muscles",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wikipedia.org/wiki/Greater_occipital_nerve",
+    "https://www.kenhub.com/en/library/anatomy/semispinalis-capitis-muscle"
+   ]
+  },
+  "lumbar rotator": {
+   "about": "Among the deepest muscles of the back are these tiny slips, hidden under the multifidus. Each one joins a transverse process to the vertebra one or two levels above. They are best developed in the chest region and are less distinct, and often missing, in the lower back. They are too small to move the trunk with much force, but they contain many position sensors and probably help to monitor and steady each joint.",
+   "remember": "Short rotators climb one level, long rotators climb two.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rotatores_muscles",
+    "https://en.wikipedia.org/wiki/Transversospinales",
+    "https://www.kenhub.com/en/library/anatomy/rotatores-muscles"
+   ]
+  },
+  "interspinalis thoracis": {
+   "about": "Pairs of short muscles sit between neighbouring spinous processes, one on each side of the ligament that joins them. In the chest region they are found only at the upper and lower ends and are often missing in between. Where they are present, they help to extend the spine a little and keep neighbouring vertebrae in line. They are most distinct in the neck.",
+   "remember": "Inter means between and spinalis refers to the spinous processes: the name is the location.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Interspinales_muscles",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://www.kenhub.com/en/library/anatomy/interspinales-muscles"
+   ]
+  },
+  "rectus capitis posterior major": {
+   "about": "Under the skull, this small muscle fans out from the spinous process of the axis to the back of the head. It crosses two joints, so it can both tip the head back and turn the face to its own side. With two oblique muscles, it frames the suboccipital triangle, a small space in which the vertebral artery and the first spinal nerve lie.",
+   "remember": "Major starts at the axis, minor starts at the atlas.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rectus_capitis_posterior_major_muscle",
+    "https://en.wikipedia.org/wiki/Suboccipital_triangle",
+    "https://en.wikipedia.org/wiki/Suboccipital_muscles",
+    "https://teachmeanatomy.info/neck/muscles/suboccipital/"
+   ]
+  },
+  "rectus capitis posterior minor": {
+   "about": "The innermost of the four suboccipital muscles runs from the back of the atlas straight up to the skull, close to the midline. It only assists weakly in tipping the head back. It also has fibrous links with the covering of the spinal cord, which seem to keep that covering from shifting towards the cord. Like its neighbours, it serves posture more than large movements.",
+   "remember": "It is not part of the suboccipital triangle: only the major and the two obliques form its sides.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rectus_capitis_posterior_minor_muscle",
+    "https://en.wikipedia.org/wiki/Suboccipital_triangle",
+    "https://www.kenhub.com/en/library/anatomy/suboccipital-muscles",
+    "https://teachmeanatomy.info/neck/muscles/suboccipital/"
+   ]
+  },
+  "obliquus capitis superior": {
+   "about": "From the tip of the transverse process of the atlas, this muscle slants up and back to the skull, growing wider on the way. It forms the upper outer side of the suboccipital triangle. Acting on the joint between atlas and skull, it tips the head back and bends it slightly to the same side. Like its neighbours, it works mainly to hold the head in position.",
+   "remember": "Superior reaches the skull, inferior stops at the atlas.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Obliquus_capitis_superior_muscle",
+    "https://en.wikipedia.org/wiki/Suboccipital_triangle",
+    "https://www.kenhub.com/en/library/anatomy/suboccipital-muscles",
+    "https://teachmeanatomy.info/neck/muscles/suboccipital/"
+   ]
+  },
+  "obliquus capitis inferior": {
+   "about": "This is the only one of the four suboccipital muscles that does not touch the skull. It runs sideways from the spinous process of the axis to the transverse process of the atlas. When it shortens, it pulls the atlas round the dens, and the head turns with it to the same side. It forms the lower outer side of the suboccipital triangle.",
+   "remember": "Its name says capitis, head, but it moves the head by turning the atlas.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Obliquus_capitis_inferior_muscle",
+    "https://en.wikipedia.org/wiki/Suboccipital_triangle",
+    "https://en.wikipedia.org/wiki/Axis_(anatomy)",
+    "https://teachmeanatomy.info/neck/muscles/suboccipital/"
+   ]
+  },
+  "diaphragm": {
+   "about": "This dome of muscle separates the chest from the abdomen. Its fibres run from the edge of the lower rib cage and the lumbar spine up to a flat tendon in the middle. When they contract, the dome flattens, the chest becomes taller and air flows in; when they relax, it rises again. Openings let the aorta, the oesophagus and the inferior vena cava pass through.",
+   "remember": "The name comes from the Greek word for partition.",
+   "know": "Its right side usually sits a little higher than the left, because the large liver lies beneath it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thoracic_diaphragm",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+   ]
+  },
+  "external intercostal muscle": {
+   "about": "Eleven of these thin muscles lie on each side, one in every space between two ribs, forming the outer layer. Seen from the front, their fibres run down and towards the midline. When they contract, they lift the ribs up and out, so the chest gets wider and deeper as we breathe in. Near the breastbone the muscle gives way to a thin membrane.",
+   "remember": "Fibres run like fingers sliding into front trouser pockets, the same direction as the external oblique.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/External_intercostal_muscles",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+   ]
+  },
+  "internal intercostal muscle": {
+   "about": "The middle layer of the chest wall lies just beneath the external intercostals, and its fibres run at right angles to them. Most of this muscle pulls the ribs down and together. It is needed for forceful breathing out, as in coughing or during exercise, but not for quiet breathing. The part between the rib cartilages near the breastbone is different: it helps to raise the ribs.",
+   "remember": "External for breathing in, internal mainly for breathing out with force.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Internal_intercostal_muscles",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+   ]
+  },
+  "innermost intercostal muscle": {
+   "about": "The deepest of the three layers is thin and incomplete, best developed along the side of the chest wall. Its fibres run in the same direction as those of the internal intercostals, and it is thought to work with them. What makes it useful to know is its position. The intercostal vein, artery and nerve run between this layer and the internal intercostal.",
+   "remember": "Vessels and nerve lie between the middle and the innermost layer.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Innermost_intercostal_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "https://teachmeanatomy.info/thorax/muscles/thoracic-cage/"
+   ]
+  },
+  "transversus thoracis": {
+   "about": "On the inside of the front chest wall, thin slips of muscle fan out from the lower breastbone to the cartilages of the ribs above. They pull the cartilages down and so help slightly when we breathe out with force, for example when laughing or coughing. The lowest fibres run straight across and continue into the transversus abdominis below.",
+   "remember": "It is the chest's counterpart to the transversus abdominis: both form the deepest layer.",
+   "know": "Its attachments vary between people, and even between the two sides of the same person.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transversus_thoracis_muscle",
+    "https://teachmeanatomy.info/thorax/muscles/thoracic-cage/"
+   ]
+  },
+  "set of levatores costarum longi": {
+   "about": "Near the spine, in the lower part of the chest, these slender muscles run from the transverse processes down and outwards. Each skips one rib and ends on the second rib below its starting point. They are the longer bundles of the four lowest rib-lifting muscles, which divide in two. They can raise the ribs and help to bend and turn the spine slightly, although their part in breathing is debated.",
+   "remember": "Longi are long: they pass over one rib and reach the second.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Levatores_costarum_muscles",
+    "https://www.kenhub.com/en/library/anatomy/levatores-costarum-muscles"
+   ]
+  },
+  "set of levatores costarum breves": {
+   "about": "Twelve small, triangular muscles on each side connect the spine with the ribs, deep beneath the long back muscles. Each starts from the tip of a transverse process, from C7 to T11, and ends on the rib just below. Their fibres slope in the same direction as the external intercostals next to them. They can lift the ribs from behind, but how much they add to breathing is uncertain.",
+   "remember": "Levatores costarum means lifters of the ribs, and breves means the short ones.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Levatores_costarum_muscles",
+    "https://www.kenhub.com/en/library/anatomy/levatores-costarum-muscles"
+   ]
+  },
+  "external oblique": {
+   "about": "The largest and outermost of the three flat abdominal muscles covers the side of the belly. Its fibres slant down and towards the midline, then change into a broad, flat tendon in front. It bends and twists the trunk, for example when you throw a ball or reach across your body. By pressing on the abdomen, it pushes the diaphragm up and helps with breathing out hard and coughing.",
+   "remember": "Its fibres run like hands placed in front trouser pockets.",
+   "know": "The lower edge of its flat tendon folds in to form the inguinal ligament in the groin.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Abdominal_external_oblique_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+   ]
+  },
+  "puborectalis": {
+   "about": "This innermost part of the levator ani forms a U-shaped sling. It starts at the front of the pelvis, passes around the junction of rectum and anal canal, and returns to the front on the other side. At rest it pulls this junction forwards and creates a bend that helps to keep the bowel closed. When it relaxes, the bend straightens and stool can pass more easily.",
+   "remember": "Pubo for the pubic bone and rectalis for the rectum: a sling from one around the other.",
+   "know": "Unlike the other parts of the levator ani, it does not end on the coccyx but joins its partner behind the bowel.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Levator_ani",
+    "https://teachmeanatomy.info/pelvis/muscles/pelvic-floor/"
+   ]
+  },
+  "pubococcygeus": {
+   "about": "Running from the back of the pubic bone towards the coccyx, this muscle forms the middle portion of the levator ani. The right and left halves lie like a hammock beneath the pelvic organs, leaving a gap in the midline for the urethra and anal canal, and in females also the vagina. Its steady tension supports the organs above. It tightens further when pressure in the abdomen rises, for example during a cough.",
+   "remember": "The name follows the muscle from front to back: pubis to coccyx.",
+   "know": "The pelvic floor is present in everyone. It supports the bladder and bowel, and in females also the uterus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Levator_ani",
+    "https://en.wikipedia.org/wiki/Pelvic_floor",
+    "https://teachmeanatomy.info/pelvis/muscles/pelvic-floor/",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax"
+   ]
+  },
+  "iliococcygeus": {
+   "about": "The outer and rear portion of the levator ani is a thin sheet that slopes from the side wall of the pelvis down to the midline. Much of it starts from a fibrous band and not directly from bone. It forms a broad shelf under the pelvic organs and helps to lift the pelvic floor. In some people it is very thin or partly replaced by fibrous tissue.",
+   "remember": "Three parts from inside to outside: puborectalis, pubococcygeus, iliococcygeus.",
+   "know": "Despite its name, it starts near the ischium and the side wall of the pelvis, not on the broad upper part of the ilium.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Levator_ani",
+    "https://teachmeanatomy.info/pelvis/muscles/pelvic-floor/"
+   ]
+  },
+  "tendinous arch of levator ani": {
+   "about": "This is a firm, curved band of connective tissue on the inner side wall of the pelvis. It is a thickening of the sheet that covers the obturator internus muscle and stretches between the pubic bone in front and the ischial spine behind. Part of the levator ani is fixed to it, so the muscle can span the pelvis even where no bone is within reach.",
+   "remember": "Picture the edge of a hammock: the arch is the line along the wall from which the muscle hangs.",
+   "know": "It is made of connective tissue, not muscle, so it does not contract.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pelvic_floor",
+    "https://en.wikipedia.org/wiki/Levator_ani",
+    "https://en.wikipedia.org/wiki/Obturator_fascia",
+    "https://teachmeanatomy.info/pelvis/muscles/pelvic-floor/"
+   ]
+  },
+  "coccygeus": {
+   "about": "Behind the levator ani, this small triangular muscle completes the pelvic floor. Its narrow end is at the ischial spine, and it widens towards the edge of the lower sacrum and coccyx. It lies on the inner surface of the sacrospinous ligament and is closely joined to it. It helps to support the pelvic organs from behind and can draw the coccyx slightly forwards.",
+   "remember": "It is also called ischiococcygeus: from ischium to coccyx.",
+   "know": "Levator ani and coccygeus together are known as the pelvic diaphragm.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Coccygeus_muscle",
+    "https://en.wikipedia.org/wiki/Pelvic_floor",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "https://en.wikipedia.org/wiki/Sacrospinous_ligament"
+   ]
+  },
+  "external anal sphincter": {
+   "about": "A ring of skeletal muscle surrounds the lower end of the anal canal, just under the skin. It keeps a light, constant tension and can be tightened on purpose to delay a bowel movement. The internal sphincter, which lies inside it, is smooth muscle and works automatically. The puborectalis sling just above supports both in keeping the canal closed.",
+   "remember": "External is voluntary, internal is involuntary.",
+   "know": "It is built mostly of slow-twitch fibres, which can hold a contraction for a long time without tiring quickly.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/External_anal_sphincter",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "https://en.wikipedia.org/wiki/Levator_ani",
+    "https://en.wikipedia.org/wiki/Internal_anal_sphincter"
+   ]
+  }
+ },
+ "sets": {
+  "axial-skeleton": {
+   "intro": "The spine has seven cervical, twelve thoracic and five lumbar vertebrae, followed by the sacrum and coccyx. Learn one typical vertebra first (body, arch and seven processes), then what marks each region: a hole in each transverse process in the neck, rib facets in the chest and a large body in the lower back. Next add the exceptions, such as the atlas and axis. Finish with the sternum and ribs, sorted into true, false and floating.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+   ]
+  },
+  "back-muscles": {
+   "intro": "The back is built in layers. Two thin serratus muscles lie over the ribs, then come the bandage-like splenius muscles, and beneath them runs the erector spinae in three columns: iliocostalis on the outside, longissimus in the middle and spinalis next to the spine. Deeper still, shorter muscles run from transverse to spinous processes, and four small suboccipital muscles sit under the skull. Learn the columns first, then use the last word of each name (thoracis, cervicis, capitis) to find the region.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wikipedia.org/wiki/Erector_spinae_muscles",
+    "https://en.wikipedia.org/wiki/Suboccipital_muscles",
+    "https://en.wikipedia.org/wiki/Semispinalis_muscles"
+   ]
+  },
+  "breathing-muscles": {
+   "intro": "Quiet breathing in is done mainly by the diaphragm with help from the external intercostals, and quiet breathing out mostly happens by itself as the lungs spring back. Learn the diaphragm first, then the three intercostal layers from outside to inside, noting how their fibres slant. The smaller helpers behind and in front come next. Finish with the external oblique, an abdominal muscle that joins in when we breathe out hard, cough or strain.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax"
+   ]
+  },
+  "pelvic-floor": {
+   "intro": "The pelvic floor is a shallow bowl of muscle that closes the pelvis from below. Its main part, the levator ani, has three portions: puborectalis innermost, then pubococcygeus, and iliococcygeus further out and back, with the small coccygeus completing the bowl behind. Learn the names from front to back, since each one tells you where the muscle starts and ends. Then add the fibrous arch at the side and the external sphincter below.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pelvic_floor",
+    "https://en.wikipedia.org/wiki/Levator_ani",
+    "https://teachmeanatomy.info/pelvis/muscles/pelvic-floor/"
+   ]
+  }
+ }
+}

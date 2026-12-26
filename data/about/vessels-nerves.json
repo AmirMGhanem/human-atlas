@@ -1,0 +1,374 @@
+{
+ "structures": {
+  "descending thoracic aorta": {
+   "about": "This part of the aorta runs down through the back of the chest. It begins beside the fourth thoracic vertebra, where the arch ends, and leaves the chest through an opening in the diaphragm at the twelfth. At first it lies to the left of the spine, then it moves towards the middle. Its branches supply the chest wall, the oesophagus and the airways.",
+   "remember": "Two borders to remember: it starts at the fourth thoracic vertebra and ends at the twelfth.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Descending_thoracic_aorta",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "abdominal aorta": {
+   "about": "The abdominal aorta continues from the thoracic aorta below the diaphragm. It runs down in front of the spine, with the inferior vena cava on its right side. At about the fourth lumbar vertebra it divides into the two common iliac arteries. On the way it supplies the digestive organs, the kidneys, the adrenal glands and the wall of the abdomen.",
+   "remember": "Three single branches leave its front, from top to bottom: celiac trunk, superior mesenteric artery, inferior mesenteric artery.",
+   "know": "It divides roughly at the level of the navel.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Abdominal_aorta",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "celiac trunk": {
+   "about": "The celiac trunk is a short, thick artery, only one to two centimetres long. It is the first large branch at the front of the abdominal aorta, just below the diaphragm. It divides into three arteries: the left gastric to the stomach, the splenic to the spleen and the common hepatic towards the liver. Together they supply the upper digestive organs.",
+   "remember": "One trunk, three targets: stomach, spleen and liver.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Celiac_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "superior mesenteric artery": {
+   "about": "The superior mesenteric artery leaves the front of the aorta about a centimetre below the celiac trunk. It passes behind the neck of the pancreas, crosses in front of the duodenum and enters the fold that holds the small intestine. It supplies the gut from the lower duodenum to about two thirds of the way along the transverse colon, and part of the pancreas.",
+   "remember": "The superior artery feeds the middle of the gut, the inferior one feeds the last part.",
+   "know": "The left renal vein and the duodenum both pass through the narrow angle between this artery and the aorta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Superior_mesenteric_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "inferior mesenteric artery": {
+   "about": "The inferior mesenteric artery is the lowest of the three single arteries at the front of the abdominal aorta. It starts at the third lumbar vertebra, a few centimetres above the point where the aorta divides, and runs down to the left. It supplies the last third of the transverse colon, the descending and sigmoid colon and the upper part of the rectum.",
+   "remember": "It turns left, just like the part of the bowel it supplies.",
+   "know": "It connects with branches of the superior mesenteric artery along the edge of the colon, so the two can support each other.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inferior_mesenteric_artery",
+    "https://en.wikipedia.org/wiki/Marginal_artery_of_the_colon",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "internal iliac artery": {
+   "about": "The internal iliac artery is the main artery of the pelvis. It branches off the common iliac artery in front of the joint between the sacrum and the hip bone and runs down into the pelvis. It is short, about 3 to 4 centimetres, and usually splits into a front and a back trunk. It supplies the bladder, the rectum, the pelvic walls and the buttock.",
+   "remember": "Internal stays inside the pelvis, while external leaves it to reach the leg.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Internal_iliac_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "axillary artery": {
+   "about": "The axillary artery carries blood through the armpit to the arm. It is the continuation of the subclavian artery and begins at the outer edge of the first rib. The pectoralis minor muscle crosses in front of it and divides it into three parts. At the lower edge of the teres major muscle it becomes the brachial artery.",
+   "remember": "One vessel, three names: subclavian under the collarbone, axillary in the armpit, brachial in the arm.",
+   "know": "The large nerves of the arm surround it, and three of their cords are named after their position around this artery.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Axillary_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "brachial artery": {
+   "about": "The brachial artery is the main artery of the upper arm. It continues from the axillary artery and runs down the inner side of the arm, next to the median nerve and beneath the edge of the biceps. In front of the elbow it divides into the radial and the ulnar artery. It supplies the muscles of the arm and part of the elbow.",
+   "remember": "Brachial refers to the arm: the same word is hidden in biceps brachii.",
+   "know": "This is the artery that is usually used to measure blood pressure with a cuff.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brachial_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "deep brachial artery": {
+   "about": "The deep brachial artery is a large branch of the brachial artery. It leaves near the top of the arm and winds around the back of the humerus, between the heads of the triceps, together with the radial nerve. It supplies the triceps and the shaft of the bone. Near the elbow its end branches join a network of small arteries around the joint.",
+   "remember": "Same partner all the way: deep brachial artery and radial nerve spiral together behind the humerus.",
+   "know": "It is also known by its Latin name, profunda brachii.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Profunda_brachii_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "radial artery": {
+   "about": "The radial artery runs down the thumb side of the forearm, along the radius. It starts in front of the elbow, where the brachial artery divides, and at the wrist it lies just under the skin. There it winds to the back of the hand, passes between the first two metacarpals and forms most of the deep palmar arch.",
+   "remember": "This is the artery of the wrist pulse, felt on the thumb side against the radius.",
+   "know": "On its way it crosses the anatomical snuffbox, the hollow at the base of the thumb.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Radial_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "ulnar artery": {
+   "about": "The ulnar artery runs down the little finger side of the forearm and is usually the larger of the two end branches of the brachial artery. It starts in front of the elbow, passes deep under the flexor muscles and reaches the wrist next to the pisiform bone. In the palm it forms most of the superficial arch.",
+   "remember": "Radial forms mainly the deep arch, ulnar mainly the superficial arch: each crosses over to the opposite side.",
+   "know": "A branch near its start, the common interosseous artery, supplies the deep muscles between the two forearm bones.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ulnar_artery",
+    "https://en.wikipedia.org/wiki/Common_interosseous_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "superficial palmar arterial arch": {
+   "about": "This arch is a curved artery in the palm, just under the tough sheet of tissue beneath the skin and in front of the finger tendons. It is formed mainly by the ulnar artery, usually with a small contribution from the radial artery. From its curve, branches run towards the fingers and split to supply their neighbouring sides.",
+   "remember": "Stretch out your thumb: the arch lies roughly level with its lower edge, nearer the fingers than the deep arch.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Superficial_palmar_arch",
+    "https://en.wikipedia.org/wiki/Deep_palmar_arch"
+   ]
+  },
+  "deep palmar arch": {
+   "about": "The deep palmar arch crosses the palm close to the bones, over the bases of the metacarpals and behind the finger tendons. It is formed mainly by the end of the radial artery, which joins a deep branch of the ulnar artery. It gives small branches to the muscles between the metacarpals and connects with the arteries of the fingers.",
+   "remember": "It lies about a finger's width closer to the wrist than the superficial arch.",
+   "know": "The two arches are linked, so blood can reach the fingers from either forearm artery.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deep_palmar_arch",
+    "https://en.wikipedia.org/wiki/Superficial_palmar_arch"
+   ]
+  },
+  "femoral artery": {
+   "about": "The femoral artery is the main artery of the thigh and leg. It continues from the external iliac artery under the ligament in the groin and runs down the front and inner side of the thigh. A large branch, the deep femoral artery, supplies most of the thigh muscles. Lower down it slips through a gap in the adductor magnus muscle to reach the back of the knee.",
+   "remember": "In the groin, from the outside inwards: nerve, artery, vein.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Femoral_artery",
+    "https://en.wikipedia.org/wiki/Femoral_triangle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "popliteal artery": {
+   "about": "The popliteal artery is the continuation of the femoral artery behind the knee. It lies deep in the hollow there, close to the joint, with the popliteal vein nearer to the skin. It gives off small branches that form a network around the knee. At the lower edge of the popliteus muscle it divides into the anterior and posterior tibial arteries.",
+   "remember": "One vessel, three names: external iliac in the pelvis, femoral in the thigh, popliteal behind the knee.",
+   "know": "The network around the joint can keep blood moving when a deeply bent knee kinks the main artery.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Popliteal_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "anterior tibial artery": {
+   "about": "The anterior tibial artery supplies the front of the lower leg. It branches from the popliteal artery below the knee and passes forwards through a gap above the membrane between tibia and fibula. It then runs down deep among the muscles that lift the foot, next to the deep fibular nerve. In front of the ankle it becomes the dorsalis pedis artery.",
+   "remember": "Anterior tibial goes to the front of the leg and the top of the foot, posterior tibial to the back and the sole.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anterior_tibial_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "posterior tibial artery": {
+   "about": "The posterior tibial artery supplies the back of the lower leg and the sole of the foot. It runs down beneath the soleus muscle together with the tibial nerve. It then passes behind the bump on the inner side of the ankle and divides into two arteries for the sole. Near its start it gives off the fibular artery to the outer side of the leg.",
+   "remember": "Its pulse is felt between the inner ankle bump and the Achilles tendon.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Posterior_tibial_artery",
+    "https://en.wikipedia.org/wiki/Tibial_nerve",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "dorsalis pedis artery": {
+   "about": "The dorsalis pedis artery runs along the top of the foot. It continues from the anterior tibial artery in front of the ankle and heads towards the gap between the first and the second toe. It lies close to the skin, next to the tendon that lifts the big toe. It supplies the top of the foot and sends a deep branch into the sole.",
+   "remember": "Dorsalis pedis is Latin for \"of the back of the foot\", and the back of the foot is its upper side.",
+   "know": "In about 2 to 3 percent of healthy young people its pulse is missing on one or both sides.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dorsalis_pedis_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "brachiocephalic vein": {
+   "about": "The brachiocephalic veins are two large veins at the top of the chest. Each forms behind the joint between collarbone and breastbone, where the internal jugular vein meets the subclavian vein. The two then unite to form the superior vena cava. The left one is more than twice as long, because it has to cross to the right side behind the breastbone.",
+   "remember": "There are two brachiocephalic veins but only one brachiocephalic artery, on the right.",
+   "know": "The name means arm and head, the two regions these veins drain.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brachiocephalic_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "internal jugular vein": {
+   "about": "The internal jugular vein drains the brain and parts of the face and neck. It begins at an opening in the base of the skull and runs down the neck beneath the sternocleidomastoid muscle. It shares a sheath with the carotid artery and the vagus nerve. Behind the inner end of the collarbone it joins the subclavian vein.",
+   "remember": "In the shared sheath the vein is on the outer side, the artery on the inner side and the nerve between them.",
+   "know": "The vein you can sometimes see at the side of the neck is a different one, the external jugular vein, which lies nearer the skin.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Internal_jugular_vein",
+    "https://en.wikipedia.org/wiki/Common_carotid_artery",
+    "https://en.wikipedia.org/wiki/External_jugular_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "subclavian vein": {
+   "about": "The subclavian vein carries blood from the arm into the chest. It continues from the axillary vein at the outer edge of the first rib and runs behind the collarbone. It passes in front of the anterior scalene muscle, which separates it from the subclavian artery behind. It then joins the internal jugular vein to form the brachiocephalic vein.",
+   "remember": "From front to back at the first rib: vein, muscle, artery.",
+   "know": "On the left, the body's largest lymph vessel empties into the bloodstream near the point where these two veins meet.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Subclavian_vein",
+    "https://en.wikipedia.org/wiki/Thoracic_duct",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "axillary vein": {
+   "about": "The axillary vein carries blood from the arm through the armpit. It forms at the lower edge of the teres major muscle, where the basilic vein meets the brachial veins. It runs on the inner side of the axillary artery, and the cephalic vein joins it near its end. At the outer edge of the first rib it becomes the subclavian vein.",
+   "remember": "Artery and vein change their names at the same place: the outer edge of the first rib.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Axillary_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "cephalic vein": {
+   "about": "The cephalic vein runs just under the skin along the thumb side of the arm. It begins at the back of the hand, passes the elbow and climbs along the outer edge of the biceps. Near the shoulder it follows the groove between the deltoid and the chest muscle, then dives inwards to join the axillary vein.",
+   "remember": "Cephalic is on the thumb side, basilic on the little finger side.",
+   "know": "Its name looks like the Greek for head, but it probably comes from a mistranslated Arabic word that meant outer.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cephalic_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "basilic vein": {
+   "about": "The basilic vein runs under the skin along the little finger side of the forearm. It begins at the back of the hand and climbs along the inner side of the biceps. About halfway up the arm it passes through the deep tissue layer and continues beside the brachial artery. It ends by joining the brachial veins to form the axillary vein.",
+   "remember": "The basilic vein goes deep halfway up the arm, while the cephalic vein stays under the skin up to the shoulder.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Basilic_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "median cubital vein": {
+   "about": "The median cubital vein is a short vein that crosses the front of the elbow just under the skin. It usually runs upwards from the cephalic vein on the thumb side to the basilic vein on the inner side. A thin sheet of tissue from the biceps tendon separates it from the brachial artery below. Its pattern varies a lot between people.",
+   "remember": "Median means in the middle and cubital refers to the elbow.",
+   "know": "It is often the vein chosen for a blood sample, because it lies close to the surface and has few large nerves nearby.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Median_cubital_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "https://en.wikipedia.org/wiki/Bicipital_aponeurosis",
+    "https://en.wikipedia.org/wiki/Venipuncture"
+   ]
+  },
+  "azygos vein": {
+   "about": "The azygos vein runs up the right side of the spine at the back of the chest. It collects blood from the spaces between the ribs, the oesophagus and the airways. At about the fourth thoracic vertebra it arches forwards over the root of the right lung and opens into the superior vena cava. On the left, the smaller hemiazygos vein feeds into it.",
+   "remember": "Azygos is Greek for unpaired: there is no matching vein of the same size on the left.",
+   "know": "It forms a link between the two venae cavae, a possible detour if one of them is blocked.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Azygos_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "hemiazygos vein": {
+   "about": "The hemiazygos vein runs up the left side of the lower spine at the back of the chest. It collects blood from the lower spaces between the ribs on the left and from part of the oesophagus. At about the ninth thoracic vertebra it usually crosses to the right, behind the aorta, and joins the azygos vein. Its course varies considerably.",
+   "remember": "Hemi means half: it is like a half-length azygos vein on the left side.",
+   "know": "Above it, a separate vein called the accessory hemiazygos drains the upper spaces on the left.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hemiazygos_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "hepatic vein": {
+   "about": "The hepatic veins carry blood out of the liver. There are usually three large ones, the right, the middle and the left, plus several small ones lower down. They are hidden inside the liver and open directly into the inferior vena cava, just below the diaphragm. The blood they carry has come from both the hepatic artery and the portal vein.",
+   "remember": "The portal vein brings blood into the liver, the hepatic veins take it out.",
+   "know": "Surgeons use the three large veins as borders when they divide the liver into parts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hepatic_veins",
+    "https://en.wikipedia.org/wiki/Liver_segment",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "common iliac vein": {
+   "about": "The common iliac veins collect the blood of the legs and the pelvis. Each forms in front of the joint between the sacrum and the hip bone, where the external and the internal iliac vein meet. At the fifth lumbar vertebra the two unite to form the inferior vena cava. The left one is longer, because the vena cava lies right of the middle.",
+   "remember": "External plus internal makes common, and right common plus left common makes the vena cava.",
+   "know": "The left vein passes behind the right common iliac artery, which can press on it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Common_iliac_vein",
+    "https://en.wikipedia.org/wiki/May%E2%80%93Thurner_syndrome",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "external iliac vein": {
+   "about": "The external iliac vein is the continuation of the femoral vein. Its name changes at the ligament in the groin, where it enters the abdomen. It runs along the edge of the pelvis next to the external iliac artery and joins the internal iliac vein to form the common iliac vein. It carries most of the blood that returns from the leg.",
+   "remember": "Below the groin ligament it is called femoral, above it external iliac.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/External_iliac_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "internal iliac vein": {
+   "about": "The internal iliac vein drains the pelvis. It forms from several veins near the large opening at the back of the hip bone and runs upwards beside the internal iliac artery. In front of the joint between the sacrum and the hip bone it meets the external iliac vein. It collects blood from the bladder, the rectum, the pelvic walls and the buttock.",
+   "remember": "It drains the same regions that the internal iliac artery supplies, although its branches are less regular.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Internal_iliac_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "femoral vein": {
+   "about": "The femoral vein is the large deep vein of the thigh. It continues from the popliteal vein where that passes through the gap in the adductor magnus muscle, and it travels with the femoral artery. In the groin it receives the deep femoral vein and the great saphenous vein. At the groin ligament it becomes the external iliac vein.",
+   "remember": "In the groin the vein lies on the inner side of the artery.",
+   "know": "It belongs to the deep veins, although one of its older names, superficial femoral vein, suggests the opposite.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Femoral_vein",
+    "https://en.wikipedia.org/wiki/Femoral_triangle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "popliteal vein": {
+   "about": "The popliteal vein lies in the hollow behind the knee, between the popliteal artery and the skin. It forms at the lower edge of the popliteus muscle, where the deep veins of the lower leg come together. It usually receives the small saphenous vein as well. After passing through the gap in the adductor magnus muscle it is called the femoral vein.",
+   "remember": "Behind the knee, from the skin inwards: nerve, vein, artery.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Popliteal_vein",
+    "https://en.wikipedia.org/wiki/Popliteal_fossa",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "great saphenous vein": {
+   "about": "The great saphenous vein is the longest vein in the body. It begins on the inner side of the foot, passes in front of the inner ankle bump and climbs just under the skin on the inner side of the leg and thigh. Near the groin it goes deeper and joins the femoral vein. Valves inside keep the blood moving upwards.",
+   "remember": "The great one passes in front of the inner ankle, the small one behind the outer ankle.",
+   "know": "Surgeons sometimes use a piece of it to build a new route around a narrowed coronary artery.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Great_saphenous_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "small saphenous vein": {
+   "about": "The small saphenous vein drains the outer side of the foot and the back of the calf. It begins at the outer edge of the foot, passes behind the outer ankle bump and climbs just under the skin in the middle of the calf. It runs between the two heads of the gastrocnemius and usually joins the popliteal vein behind the knee.",
+   "remember": "Small vein, short course: from the outer ankle to the back of the knee.",
+   "know": "The sural nerve, which gives feeling to the outer edge of the foot, runs next to it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Small_saphenous_vein",
+    "https://en.wikipedia.org/wiki/Sural_nerve",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "hepatic portal vein": {
+   "about": "The portal vein brings blood from the stomach, intestines, pancreas and spleen to the liver. It is about 8 centimetres long and forms behind the neck of the pancreas, where the splenic and the superior mesenteric vein meet. In the liver it divides again into tiny vessels, so that substances from food can be processed. The blood then leaves through the hepatic veins.",
+   "remember": "Splenic plus superior mesenteric makes portal.",
+   "know": "It delivers about three quarters of the blood that reaches the liver, the hepatic artery the rest.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portal_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "splenic vein": {
+   "about": "The splenic vein carries blood from the spleen, and also from parts of the stomach and pancreas. It runs from left to right behind the body of the pancreas, below the splenic artery. On the way it often receives the inferior mesenteric vein. Behind the neck of the pancreas it joins the superior mesenteric vein to form the portal vein.",
+   "remember": "The artery winds along the upper edge of the pancreas, the vein runs straighter behind it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Splenic_vein",
+    "https://en.wikipedia.org/wiki/Splenic_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "https://radiopaedia.org/articles/splenic-vein",
+    "https://www.elsevier.com/resources/anatomy/cardiovascular-system/veins/splenic-vein/24929"
+   ]
+  },
+  "superior mesenteric vein": {
+   "about": "The superior mesenteric vein drains the small intestine and the first half of the large intestine, along with parts of the stomach and pancreas. It climbs in the fold that holds the small intestine, on the right side of the artery with the same name. Behind the neck of the pancreas it joins the splenic vein, and the portal vein begins.",
+   "remember": "Vein on the right, artery on the left: the same order as the vena cava and the aorta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Superior_mesenteric_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "inferior mesenteric vein": {
+   "about": "The inferior mesenteric vein drains the last part of the large intestine: the descending colon, the sigmoid colon and the upper rectum. It climbs on the left side of the back wall of the abdomen, some distance from its artery. It often ends in the splenic vein, behind the pancreas. From there the blood continues to the portal vein and the liver.",
+   "remember": "Textbooks usually show it joining the splenic vein, which then helps to form the portal vein.",
+   "know": "Its ending varies: in many people it joins the superior mesenteric vein, or the point where that meets the splenic vein.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inferior_mesenteric_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10856009/"
+   ]
+  }
+ },
+ "sets": {
+  "major-arteries": {
+   "intro": "Picture one trunk, the aorta, with branches that change their name whenever they enter a new region. Learn the trunk first, from the chest to the abdomen, with its three single branches to the gut. Then follow the arm from the armpit to the palm, and the leg from the groin to the top of the foot. At each step, ask which joint or muscle marks the change of name.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "major-veins": {
+   "intro": "Veins flow the other way, so follow them towards the heart. The limbs have deep veins, which accompany the arteries, and surface veins under the skin, such as the cephalic and the great saphenous vein. Learn those first, then see how they join on the way to the two venae cavae. Keep the portal system for last: its veins lead from the gut and the spleen to the liver.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels"
+   ]
+  }
+ }
+}

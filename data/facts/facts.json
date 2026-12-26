@@ -1,0 +1,875 @@
+[
+ {
+  "id": "hyoid-alone",
+  "title": "One bone in your body touches no other bone",
+  "text": "The hyoid is a small horseshoe in the upper neck, held in place only by muscles and ligaments. It helps to move the tongue and the voice box. Rest your fingers lightly above your Adam's apple and swallow: the hyoid moves with it.",
+  "concept": "hyoid bone",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hyoid_bone",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+   "https://en.wikipedia.org/wiki/Epiglottis"
+  ]
+ },
+ {
+  "id": "lub-dub",
+  "title": "Your heartbeat is the sound of doors closing",
+  "text": "The first sound, \"lub\", comes as the two valves between the upper and lower chambers shut. The second, \"dub\", comes as the two exit valves shut. Put an ear to someone's chest and you are listening to four valves working in pairs.",
+  "concept": "mitral valve",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle"
+  ]
+ },
+ {
+  "id": "fist-in-forearm",
+  "title": "The main muscles that close your fist are in your forearm",
+  "text": "Long tendons run from the forearm through the wrist and pull on the finger bones like strings. Hold your forearm with the other hand and make a fist: you can feel the muscle bellies tighten, far away from the fingers they move.",
+  "concept": "right flexor digitorum profundus",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+   "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle"
+  ]
+ },
+ {
+  "id": "swallow-upside-down",
+  "title": "You could swallow even while standing on your head",
+  "text": "Food does not simply fall into the stomach. Rings of muscle in the wall of the gullet squeeze behind each mouthful and relax ahead of it, so a wave carries it along. This wave, called peristalsis, is strong enough to work against gravity.",
+  "concept": "esophagus",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation"
+  ]
+ },
+ {
+  "id": "floating-brain",
+  "title": "Your brain floats, and that makes it feel lighter",
+  "text": "The brain has a mass of about 1.4 kilograms, but it is bathed in clear fluid. Floating in it, the brain presses down like something of only 25 to 50 grams. Much of the fluid is made in hollow chambers inside the brain, called ventricles.",
+  "concept": "right lateral ventricle",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cerebrospinal_fluid",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+  ]
+ },
+ {
+  "id": "muscle-little-mouse",
+  "title": "The word muscle means \"little mouse\"",
+  "text": "It comes from the Latin musculus, a small mouse. The Romans apparently thought that a tightening biceps looks and moves like one under the skin. Bend your elbow firmly, watch the front of your upper arm, and judge the likeness for yourself.",
+  "concept": "long head of right biceps brachii",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muscle"
+  ]
+ },
+ {
+  "id": "lungs-not-twins",
+  "title": "Your two lungs do not match",
+  "text": "The right lung has three parts, called lobes, while the left has only two. The left lung also has a notch in its front edge that leaves space for the heart. So the two sides of your chest are filled a little differently.",
+  "concept": "right lung",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs"
+  ]
+ },
+ {
+  "id": "half-in-hands-feet",
+  "title": "More than half your bones are in your hands and feet",
+  "text": "Each hand has 27 bones and each foot has 26. Together that makes 106 of the 206 bones usually counted in an adult. Many small bones with joints between them let a hand shape itself around a cup and a foot adapt to uneven ground.",
+  "concept": "right hand",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+  ]
+ },
+ {
+  "id": "blind-spot",
+  "title": "Each of your eyes has a blind spot",
+  "text": "Where the optic nerve leaves the back of the eye, there are no cells that detect light. You do not notice the gap, because your brain fills it in using the surrounding picture and the view from your other eye.",
+  "concept": "optic part of right retina",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blind_spot_(vision)",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+  ]
+ },
+ {
+  "id": "longest-muscle",
+  "title": "Your longest muscle is named after tailors",
+  "text": "The sartorius runs like a strap from the front of the hip, across the thigh, to the inner side of the shin. Its name comes from the Latin for tailor, probably because tailors sat cross-legged. It helps to bring your leg into that position.",
+  "concept": "right sartorius",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sartorius_muscle"
+  ]
+ },
+ {
+  "id": "once-a-minute",
+  "title": "At rest, your heart pumps about 5 litres a minute",
+  "text": "That is close to all the blood in an adult body. The right side sends it to the lungs while the left side sends the same amount to everywhere else. During hard exercise the flow can rise several times over.",
+  "concept": "pulmonary trunk",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood"
+  ]
+ },
+ {
+  "id": "small-is-longer",
+  "title": "The small intestine is longer than the large one",
+  "text": "In a living adult it is about 3 metres long, while the large intestine is only about half that. \"Small\" refers to its width: roughly 2.5 centimetres against 7.5. All that length lies folded in loops in the middle of your belly.",
+  "concept": "small intestine",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+  ]
+ },
+ {
+  "id": "collarbone-only-link",
+  "title": "One small joint ties your arm bones to your trunk",
+  "text": "The inner end of the collarbone meets the breastbone, and this is the only place where the bones of the arm and shoulder join the rest of the skeleton. Put a finger there, beside the notch of your throat, and shrug to feel it move.",
+  "concept": "right clavicle",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints"
+  ]
+ },
+ {
+  "id": "windpipe-open-rings",
+  "title": "Your windpipe is held open by C-shaped rings",
+  "text": "Between 16 and 20 bands of cartilage keep the airway from collapsing. The open side of each C faces backwards, where the gullet lies. That soft back wall leaves the gullet room to widen when you swallow a mouthful of food.",
+  "concept": "trachea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trachea",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+  ]
+ },
+ {
+  "id": "hippocampus-seahorse",
+  "title": "There is a \"seahorse\" deep in your brain",
+  "text": "The hippocampus was named after the animal because early anatomists thought its curved shape looked like one. You have one on each side, tucked inside the temporal lobe near your ears. It plays a key part in forming new long-term memories.",
+  "concept": "right hippocampus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hippocampus",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+  ]
+ },
+ {
+  "id": "breath-dome",
+  "title": "Every breath starts with a dome moving down",
+  "text": "The diaphragm is a sheet of muscle that arches up under your lungs. When it tightens it moves downwards, the chest gets roomier and air flows in. Rest a hand on your upper belly and breathe slowly: it rises as the dome descends.",
+  "concept": "diaphragm",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+  ]
+ },
+ {
+  "id": "heart-strings",
+  "title": "Your heart really does have strings",
+  "text": "Thin, tough cords run from the valve flaps to small pillars of muscle inside the lower chambers. When the heart squeezes, the pillars tighten the cords, so the flaps cannot be pushed backwards. Anatomists sometimes call these cords the heart strings.",
+  "concept": "anterior papillary muscle of right ventricle",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+  ]
+ },
+ {
+  "id": "giraffe-neck",
+  "title": "You have as many neck bones as a giraffe",
+  "text": "Both of you have seven, and so do almost all other mammals. The giraffe's are simply far longer, up to about 28 centimetres each. Run a finger down the back of your neck and you can feel the tips of the lower ones.",
+  "concept": "cervical vertebral column",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+  ]
+ },
+ {
+  "id": "stomach-stretch",
+  "title": "Your empty stomach is about the size of your fist",
+  "text": "It can stretch to hold as much as 4 litres of food and drink, then shrink back again. Folds in its lining flatten out as it fills. It sits high on the left, partly tucked under your lower ribs, not behind your navel.",
+  "concept": "stomach",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach"
+  ]
+ },
+ {
+  "id": "crossed-wires",
+  "title": "The left side of your brain moves your right hand",
+  "text": "Most of the nerve fibres that control voluntary movement cross to the other side at the bottom of the brain stem, just above the spinal cord. So when you wave with your right hand, the command began in the left half of your brain.",
+  "concept": "medulla oblongata",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses"
+  ]
+ },
+ {
+  "id": "goose-bumps",
+  "title": "Goose bumps are tiny muscles pulling on your hairs",
+  "text": "Each hair root has its own small muscle. When you are cold or frightened, these muscles shorten and the hairs stand up. In furry animals this traps a layer of air that keeps them warm, but in people it mostly just leaves little bumps.",
+  "concept": "hair of head",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+   "https://en.wikipedia.org/wiki/Arrector_pili_muscle"
+  ]
+ },
+ {
+  "id": "adams-apple",
+  "title": "Everyone has an Adam's apple",
+  "text": "It is the front edge of the thyroid cartilage, the largest cartilage of the voice box. In adult men it usually sticks out more, which is why it is easier to see. Hum with a finger resting on it and you can feel the vibration.",
+  "concept": "thyroid cartilage",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+  ]
+ },
+ {
+  "id": "atlas-carries",
+  "title": "The bone that carries your head is called Atlas",
+  "text": "In Greek myth, Atlas had to hold up the heavens. The top bone of your spine holds up your skull, so it was given his name. Nod as if to say yes: the movement happens mostly where your skull rocks on this bone.",
+  "concept": "atlas",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atlas_(anatomy)",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints"
+  ]
+ },
+ {
+  "id": "kneecap-soft",
+  "title": "Babies are born with kneecaps made of cartilage",
+  "text": "They have a kneecap, but it is still soft. It usually begins to turn into bone between the ages of about three and six. The kneecap lies inside the tendon of the big thigh muscle, which makes it the largest bone of its kind in the body.",
+  "concept": "right patella",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patella",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+   "https://pubmed.ncbi.nlm.nih.gov/6729496/",
+   "https://www.statpearls.com/point-of-care/32573"
+  ]
+ },
+ {
+  "id": "pulse-at-wrist",
+  "title": "A pulse is a wave you can feel with your fingertips",
+  "text": "Each heartbeat sends a surge of pressure along the arteries, and their walls stretch and spring back. At the wrist, on the thumb side, the radial artery lies just in front of the bone. Two light fingertips there are enough to feel it.",
+  "concept": "right radial artery",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+   "https://en.wikipedia.org/wiki/Radial_artery"
+  ]
+ },
+ {
+  "id": "upside-down-picture",
+  "title": "Your eye makes an upside-down picture of the world",
+  "text": "Light passes through the front of the eye and the lens, and lands on the retina with up and down swapped, and left and right as well. The picture is never turned over for you. Your brain simply works with the pattern it receives.",
+  "concept": "right lens",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing"
+  ]
+ },
+ {
+  "id": "litre-of-saliva",
+  "title": "You make a litre or more of saliva every day",
+  "text": "The average is about 1 to 1.5 litres. At rest, most of it comes from the pair of submandibular glands under your lower jaw. Slice or sniff a lemon and you may notice the flow increase before you taste anything.",
+  "concept": "right submandibular gland",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+   "https://en.wikipedia.org/wiki/Submandibular_gland",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5405062/"
+  ]
+ },
+ {
+  "id": "achilles-shared",
+  "title": "Two calf muscles share your thickest tendon",
+  "text": "The gastrocnemius forms the bulge of the calf, and the flat soleus lies underneath it. Both pull on the Achilles tendon, which ends on the heel bone. Rise onto your toes and pinch the cord above your heel to feel it tighten.",
+  "concept": "right soleus",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+   "https://en.wikipedia.org/wiki/Achilles_tendon"
+  ]
+ },
+ {
+  "id": "ribs-that-float",
+  "title": "Two pairs of your ribs never reach the front",
+  "text": "You have 12 pairs. The first seven connect to the breastbone by their own cartilage, and the next three join the cartilage above. The last two pairs are short and end in the muscle of the wall of the trunk, so they are called floating ribs.",
+  "concept": "floating rib",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+  ]
+ },
+ {
+  "id": "twenty-three-forks",
+  "title": "Your airways fork about 23 times",
+  "text": "The windpipe splits in two, each branch splits again, and so on until the air reaches microscopic sacs. Those sacs are only about a fifth of a millimetre wide. The whole thing looks like an upside-down tree, and is known as the bronchial tree.",
+  "concept": "right bronchial tree",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Respiratory_tract",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+  ]
+ },
+ {
+  "id": "left-is-thicker",
+  "title": "The left side of your heart has the thicker wall",
+  "text": "Both lower chambers push out the same amount of blood with each beat. But the right one only has to reach the lungs next door, while the left one has to drive blood all the way to your toes. More pressure needs more muscle.",
+  "concept": "left ventricle",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+  ]
+ },
+ {
+  "id": "duodenum-twelve",
+  "title": "One part of your gut is named \"twelve fingers\"",
+  "text": "The duodenum is the first stretch of the small intestine, just after the stomach. Its name comes from the Latin for twelve, because it is about as long as twelve fingers are wide side by side. That is roughly 25 centimetres.",
+  "concept": "duodenum",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Duodenum",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+  ]
+ },
+ {
+  "id": "little-brain",
+  "title": "Your \"little brain\" has most of the brain's nerve cells",
+  "text": "Cerebellum is Latin for little brain. It fills only about a tenth of the brain's volume, yet it contains more nerve cells than all the rest put together. It sits low at the back of the skull and helps to keep your movements smooth and accurate.",
+  "concept": "cerebellum",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cerebellum"
+  ]
+ },
+ {
+  "id": "punch-muscle",
+  "title": "One muscle is nicknamed the boxer's muscle",
+  "text": "The serratus anterior wraps around the side of the ribs and pulls the shoulder blade forwards when you reach or punch. Its edge looks like the teeth of a saw, and that is what its Latin name refers to. Push against a wall to use it.",
+  "concept": "right serratus anterior",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Serratus_anterior_muscle"
+  ]
+ },
+ {
+  "id": "skull-one-moves",
+  "title": "Only one bone of your skull can move freely",
+  "text": "An adult skull has 22 bones, not counting the tiny ones inside the ears. All are locked together except the lower jaw. Place your fingers just in front of your ears and open your mouth to feel its joints glide.",
+  "concept": "mandible",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+   "https://en.wikipedia.org/wiki/Mandible"
+  ]
+ },
+ {
+  "id": "liver-regrows",
+  "title": "A liver can grow back after part of it is removed",
+  "text": "The remaining tissue grows until the organ is close to its earlier size again, though it does not regain its old shape. The liver is also the heaviest organ inside the body, at about 1.5 kilograms, and fills the upper right of your belly.",
+  "concept": "liver",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liver",
+   "https://en.wikipedia.org/wiki/Liver_regeneration"
+  ]
+ },
+ {
+  "id": "hic",
+  "title": "The \"hic\" in a hiccup is your vocal cords closing",
+  "text": "First the diaphragm jerks and air rushes in. About 35 thousandths of a second later the gap between the vocal cords snaps shut and cuts the flow off. That sudden stop makes the sound, and nobody has fully explained what hiccups are for.",
+  "concept": "right vocalis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hiccup"
+  ]
+ },
+ {
+  "id": "eye-pulley",
+  "title": "A muscle in your eye socket runs through a pulley",
+  "text": "Six muscles move each eye. The tendon of one of them, the superior oblique, passes through a small loop of cartilage at the upper inner corner of the socket. The loop changes its direction of pull, just as a pulley does with a rope.",
+  "concept": "right superior oblique",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+  ]
+ },
+ {
+  "id": "tibia-flute",
+  "title": "Your shin bone shares its name with a flute",
+  "text": "In Latin, tibia was the word for the shin bone and also for a kind of pipe played by musicians. The front edge of yours lies just under the skin. Run a finger down your shin and you are touching bone almost the whole way.",
+  "concept": "right tibia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tibia",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+  ]
+ },
+ {
+  "id": "neck-holes",
+  "title": "Two arteries reach your brain through holes in bones",
+  "text": "Your neck vertebrae have a small opening on each side. The vertebral arteries climb through the upper six pairs like a cable through rings, then enter the skull at its base. There the pair join into one artery that supplies the back of the brain.",
+  "concept": "right vertebral artery",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vertebral_artery",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+  ]
+ },
+ {
+  "id": "pea-in-the-wrist",
+  "title": "You have a pea-shaped bone in your wrist",
+  "text": "Turn your palm up and press at the base of the hand on the little finger side. The firm bump is the pisiform, whose name means pea-shaped. It sits on top of a neighbouring wrist bone instead of lining up with the others.",
+  "concept": "right pisiform",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+   "https://en.wikipedia.org/wiki/Pisiform_bone"
+  ]
+ },
+ {
+  "id": "bile-tank",
+  "title": "Your gallbladder stores bile but does not make it",
+  "text": "The liver produces bile, a fluid that helps to digest fat. The gallbladder keeps it between meals and removes water, so the bile becomes several times more concentrated. When fatty food arrives in the gut, the small sac squeezes and releases it.",
+  "concept": "gallbladder",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+   "https://en.wikipedia.org/wiki/Gallbladder",
+   "https://pubmed.ncbi.nlm.nih.gov/27347902/"
+  ]
+ },
+ {
+  "id": "palmaris-missing",
+  "title": "Some people are missing this forearm muscle",
+  "text": "About 10 to 20 percent of people lack the palmaris longus, and their grip is just as strong. Touch your thumb to your little finger and bend the wrist a little. If a thin cord stands out in the middle of the wrist, you have it.",
+  "concept": "right palmaris longus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Palmaris_longus_muscle",
+   "https://pubmed.ncbi.nlm.nih.gov/30137801/"
+  ]
+ },
+ {
+  "id": "clear-cornea",
+  "title": "The clear front of your eye has no blood vessels",
+  "text": "Blood vessels would get in the way of the light, so the cornea manages without them. Much of its oxygen comes from the air, dissolved in your tears. Even so, it does about two thirds of the work of focusing light.",
+  "concept": "right cornea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cornea"
+  ]
+ },
+ {
+  "id": "nose-air-conditioner",
+  "title": "Your nose warms and cleans air in a single breath",
+  "text": "Curved shelves of bone stick out from the side walls of the nose. They stir up the passing air so that it bounces against the warm, moist lining. By the time it reaches your throat, it is warmer, damper and cleaner than outside.",
+  "concept": "right inferior nasal concha",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+  ]
+ },
+ {
+  "id": "fibula-brooch",
+  "title": "The thin bone in your lower leg is named after a pin",
+  "text": "Fibula was the Latin word for a clasp or brooch. Seen together with the shin bone, it looks a bit like the needle of a safety pin. Its lower end is easy to find: it forms the bump on the outside of your ankle.",
+  "concept": "right fibula",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fibula",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+  ]
+ },
+ {
+  "id": "longest-vein",
+  "title": "Your longest vein runs from your foot to your groin",
+  "text": "The great saphenous vein starts on the inner side of the foot, passes in front of the inner ankle and climbs up the leg just under the skin. Small valves along the way keep the blood from sliding back down when you stand.",
+  "concept": "right great saphenous vein",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_saphenous_vein",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels"
+  ]
+ },
+ {
+  "id": "yes-and-no",
+  "title": "You say yes and no with two different joints",
+  "text": "Nodding happens mainly where the skull sits on the first neck vertebra. Shaking your head happens one level lower, where that vertebra turns around a peg on the second one, the axis. Try both slowly and notice how the movement changes place.",
+  "concept": "axis",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints"
+  ]
+ },
+ {
+  "id": "tongue-eight",
+  "title": "Your tongue is made of eight different muscles",
+  "text": "Four of them lie entirely inside the tongue and change its shape. The other four are anchored outside it and move it about. Stick your tongue out, then curl or flatten it, and you are switching between the two groups.",
+  "concept": "tongue",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tongue"
+  ]
+ },
+ {
+  "id": "kidney-lower",
+  "title": "Your right kidney usually sits lower than your left",
+  "text": "The large liver takes up the space above it on the right side. Both kidneys lie further back and higher than many people think, against the back wall of the belly. The lowest ribs cover their upper parts from behind.",
+  "concept": "right kidney",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+   "https://en.wikipedia.org/wiki/Kidney"
+  ]
+ },
+ {
+  "id": "hungry-brain",
+  "title": "Your brain uses about a fifth of your energy at rest",
+  "text": "It makes up only around 2 percent of your weight, yet few organs use as much energy. The demand hardly changes over the day, because the brain is busy even while you rest. A steady supply of blood brings the sugar and oxygen it needs.",
+  "concept": "right cerebral hemisphere",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Human_brain",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8704126/"
+  ]
+ },
+ {
+  "id": "lung-surface",
+  "title": "Your lungs hold about 70 square metres of surface",
+  "text": "The place where air meets blood adds up to around 70 square metres. It fits into your chest because it is divided among hundreds of millions of tiny air sacs. Each sac is wrapped in tiny blood vessels, and oxygen passes through the thin wall between them.",
+  "concept": "left lung",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+   "https://en.wikipedia.org/wiki/Lung"
+  ]
+ },
+ {
+  "id": "elbow-is-ulna",
+  "title": "The point of your elbow belongs to a forearm bone",
+  "text": "It is the upper end of the ulna, the bone on the little finger side. Put a finger on the tip of your elbow and slide it down towards that side of the wrist. You can follow the same bone nearly all the way.",
+  "concept": "right ulna",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+  ]
+ },
+ {
+  "id": "vena-azygos",
+  "title": "One vein in your chest is called \"unpaired\"",
+  "text": "That is what azygos means in Greek. Many blood vessels come as a matching left and right pair, but this one runs up the right side of the spine without a true twin. It collects blood from the wall of the chest.",
+  "concept": "azygos vein",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Azygos_vein",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+  ]
+ },
+ {
+  "id": "heart-feeds-itself",
+  "title": "Your heart is first in line for fresh blood",
+  "text": "The two coronary arteries are the very first branches of the aorta, leaving it just above the valve. They circle the heart, and their name comes from the Latin word for crown. The heart needs its own supply because it works without a break.",
+  "concept": "right coronary artery",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+   "https://en.wikipedia.org/wiki/Coronary_arteries"
+  ]
+ },
+ {
+  "id": "key-to-the-knee",
+  "title": "A small muscle behind your knee works like a key",
+  "text": "When you stand with your legs straight, the thigh and shin bones twist slightly against each other and the knee becomes steady. To bend it again, the popliteus turns the bones back a little. That is why it is called the key to the knee.",
+  "concept": "right popliteus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Popliteus_muscle",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints"
+  ]
+ },
+ {
+  "id": "appendix-moves",
+  "title": "The appendix does not point the same way in everyone",
+  "text": "Its base is attached to the first part of the large intestine, but the free end can hang down into the pelvis, hide behind the bowel or point elsewhere. It is about 9 centimetres long on average and contains plenty of immune tissue.",
+  "concept": "appendix",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Appendix_(anatomy)",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+  ]
+ },
+ {
+  "id": "spinal-cord-short",
+  "title": "Your spinal cord is much shorter than your spine",
+  "text": "In adults it is only about 45 centimetres long and ends near the top of the lower back. The spine keeps growing in childhood after the cord has nearly stopped. Below its end, a bundle of nerves continues down like a horse's tail.",
+  "concept": "spinal cord",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spinal_cord",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+   "https://en.wikipedia.org/wiki/Cauda_equina"
+  ]
+ },
+ {
+  "id": "talus-no-muscle",
+  "title": "No muscle is attached to this ankle bone",
+  "text": "The talus sits between your shin and your heel and passes your body weight down to the foot. Most bones have muscles pulling on them directly. The talus has none, so it moves only because of the bones and ligaments around it.",
+  "concept": "right talus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Talus_bone",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+  ]
+ },
+ {
+  "id": "food-goes-right",
+  "title": "Swallowed the wrong way? It often goes to the right",
+  "text": "The windpipe divides into two main branches. The right one is wider, shorter and steeper than the left, so it almost continues the line of the windpipe. Small things breathed in by accident therefore tend to end up on that side.",
+  "concept": "right main bronchus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bronchus"
+  ]
+ },
+ {
+  "id": "calf-belly",
+  "title": "Your calf muscle is named \"belly of the leg\"",
+  "text": "Gastrocnemius joins two Greek words, one for stomach or belly and one for leg. It fits the rounded bulge at the back of the lower leg. Stand on tiptoe with your back to a mirror, look round, and you may see its two heads side by side.",
+  "concept": "medial head of right gastrocnemius",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gastrocnemius_muscle"
+  ]
+ },
+ {
+  "id": "vein-twice",
+  "title": "Blood from your gut visits the liver first",
+  "text": "Most veins carry blood straight back towards the heart. The portal vein takes a detour: it gathers blood from the stomach, intestines and spleen and delivers it to the liver. There, food substances can be stored, changed or released before the blood moves on.",
+  "concept": "hepatic portal vein",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Portal_vein",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+  ]
+ },
+ {
+  "id": "foot-springs",
+  "title": "The arch of your foot works like a spring",
+  "text": "When you put weight on your foot, its arches flatten a little and take up energy. When you lift off, they spring back and return some of it to your step. Wet your feet and look at your footprint: the gap shows where the arch is.",
+  "concept": "right foot",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+  ]
+ },
+ {
+  "id": "under-the-biceps",
+  "title": "Under your biceps hides another strong elbow bender",
+  "text": "The brachialis runs from the front of the upper arm bone to the ulna, just below the elbow. Because the ulna does not turn with your palm, this muscle bends the elbow just as well whichever way your hand is facing. The biceps gets the fame, but the brachialis is the stronger bender.",
+  "concept": "right brachialis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brachialis_muscle",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+  ]
+ },
+ {
+  "id": "tears-to-nose",
+  "title": "Your nose runs when you cry because tears drain there",
+  "text": "Tears wash over the eye and leave through two tiny openings at the inner corner of the eyelids. From there a narrow channel leads down into the nose. When there are too many tears at once, some spill over and the rest make your nose run.",
+  "concept": "right nasolacrimal duct",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tears",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+  ]
+ },
+ {
+  "id": "ureter-waves",
+  "title": "Urine is squeezed along, it does not just drip down",
+  "text": "Each ureter is a thin tube of muscle from the kidney to the bladder. Waves of tightening push the urine along, so it keeps moving even when you are lying down. The bladder can then hold it until you find a good moment.",
+  "concept": "right ureter",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport"
+  ]
+ },
+ {
+  "id": "navicular-boat",
+  "title": "There is a little boat in the middle of your foot",
+  "text": "The navicular bone has a hollow on one side that reminded anatomists of a small boat, and its Latin name comes from that. It sits at the top of the inner arch of the foot, in front of the ankle bone.",
+  "concept": "navicular bone of foot",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Navicular_bone",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+  ]
+ },
+ {
+  "id": "forehead-two-halves",
+  "title": "Your forehead began as two separate bones",
+  "text": "At birth, the frontal bone is in two halves with a seam down the middle. The seam usually closes early, within the first two years of life. In a few people it stays visible for life, which is harmless.",
+  "concept": "frontal bone",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frontal_bone",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5959629/"
+  ]
+ },
+ {
+  "id": "epiglottis-lid",
+  "title": "A leaf-shaped lid guards your windpipe",
+  "text": "Food and air share the same space at the back of your throat. When you swallow, the voice box rises and the epiglottis folds down over its entrance, so food slides past into the gullet. Swallow with a finger on your throat to feel the lift.",
+  "concept": "epiglottis",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+   "https://en.wikipedia.org/wiki/Epiglottis"
+  ]
+ },
+ {
+  "id": "foot-pulse",
+  "title": "You have a pulse on the top of your foot",
+  "text": "The dorsalis pedis artery runs over the bones of the instep, close under the skin. Try to feel it beside the tendon that lifts your big toe. If you cannot find it, that is not unusual: in some healthy people it is absent.",
+  "concept": "right dorsalis pedis artery",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dorsalis_pedis_artery"
+  ]
+ },
+ {
+  "id": "neck-turns-opposite",
+  "title": "To look left, you use a muscle on the right",
+  "text": "The sternocleidomastoid runs from the breastbone and collarbone up to the bump behind your ear. When one side tightens, your face turns to the opposite side. Turn your head slowly to the left and feel the cord stand out on the right.",
+  "concept": "right sternocleidomastoid",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle"
+  ]
+ },
+ {
+  "id": "two-halves-talk",
+  "title": "At least 200 million fibres join your brain halves",
+  "text": "The corpus callosum is a thick band of nerve fibres, about 10 centimetres long, between the left and right half of the brain. It lets the two sides share what each one knows. Its Latin name simply means tough body.",
+  "concept": "corpus callosum",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Corpus_callosum",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+  ]
+ },
+ {
+  "id": "pancreas-two-jobs",
+  "title": "Your pancreas does two very different jobs",
+  "text": "Most of it makes a juice that helps to digest food, sent through a duct into the gut. Scattered between are tiny clusters of cells that release hormones such as insulin into the blood. It lies crosswise, mostly hidden behind the stomach.",
+  "concept": "pancreas",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas"
+  ]
+ },
+ {
+  "id": "discs-quarter",
+  "title": "About a quarter of your spine's length is not bone",
+  "text": "Between most of the vertebrae lie discs with a tough outer ring and a soft, gel-like centre. Together they make up around 25 percent of the height from your pelvis to your skull. They cushion the bones and let the spine bend.",
+  "concept": "intervertebral disk",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+  ]
+ },
+ {
+  "id": "acetabulum-vinegar",
+  "title": "Your hip socket is named after a vinegar cup",
+  "text": "The Romans served vinegar in a small bowl called an acetabulum, and the deep, round socket of the hip looked much like it. Three bones meet and fuse there while you grow up. The head of the thigh bone fits snugly inside.",
+  "concept": "right hip bone",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acetabulum",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+  ]
+ },
+ {
+  "id": "voice-by-tension",
+  "title": "You change the pitch of your voice by stretching it",
+  "text": "The cricothyroid muscle, low at the front of the voice box, tilts two cartilages and so stretches the vocal cords. Stretched cords vibrate faster, which makes a higher note. Hum from low to high with a finger below your Adam's apple and feel things shift.",
+  "concept": "straight part of right cricothyroid",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cricothyroid_muscle",
+   "https://en.wikipedia.org/wiki/Human_voice"
+  ]
+ },
+ {
+  "id": "circle-under-brain",
+  "title": "A ring of arteries sits under your brain",
+  "text": "Four arteries bring blood to the brain, two at the front of the neck and two at the back. At the base of the brain their branches link up in a ring. If one route is narrowed, blood may still arrive by another.",
+  "concept": "cerebral arterial circle",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Circle_of_Willis",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+  ]
+ },
+ {
+  "id": "biceps-turns",
+  "title": "Your biceps also turns your palm upwards",
+  "text": "Besides bending the elbow, it rotates the forearm, as when you use a screwdriver. Bend your elbow, hold your upper arm and turn your palm up and down. You can feel the biceps swell each time the palm turns up.",
+  "concept": "short head of right biceps brachii",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Biceps",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements"
+  ]
+ },
+ {
+  "id": "eyes-swap-sides",
+  "title": "Half the nerve fibres from each eye swap sides",
+  "text": "The nerves from both eyes meet just under the brain, where the fibres from the inner half of each retina cross over. As a result, everything you see on your left is handled by the right side of the brain, whichever eye sees it.",
+  "concept": "optic chiasm",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+   "https://en.wikipedia.org/wiki/Optic_chiasm"
+  ]
+ },
+ {
+  "id": "spleen-recycles",
+  "title": "Your spleen recycles worn-out blood cells",
+  "text": "Blood trickles through its soft red tissue, where old and damaged red cells are picked out and their iron is saved for reuse. It also helps to detect germs in the blood. It sits on your left side, under the ninth to eleventh ribs.",
+  "concept": "spleen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spleen",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+  ]
+ },
+ {
+  "id": "funny-bone",
+  "title": "Your funny bone is not a bone but a nerve",
+  "text": "The ulnar nerve passes behind a bump on the inner side of the elbow, with little more than skin to cover it. Knock it there and it sends a tingling jolt to your ring and little fingers. The bone beneath it is the humerus.",
+  "concept": "right humerus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ulnar_nerve"
+  ]
+ },
+ {
+  "id": "xiphoid-sword",
+  "title": "Your breastbone ends in a small sword",
+  "text": "The lowest tip of the breastbone is called the xiphoid process, from the Greek word for a straight sword. It is mostly cartilage in young people and slowly turns to bone in adults. It lies where the ribs of both sides meet.",
+  "concept": "xiphoid process",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Xiphoid_process",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+  ]
+ },
+ {
+  "id": "own-beat",
+  "title": "Your heart makes its own beat",
+  "text": "A small patch of cells in the wall of the right atrium fires regularly without any order from the brain. The signal spreads through the heart and makes it contract. Nerves and hormones only speed it up or slow it down, for example when you run.",
+  "concept": "right atrium",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity"
+  ]
+ },
+ {
+  "id": "biggest-muscle",
+  "title": "Your largest muscle is in your buttock",
+  "text": "The gluteus maximus gives the buttock its shape. It straightens the hip, so it works when you climb stairs, run or get up from a chair. Two smaller muscles, the medius and the minimus, lie in layers underneath it.",
+  "concept": "right gluteus maximus",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+   "https://en.wikipedia.org/wiki/Gluteus_maximus"
+  ]
+ },
+ {
+  "id": "smallest-bone-ear",
+  "title": "Your smallest bone is deep inside your ear",
+  "text": "The stirrup, or stapes, is only about 3 millimetres in size and hides within the temporal bone at the side of your skull. It is the last of three tiny bones that pass on the movements of the eardrum to the inner ear.",
+  "concept": "right temporal bone",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stapes",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+  ]
+ },
+ {
+  "id": "enamel-hardest",
+  "title": "The hardest substance in your body is on your teeth",
+  "text": "Enamel covers the crown of each tooth and is harder than bone. Once it has formed it contains no living cells, so the body cannot grow it back. Tap two back teeth together gently: that is enamel on enamel.",
+  "concept": "molar tooth",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+   "https://en.wikipedia.org/wiki/Tooth_enamel"
+  ]
+ },
+ {
+  "id": "thigh-quarter",
+  "title": "Your thigh bone is about a quarter of your height",
+  "text": "The femur is the longest bone in the body. Its length is such a steady share of a person's height, close to 27 percent, that scientists can estimate how tall someone was from this one bone. Sit down and you can see its full length, from hip to knee.",
+  "concept": "right femur",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Femur"
+  ]
+ },
+ {
+  "id": "iris-rainbow",
+  "title": "The coloured part of your eye is named after a rainbow",
+  "text": "Iris was the Greek word for rainbow, and also the goddess of it. The coloured ring is a muscle curtain, and the black pupil in the middle is simply the opening. In bright light the ring closes in and the pupil becomes smaller.",
+  "concept": "right iris",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Iris_(anatomy)",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+  ]
+ },
+ {
+  "id": "nose-tip-soft",
+  "title": "Only the top of your nose is made of bone",
+  "text": "Pinch the bridge between your eyes and it stays firm: two small nasal bones meet there. Slide down towards the tip and it starts to bend. From there on the shape comes from cartilage, which is why a skull has no nose tip.",
+  "concept": "right nasal bone",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+  ]
+ },
+ {
+  "id": "sacrum-five",
+  "title": "Five separate bones grew together into your sacrum",
+  "text": "The sacrum is the triangle at the bottom of your spine, wedged between the hip bones. In a child it still consists of five vertebrae, which gradually fuse into one. Ridges along its back show where their bony tips once stood apart.",
+  "concept": "sacrum",
+  "sources": [
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+  ]
+ }
+]
