@@ -1,0 +1,457 @@
+{
+ "structures": {
+  "atrium": {
+   "about": "The atria are the two upper chambers of the heart, one on each side, above the ventricles. The right one receives blood from the body through the two venae cavae, and the left one receives blood from the lungs through the pulmonary veins. Their walls are thin, because they only push blood down into the ventricles. A small ear-shaped pouch, the auricle, sticks out from each.",
+   "remember": "Atrium is Latin for entrance hall: blood arrives here before it moves on to the main room, the ventricle.",
+   "know": "A shallow dip in the wall between the atria, the fossa ovalis, marks an opening that let blood skip the lungs before birth.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Atrium_(heart)",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+   ]
+  },
+  "ventricle": {
+   "about": "The ventricles are the two lower chambers of the heart, separated by a thick muscular wall. The right ventricle sends blood through the pulmonary trunk to the lungs, and the left one sends it through the aorta to the rest of the body. Both push out the same amount with each beat. The left wall is much thicker, because it has to work against a higher pressure.",
+   "remember": "Two left-side clues: the left ventricle has the thicker wall, and it forms the tip of the heart.",
+   "know": "In cross-section the left ventricle looks round, while the thinner right ventricle wraps around it like a crescent.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ventricle_(heart)",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "https://www.elsevier.com/resources/anatomy/cardiovascular-system/heart-pericardium/right-ventricle/18325",
+    "https://etc.usf.edu/clipart/8100/8145/ventricles_8145.htm"
+   ]
+  },
+  "tricuspid valve": {
+   "about": "The tricuspid valve sits between the right atrium and the right ventricle. It has three flaps, called the anterior, posterior and septal leaflets. It opens so that blood can flow down into the ventricle and closes when the ventricle squeezes, which stops blood from going back up. Thin cords tie its flaps to small pillars of muscle in the ventricle.",
+   "remember": "Tricuspid means three-pointed, and it is on the right, the side whose lung also has three lobes.",
+   "know": "Its closing, together with that of the mitral valve, makes the first heart sound, the \"lub\".",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tricuspid_valve",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle"
+   ]
+  },
+  "pulmonary valve": {
+   "about": "The pulmonary valve lies at the exit of the right ventricle, where the pulmonary trunk begins. It has three pocket-shaped cusps. When the ventricle squeezes, blood pushes the cusps apart and flows towards the lungs. When the ventricle relaxes, blood falling back fills the pockets and presses them shut, so no cords are needed.",
+   "remember": "Together with the aortic valve it is called semilunar, half-moon shaped, after the form of its cusps.",
+   "know": "It lies in front of the aortic valve, a little higher and further to the left.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pulmonary_valve",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5135205/",
+    "https://radiopaedia.org/articles/pulmonary-valve"
+   ]
+  },
+  "anterior leaflet of mitral valve": {
+   "about": "This is the front flap of the mitral valve, the door between the left atrium and the left ventricle. It lies next to the outlet to the aorta, so blood leaving the ventricle streams past it. It is the taller of the two flaps but takes up less of the ring around the valve. Fine cords connect it to the papillary muscles and keep it from flipping backwards.",
+   "remember": "Anterior is the flap nearest the aorta: it is tall with a short base, while the posterior flap is low with a long base.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mitral_valve",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+   ]
+  },
+  "posterior leaflet of mitral valve": {
+   "about": "This is the back flap of the mitral valve, on the outer side of the opening between the left atrium and the left ventricle. It is shorter than the front flap but runs along a longer stretch of the valve ring. Its edge usually has small notches that divide it into three parts, called scallops. When the ventricle squeezes, it meets the front flap and seals the opening.",
+   "remember": "The mitral valve is named after a mitre, the bishop's hat, whose two halves resemble its two flaps.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mitral_valve",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+   ]
+  },
+  "aortic valve": {
+   "about": "The aortic valve is the gate between the left ventricle and the aorta, near the centre of the heart. It normally has three cusps shaped like half-moons. They open when the ventricle pushes blood out and close when it relaxes, so blood cannot fall back into the heart. Just above the cusps, the aorta bulges slightly, and the two coronary arteries begin there.",
+   "remember": "Follow the blood: the aortic valve is the last of the four valves it passes before travelling to the body.",
+   "know": "About 1 to 2 percent of people are born with two cusps in this valve instead of three.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aortic_valve",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+   ]
+  },
+  "anterior papillary muscle of ventricle": {
+   "about": "This is a small pillar of muscle that rises from the wall of a ventricle into the space inside. From its tip, thin tough cords run to the flaps of the valve above. When the ventricle squeezes, the pillar tightens as well and pulls the cords taut. It does not open the valve: it keeps the flaps from being pushed back into the atrium.",
+   "remember": "Count the pillars: usually three in the right ventricle and two in the left.",
+   "know": "In the right ventricle, a bridge of muscle called the moderator band runs to this pillar and helps to carry the heartbeat signal.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Papillary_muscle",
+    "https://en.wikipedia.org/wiki/Moderator_band",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+   ]
+  },
+  "superior vena cava": {
+   "about": "The superior vena cava is a short, wide vein in the upper right part of the chest, to the right of the ascending aorta. It forms where the two brachiocephalic veins join, behind the first rib cartilage on the right. It carries blood from the head, neck, arms and chest wall down into the right atrium. The azygos vein joins it from behind.",
+   "remember": "Vena cava means hollow vein, and superior means upper: it drains the body above the diaphragm.",
+   "know": "It is only about 7 centimetres long but more than 2 centimetres wide.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Superior_vena_cava",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "inferior vena cava": {
+   "about": "The inferior vena cava carries blood from the legs, pelvis and abdomen back to the heart. It begins at the level of the fifth lumbar vertebra, where the two common iliac veins meet, and climbs along the right side of the spine, next to the aorta. It runs behind the liver, passes through the diaphragm and opens into the right atrium.",
+   "remember": "In the belly, the vena cava lies on the right and the aorta on the left.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inferior_vena_cava",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "pulmonary trunk": {
+   "about": "The pulmonary trunk is the large artery that leaves the right ventricle. It passes upwards and backwards in front of the first part of the aorta, then splits under the aortic arch into a right and a left pulmonary artery, one for each lung. It carries blood that is low in oxygen, so the lungs can load it again.",
+   "remember": "Arteries lead away from the heart: that is why this vessel is an artery although its blood is low in oxygen.",
+   "know": "Before birth, a short channel links it to the aorta, so most blood bypasses the lungs. Afterwards the channel closes to a cord.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pulmonary_artery",
+    "https://en.wikipedia.org/wiki/Ductus_arteriosus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+   ]
+  },
+  "ascending aorta": {
+   "about": "The ascending aorta is the first part of the body's largest artery. It leaves the left ventricle at the aortic valve and climbs behind the breastbone for about 5 centimetres, with the pulmonary trunk to its left and the superior vena cava to its right. It then becomes the arch of the aorta. Its only branches are the two coronary arteries, which feed the heart itself.",
+   "remember": "Three parts in order of blood flow: ascending aorta, arch, descending aorta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ascending_aorta",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "arch of aorta": {
+   "about": "The arch of the aorta links the ascending and the descending aorta. It curves backwards and to the left, over the left main bronchus, and ends beside the fourth thoracic vertebra. Three large arteries usually rise from its top: first the brachiocephalic, then the left common carotid, then the left subclavian. They supply the head, the neck and the arms.",
+   "remember": "There is one brachiocephalic artery, on the right only; on the left, the carotid and the subclavian leave the arch separately.",
+   "know": "The number and order of the branches vary: in some people two of the three share one origin.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aortic_arch",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "trunk of coronary artery": {
+   "about": "The coronary arteries are the heart's own supply. The right and the left one both arise from the aorta just above its valve. The left trunk is short and soon divides into a branch down the front of the heart and one that curves around its left side. The right one runs in the groove between the right atrium and the right ventricle.",
+   "remember": "Coronary comes from the Latin corona, crown, because these vessels encircle the heart.",
+   "know": "Most of their blood flows in while the heart relaxes, because the squeezing muscle presses its own vessels narrow.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Coronary_arteries",
+    "https://en.wikipedia.org/wiki/Coronary_circulation",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+   ]
+  },
+  "posterior interventricular branch of coronary artery": {
+   "about": "This artery runs in the groove between the two ventricles on the underside of the heart, towards the tip. It supplies the nearby parts of both ventricles and the back third of the wall between them. The middle cardiac vein lies in the same groove. In most people it is a branch of the right coronary artery, in others it comes from the left one.",
+   "remember": "The artery that gives off this branch decides whether a heart is called right dominant or left dominant.",
+   "know": "Around 70 percent of hearts are right dominant.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Posterior_interventricular_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+   ]
+  },
+  "trunk of anterior interventricular branch of coronary artery": {
+   "about": "This is a main branch of the left coronary artery. It runs down the front of the heart in the groove between the two ventricles, often as far as the tip and a little around it. It supplies the front of the left ventricle and the front two thirds of the wall between the ventricles. The great cardiac vein runs beside it.",
+   "remember": "Doctors usually call it the LAD, short for left anterior descending, which describes its course.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Left_anterior_descending_artery",
+    "https://en.wikipedia.org/wiki/Posterior_interventricular_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+   ]
+  },
+  "circumflex branch of coronary artery": {
+   "about": "The circumflex branch comes from the left coronary artery and curves to the left around the heart. It lies in the groove between the left atrium and the left ventricle, near the great cardiac vein and the coronary sinus. Its branches supply the left atrium and the side and back of the left ventricle.",
+   "remember": "Circumflex means bent around: this artery bends around the left edge of the heart to its back.",
+   "know": "In a minority of people it also gives off the artery on the underside of the heart, and such a heart is called left dominant.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circumflex_branch_of_left_coronary_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+   ]
+  },
+  "coronary sinus": {
+   "about": "The coronary sinus is a short, wide vein on the back of the heart, in the groove between the left atrium and the left ventricle. It collects blood from most of the heart's own veins, including the great, middle and small cardiac veins. It opens into the right atrium, close to the opening of the inferior vena cava.",
+   "remember": "Three large veins open into the right atrium: the superior vena cava, the inferior vena cava and the coronary sinus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Coronary_sinus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+   ]
+  },
+  "great cardiac vein": {
+   "about": "The great cardiac vein begins near the tip of the heart and climbs in the groove at the front, between the two ventricles. At the top it turns left and follows the groove between the left atrium and the left ventricle to the back. There it continues as the coronary sinus. It drains mainly the left ventricle and the front of the heart.",
+   "remember": "It keeps company with two arteries: first the anterior interventricular branch, then the circumflex branch.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Great_cardiac_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+   ]
+  },
+  "middle cardiac vein": {
+   "about": "The middle cardiac vein begins near the tip of the heart. It runs along the underside, in the groove between the two ventricles, next to the posterior interventricular artery. It ends in the coronary sinus, close to the place where that opens into the right atrium. It drains the back parts of both ventricles.",
+   "remember": "Great vein in the front groove, middle vein in the back groove, small vein on the right.",
+   "know": "Its position hardly varies from person to person, which makes it a reliable landmark on the heart.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Middle_cardiac_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+   ]
+  },
+  "small cardiac vein": {
+   "about": "The small cardiac vein lies on the right side of the heart, in the groove between the right atrium and the right ventricle. It runs with the right coronary artery around to the back and usually ends in the right end of the coronary sinus. It collects blood from the back parts of the right atrium and right ventricle.",
+   "remember": "Small cardiac vein and right coronary artery share one groove on the right side of the heart.",
+   "know": "It is variable: it may open directly into the right atrium, or be missing altogether.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Small_cardiac_vein",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "https://journals.viamedica.pl/folia_morphologica/article/view/16244"
+   ]
+  },
+  "submandibular gland": {
+   "about": "The submandibular gland is one of the three pairs of large salivary glands. It lies under the lower jaw, wrapped around the back edge of the mylohyoid, the muscle that forms the floor of the mouth. Its duct is about 5 centimetres long and opens under the tongue, beside the small fold of skin in the middle. The saliva is partly watery and partly slimy.",
+   "remember": "Sub means under and mandibular refers to the lower jaw, so the name is an exact address.",
+   "know": "Between meals it makes most of your saliva, although the parotid gland in front of the ear is bigger.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Submandibular_gland",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+   ]
+  },
+  "sublingual gland": {
+   "about": "The sublingual gland is the smallest of the three pairs of large salivary glands. It lies under the lining of the floor of the mouth, between the tongue and the inner side of the lower jaw. Below it is the mylohyoid muscle. Its saliva is rather thick and reaches the mouth through several small ducts beneath the tongue.",
+   "remember": "Sublingual means under the tongue: it sits further forward and higher than the submandibular gland.",
+   "know": "It provides only about 3 to 5 percent of all saliva.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sublingual_gland",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+   ]
+  },
+  "esophagus": {
+   "about": "The oesophagus, or gullet, is a muscular tube about 25 centimetres long that links the throat to the stomach. It runs down through the chest behind the windpipe and in front of the spine, then passes through an opening in the diaphragm. Waves of muscle contraction push each mouthful down. When nothing is being swallowed, the tube lies flat.",
+   "remember": "Windpipe in front, gullet behind: food travels closer to the spine than air does.",
+   "know": "The upper third of its wall is mostly striated muscle, the same kind as in your limbs, yet you cannot steer it at will.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Esophagus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+   ]
+  },
+  "stomach": {
+   "about": "The stomach is a stretchy, J-shaped bag in the upper left of the abdomen, just below the diaphragm. It lies between the oesophagus and the duodenum, with the liver to its right and the spleen to its left. It stores food, churns it and mixes it with acid and enzymes. The result is a thin paste that is passed on in small amounts.",
+   "remember": "From entrance to exit the parts are cardia, fundus, body and pylorus, and pylorus comes from the Greek for gatekeeper.",
+   "know": "The wall has three layers of muscle, while the rest of the digestive tract usually has two. This helps it to churn.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+    "https://en.wikipedia.org/wiki/Stomach",
+    "https://en.wikipedia.org/wiki/Pylorus"
+   ]
+  },
+  "duodenum": {
+   "about": "The duodenum is the first and shortest part of the small intestine, about 25 centimetres long. It leaves the stomach and bends like the letter C around the head of the pancreas. Most of it lies against the back wall of the abdomen. Bile from the liver and juice from the pancreas flow into it, so much of the chemical work of digestion happens here.",
+   "remember": "The name comes from the Latin for twelve, because its length is about twelve finger widths.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "https://en.wikipedia.org/wiki/Duodenum"
+   ]
+  },
+  "jejunum": {
+   "about": "The jejunum is the middle part of the small intestine, between the duodenum and the ileum. Its loops hang from a fold called the mesentery, mostly in the upper left part of the belly. The lining has tall folds and countless tiny fingers, called villi, which give it a large surface. Most nutrients are absorbed here.",
+   "remember": "Jejunum comes from a Latin word for fasting, because it was often found empty after death.",
+   "know": "There is no sharp border with the ileum: the wall, the folds and the blood supply change gradually.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jejunum",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "https://www.ncbi.nlm.nih.gov/books/n/statpearls/article-812/"
+   ]
+  },
+  "ileum": {
+   "about": "The ileum is the last and longest part of the small intestine. Its loops lie mostly in the lower right part of the belly and in the pelvis. It absorbs what the jejunum has left over, above all vitamin B12 and bile salts. It ends at a valve that opens into the caecum, the start of the large intestine.",
+   "remember": "The ileum with an e is gut, while the ilium with an i is part of the hip bone.",
+   "know": "Its wall contains patches of immune tissue, called Peyer's patches, which keep watch on bacteria in the gut.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ileum",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "https://en.wikipedia.org/wiki/Peyer%27s_patch",
+    "https://www.ncbi.nlm.nih.gov/books/n/statpearls/article-812/",
+    "https://www.anatomy.app/article/intestines/jejunum-and-ileum"
+   ]
+  },
+  "cecum": {
+   "about": "The caecum is a pouch at the start of the large intestine, in the lower right part of the abdomen. The ileum opens into it from the side through a valve, and the ascending colon continues upwards from it. The appendix hangs from its lower end. It receives what is left of the food and absorbs some water and salts.",
+   "remember": "The name comes from the Latin for blind, because the pouch is a dead end at the bottom.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cecum",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+   ]
+  },
+  "appendix": {
+   "about": "The appendix is a narrow, worm-shaped tube attached to the caecum, usually in the lower right part of the abdomen. It is about 9 centimetres long on average and closed at its free end. That end can point in different directions, often behind the caecum or down into the pelvis. Its wall is rich in immune tissue.",
+   "remember": "Its full name is vermiform appendix, which means worm-shaped attachment.",
+   "know": "To find its base, follow the three muscle bands of the colon downwards: they come together there.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Appendix_(anatomy)",
+    "https://en.wikipedia.org/wiki/Taenia_coli",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+   ]
+  },
+  "ascending colon": {
+   "about": "The ascending colon is the part of the large intestine that climbs up the right side of the abdomen. It begins at the caecum and ends under the liver, where it turns sharply to the left and becomes the transverse colon. It is fixed to the back wall of the abdomen. Its main job is to absorb water and salts from the remains of food.",
+   "remember": "It ascends on the right: the contents move upwards here, against gravity.",
+   "know": "The bend at its upper end is called the hepatic flexure, because it lies next to the liver.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ascending_colon",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+   ]
+  },
+  "transverse colon": {
+   "about": "The transverse colon crosses the abdomen from right to left, from the liver to the spleen, below the stomach. It is the longest and most movable part of the colon and often sags in the middle. It hangs from the back wall by a fold of its own, the transverse mesocolon. It absorbs water and moves the remaining material onwards.",
+   "remember": "Transverse means crossing: it connects the ascending colon on the right with the descending colon on the left.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transverse_colon",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+   ]
+  },
+  "descending colon": {
+   "about": "The descending colon runs down the left side of the abdomen. It starts at a sharp bend near the spleen, passes along the outer edge of the left kidney and becomes the sigmoid colon at the level of the hip bone. Like the ascending colon, it is fixed to the back wall. It stores what is left of the food until it moves on.",
+   "remember": "The bend at its top is the splenic flexure, next to the spleen, and it sits higher than the bend on the right.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Descending_colon",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "https://en.wikipedia.org/wiki/Colic_flexures"
+   ]
+  },
+  "rectum": {
+   "about": "The rectum is the last stretch of the large intestine before the anal canal. It is about 12 centimetres long and lies in the pelvis, just in front of the sacrum. Its lower part is wider and can stretch. When it fills, the stretching of its wall gives the signal that it is time to go to the toilet.",
+   "remember": "Rectum comes from the Latin for straight, although in humans it follows the curve of the sacrum.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rectum",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+   ]
+  },
+  "liver": {
+   "about": "The liver is the largest gland in the body and weighs about 1.5 kilograms. It fills the upper right part of the abdomen, just under the diaphragm and mostly behind the ribs. It makes bile, stores sugar, builds many proteins of the blood and breaks down harmful substances. It receives blood from two sources: the hepatic artery and the portal vein.",
+   "remember": "Words with hepat- refer to the liver, from the Greek hepar, as in hepatic artery and hepatic vein.",
+   "know": "About three quarters of its blood arrives through the portal vein, straight from the gut and the spleen.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Liver",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "https://en.wikipedia.org/wiki/Portal_vein"
+   ]
+  },
+  "gallbladder": {
+   "about": "The gallbladder is a small, pear-shaped sac in a hollow on the underside of the liver. It stores bile that the liver has made and concentrates it by taking out water. When fatty food reaches the duodenum, the gallbladder squeezes and sends bile through the cystic duct towards the gut. The bile breaks fat into tiny droplets that are easier to digest.",
+   "remember": "The liver makes bile and the gallbladder only stores it; gall is an old word for bile.",
+   "know": "A hormone called cholecystokinin, released by the duodenum, tells it when to squeeze.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gallbladder",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+   ]
+  },
+  "cystic duct": {
+   "about": "The cystic duct is the short tube between the gallbladder and the main bile passage. It is usually 2 to 4 centimetres long and often winding. It joins the common hepatic duct, and together they form the common bile duct, which leads to the duodenum. Bile flows through it both ways: in to be stored, and out again when it is needed.",
+   "remember": "Cystic comes from the Greek for bladder, so the cystic duct is the one that belongs to the gallbladder.",
+   "know": "Its lining forms spiral folds, so the inside of this small duct looks twisted.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cystic_duct",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+   ]
+  },
+  "common hepatic duct": {
+   "about": "The common hepatic duct carries bile out of the liver. It forms where the right and the left hepatic ducts join, just below the liver, and it is only about 3 centimetres long. It runs downwards near the hepatic artery and the portal vein. When the cystic duct from the gallbladder joins it, its name changes to common bile duct.",
+   "remember": "Hepatic plus cystic makes common bile duct: one from the liver, one from the gallbladder.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Common_hepatic_duct",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+   ]
+  },
+  "pancreas": {
+   "about": "The pancreas is a long, soft gland that lies across the back of the abdomen, behind the stomach. Its head sits in the curve of the duodenum and its tail reaches towards the spleen. Most of it makes digestive juice, which flows through a duct into the duodenum. Small groups of cells, the islets, release hormones such as insulin into the blood.",
+   "remember": "Head to the duodenum, tail to the spleen: the pancreas points from right to left.",
+   "know": "The name comes from the Greek for all flesh, probably because the organ is soft all the way through.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pancreas",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas"
+   ]
+  },
+  "spleen": {
+   "about": "The spleen is a soft, dark red organ in the upper left of the abdomen. It lies under the diaphragm, behind the stomach and beneath the ninth to eleventh ribs, and it touches the left kidney. It filters the blood, removes old red blood cells and recycles their iron. It also contains many white blood cells that respond to germs.",
+   "remember": "Liver on the right, spleen on the left, and the stomach between them.",
+   "know": "It is not part of the digestive system, although its vein leads to the liver.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spleen",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+   ]
+  },
+  "adrenal gland": {
+   "about": "The adrenal glands are two small glands that sit on top of the kidneys. Each has two parts that work separately. The outer layer, the cortex, makes steroid hormones such as cortisol and aldosterone, which affect metabolism, salt and blood pressure. The core, the medulla, releases adrenaline when you are startled or under stress.",
+   "remember": "Adrenal comes from the Latin ad, near, and ren, kidney: the gland next to the kidney.",
+   "know": "They differ in shape: the right one resembles a pyramid, the left one a crescent.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Adrenal_gland",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands"
+   ]
+  },
+  "kidney": {
+   "about": "The kidneys are two bean-shaped organs, each about as big as your fist. They lie against the back wall of the abdomen, on either side of the spine, partly protected by the lowest ribs. Each contains about a million tiny filters that clean the blood and balance water and salts. What is left over becomes urine and drains into the ureter.",
+   "remember": "The right kidney usually sits a little lower than the left, because the liver is above it.",
+   "know": "Together they filter about 150 to 180 litres of fluid a day, and nearly all of it goes back into the blood.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+    "https://en.wikipedia.org/wiki/Kidney",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-1-physical-characteristics-of-urine",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+   ]
+  },
+  "renal artery": {
+   "about": "The renal arteries carry blood from the aorta to the kidneys, one on each side. They leave the aorta almost at a right angle, just below the superior mesenteric artery, near the first or second lumbar vertebra. The right one is longer and passes behind the inferior vena cava. Before entering the kidney, each artery divides into several branches.",
+   "remember": "Aorta on the left, so the right renal artery is the longer one; for the veins it is the reverse.",
+   "know": "At rest, about a fifth of all the blood pumped by the heart flows through the kidneys.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Renal_artery",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+   ]
+  },
+  "renal vein": {
+   "about": "The renal veins carry cleaned blood from the kidneys to the inferior vena cava, one on each side. Each usually lies in front of the matching artery. The left one is about three times longer, because the vena cava is on the right side of the spine. To reach it, the left vein crosses in front of the aorta, just under the superior mesenteric artery.",
+   "remember": "At the kidney, from front to back: vein, artery, then the funnel that leads into the ureter.",
+   "know": "The left vein also collects blood from the left adrenal gland, while on the right that vein goes straight to the vena cava.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Renal_vein",
+    "https://en.wikipedia.org/wiki/Adrenal_gland",
+    "https://en.wikipedia.org/wiki/Renal_hilum",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+   ]
+  },
+  "ureter": {
+   "about": "The ureters are two thin tubes of muscle that carry urine from the kidneys to the bladder. Each is about 20 to 30 centimetres long and only 3 to 4 millimetres wide. They run down the back wall of the abdomen, cross in front of the iliac arteries and enter the bladder from behind. Waves of contraction push the urine along.",
+   "remember": "Two ureters lead from the kidneys to the bladder, and one urethra leads from the bladder to the outside.",
+   "know": "They pass through the bladder wall at a slant, so a filling bladder presses them shut and urine does not flow back.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ureter",
+    "https://en.wikipedia.org/wiki/Vesicoureteral_reflux",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport"
+   ]
+  },
+  "urinary bladder": {
+   "about": "The urinary bladder is a hollow, muscular bag in the pelvis, right behind the pubic bone. The two ureters bring urine in at the back, and the urethra leads out at the bottom. As it fills, its folded lining smooths out and its top rises. Its muscle, the detrusor, stays relaxed while it fills and squeezes when it empties.",
+   "remember": "Words with cyst- or vesic- refer to the bladder, from the Greek and the Latin for a bag or bladder.",
+   "know": "A first urge to empty it can be felt at about 150 millilitres, but it can hold several times as much.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bladder",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport"
+   ]
+  }
+ },
+ "sets": {
+  "heart": {
+   "intro": "The heart is a double pump, so learn it in the order the blood flows: right atrium, right ventricle, lungs, left atrium, left ventricle, body. Each step has its own valve and its own large vessel. Once that loop is clear, add the coronary arteries and the cardiac veins, which run in pairs in the grooves on the surface. Knowing the groove usually gives you both the artery and the vein.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "https://en.wikipedia.org/wiki/Heart"
+   ]
+  },
+  "digestive-tract": {
+   "intro": "Think of one long tube with several helpers. Start with the tube and follow a mouthful of food: oesophagus, stomach, three parts of the small intestine, then the large intestine as a frame around it. After that, add the helpers that pour their juices in: salivary glands, liver, gallbladder and pancreas. Learn the bile ducts last, as a small tree that joins the duodenum.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+   ]
+  },
+  "abdominal-organs": {
+   "intro": "These organs are not part of the digestive tube. Begin with the kidneys against the back wall and follow the urine down through the ureters to the bladder. Then add the vessels of the kidney: the artery comes from the aorta, and the vein leads to the inferior vena cava. Finish with the two neighbours, the adrenal glands on top of the kidneys and the spleen on the left.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+   ]
+  }
+ }
+}

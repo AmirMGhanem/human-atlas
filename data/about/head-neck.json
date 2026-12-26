@@ -1,0 +1,1056 @@
+{
+ "structures": {
+  "frontal bone": {
+   "about": "The forehead is formed by this single bone. Its upright part curves up over the front of the brain, while a flatter part runs backwards above the eyes, serving as the roof of each eye socket and the floor under the front of the brain. Just above the eyebrows it contains the frontal sinus, an air-filled space that opens into the nasal cavity. Behind, it meets the two parietal bones at the coronal suture.",
+   "remember": "The name comes from the Latin frons, meaning forehead.",
+   "know": "In the middle of the upper rim of each eye socket is a small opening for the nerve that gives feeling to the forehead.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Frontal_bone"
+   ]
+  },
+  "parietal bone": {
+   "about": "Most of the upper side and roof of the skull comes from the two parietal bones, which meet along the midline at the sagittal suture. Each is a curved, roughly four-sided plate, bordered by the frontal bone in front, the temporal bone below and the occipital bone behind. Its smooth outer surface gives part of the temporal muscle, a chewing muscle, room to attach. Its inner surface carries grooves for the vessels that supply the coverings of the brain.",
+   "remember": "Think of a wall: the Latin word paries means wall, and these bones are the side walls of the skull.",
+   "know": "Its front lower corner takes part in the pterion, the weakest point of the skull, where four bones meet and an important artery runs just inside.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Parietal_bone"
+   ]
+  },
+  "occipital bone": {
+   "about": "This bone forms the back of the skull and the rear part of its base. Its most striking feature is the foramen magnum, the large opening through which the spinal cord leaves the skull. On each side of that opening sits a smooth, oval condyle that rests on the first neck vertebra. Outside, a small bump in the midline and the curved lines beside it anchor a neck ligament and the muscles at the back of the neck.",
+   "remember": "Occiput is Latin for the back of the head, and foramen magnum simply means large hole.",
+   "know": "The joints between the occipital condyles and the atlas are where the skull balances on the spine.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Occipital_bone"
+   ]
+  },
+  "temporal bone": {
+   "about": "Found at the lower side of the skull, around the ear, this bone has several distinct parts. A flat upper plate completes the side wall, a slender process reaches forwards into the cheek arch, and the mastoid process forms the bump behind the earlobe. Deep inside, a dense ridge called the petrous part houses the middle and inner ear. Just in front of the ear canal, a hollow receives the mandible to form the jaw joint.",
+   "remember": "Temporal is often linked to the Latin tempus, time, as hair greys first at the temples, but the origin is uncertain.",
+   "know": "You can feel the mastoid process with a fingertip, just behind the earlobe. The sternocleidomastoid muscle attaches there.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Temporal_bone",
+    "https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle"
+   ]
+  },
+  "sphenoid bone": {
+   "about": "Deep in the centre of the skull, the sphenoid touches almost every other skull bone, so it is often called the keystone. It has a central body, two pairs of wings that spread sideways, and two pairs of plates that point downwards behind the nasal cavity. A saddle-shaped hollow on top of the body holds the pituitary gland. Openings in the bone let the optic nerve and other nerves pass from the brain towards the eye and face.",
+   "remember": "Look for wings: seen from above, the greater and lesser wings give it the outline of a flying animal.",
+   "know": "The saddle is called the sella turcica, or Turkish saddle, because of its high back and tall front.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Sphenoid_bone"
+   ]
+  },
+  "ethmoid": {
+   "about": "Light and delicate, the ethmoid sits between the eye sockets, at the roof of the nasal cavity. A thin midline plate forms the upper part of the nasal septum, and the side parts carry the superior and middle nasal conchae. Small air-filled spaces inside it belong to the sinuses. Its top surface, the cribriform plate, is full of tiny holes that let the smell nerves pass from the nose to the brain.",
+   "remember": "The name comes from the Greek word for sieve, which describes the many small holes in its roof.",
+   "know": "It counts as a brain case bone, yet it also helps to build the nose and the inner wall of the eye socket.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Ethmoid_bone"
+   ]
+  },
+  "nasal bone": {
+   "about": "Two small oblong bones lie side by side to form the bridge of the nose. Above, each one meets the frontal bone, and at the side it meets the maxilla. Their lower edges support the cartilages that shape the rest of the nose. Because only this upper part is bone, the nose of a dry skull looks like a large opening with a short bony roof.",
+   "remember": "Press the bridge of the nose: the firm part is nasal bone, and the bendable part below is cartilage.",
+   "know": "These are the bones that are damaged in a broken nose. Their size and shape vary a lot between people.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Nasal_bone",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+   ]
+  },
+  "lacrimal bone": {
+   "about": "About the size of the nail on the little finger, this thin bone sits at the front of the inner wall of the eye socket. It has a shallow hollow for the lacrimal sac, where tears collect after washing over the eye. From there a canal leads the fluid down into the nasal cavity, opening beneath the inferior nasal concha. The bone lies between the maxilla in front and the ethmoid behind.",
+   "remember": "Lacrima is Latin for tear, so think of this as the tear bone.",
+   "know": "Crying often gives you a runny nose because extra tears drain through this canal into the nasal cavity.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Lacrimal_bone",
+    "https://en.wiktionary.org/wiki/lacrima"
+   ]
+  },
+  "zygomatic bone": {
+   "about": "The cheekbone gives the face much of its width. It forms much of the outer wall of the eye socket and part of its floor, so it helps to shield the eyeball from the side. A short process points backwards to meet a longer process from the temporal bone, and together they make the zygomatic arch. The masseter, the main chewing muscle, starts from this arch and pulls the lower jaw upwards.",
+   "remember": "Zygoma is Greek for yoke, a bar that joins two things: here it links the face to the side of the skull.",
+   "know": "Follow the cheekbone back towards the ear with a fingertip and you are tracing the zygomatic arch.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Zygomatic_bone",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+   ]
+  },
+  "maxilla": {
+   "about": "The two maxillae join in the midline to form the upper jaw. Each holds the upper teeth of its side in deep sockets, forms part of the floor of the eye socket and builds the side of the nasal opening. A shelf from each bone meets its partner to make the front three quarters of the hard palate, the bony roof of the mouth. Inside lies the maxillary sinus, the largest of the air-filled sinuses.",
+   "remember": "Maxilla is the upper jaw and mandible the lower: only the mandible moves.",
+   "know": "The maxillary sinus opens high on its inner wall, which makes it slow to drain. It is the sinus most often involved in sinus infections.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Maxilla"
+   ]
+  },
+  "palatine bone": {
+   "about": "Tucked behind the maxilla, each palatine bone is shaped rather like the letter L. Its flat lower plate meets its partner in the midline to complete the back quarter of the hard palate. Its upright plate helps to form the side wall of the nasal cavity, and a small tip reaches as far as the eye socket. One small bone therefore contributes to the mouth, the nose and the orbit.",
+   "remember": "The front three quarters of the hard palate is maxilla, and the back quarter is palatine bone.",
+   "know": "It is best seen by looking at a skull from below, just behind the shelf of the maxillae.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Palatine_bone"
+   ]
+  },
+  "vomer": {
+   "about": "This thin, unpaired plate stands upright in the midline of the nasal cavity. It forms the lower and rear part of the nasal septum, the wall that separates the right and left sides of the nose. The ethmoid completes the septum above, and a flexible plate of cartilage fills the gap in front. The vomer is easiest to see from behind, where it forms the full height of the septum.",
+   "remember": "Vomer is Latin for ploughshare, the blade of a plough, which its shape resembles.",
+   "know": "Its front part is frequently bent to one side, so a slightly crooked septum is common.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Vomer"
+   ]
+  },
+  "inferior nasal concha": {
+   "about": "Curled like a scroll, this bone projects from the lower side wall of the nasal cavity. It is the largest of the three conchae and can be seen through the front opening of the nose. Covered by moist lining, the conchae stir the incoming air so that it is warmed, moistened and cleaned before it reaches the lungs. The tear duct opens in the space beneath the inferior concha.",
+   "remember": "The inferior concha is a bone in its own right, while the middle and superior conchae are parts of the ethmoid.",
+   "know": "Clinicians often call the conchae turbinates, so both names refer to the same structures.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Inferior_nasal_concha"
+   ]
+  },
+  "mandible": {
+   "about": "The lower jaw is the largest bone of the face and the only movable one in the skull. A horseshoe-shaped body holds the lower teeth, and on each side an upright branch, the ramus, rises towards the ear. The ramus ends in two points: one takes the pull of the temporalis, a biting muscle, and the other fits into the temporal bone at the jaw joint. This lets us open, close and slide the jaw when chewing and speaking.",
+   "remember": "Mandible comes from the Latin mandere, to chew, which is its main job.",
+   "know": "At birth the mandible is two bones. They fuse at the chin during the first year of life.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Mandible",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+   ]
+  },
+  "hyoid bone": {
+   "about": "Small and U-shaped, the hyoid sits high in the front of the neck, between the chin and the thyroid cartilage. It has a central body and two pairs of horns, with the open end facing backwards. No other bone touches it; muscles and ligaments hold it in place. It acts as a base for the tongue above and is linked to the larynx below, so it moves whenever we swallow or speak.",
+   "remember": "Its Greek name means shaped like the letter upsilon, which looks like a U.",
+   "know": "Muscles above the hyoid mostly lift it, and muscles below it mostly pull it down again. Its name appears in many of theirs.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Hyoid_bone",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+   ]
+  },
+  "platysma": {
+   "about": "Lying just under the skin, this thin, wide sheet covers the front and sides of the neck, passing over the collarbone and up to the lower face. It overlaps the sternocleidomastoid and hides the external jugular vein. Like other muscles of facial expression, it pulls mainly on skin instead of moving a joint. You see it when someone grimaces: the skin of the neck wrinkles and cords stand out on both sides.",
+   "remember": "The name comes from a Greek word for something wide and flat.",
+   "know": "It is a neck muscle by position, but the facial nerve supplies it, which shows that it belongs with the muscles of the face.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Platysma_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+   ]
+  },
+  "sternocleidomastoid": {
+   "about": "The thick cord that stands out on the side of the neck when you turn your head is this muscle. It climbs from two heads at the breastbone and collarbone to the bone behind the ear. Because it crosses the neck at an angle, one side working alone turns the face towards the opposite shoulder. Seen from the side, it divides the neck into a front and a back triangle, which helps when learning the region.",
+   "remember": "The name lists its attachments: sterno for breastbone, cleido for collarbone and mastoid for the bump behind the ear.",
+   "know": "Turn your head to the left and the muscle on the right stands out.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+   ]
+  },
+  "digastric": {
+   "about": "Two fleshy bellies joined by a tendon in the middle make this muscle look like a sling under the jaw. One belly runs from behind the ear, the other from the chin, and a loop of fibrous tissue holds the tendon to the hyoid bone. When the hyoid is held still, the muscle helps to open the mouth. When the jaw is held still, it lifts the hyoid, as happens during swallowing.",
+   "remember": "Digastric means two bellies in Greek, exactly what you see on either side of the tendon.",
+   "know": "The two bellies develop from different parts of the embryo, which explains why two different cranial nerves supply them.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Digastric_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wiktionary.org/wiki/digastric",
+    "https://www.kenhub.com/en/library/anatomy/suprahyoid-muscles"
+   ]
+  },
+  "stylohyoid": {
+   "about": "Slender and easy to overlook, this muscle slopes forwards and down from the pointed styloid process of the skull to the hyoid bone. It lies close to the rear belly of the digastric, and near its lower end the digastric tendon usually passes through it. By drawing the hyoid up and back, it lengthens the floor of the mouth. That helps the tongue and larynx to move in good order when we swallow and speak.",
+   "remember": "Its name gives you both ends: styloid process to hyoid bone.",
+   "know": "Look for the digastric tendon piercing it near the hyoid: that is a quick way to recognise it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stylohyoid_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://www.kenhub.com/en/library/anatomy/suprahyoid-muscles"
+   ]
+  },
+  "mylohyoid": {
+   "about": "Together, the right and left mylohyoids form a muscular sheet that closes the floor of the mouth. They meet in a midline seam, a little like a hammock hung inside the curve of the lower jaw. When they tighten at the start of a swallow, they lift the hyoid and press the tongue against the roof of the mouth. The front belly of the digastric lies just below, and the geniohyoid lies just above.",
+   "remember": "Mylo comes from the Greek for molar: the muscle starts along the inside of the jaw, back to the last molar.",
+   "know": "An older name, diaphragma oris, means diaphragm of the mouth and describes its role as a floor.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mylohyoid_muscle",
+    "https://en.wikipedia.org/wiki/Geniohyoid_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://www.kenhub.com/en/library/anatomy/suprahyoid-muscles"
+   ]
+  },
+  "geniohyoid": {
+   "about": "Just above the mylohyoid, two narrow muscles run side by side from the back of the chin to the hyoid bone. They pull the hyoid, and the tongue with it, up and forwards as food is pushed from the mouth into the throat. The same movement widens the upper airway, which helps breathing. If the hyoid is fixed instead, the muscle helps to lower the jaw.",
+   "remember": "Genio means chin, so the name reads as chin to hyoid.",
+   "know": "It is easily confused with the genioglossus, which starts just above it on the chin but fans out into the tongue.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geniohyoid_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wikipedia.org/wiki/Genioglossus",
+    "https://www.kenhub.com/en/library/anatomy/suprahyoid-muscles"
+   ]
+  },
+  "sternohyoid": {
+   "about": "This long, thin strap runs up the front of the neck, close to the midline, from the top of the chest to the hyoid bone. The right and left muscles are well apart at the bottom and draw together as they rise. After a swallow has lifted the hyoid, they bring it back down. With their neighbours they also form a protective layer in front of the windpipe and thyroid gland.",
+   "remember": "Its name reads from bottom to top: sternum first, then hyoid.",
+   "know": "The sternothyroid lies directly beneath it and is shorter and wider, which helps you tell the two apart.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sternohyoid_muscle",
+    "https://en.wikipedia.org/wiki/Sternothyroid_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://teachmeanatomy.info/neck/muscles/infrahyoid/"
+   ]
+  },
+  "omohyoid": {
+   "about": "Of all the strap muscles, this one takes the most surprising route, starting at the shoulder blade. A lower belly crosses the base of the neck behind the sternocleidomastoid, then an upper belly turns almost straight up to the hyoid. A loop of connective tissue ties the tendon between them to the collarbone, which keeps the angle in place. Together with its neighbours, it lowers the hyoid and holds it steady.",
+   "remember": "Omos is Greek for shoulder, so the name means shoulder to hyoid.",
+   "know": "It has two bellies like the digastric, but the digastric lies above the hyoid and the omohyoid below it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Omohyoid_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://teachmeanatomy.info/neck/muscles/infrahyoid/"
+   ]
+  },
+  "sternothyroid": {
+   "about": "Hidden beneath the sternohyoid, this shorter and wider strap connects the breastbone with the thyroid cartilage, the large shield of the voice box. It stops at the larynx, so it does not reach the hyoid directly. Pulling down, it lowers the larynx, and changes in larynx height help to produce different tones of voice. Its upper end meets the thyrohyoid, which continues the line up to the hyoid.",
+   "remember": "Sternum to thyroid cartilage: the name tells you it ends one stop below the hyoid.",
+   "know": "Its attachment to the thyroid cartilage limits how far an enlarged thyroid gland can extend upwards.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sternothyroid_muscle",
+    "https://en.wikipedia.org/wiki/Thyrohyoid_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://teachmeanatomy.info/neck/muscles/infrahyoid/"
+   ]
+  },
+  "thyrohyoid": {
+   "about": "Short and four-sided, this muscle bridges the small gap between the thyroid cartilage and the hyoid bone. It looks like an upward continuation of the sternothyroid. When the hyoid is held in place, it lifts the larynx towards it during a swallow; when the larynx is fixed instead, it draws the hyoid down. By adjusting the height of the larynx, it also plays a part in the voice.",
+   "remember": "It carries on where the sternothyroid stops: same line on the thyroid cartilage, but heading up.",
+   "know": "It is the exception among the infrahyoid muscles, because its nerve fibres travel with the hypoglossal nerve and not through the ansa cervicalis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thyrohyoid_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://teachmeanatomy.info/neck/muscles/infrahyoid/"
+   ]
+  },
+  "scalenus anterior": {
+   "about": "Deep at the side of the neck, behind the sternocleidomastoid, this muscle drops almost straight down to the first rib. With the neck held still, it lifts that rib and helps with a deep breath in. It is also a landmark: the subclavian vein crosses in front of it, while the subclavian artery and the nerves to the arm pass behind it. The phrenic nerve, which drives the diaphragm, runs down its front surface.",
+   "remember": "Vein in front, artery behind: the anterior scalene separates the two subclavian vessels at the first rib.",
+   "know": "The gap between this muscle and the middle scalene is where the main nerves to the arm leave the neck.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scalene_muscles",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://teachmeanatomy.info/neck/muscles/scalene/"
+   ]
+  },
+  "scalenus medius": {
+   "about": "The largest and longest of the three scalenes, it descends along the side of the neck to a broad attachment on the first rib. It lies just behind the nerves and artery that pass to the arm, forming the rear wall of the gap they travel through. With the ribs held still, it bends the neck to its own side. With the neck held still, it raises the first rib in deep breathing.",
+   "remember": "Scalene comes from a Greek word for uneven, because the three muscles differ in length: this is the longest.",
+   "know": "Anaesthetists use the gap between the anterior and middle scalenes to numb the arm nerves before some shoulder operations.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scalene_muscles",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://teachmeanatomy.info/neck/muscles/scalene/"
+   ]
+  },
+  "scalenus posterior": {
+   "about": "Smallest and deepest of the group, this scalene sits behind the middle one and is sometimes partly blended with it. Its key difference lies at the lower end: it passes the first rib and reaches the second. Raising that rib gives a little extra help when we breathe in deeply. With the ribs held still, it bends the lower neck to the same side.",
+   "remember": "Anterior and middle go to rib one, posterior goes to rib two.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scalene_muscles",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://teachmeanatomy.info/neck/muscles/scalene/"
+   ]
+  },
+  "longus capitis": {
+   "about": "This muscle lies on the front of the neck bones, behind the throat, where it cannot be felt from outside. It is narrow below, where it begins as four slender slips, and becomes broad and thick as it nears the base of the skull. The right and left muscles draw closer together as they climb. Working as a pair, they bend the head and upper neck forwards, as in a nod.",
+   "remember": "The Latin name means long muscle of the head, which separates it from the short rectus capitis anterior behind it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Longus_capitis_muscle",
+    "https://en.wikipedia.org/wiki/Rectus_capitis_anterior_muscle",
+    "https://teachmeanatomy.info/neck/muscles/prevertebral/"
+   ]
+  },
+  "rectus capitis anterior": {
+   "about": "Very short and flat, this deep muscle crosses only one joint, the one between the first neck vertebra and the skull. It lies directly behind the upper part of the longus capitis and slants up towards the midline, ending just in front of the opening for the spinal cord. It assists with small nodding movements. Its short reach makes it better suited to steadying the head than to moving it far.",
+   "remember": "It is the deeper, shorter partner of the longus capitis: both nod the head, but this one starts at the atlas.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rectus_capitis_anterior_muscle",
+    "https://teachmeanatomy.info/neck/muscles/prevertebral/"
+   ]
+  },
+  "rectus capitis lateralis": {
+   "about": "A small, flat muscle links the side of the first neck vertebra with the base of the skull directly above it. Its fibres run nearly straight up, crossing just the joint between atlas and skull. It tips the head slightly to its own side and helps to keep it steady on the spine. It is one of a set of short muscles around this joint, with the rectus capitis anterior lying in front.",
+   "remember": "Lateralis means at the side: anterior nods the head, lateralis tilts it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rectus_capitis_lateralis_muscle",
+    "https://teachmeanatomy.info/neck/muscles/prevertebral/",
+    "https://en.wikipedia.org/wiki/Rectus_capitis_anterior_muscle"
+   ]
+  },
+  "cornea": {
+   "about": "The clear, domed window at the front of the eye covers the iris and pupil. Light bends more here than anywhere else: the cornea provides roughly two thirds of the eye's focusing power, although its focus is fixed and the lens behind it does the fine adjustment. To stay transparent, the cornea has no blood vessels and takes in oxygen from the air through the tear film. At its edge it continues into the white sclera.",
+   "remember": "Cornea bends light the most, lens adjusts the focus.",
+   "know": "It is rich in nerve endings, so even a light touch makes the eyelid close by reflex.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cornea",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+   ]
+  },
+  "sclera": {
+   "about": "The white of the eye is the visible part of a tough, fibrous coat that covers about five sixths of the eyeball. Rich in collagen, it keeps the eye in shape and gives the eye-moving muscles a firm surface to pull on. At the front it continues into the transparent cornea. At the back it has an opening for the optic nerve and joins the outer covering of that nerve.",
+   "remember": "Skleros is Greek for hard, which fits this firm outer coat.",
+   "know": "Compared with many other species, humans show an unusually large area of white around the iris.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sclera",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+   ]
+  },
+  "choroid": {
+   "about": "Sandwiched between the sclera and the retina, this thin middle layer is packed with blood vessels. Its main task is to bring oxygen and nutrients to the outer part of the retina, where the light-sensing cells sit. It also contains the dark pigment melanin, which cuts down stray reflections inside the eye. Towards the front it continues into the ciliary body and the iris, and all three together form the middle coat of the eyeball.",
+   "remember": "Order from outside to inside: sclera protects, choroid feeds, retina sees.",
+   "know": "It is thickest at the very back of the eye, about 0.2 mm, and thinner further forward.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Choroid",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+   ]
+  },
+  "iris": {
+   "about": "The coloured ring of the eye works like the diaphragm of a camera. It surrounds the pupil, which is simply an opening, and changes its size to control how much light reaches the retina. A circular muscle at its inner edge narrows the pupil in bright light, while spoke-like fibres widen it in dim light. It sits between the cornea and the lens, bathed in a watery fluid.",
+   "remember": "Iris is the Greek word for rainbow, chosen for the many colours eyes can have.",
+   "know": "The pupil looks black because it is a hole: you are looking into the inside of the eye.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iris_(anatomy)",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "https://en.wikipedia.org/wiki/Pupil"
+   ]
+  },
+  "optic part of retina": {
+   "about": "This is the light-sensitive part of the inner lining at the back of the eye. Its rods work in dim light, and its cones give colour and fine detail in good light. Signals pass through several layers of nerve cells before their fibres gather to leave as the optic nerve. At the centre lies the fovea, a tiny pit of tightly packed cones where vision is sharpest.",
+   "remember": "Rods for dim light, cones for colour.",
+   "know": "Where the optic nerve leaves there are no light-sensing cells. This is the blind spot, although we rarely notice it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Retina",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "https://en.wikipedia.org/wiki/Fovea_centralis"
+   ]
+  },
+  "anterior chamber of eyeball": {
+   "about": "Between the inside of the cornea and the front of the iris lies this small, fluid-filled space. It is about 3 mm deep on average, and the clear, watery fluid in it, the aqueous humour, lets light pass through easily. It drains away at the outer edge of the chamber, where iris and cornea meet. The pupil connects this space with the narrower posterior chamber behind the iris.",
+   "remember": "Aqueous means watery and fills the front of the eye; vitreous means glassy and fills the back.",
+   "know": "If the fluid cannot drain well, pressure in the eye can rise. This is one of the links to glaucoma.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anterior_chamber_of_eyeball",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "https://en.wikipedia.org/wiki/Aqueous_humour"
+   ]
+  },
+  "lens": {
+   "about": "Just behind the iris hangs a clear, flexible disc that curves outwards on both sides. It fine-tunes the focus that the cornea has begun, becoming rounder for near objects and flatter for distant ones, a change called accommodation. Long, thin fibre cells make up most of the lens, wrapped in a delicate capsule, and it contains neither nerves nor blood vessels. New layers are added throughout life.",
+   "remember": "Near object, rounder lens; far object, flatter lens.",
+   "know": "A cataract is a clouding of the lens. It often develops with age.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lens_(vertebrate_anatomy)",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+   ]
+  },
+  "suspensory ligament of lens": {
+   "about": "A ring of very fine fibres, also called the zonule, holds the lens in place behind the pupil. The fibres run from the ciliary body, a muscular ring around the lens, to the lens capsule. They pass on the effect of the ciliary muscle: when that muscle tightens, the pull on the lens eases and the lens becomes rounder for near vision. When it relaxes, the fibres are taut and the lens flattens.",
+   "remember": "It seems back to front at first: ciliary muscle tight means fibres loose, and the lens rounds up.",
+   "know": "The fibres consist mainly of fibrillin, a connective tissue protein that is also affected in Marfan syndrome.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zonule_of_Zinn",
+    "https://en.wikipedia.org/wiki/Lens_(vertebrate_anatomy)",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+   ]
+  },
+  "vitreous body": {
+   "about": "A clear gel fills the large space between the lens and the retina, making up about four fifths of the volume of the eyeball. It is almost entirely water, held together by a fine network of collagen and other molecules. Light crosses it on the way to the retina. The gel is in contact with the retina and is attached most firmly around the optic disc and near the front edge of the retina.",
+   "remember": "Vitreus is Latin for glassy, a good description of this transparent gel.",
+   "know": "With age the gel becomes more liquid and fibres can clump together. Their shadows are seen as floaters.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vitreous_body",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+   ]
+  },
+  "optic nerve": {
+   "about": "Everything the retina detects leaves the eye through this cable of nerve fibres. It starts at the optic disc, runs back through the orbit and enters the skull by the optic canal in the sphenoid bone. There it meets its partner at the optic chiasm. Most of the signals then travel by way of the thalamus to the visual cortex at the back of the brain.",
+   "remember": "It is cranial nerve II: two eyes, second nerve.",
+   "know": "In development it is an outgrowth of the brain, so it is wrapped in the same three protective membranes, the meninges.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Optic_nerve",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing"
+   ]
+  },
+  "levator palpebrae superioris": {
+   "about": "Raising the upper eyelid is the job of this thin muscle, which runs forwards along the roof of the orbit, above the superior rectus. As it nears the eyelid it widens into a flat tendon. It works closely with the superior rectus, so the lid rises when you look up. A small smooth muscle attached to it helps to hold the lid open.",
+   "remember": "The Latin name says exactly what it does: lifter of the upper eyelid.",
+   "know": "It moves the eyelid and not the eyeball, so it is not one of the six muscles that turn the eye. A drooping upper lid is called ptosis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Levator_palpebrae_superioris_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+   ]
+  },
+  "superior rectus": {
+   "about": "This flat, strap-like muscle runs forwards over the top of the eyeball, just beneath the muscle that lifts the eyelid. Its main job is to turn the gaze upwards. Because the orbit points slightly outwards, the muscle pulls at an angle and not straight back, so it also draws the eye a little towards the nose and rolls it inwards. The inferior oblique helps to balance these extra movements when we look up.",
+   "remember": "Rectus means straight, and the four recti are named after the side of the eye they reach.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Superior_rectus_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wikipedia.org/wiki/Rectus"
+   ]
+  },
+  "inferior rectus": {
+   "about": "Running along the underside of the eyeball, this muscle turns the gaze down, for example when we read or look at our feet. Like the superior rectus, it approaches the eye at an angle, so it also brings the eye slightly towards the nose and rolls it outwards. It starts at the back of the orbit from the tendon ring shared by all four recti. The inferior oblique passes beneath it near the front.",
+   "remember": "Both vertical recti, superior and inferior, also pull the eye towards the nose.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inferior_rectus_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wikipedia.org/wiki/Inferior_oblique_muscle"
+   ]
+  },
+  "medial rectus": {
+   "about": "On the nose side of each eyeball lies the muscle that turns the eye inwards. Its line of pull is almost purely horizontal, so it has a single, simple action. Looking to one side needs teamwork: the medial rectus of one eye works with the lateral rectus of the other. When we look at something close, both medial recti act together and the eyes turn in towards each other.",
+   "remember": "Medial means towards the midline: medial rectus, towards the nose.",
+   "know": "It is usually described as the strongest of the four rectus muscles.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Medial_rectus_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "https://en.wikipedia.org/wiki/Vergence",
+    "https://en.wikipedia.org/wiki/Conjugate_gaze_palsy",
+    "https://www.kenhub.com/en/library/anatomy/medial-rectus-muscle"
+   ]
+  },
+  "lateral rectus": {
+   "about": "On the temple side of the eyeball, this muscle turns the eye outwards, away from the nose. It has one clear action and works as the direct opponent of the medial rectus. When you glance to the left, the left lateral rectus and the right medial rectus contract together so that both eyes point the same way. It is the only muscle supplied by the sixth cranial nerve, the abducens.",
+   "remember": "Abducens nerve, abduction: this nerve is named after the outward movement it produces.",
+   "know": "If the muscle is weak, the eye tends to turn inwards, because the medial rectus is no longer balanced.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lateral_rectus_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "https://en.wikipedia.org/wiki/Conjugate_gaze_palsy",
+    "https://en.wikipedia.org/wiki/Abducens_nerve"
+   ]
+  },
+  "superior oblique": {
+   "about": "This slim muscle has a clever route. It runs forwards along the upper inner corner of the orbit, passes through a small pulley of cartilage called the trochlea, and then turns back to reach the top of the eyeball. Because the pulley changes its direction of pull, it can turn the eye downwards although it attaches on top. It also rolls the eye inwards and helps to move it outwards.",
+   "remember": "Trochlea means pulley, and the trochlear nerve is named after it: this is the only muscle that nerve supplies.",
+   "know": "Its downward pull is most effective when the eye is turned towards the nose.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Superior_oblique_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "https://en.wiktionary.org/wiki/trochlea"
+   ]
+  },
+  "inferior oblique": {
+   "about": "Unlike the other muscles that turn the eyeball, this one starts at the front of the orbit, on its floor near the nose. From there it passes outwards and back beneath the eyeball to reach its outer side. It rolls the eye outwards and helps to lift it, opposing the roll produced by the superior oblique. Its lifting effect is greatest when the eye is turned towards the nose.",
+   "remember": "The oblique muscles act opposite to their names: inferior oblique looks up, superior oblique looks down.",
+   "know": "Look for the one muscle that crosses under the eyeball: that is the inferior oblique.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inferior_oblique_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+   ]
+  },
+  "epiglottis": {
+   "about": "Behind the tongue stands a leaf-shaped flap of elastic cartilage that guards the entrance to the larynx. Its narrow stalk is fixed to the inside of the thyroid cartilage, while its broad upper end is free. During breathing it points upwards and air passes freely. During a swallow the larynx rises and the flap folds down over the opening, so that food and drink slide on towards the oesophagus.",
+   "remember": "Epi means above: the epiglottis sits above the glottis, the gap between the vocal folds.",
+   "know": "When something goes down the wrong way, it has entered the airway, and coughing usually brings it back up.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Epiglottis",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+   ]
+  },
+  "thyroid cartilage": {
+   "about": "The largest cartilage of the larynx is made of two broad plates that meet at the front like the covers of an open book. Their meeting point forms the laryngeal prominence, or Adam's apple, which you can feel move when you swallow. The vocal folds are anchored to its inner surface. It is open at the back, where its lower horns form hinge-like joints with the cricoid below.",
+   "remember": "Its Greek name means shield-shaped, and it does shield the vocal folds from the front.",
+   "know": "The Adam's apple tends to stand out more in men. The thyroid gland lies lower down, against the front of the windpipe.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thyroid_cartilage",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+    "https://en.wikipedia.org/wiki/Thyroid"
+   ]
+  },
+  "cricoid cartilage": {
+   "about": "This is the only cartilage that forms a complete ring around the airway. It is narrow at the front and tall at the back, much like a signet ring. The thyroid cartilage rocks on its sides, and the two small arytenoid cartilages sit on its upper rear edge. Below, it joins the first part of the trachea, so it marks the border between the voice box and the windpipe.",
+   "remember": "Krikos is Greek for ring: cricoid means ring-shaped.",
+   "know": "Slide a finger down from the Adam's apple, across a small dip, and the next firm ridge is the cricoid.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cricoid_cartilage",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+   ]
+  },
+  "arytenoid cartilage": {
+   "about": "A pair of small three-sided pyramids sits on the upper back edge of the cricoid. They are the levers of the voice box. The front corner of each one holds the rear end of a vocal ligament, and the outer corner gives several small muscles something to pull on. When the cartilages turn or glide, the vocal folds move apart for breathing or come together for speech.",
+   "remember": "Two corners to know: vocal process for the vocal fold, muscular process for the muscles.",
+   "know": "The name comes from a Greek word for ladle, after the shape of the cartilage.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arytenoid_cartilage",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+   ]
+  },
+  "corniculate cartilage": {
+   "about": "Perched on the tip of each arytenoid cartilage is a tiny cone of elastic cartilage. It extends the arytenoid slightly backwards and towards the midline. It lies in the rear part of the fold of lining that runs from the arytenoid to the epiglottis, and so helps to shape the back edge of the entrance to the larynx. In some people it is fused with the arytenoid.",
+   "remember": "Cornu is Latin for horn: a small horn on top of the arytenoid.",
+   "know": "Seen from above during an examination of the throat, the corniculates show up as small bumps at the back of the laryngeal entrance.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Corniculate_cartilages",
+    "https://en.wikipedia.org/wiki/Cuneiform_cartilages",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+   ]
+  },
+  "cuneiform cartilage": {
+   "about": "Two slender rods of elastic cartilage, one on each side, lie within the folds that run from the arytenoids to the epiglottis. They sit just in front of and slightly above the corniculates. They stiffen these folds and support the side walls of the entrance to the larynx. Each makes a small bulge in the lining, which can be seen when the larynx is viewed from above.",
+   "remember": "Cuneus is Latin for wedge, and from front to back the order is cuneiform, then corniculate.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuneiform_cartilages",
+    "https://en.wikipedia.org/wiki/Aryepiglottic_fold",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+   ]
+  },
+  "vocal ligament": {
+   "about": "Inside each vocal fold runs a band of connective tissue, stretched from the thyroid cartilage in front to the arytenoid cartilage behind. It forms the firm core of the fold, covered by a thin, flexible lining that vibrates when air streams past. The vocalis muscle lies right beside it. Moving the cartilages at either end changes its length and tension, and with that the pitch of the voice.",
+   "remember": "The ligament is the core, and the vocal fold is the whole structure: ligament, muscle and lining.",
+   "know": "Newborn babies do not yet have a distinct vocal ligament. It develops during childhood.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vocal_cords",
+    "https://en.wikipedia.org/wiki/Thyroarytenoid_muscle"
+   ]
+  },
+  "straight part of cricothyroid": {
+   "about": "The front, more upright portion of the cricothyroid muscle spans the small gap between the cricoid and the thyroid cartilage. It lies on the outside of the larynx, unlike most of the muscles that control the voice. When it contracts, it closes the gap in front, which tilts the two cartilages against each other and stretches the vocal folds. Longer, tighter folds vibrate faster, so the voice rises.",
+   "remember": "Straight fibres go up to the lower edge of the thyroid cartilage; oblique fibres slope back to its horn.",
+   "know": "Hum a rising scale: this muscle does much of the work of reaching the higher notes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cricothyroid_muscle",
+    "https://en.wikipedia.org/wiki/Larynx",
+    "https://en.wikipedia.org/wiki/Vocal_cords",
+    "https://teachmeanatomy.info/neck/viscera/larynx/muscles/"
+   ]
+  },
+  "oblique part of cricothyroid": {
+   "about": "This rear portion of the cricothyroid slopes backwards and up from the cricoid to the lower horn of the thyroid cartilage. It works together with the straight part, and the two form a small fan on the outside of the larynx. Acting as one muscle, they increase the distance between the front and back attachments of the vocal folds. The folds become longer and tenser, and the pitch goes up.",
+   "remember": "Oblique means slanting: these fibres lean back towards the horn of the thyroid cartilage.",
+   "know": "The cricothyroid has its own nerve, the external branch of the superior laryngeal nerve. The other small muscles of the larynx use the recurrent laryngeal nerve.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cricothyroid_muscle",
+    "https://en.wikipedia.org/wiki/Larynx",
+    "https://teachmeanatomy.info/neck/viscera/larynx/muscles/"
+   ]
+  },
+  "posterior crico-arytenoid": {
+   "about": "On the back of the cricoid cartilage lies the muscle that opens the vocal folds. Its fibres gather on the outer corner of the arytenoid and swing it round, so that the front corner, which carries the vocal fold, moves outwards. The gap for air becomes wider, which matters with every breath in. All the other small muscles of the larynx close the folds, change their tension or narrow the entrance.",
+   "remember": "It is the only opener: posterior crico-arytenoid pulls the vocal folds apart.",
+   "know": "Because no other muscle can replace it, this small pair is essential for keeping the airway open.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Posterior_cricoarytenoid_muscle",
+    "https://en.wikipedia.org/wiki/Larynx",
+    "https://teachmeanatomy.info/neck/viscera/larynx/muscles/"
+   ]
+  },
+  "lateral crico-arytenoid": {
+   "about": "From the side of the cricoid ring, this small muscle runs up and back to the outer corner of the arytenoid cartilage. It turns the arytenoid so that the vocal folds swing together in the midline. It is therefore the direct opponent of the posterior crico-arytenoid. Closing the folds lets them vibrate when we speak, and it also helps to seal the airway, for example during a swallow.",
+   "remember": "Lateral closes, posterior opens: same corner of the arytenoid, opposite direction of pull.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lateral_cricoarytenoid_muscle",
+    "https://en.wikipedia.org/wiki/Larynx",
+    "https://en.wikipedia.org/wiki/Vocal_cords",
+    "https://teachmeanatomy.info/neck/viscera/larynx/muscles/"
+   ]
+  },
+  "transverse arytenoid": {
+   "about": "This is the only unpaired muscle inside the larynx. It bridges the back of the two arytenoid cartilages with fibres that run straight across. When it shortens, it slides the cartilages towards each other and closes the rear part of the gap between the vocal folds. That completes the job begun by the lateral crico-arytenoids, which mainly bring the front part together.",
+   "remember": "Transverse means across: one muscle, one straight bridge between two cartilages.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arytenoid_muscle",
+    "https://en.wikipedia.org/wiki/Lateral_cricoarytenoid_muscle",
+    "https://en.wikipedia.org/wiki/Larynx",
+    "https://teachmeanatomy.info/neck/viscera/larynx/muscles/"
+   ]
+  },
+  "oblique arytenoid": {
+   "about": "Two thin slips cross each other like the letter X on the back of the arytenoid cartilages, lying on top of the transverse arytenoid. Each runs from the base of one cartilage to the tip of the other. Together they pull the cartilages towards each other and narrow the entrance to the larynx. Some fibres carry on around the tip into the fold leading to the epiglottis, where they become the aryepiglotticus.",
+   "remember": "Look for the X: the oblique fibres cross, while the transverse fibres beneath run straight.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oblique_arytenoid",
+    "https://en.wikipedia.org/wiki/Arytenoid_muscle",
+    "https://teachmeanatomy.info/neck/viscera/larynx/muscles/"
+   ]
+  },
+  "aryepiglotticus": {
+   "about": "Within the fold of lining between the arytenoid cartilage and the epiglottis runs this slender muscle. It is a continuation of the oblique arytenoid, so the two act like a drawstring around the entrance to the larynx. When they tighten during a swallow, the entrance narrows and the epiglottis is drawn towards the arytenoids. This adds another layer of protection for the airway, above the vocal folds.",
+   "remember": "The name gives both ends: arytenoid to epiglottis.",
+   "know": "The folds that contain this muscle can also vibrate, and some singers use them to create a growling sound.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aryepiglottic_fold",
+    "https://en.wikipedia.org/wiki/Oblique_arytenoid",
+    "https://en.wikipedia.org/wiki/Larynx",
+    "https://www.kenhub.com/en/library/anatomy/muscles-of-the-larynx"
+   ]
+  },
+  "thyro-arytenoid": {
+   "about": "This broad, thin muscle forms the body of the vocal fold. It runs from the inside of the thyroid cartilage back to the arytenoid, beside the vocal ligament. By drawing the arytenoid forwards, it shortens and slackens the vocal fold, which lowers the pitch of the voice. Its outer fibres also turn the arytenoid inwards and help to bring the two folds together.",
+   "remember": "Cricothyroid stretches the folds and raises pitch; thyro-arytenoid shortens them and lowers it.",
+   "know": "Its innermost part, right beside the vocal ligament, has its own name: vocalis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thyroarytenoid_muscle",
+    "https://en.wikipedia.org/wiki/Vocal_cords",
+    "https://teachmeanatomy.info/neck/viscera/larynx/muscles/"
+   ]
+  },
+  "vocalis": {
+   "about": "Closest to the edge of the vocal fold lies this fine band, the inner part of the thyro-arytenoid. It runs parallel to the vocal ligament and is attached to it. Instead of moving the whole fold, it adjusts the tension and stiffness within it, a little like fine tuning on an instrument. Small changes here help to control the pitch and quality of the voice in speech and singing.",
+   "remember": "Vocalis is part of the thyro-arytenoid: the part that hugs the vocal ligament.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thyroarytenoid_muscle",
+    "https://en.wikipedia.org/wiki/Vocal_cords",
+    "https://www.kenhub.com/en/library/anatomy/muscles-of-the-larynx"
+   ]
+  },
+  "trachea": {
+   "about": "The windpipe is a flexible tube about 10 to 11 cm long, running from the larynx into the chest and held open by 16 to 20 C-shaped rings of cartilage. The gap in each ring faces backwards, where a muscular wall lies against the oesophagus. Its lining makes mucus and carries tiny hairs that sweep dust and germs up towards the throat. At its lower end it divides into the two main bronchi.",
+   "remember": "The rings are shaped like the letter C, open at the back, next to the oesophagus.",
+   "know": "Only the cricoid, just above, is a complete ring.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trachea",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+    "https://en.wikipedia.org/wiki/Cricoid_cartilage"
+   ]
+  },
+  "main bronchus": {
+   "about": "At a ridge called the carina, the trachea splits into a right and a left main bronchus, one for each lung. Each enters its lung at the hilum, together with blood vessels and nerves, and then branches again and again like a tree. Cartilage in the walls keeps them open. The two sides differ: the right is wider, shorter and steeper, while the left is longer and narrower.",
+   "remember": "Right is wide, short and steep; left is long, narrow and more slanted.",
+   "know": "Because of its shape, the right main bronchus is where an inhaled object is more likely to end up.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bronchus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+   ]
+  },
+  "superior pharyngeal constrictor": {
+   "about": "The uppermost and thinnest of the three constrictors is a four-sided sheet that wraps around the back of the throat, behind the nose and mouth. It curves round from the skull base and jaw to meet its partner at a midline seam. When we swallow, it narrows the upper throat just as the soft palate lifts to meet it. This stops food from entering the nose and starts the push downwards.",
+   "remember": "Superior is highest and thinnest, inferior is lowest and thickest.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Superior_pharyngeal_constrictor_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+    "https://en.wikipedia.org/wiki/Inferior_pharyngeal_constrictor_muscle"
+   ]
+  },
+  "middle pharyngeal constrictor": {
+   "about": "Shaped like a fan, this muscle starts from a narrow base at the hyoid bone and spreads out as it curves round to the back of the throat. Its upper fibres overlap the superior constrictor, and its lower fibres slip beneath the inferior one. The three muscles therefore fit into each other like stacked cups. It tightens after the superior constrictor and hands the food on downwards.",
+   "remember": "Match each constrictor to its anchor: superior to skull and jaw, middle to hyoid, inferior to larynx.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Middle_pharyngeal_constrictor_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+    "https://en.wikipedia.org/wiki/Pharynx"
+   ]
+  },
+  "inferior pharyngeal constrictor": {
+   "about": "The lowest and thickest constrictor wraps round the throat from the sides of the thyroid and cricoid cartilages. Its upper part squeezes food towards the oesophagus. Its lowest part behaves differently: it forms a ring that stays closed at rest and opens for a moment when we swallow. This ring, the cricopharyngeal part, is the upper sphincter of the oesophagus.",
+   "remember": "Two parts, two cartilages: thyropharyngeal from the thyroid, cricopharyngeal from the cricoid.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inferior_pharyngeal_constrictor_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+    "https://en.wikipedia.org/wiki/Esophagus#Sphincters"
+   ]
+  },
+  "pharyngeal raphe": {
+   "about": "A raphe is a seam where two halves meet, and this one runs down the middle of the back wall of the throat. It hangs from a small bump on the base of the skull and reaches the start of the oesophagus, at about the level of the sixth neck vertebra. The right and left constrictor muscles are joined along it. When both sides contract, they pull against each other here and the tube narrows.",
+   "remember": "Raphe comes from a Greek word for seam.",
+   "know": "The mylohyoid muscles in the floor of the mouth also meet at a midline raphe.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pharyngeal_raphe",
+    "https://en.wikipedia.org/wiki/Mylohyoid_muscle",
+    "https://en.wiktionary.org/wiki/raphe",
+    "https://teachmeanatomy.info/neck/viscera/pharynx/"
+   ]
+  },
+  "stylopharyngeus": {
+   "about": "Long and slender, this muscle descends from the pointed styloid process at the base of the skull and enters the throat wall by passing between the superior and middle constrictors. It then fans out beneath the lining. During a swallow it lifts the throat and larynx and widens the throat to receive the food.",
+   "remember": "Stylo, pharynx: from the styloid process to the pharynx.",
+   "know": "It is the only throat muscle supplied by the glossopharyngeal nerve. The others are supplied by the vagus nerve.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stylopharyngeus_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+    "https://teachmeanatomy.info/neck/viscera/pharynx/"
+   ]
+  },
+  "salpingopharyngeus": {
+   "about": "This very thin strip begins at the opening of the auditory tube, the channel that links the middle ear with the back of the nose. It runs down inside a fold of the throat's lining and blends with the palatopharyngeus. By shortening, it helps to lift the throat and larynx during a swallow. It may also help the auditory tube to open, so that pressure on the two sides of the eardrum can equalise.",
+   "remember": "Salpinx is Greek for trumpet, a reference to the flared shape of the tube it comes from.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salpingopharyngeus_muscle",
+    "https://en.wikipedia.org/wiki/Eustachian_tube",
+    "https://en.wiktionary.org/wiki/salpinx",
+    "https://teachmeanatomy.info/neck/viscera/pharynx/"
+   ]
+  },
+  "palatopharyngeus": {
+   "about": "Look into an open mouth and you will see two arches on each side. The rear one is a fold of lining raised by this muscle, and the palatine tonsil sits in front of it. The muscle runs from the soft palate down the side of the throat to the thyroid cartilage. During a swallow it lifts the throat over the food, and the rear arches of both sides draw together to help keep food out of the nose.",
+   "remember": "Front arch is palatoglossus, to the tongue; back arch is palatopharyngeus, to the pharynx; the tonsil lies between them.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Palatopharyngeus_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+    "https://teachmeanatomy.info/neck/viscera/pharynx/"
+   ]
+  },
+  "levator veli palatini": {
+   "about": "From the skull base next to the auditory tube, the right and left muscles descend and meet inside the soft palate, forming a sling. When the sling tightens, the soft palate swings up and back against the rear wall of the throat. That closes the passage to the nose while we swallow. As the muscles relax, the palate drops and air can pass between nose and throat again.",
+   "remember": "Levator lifts, tensor tightens: both act on the velum, the Latin word for sail or curtain.",
+   "know": "Without this closure, food and drink could pass up into the nose when we swallow.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Levator_veli_palatini",
+    "https://en.wikipedia.org/wiki/Soft_palate",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+    "https://en.wiktionary.org/wiki/velum"
+   ]
+  },
+  "tensor veli palatini": {
+   "about": "This thin, triangular muscle takes an unusual path. It descends beside the throat, narrows to a tendon, bends around a small bony hook and only then spreads sideways into the soft palate. The bend lets it pull the palate outwards and make it firm. The same contraction opens the auditory tube, which is why swallowing or yawning can clear blocked ears on a flight.",
+   "remember": "It hooks around the pterygoid hamulus, and hamulus means little hook in Latin.",
+   "know": "It is the only palate muscle supplied by the trigeminal nerve. The others receive their fibres through the pharyngeal plexus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tensor_veli_palatini_muscle",
+    "https://en.wikipedia.org/wiki/Eustachian_tube",
+    "https://en.wiktionary.org/wiki/hamulus"
+   ]
+  },
+  "uvular muscle": {
+   "about": "Two narrow strips of muscle run side by side along the midline of the soft palate and end in the uvula, the small drop of tissue that hangs at the back of the mouth. The rest of the uvula is mainly connective tissue and glands. When they contract, the uvula shortens and thickens and is drawn up. This helps the soft palate to fit closely against the back of the throat when we swallow.",
+   "remember": "If only one side contracts, the uvula moves towards that side.",
+   "know": "Uvula comes from the Latin word for grape, because of its shape.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Musculus_uvulae",
+    "https://en.wikipedia.org/wiki/Uvula",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+    "https://en.wiktionary.org/wiki/uvula"
+   ]
+  },
+  "tongue": {
+   "about": "The tongue is almost entirely muscle, covered by a moist lining and split into right and left halves by a fibrous wall. Four pairs of muscles inside it change its shape, while four pairs that begin on nearby structures move it around. Together they place food between the teeth, shape it for swallowing and form the sounds of speech. Small bumps on its surface, the papillae, give it a rough texture, and some of them carry taste buds.",
+   "remember": "Intrinsic muscles change the shape, extrinsic muscles change the position.",
+   "know": "Only the front two thirds are easy to see. The back third faces the throat.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tongue",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+   ]
+  },
+  "genioglossus": {
+   "about": "Much of the bulk of the tongue comes from this fan-shaped muscle. It starts at a small point behind the chin and spreads through the length of the tongue. It is the main muscle for sticking the tongue out, and with both sides working evenly the tongue comes out straight. It also helps to keep the airway open behind the tongue.",
+   "remember": "Genio means chin and glossus means tongue: it draws the tongue towards the chin.",
+   "know": "When this muscle relaxes deeply during sleep, the tongue can fall back. This plays a part in obstructive sleep apnoea.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Genioglossus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+   ]
+  },
+  "hyoglossus": {
+   "about": "A thin, four-sided sheet rises almost straight up from the hyoid bone into the side of the tongue. It pulls the sides of the tongue down and back, which makes the upper surface more rounded. It works against the muscles that raise the tongue. Several important structures pass by: the lingual artery runs beneath it, while the hypoglossal nerve crosses its outer surface.",
+   "remember": "Hyoid to tongue: this muscle pulls the tongue down towards the bone it starts from.",
+   "know": "The mylohyoid lies further out, with the submandibular duct and nerves running between the two muscles.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyoglossus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+   ]
+  },
+  "frontal lobe": {
+   "about": "Taking up the front of each hemisphere, this is the largest lobe. It ends at the central sulcus, a groove that separates it from the parietal lobe. The strip just in front of this groove sends out commands for voluntary movement. Further forward lie areas for planning movements, for producing speech (usually on the left) and, at the very front, for judgement, attention and personality.",
+   "remember": "In front of the central sulcus is movement; behind it is touch.",
+   "know": "Each side mainly controls the opposite side of the body, because most movement fibres cross over lower down in the brainstem.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Frontal_lobe",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "https://en.wikipedia.org/wiki/Medulla_oblongata",
+    "https://en.wikipedia.org/wiki/Prefrontal_cortex"
+   ]
+  },
+  "parietal lobe": {
+   "about": "Behind the central sulcus and above the temporal lobe lies the main receiving area for touch, pressure, pain, temperature and body position. A strip along its front edge holds a map of the body, in which very sensitive parts such as the lips and hands take up a large share. The rest of the lobe combines these signals with vision, so that we know where our limbs and the objects around us are.",
+   "remember": "Like the bone above it, it is named from the Latin paries, wall.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parietal_lobe",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "https://en.wikipedia.org/wiki/Cortical_homunculus"
+   ]
+  },
+  "temporal lobe": {
+   "about": "Lying at the side of the brain, this lobe sits below a deep groove, the lateral sulcus. Its upper surface receives sound, and nearby areas help us to understand language. On its inner side lie the hippocampus and amygdala, which are important for forming memories and for emotion. Other parts help to give meaning to what we see.",
+   "remember": "It lies beneath the temple: hearing on the outside, memory on the inside.",
+   "know": "The temporal lobe rests in the middle cranial fossa, a hollow in the floor of the skull.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Temporal_lobe",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+    "https://en.wikipedia.org/wiki/Temporal_bone"
+   ]
+  },
+  "occipital lobe": {
+   "about": "The rearmost part of each hemisphere is devoted mainly to vision. Signals that began in the eyes arrive here by way of the thalamus and are first processed in the primary visual cortex, most of which is hidden on the inner surface. Neighbouring areas pick out features such as colour and movement. The results are passed forwards to the parietal and temporal lobes, which work out where and what we are seeing.",
+   "remember": "Occipital means at the back of the head: we see with the back of the brain.",
+   "know": "On the outer side there is no clear groove separating it from the parietal and temporal lobes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Occipital_lobe",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "https://en.wikipedia.org/wiki/Two-streams_hypothesis",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing"
+   ]
+  },
+  "insula": {
+   "about": "Hidden at the bottom of the lateral sulcus, this folded patch of cortex cannot be seen until the neighbouring lobes are pulled apart. The parts of those lobes that cover it are called the operculum, meaning lid. The insula takes part in sensing the inner state of the body, such as pain, hunger or tiredness, as well as in taste. It is also linked to emotion and self-awareness.",
+   "remember": "Insula is Latin for island: a separate piece of cortex surrounded by a groove.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Insular_cortex",
+    "https://en.wiktionary.org/wiki/insula"
+   ]
+  },
+  "corpus callosum": {
+   "about": "A broad, arched band of nerve fibres joins the right and left halves of the brain. About 10 cm long, it is the largest bundle of white matter in the brain, with 200 to 300 million fibres. It allows the two hemispheres to share information, so that both can work on the same task. Its underside forms part of the roof of the lateral ventricles.",
+   "remember": "From front to back: rostrum (beak), genu (knee), body and splenium.",
+   "know": "Studies of people in whom it had been cut to treat severe epilepsy taught us much about how the two halves divide their work.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Corpus_callosum",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "https://en.wiktionary.org/wiki/rostrum",
+    "https://en.wiktionary.org/wiki/genu"
+   ]
+  },
+  "caudate nucleus": {
+   "about": "This nucleus curves around the thalamus in the shape of the letter C, with a thick head at the front, a slimmer body and a thin tail that ends in the temporal lobe. Its head bulges into the side of the lateral ventricle. With the putamen it forms the striatum, the part of the basal nuclei that receives signals from the cortex. It helps to select movements and is also involved in learning and reward.",
+   "remember": "Cauda is Latin for tail, and this nucleus has a long one.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caudate_nucleus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "https://en.wikipedia.org/wiki/Lateral_ventricles"
+   ]
+  },
+  "putamen": {
+   "about": "A rounded mass of grey matter, the putamen forms the outer part of the basal nuclei, deep beneath the insula. It works closely with the caudate nucleus, although a sheet of white matter, the internal capsule, passes between them. Signals from the cortex enter here and are passed to the globus pallidus. This circuit helps us to prepare and carry out movements, and it also supports learning by practice.",
+   "remember": "Putamen is Latin for shell, and it does wrap around the outside of the globus pallidus.",
+   "know": "In Parkinson's disease the putamen and caudate receive less dopamine than usual, which makes movement slower.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Putamen",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "https://en.wikipedia.org/wiki/Basal_ganglia",
+    "https://en.wikipedia.org/wiki/Lentiform_nucleus"
+   ]
+  },
+  "globus pallidus": {
+   "about": "Tucked against the inner side of the putamen, this nucleus has an outer and an inner segment. It is the main exit of the basal nuclei: the inner segment sends its signals to the thalamus, which in turn influences the movement areas of the cortex. Its output mostly holds activity back. Movement becomes easier when this brake is released at the right moment.",
+   "remember": "The name is Latin for pale globe, because its many nerve fibres make it look lighter than the putamen.",
+   "know": "Putamen and globus pallidus together are called the lentiform nucleus, meaning lens-shaped.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Globus_pallidus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "https://en.wikipedia.org/wiki/Basal_ganglia",
+    "https://en.wikipedia.org/wiki/Lentiform_nucleus"
+   ]
+  },
+  "internal capsule": {
+   "about": "Nearly all traffic between the cortex and the lower parts of the nervous system squeezes through this sheet of white matter. In a horizontal slice it looks like the letter V, with a front limb, a bend called the genu and a rear limb. The caudate and thalamus lie on its inner side, the putamen and globus pallidus on its outer side. Movement commands travel down through it, and sensory signals travel up.",
+   "remember": "Inside the V lie the globus pallidus and putamen; the bend points towards the middle of the brain.",
+   "know": "Its fibres are arranged in strict order, so even small damage here can disturb specific functions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Internal_capsule",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+   ]
+  },
+  "thalamus": {
+   "about": "Two egg-shaped masses of grey matter lie on either side of the third ventricle, near the centre of the brain. Almost every sensation, except smell, is relayed here on its way to the cortex. The thalamus does more than pass messages on: it helps to decide which of them get our attention. It also carries signals from the cerebellum and basal nuclei to the movement areas and is involved in sleep and wakefulness.",
+   "remember": "Think of a relay station: all the senses change here, except smell.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thalamus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+   ]
+  },
+  "hypothalamus": {
+   "about": "No bigger than an almond, this small region sits below the thalamus and forms the floor and lower walls of the third ventricle. It keeps the inside of the body stable by influencing temperature, hunger, thirst, sleep and the autonomic (automatic) nervous system. A stalk connects it to the pituitary gland, which it controls. In this way it links the brain with the hormone system.",
+   "remember": "Hypo means under: the hypothalamus lies under the thalamus.",
+   "know": "Two hormones released by the rear of the pituitary, oxytocin and antidiuretic hormone, are actually made in the hypothalamus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hypothalamus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+    "https://en.wikipedia.org/wiki/Third_ventricle"
+   ]
+  },
+  "hippocampus": {
+   "about": "Curled along the inner side of the temporal lobe, the hippocampus lies in the floor of a horn of the lateral ventricle. It helps to turn new experiences into lasting memories. It also supports our sense of place, for example when we find our way through a familiar town. Long-term memories are not all stored here, because much of that work is spread across the cortex.",
+   "remember": "Hippocampus is Greek for seahorse, which its curved shape resembles.",
+   "know": "It is one of the first areas to be affected in Alzheimer's disease, which fits with early problems in forming new memories.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hippocampus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "https://en.wikipedia.org/wiki/Lateral_ventricles"
+   ]
+  },
+  "amygdala": {
+   "about": "Just in front of the hippocampus, inside the tip of the temporal lobe, sits this small cluster of nuclei. It attaches emotional weight to what we experience and is best known for its part in fear and in spotting possible danger. It works with the hippocampus, which is one reason why emotional events are often remembered well. It also receives information about smell.",
+   "remember": "Amygdala is Greek for almond, a good match for its size and shape.",
+   "know": "It is often called the fear centre, but it also takes part in other emotions, including positive ones.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amygdala",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "https://en.wiktionary.org/wiki/amygdala"
+   ]
+  },
+  "pituitary gland": {
+   "about": "About as big as a kidney bean, this gland hangs from the hypothalamus on a short stalk and rests in a bony saddle in the sphenoid bone. Its front lobe makes hormones that affect growth, the thyroid, the adrenal glands, reproduction and milk production. Its rear lobe stores and releases two hormones made in the hypothalamus. Through these messengers a tiny organ influences much of the body.",
+   "remember": "Front lobe makes hormones, back lobe stores and releases them.",
+   "know": "The optic chiasm lies just above, so an enlarged pituitary can press on it and affect vision at the sides.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pituitary_gland",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+    "https://en.wikipedia.org/wiki/Optic_chiasm",
+    "https://en.wikipedia.org/wiki/Bitemporal_hemianopsia"
+   ]
+  },
+  "pineal body": {
+   "about": "Deep between the two hemispheres, behind the third ventricle, lies a tiny gland. It releases melatonin, a hormone that rises in the dark and helps to set the daily rhythm of sleep and waking. Information about light reaches it from the eyes by an indirect route through the hypothalamus. Unlike most structures in the brain, it is single, with no partner on the other side.",
+   "remember": "The name comes from the Latin for pine cone, after its shape.",
+   "know": "The philosopher Descartes believed it was the seat of the soul, partly because it is unpaired.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pineal_gland",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+   ]
+  },
+  "optic chiasm": {
+   "about": "The two optic nerves meet in this X-shaped junction beneath the hypothalamus, just above the pituitary gland. Fibres from the inner, nose-side half of each retina cross to the other side, while those from the outer half stay on their own side. As a result, each half of the brain receives the opposite half of the view from both eyes. This arrangement helps us to judge depth.",
+   "remember": "The name comes from the Greek letter chi, written like an X.",
+   "know": "Behind the chiasm the same fibres continue under a new name, the optic tracts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Optic_chiasm",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+    "https://en.wikipedia.org/wiki/Optic_nerve"
+   ]
+  },
+  "midbrain": {
+   "about": "Less than 2 cm long, the midbrain is the uppermost and shortest part of the brainstem. A narrow channel, the cerebral aqueduct, runs through it and carries fluid from the third to the fourth ventricle. On its back are four small bumps that help with turning the eyes towards a sight or sound and with hearing. At its front, two thick stalks carry movement fibres down from the cortex.",
+   "remember": "Four hills at the back: the upper pair for vision, the lower pair for hearing.",
+   "know": "It contains the substantia nigra, whose dopamine-producing cells are lost in Parkinson's disease.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Midbrain",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "https://en.wikipedia.org/wiki/Internal_capsule"
+   ]
+  },
+  "pons": {
+   "about": "The bulging middle section of the brainstem lies between midbrain and medulla, in front of the cerebellum. Thick bands of fibres sweep across it and into the cerebellum on both sides, carrying copies of movement commands. Other fibres simply pass through on their way up or down. Groups of nerve cells within the pons help to regulate breathing and serve several cranial nerves for the face, eyes and hearing.",
+   "remember": "Pons is Latin for bridge: it links the cerebrum with the cerebellum.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pons",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+   ]
+  },
+  "medulla oblongata": {
+   "about": "The lowest part of the brainstem tapers down to join the spinal cord at the opening in the base of the skull. It contains control centres for breathing, heart rate and blood pressure, which work without our awareness. It also manages reflexes such as swallowing, coughing, sneezing and vomiting. Most of the fibres for voluntary movement cross from one side to the other here.",
+   "remember": "From top to bottom: midbrain, pons, medulla.",
+   "know": "The crossing in the medulla explains why the left side of the brain moves the right side of the body.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Medulla_oblongata",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+   ]
+  },
+  "cerebellum": {
+   "about": "Tucked beneath the back of the cerebrum, the cerebellum makes up about a tenth of the brain's mass but has a very finely folded surface. It does not start movements. Instead, it compares what we intended to do with what the body is actually doing and sends corrections. This keeps movements smooth, accurate and well timed, and it helps us to balance and to learn new skills.",
+   "remember": "Cerebellum means little brain in Latin.",
+   "know": "Its surface is folded like an accordion, which fits a large sheet of cortex into a small space.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cerebellum",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+   ]
+  },
+  "lateral ventricle": {
+   "about": "One of these curved spaces lies in each hemisphere, filled with cerebrospinal fluid. It follows the C shape of the cerebrum, with a front horn in the frontal lobe, a rear horn in the occipital lobe and a lower horn in the temporal lobe. Inside it, a frilly tissue called choroid plexus makes fluid from the blood. The fluid then drains through a small opening into the third ventricle.",
+   "remember": "There are two lateral ventricles, so the next one in line is called the third.",
+   "know": "These are the largest of the four ventricles.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lateral_ventricles",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+   ]
+  },
+  "third ventricle": {
+   "about": "Narrow as a slit, this fluid-filled space stands upright in the midline, with the thalamus and hypothalamus forming its walls. Fluid arrives from the two lateral ventricles through a pair of small openings. More is added by the choroid plexus in its roof. From here it flows on through the cerebral aqueduct, a thin channel in the midbrain, to the fourth ventricle.",
+   "remember": "Third ventricle, two thalami: it is the gap between them.",
+   "know": "In most brains the two thalami touch across this space, so a small bridge of tissue passes through the ventricle.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Third_ventricle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+   ]
+  },
+  "fourth ventricle": {
+   "about": "Between the brainstem in front and the cerebellum behind lies the last of the four ventricles. Its floor, formed by the back of the pons and upper medulla, has the shape of a diamond, and its roof rises like a tent. Cerebrospinal fluid enters from above through the cerebral aqueduct. It leaves through three openings to surround the brain and spinal cord, where it acts as a cushion.",
+   "remember": "Three ways out: one opening in the midline and two at the sides.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fourth_ventricle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+    "https://en.wikipedia.org/wiki/Cerebrospinal_fluid"
+   ]
+  }
+ },
+ "sets": {
+  "skull-bones": {
+   "intro": "The adult skull has 22 bones. Eight form the brain case, the rounded box around the brain, and fourteen form the face, including the jaws, cheeks and bridge of the nose. All of them are locked together except the mandible, which moves. A good order is to learn the large brain case bones first, then the sphenoid and ethmoid hidden between them, then the facial bones from the jaws upwards, and finally the hyoid in the neck.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+   ]
+  },
+  "neck-muscles": {
+   "intro": "Use the hyoid bone as your map. The suprahyoid muscles above it (digastric, stylohyoid, mylohyoid and geniohyoid) lift the hyoid and help to form the floor of the mouth, while the strap-like infrahyoid muscles below it pull it or the larynx back down. Start with the two you can see from outside, platysma and sternocleidomastoid, then learn these two hyoid groups. Finish with the deep layer: the three scalenes at the side and the short muscles in front of the spine that nod and steady the head.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "https://en.wikipedia.org/wiki/Scalene_muscles",
+    "https://en.wikipedia.org/wiki/Longus_capitis_muscle"
+   ]
+  },
+  "eye-orbit": {
+   "intro": "The eyeball is a hollow sphere with three coats. The outer coat is the sclera and the clear cornea, the middle coat includes the choroid and iris, and the inner coat is the retina. Learn these from outside to inside, then follow light from front to back: cornea, anterior chamber, lens, vitreous body, retina, optic nerve. Finish with the muscles, where four straight recti, two obliques and one eyelid lifter share the orbit.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "https://en.wikipedia.org/wiki/Human_eye"
+   ]
+  },
+  "larynx-airway": {
+   "intro": "The larynx is a framework of nine cartilages joined by ligaments and moved by small muscles. Learn the three large single cartilages first (epiglottis, thyroid, cricoid), then the three small pairs near the back of the entrance. After that, sort the muscles by what they do to the vocal folds: one opens them, several close them, and others lengthen or shorten them. The trachea and main bronchi then carry the airway into the chest.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+    "https://en.wikipedia.org/wiki/Larynx"
+   ]
+  },
+  "pharynx-palate": {
+   "intro": "Think of the throat as a muscular tube hanging from the base of the skull. Three constrictors, stacked like cups with the lower ones overlapping the upper, squeeze food downwards and meet at a seam at the back. Three slim muscles (stylopharyngeus, salpingopharyngeus and palatopharyngeus) lift the tube. Learn these two groups first, then the soft palate muscles that close off the nose, and finish with the tongue, which starts every swallow.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pharynx",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+    "https://en.wikipedia.org/wiki/Soft_palate",
+    "https://en.wikipedia.org/wiki/Middle_pharyngeal_constrictor_muscle"
+   ]
+  },
+  "brain": {
+   "intro": "Begin on the outside with the four lobes you can see, then open the lateral sulcus to find the insula. Next go to the centre: the corpus callosum joins the two halves, the basal nuclei (caudate, putamen and globus pallidus) help to control movement, and the thalamus and hypothalamus sit around the third ventricle. Then follow the brainstem down through midbrain, pons and medulla, with the cerebellum behind. The ventricles are the fluid-filled spaces that connect these levels.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+    "https://en.wikipedia.org/wiki/Insular_cortex"
+   ]
+  }
+ }
+}
