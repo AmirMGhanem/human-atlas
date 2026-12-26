@@ -66,7 +66,8 @@ export async function write(name,groups,extra={}){
   if(!g.idx.length)throw new Error(`empty part ${name}/${id}`);if(!g.pos.every(Number.isFinite))throw new Error(`invalid point in ${name}/${id}`);tris+=g.idx.length/3;
   const acc=(type,array,norm=false)=>doc.createAccessor().setType(type).setArray(array).setNormalized(norm).setBuffer(buffer);
   const prim=doc.createPrimitive().setAttribute('POSITION',acc('VEC3',g.pos)).setAttribute('NORMAL',acc('VEC3',g.nor,true)).setIndices(acc('SCALAR',g.idx));
-  // Four extra numbers (0-1) per point, for models that bend.
+  // For models that bend: which joints a point follows, how far (0-1), and two numbers about its muscle (body.mjs).
+  if(g.j)prim.setAttribute('_J',acc('VEC4',g.j)).setAttribute('_M',acc('VEC2',Uint16Array.from(g.m,v=>Math.round(Math.min(1,Math.max(0,v))*65535)),true));
   if(g.w)prim.setAttribute('_W',acc('VEC4',Uint16Array.from(g.w,v=>Math.round(Math.min(1,Math.max(0,v))*65535)),true));
   scene.addChild(doc.createNode(id).setMesh(doc.createMesh(id).addPrimitive(prim)));}
  await doc.transform(reorder({encoder:MeshoptEncoder,target:'size'}),quantize({pattern:/^(POSITION|NORMAL)$/,quantizePosition:14,quantizeNormal:10}));

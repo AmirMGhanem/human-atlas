@@ -1,12 +1,10 @@
 // The right arm for the Move section (BodyParts3D, CC BY 4.0), in the body's own space (metres, y up, z front).
 // Everything that needs the whole arm at once is worked out here, so the phone only has to turn points: where the joints
 // are, how much of each movement every point takes part in, and each muscle's middle line.
-//   _W per point: how far it follows the elbow · how far it follows the turning palm · tendon (1) or belly (0) · place along its muscle
-import {merge,r4,round,simplify,source,withNormals} from './lib.mjs';
-
-const sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],add=(a,b,k=1)=>[a[0]+b[0]*k,a[1]+b[1]*k,a[2]+b[2]*k],dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],len=a=>Math.hypot(...a),norm=a=>a.map(v=>v/(len(a)||1)),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
-const smooth=(a,b,x)=>{const t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t);};
-export const turnPoint=(p,o,n,a)=>{const v=sub(p,o),c=Math.cos(a),s=Math.sin(a),x=cross(n,v),d=dot(n,v)*(1-c);return [0,1,2].map(i=>o[i]+v[i]*c+x[i]*s+n[i]*d);};
+// Inside this file a point's four numbers are: elbow · turning palm · tendon (1) or belly (0) · place along its muscle; the
+// end puts them into the form all regions share (body.mjs), with the palm as joint 0 and the elbow as joint 1.
+import {merge,r4,round,simplify,source} from './lib.mjs';
+import {add,cross,dot,even as evened,len,norm,smooth,sub,turn as turnPoint,weld} from './body.mjs';
 
 /** The muscles that do these movements. `flex` bends the elbow, `extend` straightens it, `up` turns the palm forward, `down` turns it back. */
 const ROLES={
@@ -17,10 +15,6 @@ const ROLES={
 /** Where the two short turning muscles begin and end (the pins of their cards), for their own direction. */
 const OWN={FJ1505:[[-.2236,1.1005,-.0389],[-.241,1.0632,-.0109]],FJ1474:[[-.1975,1.122,-.0174],[-.2506,1.029,-.0141]],FJ1516:[[-.1975,1.122,-.0174],[-.2506,1.029,-.0141]],FJ1503:[[-.2286,.9396,.0079],[-.2689,.9119,.0148]]};
 const HAND=/phalanx|metacarpal|scaphoid|lunate|triquetral|pisiform|hamate|capitate|trapez/i;
-
-/** Joins points that share a place (the source splits them at every fold), so a part can be thinned out. */
-function weld(g){const at=new Map(),pos=[],map=[];for(let i=0;i<g.pos.length;i+=3){const p=g.pos.slice(i,i+3),k=Array.from(p,v=>v.toFixed(4)).join();if(!at.has(k)){at.set(k,at.size);pos.push(...p);}map.push(at.get(k));}
- const idx=[];for(let i=0;i<g.idx.length;i+=3){const t=[0,1,2].map(k=>map[g.idx[i+k]]);if(new Set(t).size===3)idx.push(...t);}return withNormals(Float32Array.from(pos),Uint32Array.from(idx));}
 
 export async function buildArm(){
  const s=source('bp3d'),P=(g,i)=>[g.pos[i*3],g.pos[i*3+1],g.pos[i*3+2]],points=g=>Array.from({length:g.pos.length/3},(_,i)=>P(g,i));
@@ -51,13 +45,7 @@ export async function buildArm(){
  const twist=p=>smooth(-.05,1.05,down(p)/reach);
  const gap=(p,bone)=>{let m=9;for(const q of bone){const d=(p[0]-q[0])**2+(p[1]-q[1])**2+(p[2]-q[2])**2;if(d<m)m=d;}return Math.sqrt(m);};
  const share=p=>{const u=gap(p,ulna),r=gap(p,radius);return u/(u+r||1);};
- /** Evens a value out over a mesh, so nothing tears; `keep` says how firmly each point holds its own. */
- function even(g,v,keep,times){
-  const key=new Map(),id=points(g).map(p=>{const k=p.map(x=>x.toFixed(5)).join();if(!key.has(k))key.set(k,key.size);return key.get(k);}),n=key.size,nb=Array.from({length:n},()=>new Set()),x=new Float64Array(n),k=new Float64Array(n);
-  id.forEach((j,i)=>{x[j]=v[i];k[j]=keep[i];});for(let i=0;i<g.idx.length;i+=3)for(let a=0;a<3;a++){const p=id[g.idx[i+a]],q=id[g.idx[i+(a+1)%3]];if(p!==q){nb[p].add(q);nb[q].add(p);}}
-  const own=x.slice();let cur=x;for(let t=0;t<times;t++){const next=new Float64Array(n);for(let i=0;i<n;i++){let a=0;for(const j of nb[i])a+=cur[j];next[i]=nb[i].size?own[i]*k[i]+(a/nb[i].size)*(1-k[i]):cur[i];}cur=next;}
-  return id.map(j=>cur[j]);
- }
+ const even=evened;
  const constant=(g,b,t)=>{const n=g.pos.length/3;return {...g,w:Float32Array.from({length:n*4},(_,i)=>[b,t,0,0][i%4])};};
  const fused=list=>{const g=merge(list),w=new Float32Array(g.pos.length/3*4);let o=0;for(const l of list){w.set(l.w,o);o+=l.w.length;}return {...g,w};};
 
@@ -114,5 +102,14 @@ export async function buildArm(){
   const out=[];for(const n of names){const pts=points(read(byName(n))),a=lowest(pts),b=highest(pts),N=30,bin=Array.from({length:N},()=>[]);for(const p of pts)bin[Math.min(N-1,Math.floor((b-p[1])/(b-a)*N))].push(p);for(const l of bin)if(l.length>2)out.push(mean(l,()=>true));}
   return out.sort((a,b)=>b[1]-a[1]).filter((p,i,l)=>!i||len(sub(p,l[i-1]))>.004).map(p=>[...r4(p),+bend(p,.045).toFixed(4),+twist(p).toFixed(4)]);};
  const flows=[{kind:'artery',line:line(['Right brachial artery','Right radial artery'])},{kind:'artery',line:line(['Right brachial artery','Right ulnar artery'])},{kind:'vein',line:line(['Right cephalic vein'])},{kind:'vein',line:line(['Right basilic vein'])}];
- return {groups,extra:{joint,muscles,flows}};
+
+ // ---------- the shared form ----------
+ for(const [id,g] of Object.entries(groups)){const n=g.pos.length/3,w=new Float32Array(n*4),m=new Float32Array(n*2),j=new Uint8Array(n*4);for(let i=0;i<n;i++){j[i*4+1]=1;w[i*4]=g.w[i*4+1];w[i*4+1]=g.w[i*4];m[i*2]=g.w[i*4+2];m[i*2+1]=g.w[i*4+3];}groups[id]={pos:g.pos,nor:g.nor,idx:g.idx,j,w,m};}
+ const shared=Object.fromEntries(Object.entries(muscles).map(([id,m])=>[id,{name:m.name,role:m.role,on:[0,1,0,0],levers:[0,m.span?m.arm:0,0,0],length:m.length,mid:m.mid,share:m.follow.map(([e,p])=>[p,e,0,0]),...(m.own?{direct:true}:{}),...(m.shoulder?{shoulder:true}:{})}]));
+ const hand=r4([0,1,2].map(k=>points(groups.hand).reduce((a,p)=>a+p[k],0)/(groups.hand.pos.length/3)));
+ return {groups,extra:{
+  joints:[{id:'palm',pivot:joint.radialHead,axis:pivot},{id:'elbow',pivot:joint.elbow,axis,rest}],
+  muscles:shared,flows:flows.map(f=>({kind:f.kind,on:[0,1,0,0],line:f.line.map(([x,y,z,e,p])=>[x,y,z,p,e,0,0])})),
+  grips:{hand:{on:[0,1,0,0],share:[1,1,0,0],at:hand,from:joint.wrist}},bones:{wrist:joint.wrist},kinds:{body:'far',membrane:'web',girdle:'dim',arteries:'vessel',veins:'vessel'},
+ }};
 }

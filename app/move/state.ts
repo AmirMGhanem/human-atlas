@@ -1,9 +1,12 @@
 import {create} from 'zustand';
 import {createJSONStorage, persist, type StateStorage} from 'zustand/middleware';
 import {Preferences} from '@capacitor/preferences';
+import type {GroupId, MoveId} from './moves';
 
 /** Where the Move section stands, and the best quiz result (right first time), kept on the device. */
-export type MoveAt='home'|'bend'|'turn'|'quiz';
+export type MoveAt='home'|MoveId|'quiz'|`quiz:${GroupId}`;
+export const isQuiz=(at:MoveAt):at is 'quiz'|`quiz:${GroupId}`=>at.startsWith('quiz');
+export const quizGroup=(at:MoveAt)=>at.startsWith('quiz:')?at.slice(5) as GroupId:null;
 interface MoveState {at:MoveAt;best:number|null;open:(at:MoveAt)=>void;noteQuiz:(right:number)=>void}
 const storage:StateStorage={
  getItem:async k=>(await Preferences.get({key:k})).value,
