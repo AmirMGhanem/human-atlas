@@ -1724,7 +1724,8 @@
   },
   "common hepatic duct": {
    "about": "Le conduit hépatique commun conduit la bile hors du foie. Il se forme là où les conduits hépatiques droit et gauche se rejoignent, juste sous le foie, et ne mesure qu’environ 3 centimètres. Il descend près de l’artère hépatique et de la veine porte. Quand le conduit cystique de la vésicule biliaire le rejoint, il change de nom et devient le conduit cholédoque.",
-   "remember": "Hépatique plus cystique donne cholédoque : l’un vient du foie, l’autre de la vésicule biliaire."
+   "remember": "Hépatique plus cystique donne cholédoque : l’un vient du foie, l’autre de la vésicule biliaire.",
+   "know": "Dans notre modèle 3D, cette pièce se prolonge par le conduit cholédoque, si bien que sa partie inférieure porte ici un nom inexact."
   },
   "pancreas": {
    "about": "Le pancréas est une longue glande molle, placée en travers de l’arrière de l’abdomen, derrière l’estomac. Sa tête se loge dans la courbe du duodénum et sa queue s’étend vers la rate. Sa plus grande partie produit le suc digestif, qui s’écoule par un conduit dans le duodénum. De petits groupes de cellules, les îlots, libèrent dans le sang des hormones comme l’insuline.",

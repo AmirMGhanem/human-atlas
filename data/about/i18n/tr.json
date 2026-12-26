@@ -1724,7 +1724,8 @@
   },
   "common hepatic duct": {
    "about": "Ortak hepatik kanal safrayı karaciğerden dışarı taşır. Karaciğerin hemen altında, sağ ve sol hepatik kanalların birleştiği yerde oluşur ve yalnızca yaklaşık 3 santimetre uzunluğundadır. Hepatik arterin ve portal venin yakınında aşağı iner. Safra kesesinden gelen sistik kanal ona katılınca adı ana safra kanalı olur.",
-   "remember": "Hepatik artı sistik, ana safra kanalı eder: biri karaciğerden, biri safra kesesinden gelir."
+   "remember": "Hepatik artı sistik, ana safra kanalı eder: biri karaciğerden, biri safra kesesinden gelir.",
+   "know": "3D modelimizde bu parça ana safra kanalı olarak devam eder, bu yüzden alt bölümünün adı burada yanlıştır."
   },
   "pancreas": {
    "about": "Pankreas, karnın arkasında, midenin gerisinde enlemesine uzanan uzun, yumuşak bir bezdir. Başı duodenumun kavsine oturur, kuyruğu dalağa doğru uzanır. Büyük bölümü, bir kanalla duodenuma akan sindirim sıvısını yapar. Adacık denen küçük hücre grupları ise insülin gibi hormonları kana salar.",

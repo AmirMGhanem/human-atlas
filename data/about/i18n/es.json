@@ -1724,7 +1724,8 @@
   },
   "common hepatic duct": {
    "about": "El conducto hepático común saca la bilis del hígado. Se forma donde se unen los conductos hepáticos derecho e izquierdo, justo por debajo del hígado, y solo mide unos 3 centímetros de largo. Baja cerca de la arteria hepática y la vena porta. Cuando se le une el conducto cístico, que viene de la vesícula biliar, su nombre cambia a conducto colédoco.",
-   "remember": "Hepático más cístico forman el colédoco: uno viene del hígado y otro de la vesícula biliar."
+   "remember": "Hepático más cístico forman el colédoco: uno viene del hígado y otro de la vesícula biliar.",
+   "know": "En nuestro modelo 3D esta pieza continúa en el conducto colédoco, así que su parte inferior lleva aquí un nombre equivocado."
   },
   "pancreas": {
    "about": "El páncreas es una glándula larga y blanda que cruza la parte posterior del abdomen, detrás del estómago. Su cabeza está en la curva del duodeno y su cola llega hacia el bazo. La mayor parte produce jugo digestivo, que fluye por un conducto hasta el duodeno. Pequeños grupos de células, los islotes, liberan a la sangre hormonas como la insulina.",

@@ -1724,7 +1724,8 @@
   },
   "common hepatic duct": {
    "about": "Il dotto epatico comune porta la bile fuori dal fegato. Si forma dove si uniscono i dotti epatici destro e sinistro, subito sotto il fegato, ed è lungo solo circa 3 centimetri. Scende vicino all’arteria epatica e alla vena porta. Quando il dotto cistico della cistifellea vi si unisce, cambia nome e diventa dotto coledoco.",
-   "remember": "Epatico più cistico fa coledoco: uno dal fegato, uno dalla cistifellea."
+   "remember": "Epatico più cistico fa coledoco: uno dal fegato, uno dalla cistifellea.",
+   "know": "Nel nostro modello 3D questo pezzo prosegue nel dotto coledoco, quindi la sua parte inferiore ha qui il nome sbagliato."
   },
   "pancreas": {
    "about": "Il pancreas è una ghiandola lunga e morbida disposta di traverso nella parte posteriore dell’addome, dietro lo stomaco. La sua testa sta nella curva del duodeno e la coda arriva verso la milza. La maggior parte produce succo digestivo, che attraverso un dotto scorre nel duodeno. Piccoli gruppi di cellule, le isole, rilasciano nel sangue ormoni come l’insulina.",

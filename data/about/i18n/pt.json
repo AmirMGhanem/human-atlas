@@ -1724,7 +1724,8 @@
   },
   "common hepatic duct": {
    "about": "O ducto hepático comum leva a bile para fora do fígado. Forma-se onde os ductos hepáticos direito e esquerdo se unem, logo abaixo do fígado, e tem só cerca de 3 centímetros de comprimento. Desce perto da artéria hepática e da veia porta. Quando o ducto cístico, da vesícula biliar, se une a ele, seu nome muda para ducto colédoco.",
-   "remember": "Hepático mais cístico forma o colédoco: um vem do fígado, o outro, da vesícula."
+   "remember": "Hepático mais cístico forma o colédoco: um vem do fígado, o outro, da vesícula.",
+   "know": "No nosso modelo 3D esta peça continua no ducto colédoco, por isso a parte de baixo aparece aqui com o nome errado."
   },
   "pancreas": {
    "about": "O pâncreas é uma glândula longa e macia que fica atravessada no fundo do abdome, atrás do estômago. A cabeça se aloja na curva do duodeno, e a cauda chega em direção ao baço. A maior parte dele produz suco digestivo, que segue por um ducto até o duodeno. Pequenos grupos de células, as ilhotas, liberam no sangue hormônios como a insulina.",

@@ -342,6 +342,7 @@
   "common hepatic duct": {
    "about": "The common hepatic duct carries bile out of the liver. It forms where the right and the left hepatic ducts join, just below the liver, and it is only about 3 centimetres long. It runs downwards near the hepatic artery and the portal vein. When the cystic duct from the gallbladder joins it, its name changes to common bile duct.",
    "remember": "Hepatic plus cystic makes common bile duct: one from the liver, one from the gallbladder.",
+   "know": "In our 3D model this piece runs on into the common bile duct, so its lower part has the wrong name here.",
    "sources": [
     "https://en.wikipedia.org/wiki/Common_hepatic_duct",
     "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"

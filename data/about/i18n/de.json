@@ -1724,7 +1724,8 @@
   },
   "common hepatic duct": {
    "about": "Der Ductus hepaticus communis leitet Galle aus der Leber. Er entsteht direkt unter der Leber, wo sich der rechte und der linke Ductus hepaticus vereinen, und ist nur etwa 3 Zentimeter lang. Er zieht nahe der Arteria hepatica und der Pfortader nach unten. Trifft der Ductus cysticus aus der Gallenblase auf ihn, wechselt er den Namen zu Ductus choledochus.",
-   "remember": "Hepaticus plus Cysticus ergibt Choledochus: einer von der Leber, einer von der Gallenblase."
+   "remember": "Hepaticus plus Cysticus ergibt Choledochus: einer von der Leber, einer von der Gallenblase.",
+   "know": "In unserem 3D-Modell geht dieses Teil in den Ductus choledochus über, deshalb trägt sein unterer Abschnitt hier den falschen Namen."
   },
   "pancreas": {
    "about": "Das Pankreas (Bauchspeicheldrüse) ist eine lange, weiche Drüse, die quer hinten im Bauch hinter dem Magen liegt. Sein Kopf sitzt in der Biegung des Duodenums, sein Schwanz reicht zur Milz. Der größte Teil bildet Verdauungssaft, der durch einen Gang in das Duodenum fließt. Kleine Zellgruppen, die Inseln, geben Hormone wie Insulin ins Blut ab.",
