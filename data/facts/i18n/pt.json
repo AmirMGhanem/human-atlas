@@ -73,7 +73,7 @@
  },
  "stomach-stretch": {
   "title": "Vazio, seu estômago tem mais ou menos o tamanho do punho",
-  "text": "Ele pode se esticar até comportar cerca de 4 litros de comida e bebida, e depois encolher de novo. As pregas do revestimento se alisam conforme ele enche. O estômago fica no alto, à esquerda, em parte sob as costelas de baixo, e não atrás do umbigo."
+  "text": "Ele pode se esticar e comportar até 4 litros de comida e bebida, e depois encolher de novo. As pregas do revestimento se alisam conforme ele enche. O estômago fica no alto, à esquerda, em parte sob as costelas de baixo, e não atrás do umbigo."
  },
  "crossed-wires": {
   "title": "O lado esquerdo do cérebro move sua mão direita",
@@ -280,7 +280,7 @@
   "text": "A artéria dorsal do pé passa sobre os ossos do peito do pé, logo abaixo da pele. Tente senti-la ao lado do tendão que levanta o dedão. Se não achar, isso não é raro: em algumas pessoas saudáveis ela está ausente."
  },
  "neck-turns-opposite": {
-  "title": "Para olhar à esquerda, você usa um músculo da direita",
+  "title": "Para olhar para a esquerda, você usa um músculo da direita",
   "text": "O esternocleidomastóideo vai do esterno e da clavícula até a saliência atrás da orelha. Quando um lado se contrai, o rosto vira para o lado oposto. Vire a cabeça devagar para a esquerda e sinta o cordão saltar à direita."
  },
  "two-halves-talk": {
@@ -357,6 +357,6 @@
  },
  "sacrum-five": {
   "title": "Cinco ossos separados se uniram para formar o seu sacro",
-  "text": "O sacro é o triângulo na base da coluna, encaixado entre os ossos do quadril. Na criança, ele ainda é formado por cinco vértebras, que aos poucos se fundem em um só osso. Cristas na parte de trás mostram onde as pontas delas ficavam separadas."
+  "text": "O sacro é o triângulo na base da coluna, encaixado entre os ossos do quadril. Na criança, ele ainda é formado por cinco vértebras, que aos poucos se fundem em um só osso. Cristas na parte de trás mostram onde as pontas das vértebras ficavam separadas."
  }
 }
