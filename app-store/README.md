@@ -39,7 +39,7 @@ app-store/
 4. **Pricing and Availability:** Free, all countries.
 5. **iOS App 1.0 page:**
    - Drag `screenshots/iphone-6.9/*.png` into *iPhone 6.9" Display* and `screenshots/ipad-13/*.png` into *iPad 13" Display*.
-     Keep the file order: the eight panels form one continuous strip, and the first three appear in search results.
+     Keep the file order: the panels form one continuous strip, and the first three appear in search results.
    - Paste promotional text, description, keywords, support URL, copyright (03, 04, 05, 07, 09).
    - Build: pick the TestFlight build.
    - App Review Information: no sign-in required; paste `13-review-notes.txt`.
@@ -67,7 +67,7 @@ Run them against the dev server, never a release build.
 
 - `capture.mjs`: app screens with the real UI (selection sheets, layer panel, female model).
 - `art.mjs`: transparent hero body, and the two icon passes (glass body, and what the scan band reveals).
-- `compose.html` / `compose.mjs`: lays the eight panels out as one wide strip per device, with a nerve signal running
+- `compose.html` / `compose.mjs`: lays the panels out as one wide strip per device, with a nerve signal running
   from the hero's brain across every seam, then cuts it into panels.
 - `icon.html` / `icon.mjs`: the icon composite: a full body in dark glass with a scan band across the chest.
 

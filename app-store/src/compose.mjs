@@ -12,7 +12,7 @@ const rl=name=>`renders/${process.argv[2]&&process.argv[2]!=='en'?process.argv[2
 // Order matters: the first three show in search results.
 const LANG=process.argv[2]??'en';
 const CAP=JSON.parse(fs.readFileSync(here(`captions/${LANG}.json`),'utf8')).panels;
-const SHOT={'01-hero':null,'02-exam':'exam','03-together':'podium','04-quiz':'quiz','05-organs':'organs','06-heart':'room','07-study':'review','08-weak':'weak','09-avatar':'avatar','10-card':'card'};
+const SHOT={'01-hero':null,'02-move':'move','03-exam':'exam','04-together':'podium','05-quiz':'quiz','06-organs':'organs','07-heart':'room','08-study':'review','09-weak':'weak','10-card':'card'};
 const PANELS=Object.entries(SHOT).map(([id,shot])=>({id,...(shot?{shot}:{}),...CAP[id]}));
 const DIR=LANG==='en'?'':`${LANG}/`;
 
@@ -48,10 +48,13 @@ for(const [dir,cfg] of Object.entries(DEVICES)){
   fs.mkdirSync(here(`../screenshots/${DIR}${dir}`),{recursive:true});
   const out=here(`../screenshots/${DIR}${dir}/${p.id}.png`);
   // Chrome sometimes drops a large picture from a shot: anything with nothing bright in its lower half is shot again.
+  // It can also drop only a part. In the hero the signal line hides that, so there every band of the body has to be lit left of the line.
   for(let k=0;;k++){
    await page.screenshot({path:out,clip:{x:(i-first)*cfg.W,y:0,width:cfg.W,height:cfg.H}});
    const top=+execFileSync('python3',['-c',`from PIL import Image
-im=Image.open('${out}').convert('L');print(im.crop((0,im.height//2,im.width,im.height)).getextrema()[1])`]);
+im=Image.open('${out}').convert('L');W,H=im.size
+bands=[(.3,.6,y/20,(y+1)/20) for y in range(9,17)] if '${p.id}'=='01-hero' else [(0,1,.5,1)]
+print(min(im.crop((int(a*W),int(t*H),int(b*W),int(u*H))).getextrema()[1] for a,b,t,u in bands))`]);
    if(top>90)break;if(k>=8)throw new Error(`${LANG} ${p.id}: blank`);
    await page.evaluate(()=>{for(const i of document.images){i.style.display='none';void i.offsetWidth;i.style.display='';}});await new Promise(r=>setTimeout(r,700));
   }

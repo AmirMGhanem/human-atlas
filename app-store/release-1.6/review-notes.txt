@@ -2,18 +2,22 @@ Body Explorer is a 3D anatomy atlas for education. No account or sign-in. Everyt
 
 SUBSCRIPTION (new): Body Explorer Pro, monthly or yearly (7 free days).
 Where: Settings (gear, top right) > Body Explorer Pro > See Pro. Prices, renewal terms, Restore purchases, Terms of Use and Privacy Policy are on that screen. Subscribers find their plan, Manage subscription and Restore purchases in Settings.
-Free for everyone: the body, organs, games, study sets, flashcards, joining rooms; one practical exam a month, the three weakest spots, the first three days of the study plan, creating three rooms a day. Pro removes these limits and adds four avatar items marked "Pro".
+Free for everyone: the body, organs, Move, the daily fact, games, study sets, flashcards, joining rooms; one practical exam a month, the three weakest spots, the first three days of the study plan, creating three rooms a day. Pro removes these limits and adds four avatar items marked "Pro".
 Israel: everything in Pro is free there, so with an Israeli App Store account the app shows no price and no purchase. Please review with an account of another country. If prices can't be loaded, the app limits nothing.
 
 PLAY TOGETHER (new): Play > Play together > type a nickname > Create a room. On a second device: Play together, type the four-character code, Join. Then tap Start on the first one (2 to 10 players). The two devices can be on any network. With only one device you can still see the room, its code, the QR code, the invitation, the game setup and the avatar editor (tap your avatar), but a game needs a second player. A room is private to people with its code and is deleted when the last player leaves or after 30 minutes without activity. There is no chat; the only free text is the nickname (14 characters), filtered on the server for offensive words and links. The person who opened the room can remove a player (X on the avatar); problems can be reported at support@bodyexplorer.net. Avatars are drawings from the app, no photos.
 
 EXAM (new, under Study): "Practical exam" puts numbered pins on the 3D body; choose each name, tap the counter at the top, then Hand in. "Weak spots" colors the body by what the user knows. "Study plan" asks for an exam date and lists what to do each day.
 
-ALSO: Tap any structure for its details; the speaker says its name. The bottom bar has Body, Organs, Play and Study. Game Center sign-in can be declined; games work the same. The app adds its structures to iPhone search, and offers Shortcuts for the daily challenge and the organs.
+MOVE (new tab, free): choose a joint on the body or from the list, then drag the ring or the slider. Muscles that get shorter turn orange, muscles that get longer turn blue. 13 movements; "Which muscle did this?" is a short quiz. The movements are drawn to explain, not measured, and the screen says so. Nothing reads the user's own movement.
+
+DAILY FACT (new, under Study): one fact a day with its sources and "Show on body". Structures in the ready-made sets also have longer texts with sources.
+
+ALSO: Tap any structure for its details; the speaker says its name. The bottom bar has five tabs: Body, Organs, Move, Play and Study. Game Center sign-in can be declined; games work the same. The app adds its structures to iPhone search, and offers Shortcuts for the daily challenge and the organs.
 
 Organs: heart rate, ECG, urine volume, breathing and pitch are illustrations. The app measures nothing and does not use HealthKit, the camera, the microphone or any sensor.
 
-Notifications are local: a daily reminder, off until turned on, and one reminder before a free trial ends, only if asked for. Permission is asked only then. Apple's rating prompt may appear after a good result, at most once every 120 days and not on the first day.
+Notifications are local (no push server): a reminder for the daily challenge and a daily fact (9:00, time can be changed), each with its own switch in Settings > Notifications and both off until turned on, and one reminder before a free trial ends, only if asked for. Permission is asked only then. Apple's rating prompt may appear after a good result, at most once every 120 days and not on the first day.
 
 Settings > "Show intimate anatomy" is off by default. When on, the untextured model shows external genitalia for educational completeness.
 

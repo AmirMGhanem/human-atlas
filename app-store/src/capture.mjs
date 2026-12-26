@@ -84,6 +84,15 @@ const shots={
  room:{run:async p=>{await room(p,'heart',2);await p.evaluate(()=>window.__heart.setFlow(true));await settle(p,3500);}},
  eye:{run:async p=>{await room(p,'eye',3);await p.evaluate(()=>document.querySelectorAll('.hr-tab')[2].click());await settle(p,3000);}},
  sacs:{run:async p=>{await room(p,'lungs',4);await settle(p,2500);}},
+ // Move (1.6): the knee bent, with the muscles coloured by what they do. The elbow and the shoulder are for the website.
+ ...Object.fromEntries(Object.entries({move:['knee',.92],'move-elbow':['bend',.9],'move-shoulder':['shoulder',.8]}).map(([name,[id,at]])=>[name,{run:async p=>{
+  if(!pad)await p.addStyleTag({content:'.hr-top{top:62px!important}'});
+  await store(p,m=>m.useAtlas.getState().openRoom('move'));await settle(p,1200);
+  const mv=await mod(p,'/app/move/state.ts');await p.evaluate((x,id)=>x.useMove.getState().open(id),mv,id);
+  await p.waitForFunction(()=>window.__move?.debug.ready,{timeout:30000});await settle(p,1200);
+  // Comes up to the pose from below, as a finger would, so the panel doesn't say "on the way down".
+  await p.evaluate(at=>window.__move.setAt(at-.15),at);await settle(p,900);await p.evaluate(at=>window.__move.setAt(at),at);await settle(p,1500);
+ }}])),
  brain:{run:p=>select(p,'FMA50801')},
  layers:{run:async p=>{
   await store(p,m=>{const s=m.useAtlas.getState();s.showAllLayers();s.toggleLayer('muscles');});
@@ -120,6 +129,11 @@ const shots={
    window.__study.setState({activity:Array.from({length:12},(_,i)=>t-11+i)});
    const s=st.sets[0];window.__study.setState({sets:[{...s,items:s.items.map((i,k)=>k>=4&&k<7?{...i,box:1,due:t,seen:t-3}:i)}]});});
   await store(p,m=>m.useAtlas.getState().openSheet('study'));await settle(p,1000);
+ }},
+ // Study home in 1.6, for the website: exam date, plan and the fact of the day.
+ study:{run:async p=>{
+  await safeTop(p);await playing(p);await student(p,false);await store(p,m=>m.useAtlas.getState().setSetting('moveSeen',true));
+  await store(p,m=>m.useAtlas.getState().openSheet('study'));await settle(p,2500);
  }},
  // The language picker, in the listing's language (1.3).
  languages:{run:async p=>{await store(p,m=>m.useAtlas.getState().openSheet('settings'));await settle(p,900);}},

@@ -5,38 +5,38 @@
    "title": "Guarda dentro\nil corpo umano.",
    "sub": "Oltre 2.000 strutture in 3D. Ruotalo, ingrandiscilo, smontalo."
   },
-  "02-exam": {
+  "02-move": {
+   "title": "Muovi e guarda\nchi tira.",
+   "sub": "13 movimenti, dagli occhi alla caviglia. Trascina e guarda ogni muscolo accorciarsi o allungarsi."
+  },
+  "03-exam": {
    "title": "Preparati\nall'esame.",
    "sub": "Spilli su un corpo 3D, un cronometro, nessun aiuto. Un esame gratis al mese, illimitati con Pro."
   },
-  "03-together": {
+  "04-together": {
    "title": "Gioca dal vivo\ncon gli amici.",
    "sub": "Da 2 a 10 giocatori. Stessa domanda, stesso momento."
   },
-  "04-quiz": {
+  "05-quiz": {
    "title": "Cosa si è\nilluminato?",
    "sub": "Scegli argomento, difficoltà e tempo. Poi batti il cronometro."
   },
-  "05-organs": {
+  "06-organs": {
    "title": "Entra in\ncinque organi.",
    "sub": "Cuore, occhio, orecchio, rene e polmoni, ognuno con sette livelli."
   },
-  "06-heart": {
+  "07-heart": {
    "title": "Viaggia con\nil sangue.",
    "sub": "Apri il cuore a metà, segui ogni battito e cambia il ritmo."
   },
-  "07-study": {
+  "08-study": {
    "title": "Mettiti alla prova\nsul corpo.",
    "sub": "Di' il nome, controlla la scheda. Quelle che sbagli tornano prima."
   },
-  "08-weak": {
+  "09-weak": {
    "title": "Guarda i tuoi\npunti deboli.",
    "sub": "Rosso, giallo, verde: quello che sai, sul corpo.",
    "tag": "Pro"
-  },
-  "09-avatar": {
-   "title": "Crea il tuo\navatar.",
-   "sub": "Divisa, camice, stetoscopio. Alcuni accessori si guadagnano giocando."
   },
   "10-card": {
    "title": "Conosci ogni\nmuscolo.",

@@ -5,38 +5,38 @@
    "title": "Der Mensch\nvon innen.",
    "sub": "Mehr als 2.000 Strukturen in 3D. Drehen, zoomen, zerlegen."
   },
-  "02-exam": {
+  "02-move": {
+   "title": "Bewegen und sehen,\nwas zieht.",
+   "sub": "13 Bewegungen, vom Auge bis zum Fuß. Zieh und sieh, wie Muskeln kürzer oder länger werden."
+  },
+  "03-exam": {
    "title": "Übe für deine\nPrüfung.",
    "sub": "Nadeln am 3D-Körper, eine Uhr, keine Hinweise. Eine Prüfung im Monat gratis, mit Pro unbegrenzt."
   },
-  "03-together": {
+  "04-together": {
    "title": "Spiel live\nmit Freunden.",
    "sub": "2 bis 10 Personen. Gleiche Frage, gleicher Moment."
   },
-  "04-quiz": {
+  "05-quiz": {
    "title": "Was leuchtet\nhier?",
    "sub": "Wähle Thema, Schwierigkeit und Zeit. Dann schlag die Uhr."
   },
-  "05-organs": {
+  "06-organs": {
    "title": "Fünf Organe\nvon innen.",
    "sub": "Herz, Auge, Ohr, Niere und Lunge. Jedes geht sieben Ebenen tief."
   },
-  "06-heart": {
+  "07-heart": {
    "title": "Reise mit\ndem Blut.",
    "sub": "Schneide das Herz auf, folge jedem Schlag und ändere das Tempo."
   },
-  "07-study": {
+  "08-study": {
    "title": "Teste dich\nam Körper.",
    "sub": "Nenne die Struktur, prüfe die Karte. Was du nicht wusstest, kommt früher wieder."
   },
-  "08-weak": {
+  "09-weak": {
    "title": "Sieh deine\nSchwachstellen.",
    "sub": "Rot, gelb, grün: was du weißt, am Körper.",
    "tag": "Pro"
-  },
-  "09-avatar": {
-   "title": "Bau deinen\nAvatar.",
-   "sub": "Kasack, Kittel, Stethoskop. Manche Extras verdienst du dir beim Spielen."
   },
   "10-card": {
    "title": "Kenne jeden\nMuskel.",

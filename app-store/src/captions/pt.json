@@ -5,38 +5,38 @@
    "title": "Veja o corpo\nhumano por dentro.",
    "sub": "Mais de 2.000 estruturas em 3D. Gire, amplie e desmonte."
   },
-  "02-exam": {
+  "02-move": {
+   "title": "Mova e veja\nquem puxa.",
+   "sub": "13 movimentos, dos olhos ao tornozelo. Arraste e veja cada músculo encurtar ou alongar."
+  },
+  "03-exam": {
    "title": "Treine para\na sua prova.",
    "sub": "Alfinetes em um corpo 3D, um relógio, nenhuma dica. Uma prova grátis por mês, ilimitadas com o Pro."
   },
-  "03-together": {
+  "04-together": {
    "title": "Jogue ao vivo\ncom amigos.",
    "sub": "De 2 a 10 jogadores. A mesma pergunta, no mesmo momento."
   },
-  "04-quiz": {
+  "05-quiz": {
    "title": "O que\nacendeu?",
    "sub": "Escolha tema, dificuldade e tempo. E corra contra o relógio."
   },
-  "05-organs": {
+  "06-organs": {
    "title": "Entre em\ncinco órgãos.",
    "sub": "Coração, olho, ouvido, rim e pulmões. Sete níveis em cada um."
   },
-  "06-heart": {
+  "07-heart": {
    "title": "Viaje com\no sangue.",
    "sub": "Abra o coração, siga cada batimento e mude o ritmo."
   },
-  "07-study": {
+  "08-study": {
    "title": "Revise direto\nno corpo 3D.",
    "sub": "Diga o nome da estrutura e confira. As que você errar voltam mais cedo."
   },
-  "08-weak": {
+  "09-weak": {
    "title": "Veja seus\npontos fracos.",
    "sub": "Vermelho, amarelo, verde: o que você sabe, no corpo.",
    "tag": "Pro"
-  },
-  "09-avatar": {
-   "title": "Crie seu\navatar.",
-   "sub": "Pijama cirúrgico, jaleco, estetoscópio. Alguns acessórios você ganha jogando."
   },
   "10-card": {
    "title": "Conheça cada\nmúsculo.",

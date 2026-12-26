@@ -10,13 +10,16 @@
 | `publish.py` | Creates 1.6 in App Store Connect and fills it in. |
 
 The text promises what `app/entitlements.ts` and `app/pro.ts` do: 1 exam a month, 3 weak spots, 3 days of the plan and 3 rooms a
-day are free, and Pro is a gift in Israel (said only in the Hebrew text). If those numbers change, change the text. The
+day are free, and Pro is a gift in Israel (said only in the Hebrew text). It also counts
+13 movements (`app/move/`), 408 structures with longer texts (the ones in the 26 ready-made sets, not all 3,400) and says Move is
+drawn to explain, not measured. If those numbers change, change the text. The
 translations were written by AI and have not been read by native speakers.
 
 ## Screenshots
 
-01 body, 02 practical exam, 03 live room (these three show in search results), 04 quiz, 05 organs, 06 heart, 07 flashcards,
-08 weak spots (marked "Pro"), 09 avatar, 10 muscle card. Captions: `../src/captions/`. Rendering: `../src/render-all.sh`.
+01 body, 02 Move (the knee), 03 practical exam (these three show in search results), 04 live room, 05 quiz, 06 organs, 07 heart,
+08 flashcards, 09 weak spots (marked "Pro"), 10 muscle card. Move took the place of the avatar maker, the only picture without
+anatomy; avatars still show in 04. The daily fact has no picture: it is a page of text, and every other panel says more. Captions: `../src/captions/`. Rendering: `../src/render-all.sh`.
 
 ## Publishing, once 1.5 is on the App Store
 

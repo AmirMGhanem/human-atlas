@@ -5,38 +5,38 @@
    "title": "Mira el interior\ndel cuerpo humano.",
    "sub": "Más de 2000 estructuras en 3D. Gíralo, amplíalo y desármalo."
   },
-  "02-exam": {
+  "02-move": {
+   "title": "Mueve y mira\nqué músculo tira.",
+   "sub": "13 movimientos, de los ojos al tobillo. Arrastra y mira cómo cada músculo se acorta o se alarga."
+  },
+  "03-exam": {
    "title": "Practica para\ntu examen.",
    "sub": "Alfileres en un cuerpo 3D, un reloj y ninguna pista. Un examen gratis al mes, ilimitados con Pro."
   },
-  "03-together": {
+  "04-together": {
    "title": "Juega en vivo\ncon amigos.",
    "sub": "De 2 a 10 jugadores. La misma pregunta, en el mismo momento."
   },
-  "04-quiz": {
+  "05-quiz": {
    "title": "¿Qué es\nlo que brilla?",
    "sub": "Elige tema, dificultad y tiempo. Y gánale al reloj."
   },
-  "05-organs": {
+  "06-organs": {
    "title": "Entra en\ncinco órganos.",
    "sub": "Corazón, ojo, oído, riñón y pulmones. Siete niveles en cada uno."
   },
-  "06-heart": {
+  "07-heart": {
    "title": "Viaja con\nla sangre.",
    "sub": "Abre el corazón, sigue cada latido y cambia su ritmo."
   },
-  "07-study": {
+  "08-study": {
    "title": "Ponte a prueba\nen el cuerpo.",
    "sub": "Nombra la estructura y comprueba la tarjeta. Las que fallas vuelven antes."
   },
-  "08-weak": {
+  "09-weak": {
    "title": "Mira tus\npuntos débiles.",
    "sub": "Rojo, amarillo, verde: lo que sabes, en el cuerpo.",
    "tag": "Pro"
-  },
-  "09-avatar": {
-   "title": "Crea tu\navatar.",
-   "sub": "Pijama quirúrgico, bata, fonendoscopio. Algunos accesorios se ganan jugando."
   },
   "10-card": {
    "title": "Conoce cada\nmúsculo.",

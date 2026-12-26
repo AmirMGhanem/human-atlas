@@ -26,8 +26,8 @@ from PIL import Image
 import check
 
 VERSION = '1.6'
-# Build 12 was the last one without Pro, which the page describes.
-FIRST_BUILD = 13
+# Build 15 is the first one with Move, the daily fact and the longer texts, which the page describes.
+FIRST_BUILD = 15
 API = 'https://api.appstoreconnect.apple.com'
 SUPPORT, PRIVACY = 'https://bodyexplorer.net/support/', 'https://bodyexplorer.net/privacy/'
 DISPLAYS = {'iphone-6.9': 'APP_IPHONE_67', 'ipad-13': 'APP_IPAD_PRO_3GEN_129'}

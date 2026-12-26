@@ -5,38 +5,38 @@
    "title": "See inside\nthe human body.",
    "sub": "More than 2,000 structures in 3D. Turn it, zoom in, take it apart."
   },
-  "02-exam": {
+  "02-move": {
+   "title": "Move a joint.\nSee what pulls.",
+   "sub": "13 movements, eyes to ankles. Drag and watch muscles get shorter or longer."
+  },
+  "03-exam": {
    "title": "Practice for\nyour exam.",
    "sub": "Pins on a 3D body, one clock, no hints. One exam free every month, unlimited with Pro."
   },
-  "03-together": {
+  "04-together": {
    "title": "Play live\nwith friends.",
    "sub": "2 to 10 players. Same question, same moment."
   },
-  "04-quiz": {
+  "05-quiz": {
    "title": "What is\nlit up?",
    "sub": "Choose your topic, difficulty and time. Then beat the clock."
   },
-  "05-organs": {
+  "06-organs": {
    "title": "Step inside\nfive organs.",
    "sub": "Heart, eye, ear, kidney and lungs. Each one goes seven levels deep."
   },
-  "06-heart": {
+  "07-heart": {
    "title": "Ride with\nthe blood.",
    "sub": "Cut the heart open, follow every beat and change its pace."
   },
-  "07-study": {
+  "08-study": {
    "title": "Quiz yourself\non the body.",
    "sub": "Name the structure, check the card. The ones you miss come back sooner."
   },
-  "08-weak": {
+  "09-weak": {
    "title": "See your\nweak spots.",
    "sub": "Red, yellow, green: what you know, on the body.",
    "tag": "Pro"
-  },
-  "09-avatar": {
-   "title": "Make your\nown avatar.",
-   "sub": "Scrubs, white coat, stethoscope. Some gadgets you earn by playing."
   },
   "10-card": {
    "title": "Know every\nmuscle.",

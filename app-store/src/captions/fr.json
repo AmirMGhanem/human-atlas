@@ -5,38 +5,38 @@
    "title": "Voyez l’intérieur\ndu corps humain.",
    "sub": "Plus de 2 000 structures en 3D. Faites-le tourner, zoomez, démontez-le."
   },
-  "02-exam": {
+  "02-move": {
+   "title": "Bougez, voyez\nce qui tire.",
+   "sub": "13 mouvements, des yeux à la cheville. Faites glisser et voyez chaque muscle raccourcir ou s’allonger."
+  },
+  "03-exam": {
    "title": "Préparez\nvotre examen.",
    "sub": "Des épingles sur un corps en 3D, un chrono, aucun indice. Un examen gratuit par mois, illimités avec Pro."
   },
-  "03-together": {
+  "04-together": {
    "title": "Jouez en direct\nentre amis.",
    "sub": "De 2 à 10 joueurs. La même question, au même moment."
   },
-  "04-quiz": {
+  "05-quiz": {
    "title": "Qu’est-ce qui\ns’allume ?",
    "sub": "Choisissez thème, difficulté et temps. Puis battez le chrono."
   },
-  "05-organs": {
+  "06-organs": {
    "title": "Entrez dans\ncinq organes.",
    "sub": "Cœur, œil, oreille, rein et poumons, chacun sur sept niveaux."
   },
-  "06-heart": {
+  "07-heart": {
    "title": "Voyagez avec\nle sang.",
    "sub": "Ouvrez le cœur, suivez chaque battement et changez son rythme."
   },
-  "07-study": {
+  "08-study": {
    "title": "Testez-vous\nsur le corps.",
    "sub": "Nommez la structure, vérifiez la carte. Les ratées reviennent plus tôt."
   },
-  "08-weak": {
+  "09-weak": {
    "title": "Voyez vos\npoints faibles.",
    "sub": "Rouge, jaune, vert : ce que vous savez, sur le corps.",
    "tag": "Pro"
-  },
-  "09-avatar": {
-   "title": "Créez votre\navatar.",
-   "sub": "Blouse, stéthoscope, lunettes. Certains accessoires se gagnent en jouant."
   },
   "10-card": {
    "title": "Maîtrisez chaque\nmuscle.",
