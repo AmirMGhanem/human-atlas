@@ -5,7 +5,7 @@ import {manageOpened, restore, usePro} from '../pro';
 import {subLine} from '../shop';
 import {dateText} from '../exam/use';
 import {openPro} from '../offer';
-import {enableReminders, remindersAllowed} from '../reminders';
+import {enableFacts, enableReminders, remindersAllowed} from '../reminders';
 import {ChevronRight, ExternalLink, LoaderCircle, RotateCcw, Settings, Star, X} from 'lucide-react';
 import {Check} from 'lucide-react';
 import {useAtlas, type Language, type MotionPref, type Quality} from '../store';
@@ -144,28 +144,44 @@ function ProSection(){
  );
 }
 
-/** Daily challenge reminder: on/off and the time. Turning it on asks iOS for permission the first time. */
-function ReminderSection(){
- const t=useT();
- const on=useAtlas(s=>s.settings.reminder);
- const time=useAtlas(s=>s.settings.reminderTime);
- const setSetting=useAtlas(s=>s.setSetting);
+const NOTIFY={
+ daily:{on:'reminder',time:'reminderTime',enable:enableReminders,label:'settings.reminder',desc:'settings.reminderDesc'},
+ fact:{on:'factReminder',time:'factTime',enable:enableFacts,label:'settings.fact',desc:'settings.factDesc'},
+} as const;
+
+/** The daily challenge reminder and the day's fact: each on/off with its own time. Turning one on asks iOS for permission
+ *  the first time. */
+function NotifySection(){
+ const t=useT(),any=useAtlas(s=>s.settings.reminder||s.settings.factReminder);
+ // iOS turns notifications off for the whole app, so both rows share the answer, and it is said once.
  const [denied,setDenied]=useState(false);
- const timeId=useId();
- useEffect(()=>{if(on)void remindersAllowed().then(ok=>setDenied(!ok));},[on]);
+ useEffect(()=>{if(any)void remindersAllowed().then(ok=>setDenied(!ok));},[any]);
  if(!Capacitor.isNativePlatform())return null;
  return (
-  <Section title={t('settings.daily')}>
-   <SwitchRow label={t('settings.reminder')} description={t('settings.reminderDesc')} checked={on&&!denied}
-    onChange={async v=>{if(v){const ok=await enableReminders();setDenied(!ok);}else setSetting('reminder',false);}}/>
+  <Section title={t('settings.notifications')}>
+   <NotifyRows kind="daily" denied={denied} setDenied={setDenied}/>
+   <NotifyRows kind="fact" denied={denied} setDenied={setDenied}/>
+   {denied&&<p className="st-help st-row">{t('remind.denied')}</p>}
+  </Section>
+ );
+}
+function NotifyRows({kind,denied,setDenied}:{kind:keyof typeof NOTIFY;denied:boolean;setDenied:(v:boolean)=>void}){
+ const t=useT(),k=NOTIFY[kind];
+ const on=useAtlas(s=>s.settings[k.on]);
+ const time=useAtlas(s=>s.settings[k.time]);
+ const setSetting=useAtlas(s=>s.setSetting);
+ const timeId=useId();
+ return (
+  <>
+   <SwitchRow label={t(k.label)} description={t(k.desc)} checked={on&&!denied}
+    onChange={async v=>{if(v){const ok=await k.enable();setDenied(!ok);}else setSetting(k.on,false);}}/>
    {on&&!denied&&(
     <div className="st-row">
      <label htmlFor={timeId} className="st-label">{t('settings.reminderTime')}</label>
-     <input id={timeId} type="time" className="st-time" value={time} onChange={e=>{if(e.target.value)setSetting('reminderTime',e.target.value);}}/>
+     <input id={timeId} type="time" className="st-time" value={time} onChange={e=>{if(e.target.value)setSetting(k.time,e.target.value);}}/>
     </div>
    )}
-   {denied&&<p className="st-help st-row">{t('remind.denied')}</p>}
-  </Section>
+  </>
  );
 }
 
@@ -234,7 +250,7 @@ export default function SettingsSheet(){
        </Section>
 
        <ProSection/>
-       <ReminderSection/>
+       <NotifySection/>
 
        <Section title={t('settings.anatomy')}>
         <SwitchRow

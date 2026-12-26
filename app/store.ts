@@ -4,6 +4,7 @@ import {persist} from 'zustand/middleware';
 import type {SystemId} from './anatomy';
 import type {AtlasIndex} from './atlas-index';
 import type {CardIndex} from './study/cards';
+import type {About, Fact} from './study/texts';
 import {deviceLanguage,isLanguage,type Language} from './languages';
 import type {SetCategory, StudyData} from './study/data';
 import {judge,judgeIndex,level,MAX_TRIES,type Answer,type JudgeIndex,type Level,type Verdict} from './study/game';
@@ -59,9 +60,14 @@ export interface Settings {
  reminderTime:string;
  /** The reminder was offered once after a finished daily (whatever the answer), so it isn't offered again. */
  reminderAsked:boolean;
+ /** The day's fact as a notification, its time, whether it was offered once, and the last day whose fact was read. */
+ factReminder:boolean;
+ factTime:string;
+ factAsked:boolean;
+ factSeen:number;
 }
 // First launch follows the device language (Info.plist declares every supported language, so WKWebView reports it).
-export const DEFAULT_SETTINGS:Settings={body:'male',showIntimate:false,showLatin:true,haptics:true,motion:'system',quality:'balanced',language:deviceLanguage(),tipsSeen:false,studySeen:false,roomsSeen:false,reminder:false,reminderTime:'19:00',reminderAsked:false};
+export const DEFAULT_SETTINGS:Settings={body:'male',showIntimate:false,showLatin:true,haptics:true,motion:'system',quality:'balanced',language:deviceLanguage(),tipsSeen:false,studySeen:false,roomsSeen:false,reminder:false,reminderTime:'19:00',reminderAsked:false,factReminder:false,factTime:'09:00',factAsked:false,factSeen:0};
 
 /** Selected concept plus the hierarchy path it was reached by (root 'body' → concept). */
 export interface Selection {concept:string;path:string[]}
@@ -110,7 +116,7 @@ const QUESTION_CAP_MS=5*60_000;
 export interface Review {setId:string;queue:string[];done:number;total:number;revealed:boolean}
 
 /** Where the Study page is: its home, one body region's sets, one of the student's sets, or a ready-made set. */
-export type StudyPlace={kind:'home'}|{kind:'region';category:SetCategory}|{kind:'set';id:string}|{kind:'ready';id:string}|{kind:'exam'}|{kind:'map'}|{kind:'plan'};
+export type StudyPlace={kind:'home'}|{kind:'region';category:SetCategory}|{kind:'set';id:string}|{kind:'ready';id:string}|{kind:'exam'}|{kind:'map'}|{kind:'plan'}|{kind:'fact';/** Day number; today's when left out. */day?:number};
 export type PlayPlace='home'|'live'|'boards'|'badges'|'history'|{setup:PlayMode;set?:Setup['set']};
 
 interface State {
@@ -121,6 +127,10 @@ interface State {
  /** Muscle cards, loaded after the anatomy. */
  cards:CardIndex|null;
  setCards:(cards:CardIndex|null)=>void;
+ /** Daily facts and longer texts in the UI language (study/texts.ts), loaded once the body is on screen. */
+ facts:Fact[]|null;
+ about:About|null;
+ setTexts:(t:{facts?:Fact[];about?:About})=>void;
  /** Concept waiting for a study set to be picked (the Add to set picker is open). */
  adding:string|null;
  setAdding:(concept:string|null)=>void;
@@ -203,13 +213,14 @@ interface State {
 }
 
 export const useAtlas=create<State>()(persist((set,get)=>({
- index:null,room:null,roomBack:false,names:null,cards:null,study:null,game:null,adding:null,showingSet:null,review:null,studyAt:{kind:'home'},layers:{...DEFAULT_LAYERS},isolated:null,selection:null,insets:{right:0,bottom:0,left:0,top:0},frameNonce:0,resetNonce:0,explode:null,
+ index:null,room:null,roomBack:false,names:null,cards:null,facts:null,about:null,study:null,game:null,adding:null,showingSet:null,review:null,studyAt:{kind:'home'},layers:{...DEFAULT_LAYERS},isolated:null,selection:null,insets:{right:0,bottom:0,left:0,top:0},frameNonce:0,resetNonce:0,explode:null,
 
  setIndex:index=>set({index}),
  openRoom:room=>set(s=>room===null&&s.roomBack&&s.room!=='home'?{room:'home',roomBack:false}
   :{play:null,room,roomBack:!!room&&room!=='home'&&s.room==='home',sheet:null,settings:room?{...s.settings,roomsSeen:true}:s.settings}),
  setCards:cards=>set({cards}),
  setNames:names=>set({names}),
+ setTexts:t=>set(t),
  setAdding:adding=>set({adding}),
  showSet:id=>{set({showingSet:id,selection:null});get().explodeEnd();},
  openStudy:(at={kind:'home'})=>set({studyAt:at,sheet:'study',play:null,room:null,roomBack:false,selection:null,showingSet:null}),

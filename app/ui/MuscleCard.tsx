@@ -3,7 +3,6 @@ import {Crosshair} from 'lucide-react';
 import {useAtlas} from '../store';
 import {factText, type CardView} from '../study/cards';
 import {useLanguage, useT} from '../i18n';
-import {reportCard} from '../links';
 import './study.css';
 
 
@@ -23,7 +22,6 @@ export default function MuscleCard({view}:{view:CardView}){
   {key:'artery',label:t('card.artery'),text:factText(card.artery,lang),parts:sides.flatMap(s=>s.artery)},
   {key:'action',label:t('card.action'),text:factText(card.action,lang),parts:[]},
  ];
- const report=reportCard(card.name.en);
  return (
   <section className="mc" aria-labelledby={titleId}>
    <h3 id={titleId} className="id-h">{t('card.title')}{card.group&&<span className="mc-group"> · {factText(card.group,lang)}</span>}</h3>
@@ -42,7 +40,6 @@ export default function MuscleCard({view}:{view:CardView}){
      </div>
     ))}
    </dl>
-   <p className="mc-note">{t('card.reviewNote')} <a className="mc-report" href={report} target="_blank" rel="noopener noreferrer">{t('card.report')}</a></p>
   </section>
  );
 }

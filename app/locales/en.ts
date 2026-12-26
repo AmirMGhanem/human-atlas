@@ -515,7 +515,6 @@ export const EN = {
  'remind.offerNo': 'Not now',
  'remind.set': 'Reminder on, every day at {time}',
  'remind.denied': 'Notifications are off for Body Explorer. You can turn them on in the iOS Settings app.',
- 'settings.daily': 'Daily challenge',
  'settings.reminder': 'Daily reminder',
  'settings.reminderDesc': 'A notification when the new challenge is out. Skipped on days you already played.',
  'settings.reminderTime': 'Time',
@@ -1485,6 +1484,25 @@ export const EN = {
  'heart.capillary.text': 'They bring oxygen right to the muscle.',
  'heart.capillary.more': 'The smallest, the capillaries, are so narrow that red blood cells pass in single file. Almost every heart muscle cell has one beside it.',
 
+ // The fact of the day, its notification, and the longer texts.
+ 'fact.today': 'Today’s fact',
+ 'fact.kicker': 'Fact of the day',
+ 'fact.more': 'Sources and earlier facts',
+ 'fact.share': 'Share',
+ 'fact.earlier': 'Earlier facts',
+ 'fact.cardFooter': 'See it on the 3D body · Body Explorer',
+ 'fact.offerTitle': 'A new fact every day?',
+ 'fact.offerBody': 'One short notification a day with the new fact. You can change the time in Settings.',
+ 'fact.offerYes': 'Turn on',
+ 'fact.set': 'Daily fact on, every day at {time}',
+ 'settings.notifications': 'Notifications',
+ 'settings.fact': 'Daily fact',
+ 'settings.factDesc': 'A notification with the day’s fact. Skipped if you have already read it.',
+ 'text.remember': 'Remember',
+ 'text.know': 'Good to know',
+ 'text.sources': 'Sources',
+ 'text.more': 'Read more',
+ 'text.less': 'Show less',
 } as const;
 
 export type Key = keyof typeof EN;

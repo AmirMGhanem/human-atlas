@@ -15,6 +15,7 @@ import {haptic} from './ui/haptics';
 import {dirOf} from './languages';
 import {applyPack, loadPack} from './names';
 import {loadStudyData} from './study/data';
+import {loadAbout, loadFacts} from './study/texts';
 import {layersFor} from './study/game';
 import Round from './play/Round';
 import PlaySection from './play/PlayHome';
@@ -100,6 +101,15 @@ export default function Home(){
   },()=>{if(live)st().setNames(null);});
   return()=>{live=false;};
  },[settings.body,settings.language,!!cards]); // eslint-disable-line react-hooks/exhaustive-deps
+ // Facts and longer texts wait for the first full frame. Without them the app shows what it did before.
+ const shown=progress===null;
+ useEffect(()=>{
+  if(!shown)return;
+  let live=true;const {body,language}=settings,put=useAtlas.getState().setTexts;
+  loadFacts(body,language).then(facts=>{if(live)put({facts});},()=>{});
+  loadAbout(body,language).then(about=>{if(live)put({about});},()=>{});
+  return()=>{live=false;};
+ },[shown,settings.body,settings.language]); // eslint-disable-line react-hooks/exhaustive-deps
  useEffect(()=>{
   if(!index||!host.current)return;
   const s=useAtlas.getState;
