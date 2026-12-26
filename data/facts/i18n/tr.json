@@ -1,0 +1,362 @@
+{
+ "hyoid-alone": {
+  "title": "Vücudunda hiçbir kemiğe değmeyen tek bir kemik var",
+  "text": "Hiyoid kemik, boynun üst kısmında duran küçük bir at nalına benzer ve onu yerinde yalnızca kaslar ile bağlar tutar. Dilin ve gırtlağın hareketine yardım eder. Parmaklarını âdemelmasının hemen üstüne hafifçe koy ve yutkun: hiyoid de birlikte hareket eder."
+ },
+ "lub-dub": {
+  "title": "Kalp atışının sesi, kapanan kapıların sesidir",
+  "text": "İlk ses olan “lab”, üst ve alt odacıkların arasındaki iki kapak kapanırken duyulur. İkinci ses olan “dab” ise iki çıkış kapağı kapanırken gelir. Kulağını birinin göğsüne dayadığında, çiftler hâlinde çalışan dört kapağı dinlersin."
+ },
+ "fist-in-forearm": {
+  "title": "Yumruğunu sıkan asıl kaslar ön kolundadır",
+  "text": "Uzun tendonlar ön koldan çıkar, bilekten geçer ve parmak kemiklerini ip gibi çeker. Ön kolunu öbür elinle tutup yumruğunu sık: kas karınlarının, hareket ettirdikleri parmaklardan çok uzakta gerildiğini hissedersin."
+ },
+ "swallow-upside-down": {
+  "title": "Baş aşağı dururken bile yutabilirsin",
+  "text": "Yiyecekler mideye kendiliğinden düşmez. Yemek borusunun (özofagus) duvarındaki halka biçimli kaslar her lokmanın arkasında kasılır, önünde gevşer; böylece lokmayı bir dalga taşır. Peristaltizm denen bu dalga, yer çekimine karşı çalışacak kadar güçlüdür."
+ },
+ "floating-brain": {
+  "title": "Beynin yüzer ve bu yüzden daha hafif hissedilir",
+  "text": "Beynin kütlesi yaklaşık 1,4 kilogramdır, ama berrak bir sıvının içinde durur. Bu sıvıda yüzerken yalnızca 25 ila 50 gramlık bir cisim kadar bastırır. Sıvının büyük bölümü, beynin içindeki ventrikül denen boşluklarda yapılır."
+ },
+ "muscle-little-mouse": {
+  "title": "Kasın Latince adı “küçük fare” demektir",
+  "text": "Latince musculus küçük fare anlamına gelir. Görünüşe göre Romalılar, kasılan biceps kasını derinin altında kıpırdayan bir fareye benzetmişti. Dirseğini sıkıca bük, kolunun ön yüzüne bak ve benzerliğe kendin karar ver."
+ },
+ "lungs-not-twins": {
+  "title": "İki akciğerin birbirinin aynısı değildir",
+  "text": "Sağ akciğerde lob denen üç bölüm varken sol akciğerde yalnızca iki tane vardır. Sol akciğerin ön kenarında ayrıca kalbe yer bırakan bir çentik bulunur. Yani göğsünün iki yarısı biraz farklı biçimde doludur."
+ },
+ "half-in-hands-feet": {
+  "title": "Kemiklerinin yarısından fazlası ellerinde ve ayaklarındadır",
+  "text": "Her elde 27, her ayakta 26 kemik vardır. Bunların toplamı, bir yetişkinde genellikle sayılan 206 kemiğin 106'sını oluşturur. Aralarında eklemler olan çok sayıda küçük kemik sayesinde el bir bardağı kavrar, ayak engebeli zemine uyum sağlar."
+ },
+ "blind-spot": {
+  "title": "İki gözünün de bir kör noktası vardır",
+  "text": "Optik sinirin gözün arkasından çıktığı yerde ışığı algılayan hücre yoktur. Bu boşluğu fark etmezsin, çünkü beynin onu çevredeki görüntüyle ve öbür gözünden gelen görüntüyle tamamlar."
+ },
+ "longest-muscle": {
+  "title": "En uzun kasın adını terzilerden alır",
+  "text": "Sartorius kası, kalçanın ön tarafından başlar, uyluğu bir kayış gibi çaprazlar ve kaval kemiğinin iç yanına uzanır. Adı Latincede terzi anlamına gelen sözcükten gelir; bunun nedeni büyük olasılıkla terzilerin bağdaş kurarak oturmasıdır. Kas, bacağını bu konuma getirmene yardım eder."
+ },
+ "once-a-minute": {
+  "title": "Dinlenirken kalbin dakikada yaklaşık 5 litre kan pompalar",
+  "text": "Bu, yetişkin bir vücuttaki kanın neredeyse tamamı demektir. Sağ taraf bu kanı akciğerlere gönderirken sol taraf aynı miktarı vücudun geri kalanına yollar. Ağır egzersizde bu akım birkaç katına çıkabilir."
+ },
+ "small-is-longer": {
+  "title": "İnce bağırsak kalın bağırsaktan daha uzundur",
+  "text": "Yaşayan bir yetişkinde ince bağırsağın uzunluğu yaklaşık 3 metredir; kalın bağırsak ise bunun ancak yarısı kadardır. “İnce” sözcüğü genişliği anlatır: kabaca 7,5 santimetreye karşı 2,5 santimetre. Bütün bu uzunluk, karnının ortasında kıvrımlar hâlinde durur."
+ },
+ "collarbone-only-link": {
+  "title": "Kol kemiklerini gövdene küçük tek bir eklem bağlar",
+  "text": "Köprücük kemiğinin (klavikula) iç ucu göğüs kemiğiyle eklem yapar; burası, kol ve omuz kemiklerinin iskeletin geri kalanına bağlandığı tek yerdir. Parmağını boğazındaki çukurun hemen yanına koy ve omzunu silk: eklemin hareket ettiğini hissedersin."
+ },
+ "windpipe-open-rings": {
+  "title": "Soluk borunu C biçimli halkalar açık tutar",
+  "text": "Soluk borusundaki (trakea) 16 ila 20 kıkırdak bant, hava yolunun çökmesini önler. Her C'nin açık tarafı arkaya, yemek borusunun bulunduğu yere bakar. Bu yumuşak arka duvar, lokma yutarken yemek borusuna genişleyecek yer bırakır."
+ },
+ "hippocampus-seahorse": {
+  "title": "Beyninin derinlerinde bir “denizatı” var",
+  "text": "Hipokampus adını bu hayvandan alır, çünkü ilk anatomistler onun kıvrımlı biçimini denizatına benzetmişti. Her iki yanda birer tane bulunur ve kulaklarının yakınında, temporal lobun içine gizlenmiştir. Yeni uzun süreli anıların oluşmasında önemli bir rol oynar."
+ },
+ "breath-dome": {
+  "title": "Her nefes, aşağı inen bir kubbeyle başlar",
+  "text": "Diyafram, akciğerlerinin altında kubbe gibi yükselen yassı bir kastır. Kasıldığında aşağı iner, göğüs genişler ve içeri hava dolar. Elini karnının üst kısmına koyup yavaşça nefes al: kubbe alçalırken elin yükselir."
+ },
+ "heart-strings": {
+  "title": "Kalbinde gerçekten ipler var",
+  "text": "İnce ve sağlam ipler, kapak yaprakçıklarından alt odacıkların içindeki küçük kas sütunlarına uzanır. Kalp kasılınca bu sütunlar ipleri gerer, böylece yaprakçıklar geriye itilemez. Anatomistler bu iplere bazen kalp ipleri der."
+ },
+ "giraffe-neck": {
+  "title": "Boynunda bir zürafanınki kadar kemik var",
+  "text": "İkinizde de yedi boyun omuru bulunur; neredeyse bütün öbür memelilerde de durum aynıdır. Zürafanınkiler yalnızca çok daha uzundur, her biri yaklaşık 28 santimetreyi bulabilir. Parmağını ensende aşağı doğru gezdirirsen alttaki omurların uçlarını hissedebilirsin."
+ },
+ "stomach-stretch": {
+  "title": "Boş miden aşağı yukarı yumruğun kadardır",
+  "text": "Mide gerilerek 4 litreye kadar yiyecek ve içecek alabilir, sonra yeniden küçülür. Doldukça iç yüzeyindeki kıvrımlar düzleşir. Göbeğinin arkasında değil, solda ve yukarıda, kısmen alt kaburgalarının altında yer alır."
+ },
+ "crossed-wires": {
+  "title": "Sağ elini beyninin sol yarısı hareket ettirir",
+  "text": "İstemli hareketi yöneten sinir liflerinin çoğu, beyin sapının en altında, omuriliğin hemen üstünde karşı tarafa geçer. Yani sağ elini salladığında komut beyninin sol yarısında başlamıştır."
+ },
+ "goose-bumps": {
+  "title": "Tüylerini diken diken eden minik kaslardır",
+  "text": "Her kıl kökünün kendine ait küçük bir kası vardır. Üşüdüğünde ya da korktuğunda bu kaslar kısalır ve kıllar dikleşir. Kürklü hayvanlarda bu, vücudu sıcak tutan bir hava tabakası hapseder; insanlarda ise çoğunlukla yalnızca küçük kabarcıklar bırakır."
+ },
+ "adams-apple": {
+  "title": "Âdemelması herkeste vardır",
+  "text": "Âdemelması, gırtlağın en büyük kıkırdağı olan tiroid kıkırdağın ön kenarıdır. Yetişkin erkeklerde genellikle daha çok çıkıntı yapar, bu yüzden daha kolay görülür. Parmağını üzerine koyup mırıldan: titreşimi hissedebilirsin."
+ },
+ "atlas-carries": {
+  "title": "Başını taşıyan kemiğin adı Atlas'tır",
+  "text": "Yunan mitolojisinde Atlas, gökyüzünü taşımak zorundaydı. Omurganın en üstteki kemiği de kafatasını taşıdığı için onun adını almıştır. Evet der gibi başını salla: hareket en çok kafatasının bu kemiğin üzerinde sallandığı yerde olur."
+ },
+ "kneecap-soft": {
+  "title": "Bebekler kıkırdaktan diz kapaklarıyla doğar",
+  "text": "Bebeklerin diz kapağı (patella) vardır, ama henüz yumuşaktır. Genellikle yaklaşık üç ile altı yaş arasında kemikleşmeye başlar. Diz kapağı, büyük uyluk kasının tendonunun içinde yer alır; bu da onu vücutta türünün en büyük kemiği yapar."
+ },
+ "pulse-at-wrist": {
+  "title": "Nabız, parmak uçlarınla hissedebildiğin bir dalgadır",
+  "text": "Her kalp atışı, arterler boyunca bir basınç dalgası gönderir; damar duvarları gerilir ve eski hâline döner. Bilekte, başparmak tarafında, radial arter kemiğin hemen önünde yer alır. Onu hissetmek için iki parmak ucuyla hafifçe dokunman yeterlidir."
+ },
+ "upside-down-picture": {
+  "title": "Gözün dünyanın baş aşağı bir görüntüsünü oluşturur",
+  "text": "Işık gözün ön kısmından ve lensten geçer, retinaya alt ile üst, sağ ile sol yer değiştirmiş olarak düşer. Görüntü senin için hiçbir zaman düz çevrilmez. Beynin, aldığı örüntüyle olduğu gibi çalışır."
+ },
+ "litre-of-saliva": {
+  "title": "Her gün bir litre ya da daha fazla tükürük üretirsin",
+  "text": "Ortalama miktar yaklaşık 1 ila 1,5 litredir. Dinlenirken bunun büyük bölümü, alt çenenin altındaki bir çift submandibular bezden gelir. Bir limon kes ya da kokla: daha hiçbir şey tatmadan tükürüğünün arttığını fark edebilirsin."
+ },
+ "achilles-shared": {
+  "title": "En kalın tendonunu iki baldır kası paylaşır",
+  "text": "Gastrocnemius kası baldırın kabarıklığını oluşturur, yassı soleus kası ise onun altında yer alır. İkisi de topuk kemiğinde sonlanan Aşil tendonunu çeker. Parmak uçlarında yüksel ve topuğunun üstündeki kirişi iki parmağınla tut: gerildiğini hissedersin."
+ },
+ "ribs-that-float": {
+  "title": "İki çift kaburgan öne hiç ulaşmaz",
+  "text": "Kaburgaların 12 çifttir. İlk yedisi göğüs kemiğine kendi kıkırdağıyla bağlanır, sonraki üçü üstündeki kıkırdağa katılır. Son iki çift kısadır ve gövde duvarının kasları içinde sonlanır; bu yüzden onlara serbest kaburga ya da yüzen kaburga denir."
+ },
+ "twenty-three-forks": {
+  "title": "Hava yolların yaklaşık 23 kez çatallanır",
+  "text": "Soluk borusu ikiye ayrılır, her dal yeniden bölünür ve bu, hava mikroskobik keseciklere ulaşana kadar sürer. Bu keseciklerin genişliği yalnızca milimetrenin yaklaşık beşte biri kadardır. Bütün yapı baş aşağı duran bir ağaca benzer ve bronş ağacı diye bilinir."
+ },
+ "left-is-thicker": {
+  "title": "Kalbinin sol tarafının duvarı daha kalındır",
+  "text": "İki alt odacık da her atışta aynı miktarda kan pompalar. Ama sağdaki yalnızca hemen yanındaki akciğerlere ulaşmak zorundayken soldaki kanı ayak parmaklarına kadar itmek zorundadır. Daha fazla basınç, daha fazla kas ister."
+ },
+ "duodenum-twelve": {
+  "title": "Bağırsağının bir bölümünün adı “on iki parmak”tır",
+  "text": "Duodenum, yani onikiparmak bağırsağı, ince bağırsağın mideden hemen sonraki ilk bölümüdür. Adı Latincede on iki anlamına gelen sözcükten gelir, çünkü uzunluğu yaklaşık yan yana duran on iki parmağın genişliği kadardır. Bu da kabaca 25 santimetre eder."
+ },
+ "little-brain": {
+  "title": "Beyindeki sinir hücrelerinin çoğu “küçük beyin”dedir",
+  "text": "Beyinciğin Latince adı olan cerebellum da küçük beyin demektir. Beyin hacminin yalnızca yaklaşık onda birini kaplar, ama geri kalan bütün bölümlerin toplamından daha çok sinir hücresi içerir. Kafatasının arkasında, aşağıda durur ve hareketlerinin akıcı ve isabetli olmasına yardım eder."
+ },
+ "punch-muscle": {
+  "title": "Bir kasın lakabı boksör kasıdır",
+  "text": "Serratus anterior kası, kaburgaların yan tarafını sarar ve uzandığında ya da yumruk attığında kürek kemiğini öne çeker. Kenarı testere dişlerine benzer; Latince adı da bunu anlatır. Onu çalıştırmak için bir duvarı it."
+ },
+ "skull-one-moves": {
+  "title": "Kafatasında yalnızca bir kemik serbestçe hareket eder",
+  "text": "Yetişkin bir kafatasında, kulağın içindeki minik kemikler sayılmazsa 22 kemik vardır. Alt çene (mandibula) dışında hepsi birbirine kenetlenmiştir. Parmaklarını kulaklarının hemen önüne koyup ağzını aç: çene eklemlerinin kaydığını hissedersin."
+ },
+ "liver-regrows": {
+  "title": "Karaciğer, bir parçası alındıktan sonra yeniden büyüyebilir",
+  "text": "Kalan doku, organ yeniden önceki boyutuna yaklaşana kadar büyür, ama eski biçimini geri kazanmaz. Karaciğer aynı zamanda yaklaşık 1,5 kilogramla vücudun içindeki en ağır organdır ve karnının sağ üst kısmını doldurur."
+ },
+ "hic": {
+  "title": "Hıçkırıktaki “hık” sesi, ses tellerinin kapanmasıdır",
+  "text": "Önce diyafram aniden kasılır ve içeri hızla hava girer. Saniyenin yaklaşık binde 35'i kadar sonra ses tellerinin arasındaki açıklık birden kapanır ve hava akımını keser. Sesi çıkaran bu ani duruştur; hıçkırığın ne işe yaradığını ise henüz kimse tam olarak açıklayamamıştır."
+ },
+ "eye-pulley": {
+  "title": "Göz çukurundaki bir kas makaradan geçer",
+  "text": "Her gözü altı kas hareket ettirir. Bunlardan biri olan obliquus superior kasının tendonu, göz çukurunun üst iç köşesindeki küçük bir kıkırdak halkadan geçer. Halka, tıpkı bir makaranın ipe yaptığı gibi, çekişin yönünü değiştirir."
+ },
+ "tibia-flute": {
+  "title": "Kaval kemiği, adını bir üflemeli çalgıyla paylaşır",
+  "text": "Latincede tibia hem kaval kemiği hem de müzisyenlerin çaldığı bir tür kaval anlamına gelirdi. Kemiğin ön kenarı derinin hemen altındadır. Parmağını kaval kemiğin boyunca aşağı kaydır: neredeyse yol boyunca kemiğe dokunursun."
+ },
+ "neck-holes": {
+  "title": "İki arter beynine kemiklerdeki deliklerden geçerek ulaşır",
+  "text": "Boyun omurlarının her iki yanında küçük birer açıklık vardır. Vertebral arterler üstteki altı çift delikten, halkalardan geçen bir kablo gibi yukarı tırmanır ve kafatasına tabanından girer. Orada iki arter birleşerek beynin arka kısmını besleyen tek bir arter oluşturur."
+ },
+ "pea-in-the-wrist": {
+  "title": "Bileğinde bezelye biçimli bir kemik var",
+  "text": "Avucunu yukarı çevir ve elinin tabanında, serçe parmak tarafına bastır. Oradaki sert çıkıntı pisiform kemiktir; adı bezelye biçimli demektir. Öbür kemiklerle aynı sıraya dizilmek yerine komşu bir bilek kemiğinin üzerinde durur."
+ },
+ "bile-tank": {
+  "title": "Safra kesen safrayı depolar ama üretmez",
+  "text": "Yağların sindirilmesine yardım eden safrayı karaciğer üretir. Safra kesesi onu öğünler arasında saklar ve suyunu emer; böylece safra birkaç kat yoğunlaşır. Bağırsağa yağlı besin geldiğinde bu küçük kese kasılır ve safrayı boşaltır."
+ },
+ "palmaris-missing": {
+  "title": "Bazı insanlarda bu ön kol kası yoktur",
+  "text": "İnsanların yaklaşık yüzde 10 ila 20'sinde palmaris longus kası bulunmaz, ama kavrama güçleri aynıdır. Başparmağını serçe parmağına değdir ve bileğini biraz bük. Bileğinin ortasında ince bir kiriş belirirse bu kas sende var demektir."
+ },
+ "clear-cornea": {
+  "title": "Gözünün saydam ön kısmında kan damarı yoktur",
+  "text": "Kan damarları ışığın yolunu keserdi, bu yüzden kornea onlarsız idare eder. Oksijeninin büyük bölümü havadan, gözyaşında çözünmüş olarak gelir. Buna rağmen ışığı odaklama işinin yaklaşık üçte ikisini kornea yapar."
+ },
+ "nose-air-conditioner": {
+  "title": "Burnun havayı tek nefeste ısıtır ve temizler",
+  "text": "Burnun yan duvarlarından, konka denen kıvrık kemik raflar çıkar. Bunlar geçen havayı çalkalar, böylece hava sıcak ve nemli iç yüzeye çarpar. Boğazına ulaştığında dışarıdakinden daha sıcak, daha nemli ve daha temizdir."
+ },
+ "fibula-brooch": {
+  "title": "Bacağındaki ince kemik, adını bir iğneden alır",
+  "text": "Fibula, Latincede toka ya da broş anlamına gelen sözcüktü. Kaval kemiğiyle birlikte bakıldığında biraz çengelli iğnenin iğnesine benzer. Alt ucunu bulmak kolaydır: ayak bileğinin dış yanındaki çıkıntıyı oluşturur."
+ },
+ "longest-vein": {
+  "title": "En uzun venin ayağından kasığına uzanır",
+  "text": "Büyük safen ven ayağın iç yanında başlar, iç ayak bileğinin önünden geçer ve bacak boyunca derinin hemen altında yukarı tırmanır. Yol boyunca bulunan küçük kapakçıklar, ayakta durduğunda kanın aşağı kaymasını önler."
+ },
+ "yes-and-no": {
+  "title": "“Evet” ve “hayır” için iki ayrı eklem kullanırsın",
+  "text": "Başını yukarı aşağı sallama hareketi en çok kafatasının birinci boyun omuruna oturduğu yerde olur. Başını iki yana çevirme ise bir kat aşağıda gerçekleşir: birinci omur, aksis denen ikinci omurdaki bir çıkıntının çevresinde döner. İkisini de yavaşça dene ve hareketin yer değiştirdiğini fark et."
+ },
+ "tongue-eight": {
+  "title": "Dilin sekiz farklı kastan oluşur",
+  "text": "Bunların dördü tümüyle dilin içindedir ve biçimini değiştirir. Öbür dördü dilin dışına tutunur ve onu hareket ettirir. Dilini çıkar, sonra kıvır ya da düzleştir: iki grup arasında geçiş yapmış olursun."
+ },
+ "kidney-lower": {
+  "title": "Sağ böbreğin genellikle solunkinden daha aşağıdadır",
+  "text": "Sağ tarafta böbreğin üstündeki yeri büyük karaciğer kaplar. İki böbrek de birçok kişinin sandığından daha arkada ve daha yukarıda, karnın arka duvarına yaslanmış durur. En alttaki kaburgalar üst kısımlarını arkadan örter."
+ },
+ "hungry-brain": {
+  "title": "Dinlenirken enerjinin yaklaşık beşte birini beynin kullanır",
+  "text": "Beyin, vücut ağırlığının yalnızca yaklaşık yüzde 2'sidir, ama onun kadar çok enerji kullanan organ azdır. Bu gereksinim gün boyunca neredeyse hiç değişmez, çünkü beyin sen dinlenirken bile çalışır. Gerek duyduğu şekeri ve oksijeni düzenli bir kan akımı getirir."
+ },
+ "lung-surface": {
+  "title": "Akciğerlerin yaklaşık 70 metrekarelik bir yüzey barındırır",
+  "text": "Havanın kanla buluştuğu yerin toplamı yaklaşık 70 metrekaredir. Göğsüne sığmasının nedeni, yüz milyonlarca minik hava keseciğine bölünmüş olmasıdır. Her keseciği ince kan damarları sarar ve oksijen aradaki ince duvardan geçer."
+ },
+ "elbow-is-ulna": {
+  "title": "Dirseğinin ucu bir ön kol kemiğine aittir",
+  "text": "Bu uç, serçe parmak tarafındaki kemik olan ulnanın üst ucudur. Parmağını dirseğinin ucuna koy ve bileğinin aynı tarafına doğru aşağı kaydır. Aynı kemiği neredeyse yol boyunca izleyebilirsin."
+ },
+ "vena-azygos": {
+  "title": "Göğsündeki bir venin adı “eşsiz” demektir",
+  "text": "Azygos Yunancada eşi olmayan anlamına gelir. Birçok kan damarı sağda ve solda birbirine uyan bir çift hâlindedir, ama azigos ven omurganın sağ tarafında gerçek bir ikizi olmadan yukarı çıkar. Göğüs duvarının kanını toplar."
+ },
+ "heart-feeds-itself": {
+  "title": "Taze kanda ilk sıra kalbindir",
+  "text": "İki koroner arter, aortun en ilk dallarıdır ve ondan kapağın hemen üstünde ayrılır. Kalbi çepeçevre dolanırlar; adları Latincede taç anlamına gelen sözcükten gelir. Kalp hiç ara vermeden çalıştığı için kendine ait bir kan kaynağına gerek duyar."
+ },
+ "key-to-the-knee": {
+  "title": "Dizinin arkasındaki küçük bir kas anahtar gibi çalışır",
+  "text": "Bacakların düz dururken uyluk kemiği ile kaval kemiği birbirine göre hafifçe döner ve diz sağlamlaşır. Dizi yeniden bükmek için popliteus kası kemikleri biraz geri döndürür. Bu yüzden ona dizin anahtarı denir."
+ },
+ "appendix-moves": {
+  "title": "Apendiks herkeste aynı yöne bakmaz",
+  "text": "Tabanı kalın bağırsağın ilk bölümüne bağlıdır, ama serbest ucu pelvise sarkabilir, bağırsağın arkasına saklanabilir ya da başka bir yöne bakabilir. Uzunluğu ortalama 9 santimetre kadardır ve bol miktarda bağışıklık dokusu içerir."
+ },
+ "spinal-cord-short": {
+  "title": "Omuriliğin omurgandan çok daha kısadır",
+  "text": "Yetişkinlerde omurilik yalnızca yaklaşık 45 santimetre uzunluktadır ve belin üst kısmına yakın bir yerde sonlanır. Çocuklukta omuriliğin büyümesi neredeyse durduktan sonra omurga uzamayı sürdürür. Omuriliğin bittiği yerin altında bir sinir demeti at kuyruğu gibi aşağı uzanır."
+ },
+ "talus-no-muscle": {
+  "title": "Bu ayak bileği kemiğine hiçbir kas tutunmaz",
+  "text": "Talus, kaval kemiği ile topuğun arasında durur ve vücut ağırlığını ayağa aktarır. Kemiklerin çoğunu doğrudan çeken kaslar vardır. Talusta ise hiç yoktur; bu yüzden yalnızca çevresindeki kemikler ve bağlar sayesinde hareket eder."
+ },
+ "food-goes-right": {
+  "title": "Soluk borusuna kaçan lokma çoğu kez sağa gider",
+  "text": "Soluk borusu iki ana dala ayrılır. Sağdaki, soldakinden daha geniş, daha kısa ve daha diktir; neredeyse soluk borusunun devamı gibidir. Bu yüzden yanlışlıkla solunan küçük cisimler genellikle o tarafa gitme eğilimindedir."
+ },
+ "calf-belly": {
+  "title": "Baldır kasının adı “bacağın karnı” demektir",
+  "text": "Gastrocnemius adı iki Yunanca sözcüğü birleştirir: biri mide ya da karın, öbürü bacak demektir. Bacağın arkasındaki yuvarlak kabarıklığa yakışan bir addır. Sırtını aynaya dönüp parmak uçlarında yüksel ve arkana bak: kasın iki başını yan yana görebilirsin."
+ },
+ "vein-twice": {
+  "title": "Bağırsağından gelen kan önce karaciğere uğrar",
+  "text": "Venlerin çoğu kanı doğrudan kalbe geri taşır. Hepatik portal ven ise yolu uzatır: mideden, bağırsaklardan ve dalaktan kanı toplayıp karaciğere götürür. Kan yoluna devam etmeden önce besin maddeleri orada depolanabilir, değiştirilebilir ya da serbest bırakılabilir."
+ },
+ "foot-springs": {
+  "title": "Ayağının kemeri yay gibi çalışır",
+  "text": "Ayağına yük bindirdiğinde kemerleri biraz yassılaşır ve enerji depolar. Ayağını kaldırdığında geri yaylanır ve bu enerjinin bir kısmını adımına geri verir. Ayaklarını ıslat ve ayak izine bak: aradaki boşluk kemerin yerini gösterir."
+ },
+ "under-the-biceps": {
+  "title": "Biceps kasının altında güçlü bir dirsek bükücü daha saklıdır",
+  "text": "Brachialis kası, kol kemiğinin ön yüzünden dirseğin hemen altındaki ulnaya uzanır. Ulna avucunla birlikte dönmediği için bu kas, elin ne yöne bakarsa baksın dirseği aynı güçle büker. Ün biceps kasınındır, ama daha güçlü bükücü brachialis kasıdır."
+ },
+ "tears-to-nose": {
+  "title": "Ağlarken burnun akar, çünkü gözyaşı oraya boşalır",
+  "text": "Gözyaşları gözün üzerinden akar ve göz kapaklarının iç köşesindeki iki minik açıklıktan çıkar. Oradan dar bir kanal burnun içine iner. Bir anda çok fazla gözyaşı geldiğinde bir kısmı taşar, geri kalanı burnunu akıtır."
+ },
+ "ureter-waves": {
+  "title": "İdrar yalnızca aşağı damlamaz, sıkılarak ilerletilir",
+  "text": "Her üreter, böbrekten mesaneye uzanan ince bir kas borusudur. Kasılma dalgaları idrarı iter, bu yüzden sen uzanırken bile idrar ilerlemeyi sürdürür. Sonra mesane onu sen uygun bir an bulana kadar tutabilir."
+ },
+ "navicular-boat": {
+  "title": "Ayağının ortasında küçük bir kayık var",
+  "text": "Ayağın naviküler kemiğinin bir yüzü çukurdur; bu, anatomistlere küçük bir kayığı hatırlatmış ve kemiğin Latince adı buradan gelmiştir. Ayağın iç kemerinin tepesinde, ayak bileği kemiğinin önünde durur."
+ },
+ "forehead-two-halves": {
+  "title": "Alnın iki ayrı kemik olarak başladı",
+  "text": "Doğumda frontal kemik, ortasından bir dikişle ayrılan iki yarımdan oluşur. Bu dikiş genellikle erken, yaşamın ilk iki yılı içinde kapanır. Az sayıda insanda ömür boyu görünür kalır ve bu zararsızdır."
+ },
+ "epiglottis-lid": {
+  "title": "Soluk borunu yaprak biçimli bir kapak korur",
+  "text": "Besinler ile hava, boğazının arka kısmında aynı boşluğu paylaşır. Yutkunduğunda gırtlak yükselir ve epiglot onun girişinin üzerine kapanır; böylece besin yanından kayıp yemek borusuna geçer. Parmağını boğazına koyup yutkun: yükselmeyi hissedersin."
+ },
+ "foot-pulse": {
+  "title": "Ayağının üstünde de nabız atar",
+  "text": "Dorsalis pedis arteri, ayak sırtındaki kemiklerin üzerinden, derinin hemen altından geçer. Onu ayak başparmağını kaldıran tendonun yanında hissetmeyi dene. Bulamazsan şaşırma: bazı sağlıklı insanlarda bu arter yoktur."
+ },
+ "neck-turns-opposite": {
+  "title": "Sola bakmak için sağdaki bir kası kullanırsın",
+  "text": "Sternokleidomastoid kas, göğüs kemiği ile köprücük kemiğinden kulağının arkasındaki çıkıntıya uzanır. Bir taraftaki kas kasılınca yüzün karşı tarafa döner. Başını yavaşça sola çevir ve sağda beliren kirişi hisset."
+ },
+ "two-halves-talk": {
+  "title": "Beyninin iki yarısını en az 200 milyon lif bağlar",
+  "text": "Korpus kallozum, beynin sol ve sağ yarısı arasında uzanan, yaklaşık 10 santimetre uzunluğunda kalın bir sinir lifi bandıdır. İki yarının bildiklerini birbiriyle paylaşmasını sağlar. Latince adı yalnızca sert cisim demektir."
+ },
+ "pancreas-two-jobs": {
+  "title": "Pankreasın birbirinden çok farklı iki iş yapar",
+  "text": "Büyük bölümü, bir kanalla bağırsağa gönderilen ve besinlerin sindirilmesine yardım eden bir sıvı üretir. Aralara serpilmiş minik hücre kümeleri ise insülin gibi hormonları kana salar. Pankreas enlemesine uzanır ve büyük ölçüde midenin arkasına gizlenmiştir."
+ },
+ "discs-quarter": {
+  "title": "Omurganın uzunluğunun yaklaşık dörtte biri kemik değildir",
+  "text": "Omurların çoğunun arasında, dışı sağlam bir halkadan, ortası yumuşak ve jel kıvamında bir çekirdekten oluşan diskler bulunur. Diskler hep birlikte, pelvisten kafatasına kadar olan yüksekliğin yaklaşık yüzde 25'ini oluşturur. Kemikler arasında yastık görevi görür ve omurganın eğilmesini sağlarlar."
+ },
+ "acetabulum-vinegar": {
+  "title": "Kalça yuvan adını bir sirke kâsesinden alır",
+  "text": "Romalılar sirkeyi acetabulum denen küçük bir kâsede sunardı ve kalçanın derin, yuvarlak yuvası buna çok benziyordu. Sen büyürken üç kemik burada buluşup kaynaşır. Uyluk kemiğinin başı bu yuvaya tam oturur."
+ },
+ "voice-by-tension": {
+  "title": "Sesinin perdesini, ses tellerini gererek değiştirirsin",
+  "text": "Gırtlağın ön tarafında, aşağıda yer alan cricothyroideus kası iki kıkırdağın eğimini değiştirir ve böylece ses tellerini gerer. Gerilen teller daha hızlı titreşir, bu da daha tiz bir ses çıkarır. Parmağını âdemelmasının altına koyup pesten tize doğru mırıldan: bir şeylerin yer değiştirdiğini hissedersin."
+ },
+ "circle-under-brain": {
+  "title": "Beyninin altında arterlerden bir halka bulunur",
+  "text": "Beyne kanı dört arter getirir: ikisi boynun önünde, ikisi arkasında. Dalları beynin tabanında birleşerek Willis poligonu denen halkayı oluşturur. Yollardan biri daralırsa kan yine de başka bir yoldan gelebilir."
+ },
+ "biceps-turns": {
+  "title": "Biceps kası avucunu da yukarı çevirir",
+  "text": "Biceps, dirseği bükmenin yanı sıra, tornavida kullanırken yaptığın gibi ön kolu döndürür. Dirseğini bük, kolunu tut ve avucunu yukarı aşağı çevir. Avucun her yukarı döndüğünde bicepsin kabardığını hissedebilirsin."
+ },
+ "eyes-swap-sides": {
+  "title": "Her gözden gelen sinir liflerinin yarısı taraf değiştirir",
+  "text": "İki gözün sinirleri beynin hemen altındaki optik kiazmada buluşur ve her retinanın iç yarısından gelen lifler burada karşı tarafa geçer. Bunun sonucunda solunda gördüğün her şeyi, hangi göz görürse görsün, beyninin sağ yarısı işler."
+ },
+ "spleen-recycles": {
+  "title": "Dalağın yıpranmış kan hücrelerini geri dönüştürür",
+  "text": "Kan, dalağın yumuşak kırmızı dokusundan süzülür; yaşlı ve hasarlı alyuvarlar burada ayıklanır, demirleri yeniden kullanılmak üzere saklanır. Dalak kandaki mikropların fark edilmesine de yardım eder. Sol tarafında, dokuzuncu ile on birinci kaburgaların altında durur."
+ },
+ "funny-bone": {
+  "title": "Dirseğini çarpınca sızlayan şey kemik değil, bir sinirdir",
+  "text": "Ulnar sinir, dirseğin iç yanındaki bir çıkıntının arkasından geçer ve üzerini deriden başka neredeyse hiçbir şey örtmez. Oraya çarptığında yüzük ve serçe parmaklarına elektrik çarpmış gibi bir karıncalanma yayılır. Altındaki kemik humerustur."
+ },
+ "xiphoid-sword": {
+  "title": "Göğüs kemiğin küçük bir kılıçla biter",
+  "text": "Göğüs kemiğinin en alt ucuna ksifoid çıkıntı denir; adı Yunancada düz kılıç anlamına gelen sözcükten gelir. Gençlerde çoğunlukla kıkırdaktır, yetişkinlerde yavaş yavaş kemiğe dönüşür. İki yanın kaburgalarının buluştuğu yerde bulunur."
+ },
+ "own-beat": {
+  "title": "Kalbin kendi ritmini kendi üretir",
+  "text": "Sağ atriyumun duvarındaki küçük bir hücre topluluğu, beyinden hiçbir emir almadan düzenli olarak uyarı çıkarır. Sinyal kalbe yayılır ve onun kasılmasını sağlar. Sinirler ve hormonlar bu ritmi yalnızca hızlandırır ya da yavaşlatır, örneğin koştuğunda."
+ },
+ "biggest-muscle": {
+  "title": "En büyük kasın kalçanın arkasındadır",
+  "text": "Gluteus maximus kası kabaetlerine biçimini verir. Kalçayı düzleştirir; bu yüzden merdiven çıkarken, koşarken ya da sandalyeden kalkarken çalışır. Daha küçük iki kas, medius ve minimus, onun altında katmanlar hâlinde yer alır."
+ },
+ "smallest-bone-ear": {
+  "title": "En küçük kemiğin kulağının derinliklerindedir",
+  "text": "Üzengi kemiği (stapes) yalnızca yaklaşık 3 milimetre büyüklüğündedir ve kafatasının yan tarafındaki temporal kemiğin içinde gizlidir. Kulak zarının hareketlerini iç kulağa ileten üç minik kemiğin sonuncusudur."
+ },
+ "enamel-hardest": {
+  "title": "Vücudundaki en sert madde dişlerinin üzerindedir",
+  "text": "Mine, her dişin kuronunu kaplar ve kemikten daha serttir. Oluşumu tamamlandıktan sonra içinde canlı hücre kalmaz, bu yüzden vücut onu yeniden yapamaz. İki arka dişini hafifçe birbirine vur: mine mineye değiyor."
+ },
+ "thigh-quarter": {
+  "title": "Uyluk kemiğin boyunun yaklaşık dörtte biri kadardır",
+  "text": "Femur, vücudun en uzun kemiğidir. Uzunluğunun boya oranı o kadar sabittir ki (yüzde 27'ye yakın) bilim insanları bir kişinin boyunu yalnızca bu kemikten tahmin edebilir. Otur ve kalçadan dize kadar bütün uzunluğunu gör."
+ },
+ "iris-rainbow": {
+  "title": "Gözünün renkli kısmı adını gökkuşağından alır",
+  "text": "İris, Yunancada hem gökkuşağı hem de gökkuşağı tanrıçası anlamına gelirdi. Renkli halka kastan bir perdedir; ortadaki siyah göz bebeği ise yalnızca bir açıklıktır. Parlak ışıkta halka daralır ve göz bebeği küçülür."
+ },
+ "nose-tip-soft": {
+  "title": "Burnunun yalnızca üst kısmı kemiktendir",
+  "text": "Gözlerinin arasındaki burun kökünü sıktığında sert kalır: orada iki küçük nazal kemik birleşir. Uca doğru kaydıkça bükülmeye başlar. Oradan sonra biçimini kıkırdak verir; bu yüzden bir kafatasında burun ucu yoktur."
+ },
+ "sacrum-five": {
+  "title": "Beş ayrı kemik birleşip sakrumunu oluşturdu",
+  "text": "Sakrum, omurganın en altında, kalça kemiklerinin arasına sıkışmış üçgendir. Çocukta hâlâ beş omurdan oluşur ve bunlar yavaş yavaş kaynaşarak tek kemik olur. Arka yüzündeki çıkıntı sıraları, bir zamanlar ayrı duran kemik uçlarının yerini gösterir."
+ }
+}

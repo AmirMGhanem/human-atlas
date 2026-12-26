@@ -411,7 +411,7 @@
   "insertion": "Linea pettinea del femore, subito sotto il piccolo trocantere",
   "nerve": "Nervo femorale (L2, L3); può ricevere un ramo del nervo otturatorio",
   "artery": "Arterie circonflessa mediale del femore e otturatoria",
-  "action": "Adduce e flette la coscia; coadiuva la rotazione mediale"
+  "action": "Adduce e flette la coscia"
  },
  "piriformis": {
   "name": "Muscolo piriforme",
@@ -996,7 +996,7 @@
   "insertion": "Quarto distale della faccia anteriore del radio",
   "nerve": "Nervo interosseo anteriore, dal nervo mediano (C8, T1)",
   "artery": "Arteria interossea anteriore",
-  "action": "Principale pronatore dell'avambraccio; tiene uniti radio e ulna distali"
+  "action": "Prona l'avambraccio, insieme al pronatore rotondo; tiene uniti radio e ulna distali"
  },
  "subscapularis": {
   "name": "Muscolo sottoscapolare",

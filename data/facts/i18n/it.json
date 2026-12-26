@@ -1,0 +1,362 @@
+{
+ "hyoid-alone": {
+  "title": "Un tuo osso non tocca nessun altro osso",
+  "text": "L’osso ioide è un piccolo ferro di cavallo nella parte alta del collo, tenuto in posizione solo da muscoli e legamenti. Aiuta a muovere la lingua e la laringe. Appoggia con delicatezza le dita sopra il pomo d’Adamo e deglutisci: lo ioide si muove insieme a lui."
+ },
+ "lub-dub": {
+  "title": "Il battito del cuore è un rumore di porte che si chiudono",
+  "text": "Il primo tono, “lub”, si sente quando si chiudono le due valvole tra le cavità superiori e quelle inferiori. Il secondo, “dub”, quando si chiudono le due valvole di uscita. Se appoggi l’orecchio al petto di qualcuno, ascolti quattro valvole che lavorano a coppie."
+ },
+ "fist-in-forearm": {
+  "title": "I muscoli principali che chiudono il pugno sono nell’avambraccio",
+  "text": "Lunghi tendini partono dall’avambraccio, attraversano il polso e tirano le ossa delle dita come fili. Afferra l’avambraccio con l’altra mano e stringi il pugno: senti i ventri muscolari che si tendono, lontano dalle dita che muovono."
+ },
+ "swallow-upside-down": {
+  "title": "Riusciresti a deglutire anche a testa in giù",
+  "text": "Il cibo non cade semplicemente nello stomaco. Anelli di muscolo nella parete dell’esofago si stringono dietro ogni boccone e si rilassano davanti, così un’onda lo trasporta. Quest’onda, chiamata peristalsi, è abbastanza forte da vincere la gravità."
+ },
+ "floating-brain": {
+  "title": "Il tuo cervello galleggia, e così sembra più leggero",
+  "text": "Il cervello ha una massa di circa 1,4 chilogrammi, ma è immerso in un liquido trasparente. Galleggiando, preme verso il basso come qualcosa di appena 25-50 grammi. Gran parte del liquido si forma in cavità interne al cervello, chiamate ventricoli."
+ },
+ "muscle-little-mouse": {
+  "title": "La parola muscolo significa “topolino”",
+  "text": "Viene dal latino musculus, piccolo topo. A quanto pare, i Romani trovavano che un bicipite che si contrae somigliasse, nell’aspetto e nei movimenti, a un topolino sotto la pelle. Piega con forza il gomito, guarda la parte anteriore del braccio e giudica tu la somiglianza."
+ },
+ "lungs-not-twins": {
+  "title": "I tuoi due polmoni non sono uguali",
+  "text": "Il polmone destro ha tre parti, chiamate lobi, mentre il sinistro ne ha solo due. Il sinistro ha anche un’incisura nel margine anteriore, che lascia spazio al cuore. Perciò i due lati del torace sono riempiti in modo un po’ diverso."
+ },
+ "half-in-hands-feet": {
+  "title": "Più di metà delle tue ossa è nelle mani e nei piedi",
+  "text": "Ogni mano ha 27 ossa e ogni piede ne ha 26. In tutto fanno 106 delle 206 ossa che di solito si contano in un adulto. Tante piccole ossa unite da articolazioni permettono alla mano di adattarsi a una tazza e al piede di adattarsi a un terreno irregolare."
+ },
+ "blind-spot": {
+  "title": "Ogni tuo occhio ha un punto cieco",
+  "text": "Dove il nervo ottico esce dal fondo dell’occhio non ci sono cellule che rilevano la luce. Non noti il vuoto perché il cervello lo riempie usando l’immagine circostante e ciò che vede l’altro occhio."
+ },
+ "longest-muscle": {
+  "title": "Il tuo muscolo più lungo prende il nome dai sarti",
+  "text": "Il sartorio corre come una cinghia dalla parte anteriore dell’anca, attraverso la coscia, fino al lato interno della gamba. Il nome viene dalla parola latina per sarto, probabilmente perché i sarti sedevano a gambe incrociate. Il muscolo aiuta a portare la gamba in quella posizione."
+ },
+ "once-a-minute": {
+  "title": "A riposo il tuo cuore pompa circa 5 litri al minuto",
+  "text": "È quasi tutto il sangue del corpo di un adulto. La parte destra lo manda ai polmoni, mentre la sinistra ne manda la stessa quantità a tutto il resto. Durante uno sforzo intenso il flusso può aumentare di diverse volte."
+ },
+ "small-is-longer": {
+  "title": "L’intestino tenue è più lungo di quello crasso",
+  "text": "In un adulto vivente è lungo circa 3 metri, mentre l’intestino crasso arriva solo a circa la metà. “Tenue” si riferisce alla larghezza: più o meno 2,5 centimetri contro 7,5. Tutta quella lunghezza sta ripiegata in anse al centro dell’addome."
+ },
+ "collarbone-only-link": {
+  "title": "Una sola piccola articolazione lega l’arto superiore al tronco",
+  "text": "L’estremità interna della clavicola incontra lo sterno, ed è l’unico punto in cui le ossa del braccio e della spalla si uniscono al resto dello scheletro. Metti un dito lì, accanto alla fossetta alla base della gola, e alza le spalle per sentirla muovere."
+ },
+ "windpipe-open-rings": {
+  "title": "La trachea resta aperta grazie ad anelli a forma di C",
+  "text": "Tra 16 e 20 archi di cartilagine impediscono alla via aerea di collassare. Il lato aperto di ogni C guarda all’indietro, dove si trova l’esofago. Questa parete posteriore morbida lascia all’esofago lo spazio per allargarsi quando deglutisci un boccone."
+ },
+ "hippocampus-seahorse": {
+  "title": "C’è un “cavalluccio marino” in fondo al tuo cervello",
+  "text": "L’ippocampo deve il nome a questo animale perché i primi anatomisti trovavano che la sua forma curva gli somigliasse. Ne hai uno per lato, racchiuso nel lobo temporale, vicino alle orecchie. Ha un ruolo chiave nel formare nuovi ricordi a lungo termine."
+ },
+ "breath-dome": {
+  "title": "Ogni respiro comincia con una cupola che si abbassa",
+  "text": "Il diaframma è una lamina di muscolo che si inarca sotto i polmoni. Quando si contrae si abbassa, il torace diventa più ampio e l’aria entra. Appoggia una mano sulla parte alta della pancia e respira lentamente: si solleva mentre la cupola scende."
+ },
+ "heart-strings": {
+  "title": "Il tuo cuore ha davvero delle corde",
+  "text": "Corde sottili e resistenti vanno dai lembi delle valvole a piccoli pilastri di muscolo nelle cavità inferiori. Quando il cuore si contrae, i pilastri tendono le corde, così i lembi non possono essere spinti all’indietro. Gli anatomisti le chiamano corde tendinee."
+ },
+ "giraffe-neck": {
+  "title": "Nel collo hai tante ossa quante una giraffa",
+  "text": "Ne avete sette entrambi, come quasi tutti gli altri mammiferi. Quelle della giraffa sono solo molto più lunghe, fino a circa 28 centimetri ciascuna. Fai scorrere un dito lungo la nuca e sentirai le punte di quelle più basse."
+ },
+ "stomach-stretch": {
+  "title": "Da vuoto, il tuo stomaco è grande circa come il tuo pugno",
+  "text": "Può distendersi fino a contenere anche 4 litri di cibo e bevande, per poi restringersi di nuovo. Le pieghe del suo rivestimento si appiattiscono mentre si riempie. Si trova in alto a sinistra, in parte nascosto sotto le ultime costole, non dietro l’ombelico."
+ },
+ "crossed-wires": {
+  "title": "La metà sinistra del cervello muove la mano destra",
+  "text": "La maggior parte delle fibre nervose che controllano i movimenti volontari passa dall’altro lato in fondo al tronco encefalico, appena sopra il midollo spinale. Quindi, quando saluti con la mano destra, il comando è partito dalla metà sinistra del cervello."
+ },
+ "goose-bumps": {
+  "title": "La pelle d’oca: minuscoli muscoli che tirano i peli",
+  "text": "Ogni radice di pelo ha un proprio piccolo muscolo. Quando hai freddo o paura, questi muscoli si accorciano e i peli si drizzano. Negli animali con la pelliccia questo trattiene uno strato d’aria che li tiene caldi, ma nelle persone lascia per lo più solo dei piccoli rilievi."
+ },
+ "adams-apple": {
+  "title": "Tutti hanno il pomo d’Adamo",
+  "text": "È il margine anteriore della cartilagine tiroidea, la più grande della laringe. Negli uomini adulti di solito sporge di più, perciò si vede più facilmente. Canticchia a bocca chiusa con un dito appoggiato sopra e sentirai la vibrazione."
+ },
+ "atlas-carries": {
+  "title": "L’osso che sostiene la testa si chiama Atlante",
+  "text": "Nel mito greco, Atlante doveva reggere il cielo. L’osso più alto della colonna vertebrale regge il cranio, perciò ha ricevuto il suo nome. Annuisci come per dire sì: il movimento avviene soprattutto dove il cranio oscilla su questo osso."
+ },
+ "kneecap-soft": {
+  "title": "I bambini nascono con rotule di cartilagine",
+  "text": "La rotula c’è già, ma è ancora morbida. Di solito comincia a trasformarsi in osso all’incirca tra i tre e i sei anni. Si trova dentro il tendine del grande muscolo della coscia, ed è l’osso più grande del corpo tra quelli di questo tipo."
+ },
+ "pulse-at-wrist": {
+  "title": "Il polso è un’onda che puoi sentire con la punta delle dita",
+  "text": "Ogni battito manda un’onda di pressione lungo le arterie, le cui pareti si distendono e poi tornano indietro. Al polso, dal lato del pollice, l’arteria radiale passa proprio davanti all’osso. Basta appoggiare lì due dita con leggerezza per sentirla."
+ },
+ "upside-down-picture": {
+  "title": "Il tuo occhio forma un’immagine capovolta del mondo",
+  "text": "La luce attraversa la parte anteriore dell’occhio e il cristallino e arriva sulla retina con alto e basso scambiati, e anche destra e sinistra. L’immagine non viene mai raddrizzata per te. Il cervello lavora semplicemente con lo schema che riceve."
+ },
+ "litre-of-saliva": {
+  "title": "Produci un litro o più di saliva al giorno",
+  "text": "La media è di circa 1-1,5 litri. A riposo, la maggior parte viene dalle due ghiandole sottomandibolari, sotto la mandibola. Taglia o annusa un limone: forse noterai che il flusso aumenta prima ancora di assaggiare qualcosa."
+ },
+ "achilles-shared": {
+  "title": "Due muscoli del polpaccio condividono il tendine più spesso",
+  "text": "Il gastrocnemio forma il rilievo del polpaccio, e sotto di lui si trova il soleo, piatto. Entrambi tirano il tendine di Achille, che termina sull’osso del tallone. Sollevati sulle punte e stringi tra le dita il cordone sopra il tallone per sentirlo tendersi."
+ },
+ "ribs-that-float": {
+  "title": "Due paia di costole non arrivano mai davanti",
+  "text": "Ne hai 12 paia. Le prime sette si uniscono allo sterno con la propria cartilagine, e le tre successive si uniscono alla cartilagine soprastante. Le ultime due paia sono corte e terminano nei muscoli della parete del tronco, perciò si chiamano costole fluttuanti."
+ },
+ "twenty-three-forks": {
+  "title": "Le tue vie aeree si biforcano circa 23 volte",
+  "text": "La trachea si divide in due, ogni ramo si divide di nuovo, e così via finché l’aria raggiunge sacchetti microscopici. Questi sacchetti sono larghi solo circa un quinto di millimetro. L’insieme sembra un albero capovolto e si chiama albero bronchiale."
+ },
+ "left-is-thicker": {
+  "title": "Il lato sinistro del cuore ha la parete più spessa",
+  "text": "Entrambe le cavità inferiori spingono fuori la stessa quantità di sangue a ogni battito. Ma la destra deve solo raggiungere i polmoni, lì accanto, mentre la sinistra deve spingere il sangue fino alle dita dei piedi. Più pressione richiede più muscolo."
+ },
+ "duodenum-twelve": {
+  "title": "Una parte dell’intestino si chiama “dodici dita”",
+  "text": "Il duodeno è il primo tratto dell’intestino tenue, subito dopo lo stomaco. Il nome viene dalla parola latina per dodici, perché è lungo circa quanto la larghezza di dodici dita affiancate. Sono più o meno 25 centimetri."
+ },
+ "little-brain": {
+  "title": "Il “piccolo cervello” ha la maggior parte dei tuoi neuroni",
+  "text": "Cerebellum, in latino, significa piccolo cervello. Il cervelletto occupa solo circa un decimo del volume dell’encefalo, eppure contiene più cellule nervose di tutto il resto messo insieme. Si trova in basso, nella parte posteriore del cranio, e aiuta a rendere i movimenti fluidi e precisi."
+ },
+ "punch-muscle": {
+  "title": "Un muscolo è soprannominato il muscolo del pugile",
+  "text": "Il dentato anteriore avvolge il lato della gabbia toracica e tira in avanti la scapola quando allunghi il braccio o tiri un pugno. Il suo margine ricorda i denti di una sega, ed è a questo che si riferisce il nome latino. Spingi contro un muro per usarlo."
+ },
+ "skull-one-moves": {
+  "title": "Un solo osso del cranio può muoversi liberamente",
+  "text": "Il cranio di un adulto ha 22 ossa, senza contare quelle minuscole dentro le orecchie. Sono tutte saldate tra loro, tranne la mandibola. Metti le dita appena davanti alle orecchie e apri la bocca per sentire scorrere le sue articolazioni."
+ },
+ "liver-regrows": {
+  "title": "Il fegato può ricrescere dopo che ne è stata tolta una parte",
+  "text": "Il tessuto rimasto cresce finché l’organo torna vicino alle dimensioni di prima, anche se non riprende la forma originale. Il fegato è anche l’organo interno più pesante, con circa 1,5 chilogrammi, e occupa la parte alta destra dell’addome."
+ },
+ "hic": {
+  "title": "L’“hic” del singhiozzo sono le corde vocali che si chiudono",
+  "text": "Prima il diaframma ha uno scatto e l’aria entra di colpo. Circa 35 millesimi di secondo dopo, lo spazio tra le corde vocali si chiude bruscamente e interrompe il flusso. Quell’arresto improvviso produce il suono, e nessuno ha ancora spiegato del tutto a che cosa serva il singhiozzo."
+ },
+ "eye-pulley": {
+  "title": "Un muscolo nella tua orbita passa in una carrucola",
+  "text": "Sei muscoli muovono ciascun occhio. Il tendine di uno di essi, l’obliquo superiore, passa attraverso un piccolo anello di cartilagine nell’angolo superiore interno dell’orbita. L’anello cambia la direzione in cui tira, proprio come fa una carrucola con una corda."
+ },
+ "tibia-flute": {
+  "title": "La tibia ha lo stesso nome di un flauto",
+  "text": "In latino, tibia indicava l’osso della gamba e anche una specie di flauto usato dai musicisti. Il margine anteriore della tua tibia si trova appena sotto la pelle. Fai scorrere un dito lungo lo stinco: tocchi l’osso per quasi tutto il percorso."
+ },
+ "neck-holes": {
+  "title": "Due arterie arrivano al cervello attraverso fori nelle ossa",
+  "text": "Le vertebre del collo hanno una piccola apertura su ciascun lato. Le arterie vertebrali salgono attraverso le sei paia superiori come un cavo attraverso degli anelli, poi entrano nel cranio dalla base. Lì le due arterie si uniscono in una sola, che irrora la parte posteriore del cervello."
+ },
+ "pea-in-the-wrist": {
+  "title": "Nel polso hai un osso a forma di pisello",
+  "text": "Gira il palmo verso l’alto e premi alla base della mano, dal lato del mignolo. Il rilievo duro è l’osso pisiforme, il cui nome significa a forma di pisello. Poggia sopra un osso vicino del polso, invece di allinearsi con gli altri."
+ },
+ "bile-tank": {
+  "title": "La cistifellea conserva la bile ma non la produce",
+  "text": "È il fegato a produrre la bile, un liquido che aiuta a digerire i grassi. La cistifellea la conserva tra un pasto e l’altro e ne toglie acqua, così la bile diventa diverse volte più concentrata. Quando nell’intestino arriva cibo grasso, il piccolo sacco si contrae e la rilascia."
+ },
+ "palmaris-missing": {
+  "title": "Ad alcune persone manca questo muscolo dell’avambraccio",
+  "text": "Circa il 10-20 per cento delle persone non ha il palmare lungo, e la loro presa è altrettanto forte. Tocca il mignolo con il pollice e piega un po’ il polso. Se al centro del polso sporge un cordone sottile, tu ce l’hai."
+ },
+ "clear-cornea": {
+  "title": "La parte trasparente davanti all’occhio non ha vasi sanguigni",
+  "text": "I vasi sanguigni ostacolerebbero la luce, perciò la cornea ne fa a meno. Gran parte del suo ossigeno viene dall’aria, disciolto nelle lacrime. Eppure svolge circa due terzi del lavoro necessario a mettere a fuoco la luce."
+ },
+ "nose-air-conditioner": {
+  "title": "Il naso scalda e pulisce l’aria in un solo respiro",
+  "text": "Dalle pareti laterali del naso sporgono lamine ossee ricurve. Rimescolano l’aria che passa, così rimbalza contro il rivestimento caldo e umido. Quando arriva in gola, è più calda, più umida e più pulita che all’esterno."
+ },
+ "fibula-brooch": {
+  "title": "L’osso sottile della gamba prende il nome da una spilla",
+  "text": "Fibula era la parola latina per un fermaglio o una spilla. Vista insieme alla tibia, somiglia un po’ all’ago di una spilla da balia. La sua estremità inferiore è facile da trovare: forma la sporgenza sul lato esterno della caviglia."
+ },
+ "longest-vein": {
+  "title": "La tua vena più lunga va dal piede all’inguine",
+  "text": "La vena grande safena inizia sul lato interno del piede, passa davanti al malleolo interno e risale la gamba e la coscia appena sotto la pelle. Lungo il percorso, piccole valvole impediscono al sangue di tornare verso il basso quando stai in piedi."
+ },
+ "yes-and-no": {
+  "title": "Dici sì e no con due articolazioni diverse",
+  "text": "Annuire avviene soprattutto dove il cranio poggia sulla prima vertebra del collo. Scuotere la testa avviene un livello più in basso, dove quella vertebra ruota intorno a un perno della seconda, l’epistrofeo. Prova entrambi lentamente e nota come il movimento cambia posto."
+ },
+ "tongue-eight": {
+  "title": "La tua lingua è fatta di otto muscoli diversi",
+  "text": "Quattro si trovano interamente dentro la lingua e ne cambiano la forma. Gli altri quattro sono ancorati all’esterno e la spostano. Tira fuori la lingua, poi arrotolala o appiattiscila: stai passando da un gruppo all’altro."
+ },
+ "kidney-lower": {
+  "title": "Il rene destro di solito sta più in basso del sinistro",
+  "text": "Il grande fegato occupa lo spazio sopra di esso, sul lato destro. Entrambi i reni si trovano più indietro e più in alto di quanto molti pensino, contro la parete posteriore dell’addome. Le ultime costole ne coprono da dietro la parte superiore."
+ },
+ "hungry-brain": {
+  "title": "A riposo il cervello usa circa un quinto della tua energia",
+  "text": "Rappresenta solo circa il 2 per cento del tuo peso, eppure pochi organi consumano così tanta energia. La richiesta cambia appena nel corso della giornata, perché il cervello è attivo anche mentre riposi. Un apporto costante di sangue porta lo zucchero e l’ossigeno di cui ha bisogno."
+ },
+ "lung-surface": {
+  "title": "I tuoi polmoni contengono circa 70 metri quadrati di superficie",
+  "text": "La superficie dove l’aria incontra il sangue arriva in tutto a circa 70 metri quadrati. Entra nel torace perché è divisa tra centinaia di milioni di minuscoli sacchetti d’aria. Ognuno è avvolto da sottilissimi vasi sanguigni, e l’ossigeno passa attraverso la parete sottile che li separa."
+ },
+ "elbow-is-ulna": {
+  "title": "La punta del gomito appartiene a un osso dell’avambraccio",
+  "text": "È l’estremità superiore dell’ulna, l’osso dal lato del mignolo. Metti un dito sulla punta del gomito e fallo scorrere verso quel lato del polso. Puoi seguire lo stesso osso per quasi tutto il percorso."
+ },
+ "vena-azygos": {
+  "title": "Una vena del torace si chiama “spaiata”",
+  "text": "È questo il significato di azygos in greco. Molti vasi sanguigni formano una coppia, uno a sinistra e uno a destra, ma questa vena sale sul lato destro della colonna vertebrale senza un vero gemello. Raccoglie il sangue dalla parete del torace."
+ },
+ "heart-feeds-itself": {
+  "title": "Il cuore è il primo in fila per il sangue ossigenato",
+  "text": "Le due arterie coronarie sono i primissimi rami dell’aorta e ne partono appena sopra la valvola. Circondano il cuore, e il loro nome viene dalla parola latina per corona. Il cuore ha bisogno di un proprio rifornimento perché lavora senza pause."
+ },
+ "key-to-the-knee": {
+  "title": "Un piccolo muscolo dietro il ginocchio funziona da chiave",
+  "text": "Quando stai in piedi a gambe tese, il femore e la tibia ruotano leggermente l’uno rispetto all’altra e il ginocchio diventa stabile. Per piegarlo di nuovo, il popliteo ruota un po’ indietro le ossa. Per questo è chiamato la chiave del ginocchio."
+ },
+ "appendix-moves": {
+  "title": "L’appendice non punta nella stessa direzione in tutti",
+  "text": "La sua base è attaccata al primo tratto dell’intestino crasso, ma l’estremità libera può pendere nella pelvi, nascondersi dietro l’intestino o puntare altrove. È lunga in media circa 9 centimetri e contiene molto tessuto immunitario."
+ },
+ "spinal-cord-short": {
+  "title": "Il midollo spinale è molto più corto della colonna vertebrale",
+  "text": "Negli adulti è lungo solo circa 45 centimetri e termina vicino all’inizio della zona lombare. Durante l’infanzia la colonna continua a crescere quando il midollo ha quasi smesso. Sotto la sua fine, un fascio di nervi prosegue verso il basso come la coda di un cavallo."
+ },
+ "talus-no-muscle": {
+  "title": "Su quest’osso della caviglia non si inserisce nessun muscolo",
+  "text": "L’astragalo si trova tra la gamba e il tallone e trasmette il peso del corpo al piede. La maggior parte delle ossa ha muscoli che le tirano direttamente. L’astragalo non ne ha, quindi si muove solo grazie alle ossa e ai legamenti che lo circondano."
+ },
+ "food-goes-right": {
+  "title": "Ti è andato di traverso? Spesso finisce a destra",
+  "text": "La trachea si divide in due rami principali. Il destro è più largo, più corto e più verticale del sinistro, quindi quasi continua la linea della trachea. Per questo i piccoli oggetti inalati per sbaglio tendono a finire da quel lato."
+ },
+ "calf-belly": {
+  "title": "Il muscolo del polpaccio si chiama “pancia della gamba”",
+  "text": "Gastrocnemio unisce due parole greche, una per stomaco o pancia e una per gamba. Il nome si adatta bene al rilievo arrotondato dietro la gamba. Mettiti sulle punte di spalle a uno specchio, voltati e forse vedrai i suoi due capi, uno accanto all’altro."
+ },
+ "vein-twice": {
+  "title": "Il sangue dell’intestino passa prima dal fegato",
+  "text": "La maggior parte delle vene riporta il sangue direttamente verso il cuore. La vena porta fa una deviazione: raccoglie il sangue da stomaco, intestino e milza e lo consegna al fegato. Lì le sostanze nutritive possono essere conservate, trasformate o rilasciate prima che il sangue prosegua."
+ },
+ "foot-springs": {
+  "title": "L’arco del piede funziona come una molla",
+  "text": "Quando carichi il peso sul piede, i suoi archi si appiattiscono un po’ e assorbono energia. Quando lo sollevi, tornano indietro come una molla e ne restituiscono una parte al passo. Bagnati i piedi e guarda l’impronta: il vuoto mostra dove si trova l’arco."
+ },
+ "under-the-biceps": {
+  "title": "Sotto il bicipite si nasconde un altro forte flessore del gomito",
+  "text": "Il brachiale va dalla parte anteriore dell’omero all’ulna, appena sotto il gomito. Poiché l’ulna non ruota con il palmo, questo muscolo piega il gomito altrettanto bene comunque sia girata la mano. Il bicipite è il più famoso, ma il brachiale è il flessore più forte."
+ },
+ "tears-to-nose": {
+  "title": "Quando piangi il naso cola perché le lacrime finiscono lì",
+  "text": "Le lacrime bagnano l’occhio ed escono da due minuscole aperture nell’angolo interno delle palpebre. Da lì un canale stretto scende nel naso. Quando ci sono troppe lacrime tutte insieme, alcune traboccano e le altre ti fanno colare il naso."
+ },
+ "ureter-waves": {
+  "title": "L’urina viene spinta avanti, non gocciola soltanto giù",
+  "text": "Ogni uretere è un sottile tubo muscolare che va dal rene alla vescica. Onde di contrazione spingono l’urina, che così avanza anche quando sei sdraiato. La vescica può poi trattenerla finché non trovi il momento adatto."
+ },
+ "navicular-boat": {
+  "title": "C’è una barchetta in mezzo al tuo piede",
+  "text": "L’osso navicolare ha un lato incavato che agli anatomisti ricordava una piccola barca, e da lì viene il suo nome latino. Si trova nel punto più alto dell’arco interno del piede, davanti all’astragalo."
+ },
+ "forehead-two-halves": {
+  "title": "La tua fronte all’inizio era fatta di due ossa separate",
+  "text": "Alla nascita l’osso frontale è diviso in due metà, con una sutura al centro. Di solito la sutura si chiude presto, entro i primi due anni di vita. In poche persone resta visibile per tutta la vita, il che è innocuo."
+ },
+ "epiglottis-lid": {
+  "title": "Un coperchio a forma di foglia protegge la tua trachea",
+  "text": "Cibo e aria condividono lo stesso spazio in fondo alla gola. Quando deglutisci, la laringe sale e l’epiglottide si piega sul suo ingresso, così il cibo scivola oltre, nell’esofago. Deglutisci con un dito sulla gola per sentire il sollevamento."
+ },
+ "foot-pulse": {
+  "title": "Hai un polso anche sul dorso del piede",
+  "text": "L’arteria dorsale del piede passa sopra le ossa del collo del piede, vicino alla pelle. Prova a sentirla accanto al tendine che solleva l’alluce. Se non la trovi, non è insolito: in alcune persone sane è assente."
+ },
+ "neck-turns-opposite": {
+  "title": "Per guardare a sinistra usi un muscolo a destra",
+  "text": "Lo sternocleidomastoideo va dallo sterno e dalla clavicola fino alla sporgenza dietro l’orecchio. Quando si contrae un lato, il viso si gira verso il lato opposto. Gira lentamente la testa a sinistra e senti il cordone che sporge a destra."
+ },
+ "two-halves-talk": {
+  "title": "Almeno 200 milioni di fibre uniscono le metà del cervello",
+  "text": "Il corpo calloso è una spessa fascia di fibre nervose, lunga circa 10 centimetri, tra la metà sinistra e quella destra del cervello. Permette ai due lati di condividere ciò che ciascuno sa. Il suo nome latino significa semplicemente corpo duro."
+ },
+ "pancreas-two-jobs": {
+  "title": "Il tuo pancreas svolge due compiti molto diversi",
+  "text": "La maggior parte produce un succo che aiuta a digerire il cibo e che un dotto porta nell’intestino. Sparsi nel mezzo ci sono minuscoli gruppi di cellule che rilasciano nel sangue ormoni come l’insulina. È disposto di traverso, in gran parte nascosto dietro lo stomaco."
+ },
+ "discs-quarter": {
+  "title": "Circa un quarto della lunghezza della colonna non è osso",
+  "text": "Tra la maggior parte delle vertebre ci sono dischi con un anello esterno resistente e un centro morbido, simile a un gel. Insieme formano circa il 25 per cento dell’altezza dal bacino al cranio. Ammortizzano le ossa e permettono alla colonna di piegarsi."
+ },
+ "acetabulum-vinegar": {
+  "title": "La cavità dell’anca prende il nome da una coppa per l’aceto",
+  "text": "I Romani servivano l’aceto in una ciotolina chiamata acetabulum, e la cavità profonda e rotonda dell’anca le somigliava molto. Lì tre ossa si incontrano e si fondono durante la crescita. La testa del femore vi si adatta perfettamente."
+ },
+ "voice-by-tension": {
+  "title": "Cambi l’altezza della voce tendendo le corde vocali",
+  "text": "Il muscolo cricotiroideo, in basso nella parte anteriore della laringe, inclina due cartilagini e così allunga le corde vocali. Le corde tese vibrano più in fretta, e la nota è più alta. Canticchia dal grave all’acuto con un dito sotto il pomo d’Adamo e senti le parti spostarsi."
+ },
+ "circle-under-brain": {
+  "title": "Un anello di arterie si trova sotto il tuo cervello",
+  "text": "Quattro arterie portano il sangue al cervello, due nella parte anteriore del collo e due in quella posteriore. Alla base del cervello i loro rami si collegano in un anello. Se una via si restringe, il sangue può ancora arrivare da un’altra."
+ },
+ "biceps-turns": {
+  "title": "Il bicipite gira anche il palmo verso l’alto",
+  "text": "Oltre a piegare il gomito, ruota l’avambraccio, come quando usi un cacciavite. Piega il gomito, tieni il braccio con l’altra mano e gira il palmo in su e in giù. Senti il bicipite gonfiarsi ogni volta che il palmo si gira verso l’alto."
+ },
+ "eyes-swap-sides": {
+  "title": "Metà delle fibre nervose di ogni occhio cambia lato",
+  "text": "I nervi dei due occhi si incontrano appena sotto il cervello, dove le fibre della metà interna di ciascuna retina si incrociano. Di conseguenza, tutto ciò che vedi a sinistra è elaborato dal lato destro del cervello, qualunque sia l’occhio che lo vede."
+ },
+ "spleen-recycles": {
+  "title": "La milza ricicla le cellule del sangue consumate",
+  "text": "Il sangue filtra attraverso il suo tessuto rosso e morbido, dove i globuli rossi vecchi e danneggiati vengono eliminati e il loro ferro è conservato per essere riutilizzato. Aiuta anche a individuare i germi nel sangue. Si trova sul lato sinistro, sotto le costole dalla nona all’undicesima."
+ },
+ "funny-bone": {
+  "title": "La scossa al gomito non viene da un osso ma da un nervo",
+  "text": "Il nervo ulnare passa dietro una sporgenza sul lato interno del gomito, coperto da poco più che la pelle. Se lo urti in quel punto, manda una scossa formicolante all’anulare e al mignolo. L’osso che sta sotto è l’omero."
+ },
+ "xiphoid-sword": {
+  "title": "Il tuo sterno finisce con una piccola spada",
+  "text": "La punta più bassa dello sterno si chiama processo xifoideo, dalla parola greca per una spada diritta. Nei giovani è fatto soprattutto di cartilagine e negli adulti si trasforma lentamente in osso. Si trova dove si incontrano le costole dei due lati."
+ },
+ "own-beat": {
+  "title": "Il tuo cuore crea da solo il proprio battito",
+  "text": "Un piccolo gruppo di cellule nella parete dell’atrio destro si attiva a intervalli regolari, senza alcun ordine dal cervello. Il segnale si diffonde nel cuore e lo fa contrarre. Nervi e ormoni si limitano ad accelerarlo o rallentarlo, per esempio quando corri."
+ },
+ "biggest-muscle": {
+  "title": "Il tuo muscolo più grande è nella natica",
+  "text": "Il muscolo grande gluteo dà la forma alla natica. Estende l’anca, quindi lavora quando sali le scale, corri o ti alzi da una sedia. Due muscoli più piccoli, il medio e il piccolo gluteo, si trovano a strati sotto di lui."
+ },
+ "smallest-bone-ear": {
+  "title": "Il tuo osso più piccolo è in fondo all’orecchio",
+  "text": "La staffa misura solo circa 3 millimetri e si nasconde nell’osso temporale, sul lato del cranio. È l’ultima di tre minuscole ossa che trasmettono i movimenti del timpano all’orecchio interno."
+ },
+ "enamel-hardest": {
+  "title": "La sostanza più dura del tuo corpo è sui denti",
+  "text": "Lo smalto ricopre la corona di ogni dente ed è più duro dell’osso. Una volta formato non contiene cellule vive, quindi il corpo non può farlo ricrescere. Batti piano tra loro due denti posteriori: è smalto contro smalto."
+ },
+ "thigh-quarter": {
+  "title": "Il tuo femore è lungo circa un quarto della tua altezza",
+  "text": "Il femore è l’osso più lungo del corpo. La sua lunghezza è una quota così costante della statura, vicina al 27 per cento, che gli scienziati possono stimare quanto era alta una persona da questo solo osso. Siediti e lo vedrai in tutta la sua lunghezza, dall’anca al ginocchio."
+ },
+ "iris-rainbow": {
+  "title": "La parte colorata dell’occhio prende il nome dall’arcobaleno",
+  "text": "Iris era la parola greca per arcobaleno, e anche il nome della sua dea. L’anello colorato è una tenda di muscolo, e la pupilla nera al centro è semplicemente l’apertura. Con molta luce l’anello si stringe e la pupilla diventa più piccola."
+ },
+ "nose-tip-soft": {
+  "title": "Solo la parte alta del naso è fatta di osso",
+  "text": "Stringi tra le dita la radice del naso, tra gli occhi: resta dura, perché lì si incontrano due piccole ossa nasali. Scendi verso la punta e comincia a piegarsi. Da lì in poi la forma è data dalla cartilagine, ed è per questo che un teschio non ha la punta del naso."
+ },
+ "sacrum-five": {
+  "title": "Cinque ossa separate si sono fuse nel tuo osso sacro",
+  "text": "L’osso sacro è il triangolo alla base della colonna vertebrale, incastrato tra le ossa dell’anca. In un bambino è ancora formato da cinque vertebre, che a poco a poco si fondono in una sola struttura. Le creste sul dorso mostrano dove un tempo sporgevano separate le loro punte ossee."
+ }
+}

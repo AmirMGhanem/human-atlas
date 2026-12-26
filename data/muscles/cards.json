@@ -2205,8 +2205,8 @@
    "model": []
   },
   "action": {
-   "en": "Adducts and flexes the thigh; assists medial rotation",
-   "he": "מקרב ומכופף את הירך; מסייע בסיבוב פנימה"
+   "en": "Adducts and flexes the thigh",
+   "he": "מקרב ומכופף את הירך"
   },
   "confidence": "high",
   "notes": "Wikidata gives the pubic tubercle as origin; textbooks give the pecten pubis. Wikidata's accessory obturator nerve is an inconstant extra supply.",
@@ -5502,8 +5502,8 @@
    ]
   },
   "action": {
-   "en": "Main pronator of the forearm; holds distal radius and ulna together",
-   "he": "הכפן העיקרי של האמה; מחזיק יחד את הקצוות הרחוקים של החישור והגומד"
+   "en": "Pronates the forearm, together with pronator teres; holds distal radius and ulna together",
+   "he": "פרונציה (כפינה) של האמה, יחד עם השריר הכפן העגול; מחזיק יחד את הקצוות הרחוקים של החישור והגומד"
   },
   "confidence": "high",
   "notes": "",

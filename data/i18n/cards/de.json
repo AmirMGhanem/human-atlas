@@ -411,7 +411,7 @@
   "insertion": "Linea pectinea des Femurs, knapp unterhalb des Trochanter minor",
   "nerve": "Nervus femoralis (L2, L3); evtl. ein Ast des Nervus obturatorius",
   "artery": "Arteria circumflexa femoris medialis und Arteria obturatoria",
-  "action": "Adduktion und Beugung des Oberschenkels; unterstützt die Innenrotation"
+  "action": "Adduktion und Beugung des Oberschenkels"
  },
  "piriformis": {
   "name": "Musculus piriformis",
@@ -996,7 +996,7 @@
   "insertion": "Distales Viertel der Vorderfläche des Radius",
   "nerve": "Nervus interosseus antebrachii anterior aus dem Nervus medianus (C8, T1)",
   "artery": "Arteria interossea anterior",
-  "action": "Hauptpronator des Unterarms; hält distalen Radius und distale Ulna zusammen"
+  "action": "Pronation des Unterarms, gemeinsam mit dem Musculus pronator teres; hält distalen Radius und distale Ulna zusammen"
  },
  "subscapularis": {
   "name": "Musculus subscapularis",

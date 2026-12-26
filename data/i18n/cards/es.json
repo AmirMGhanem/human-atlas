@@ -411,7 +411,7 @@
   "insertion": "Línea pectínea del fémur, justo por debajo del trocánter menor",
   "nerve": "Nervio femoral (L2, L3); puede recibir un ramo del nervio obturador",
   "artery": "Arterias circunfleja femoral medial y obturatriz",
-  "action": "Aduce y flexiona el muslo; ayuda a la rotación medial"
+  "action": "Aduce y flexiona el muslo"
  },
  "piriformis": {
   "name": "Músculo piriforme",
@@ -996,7 +996,7 @@
   "insertion": "Cuarto distal de la cara anterior del radio",
   "nerve": "Nervio interóseo anterior, del nervio mediano (C8, T1)",
   "artery": "Arteria interósea anterior",
-  "action": "Principal pronador del antebrazo; mantiene unidos los extremos distales del radio y el cúbito"
+  "action": "Prona el antebrazo, junto con el pronador redondo; mantiene unidos los extremos distales del radio y el cúbito"
  },
  "subscapularis": {
   "name": "Músculo subescapular",

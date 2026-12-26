@@ -1,0 +1,362 @@
+{
+ "hyoid-alone": {
+  "title": "Un hueso de tu cuerpo no toca ningún otro hueso",
+  "text": "El hueso hioides es una pequeña herradura situada en la parte alta del cuello, sujeta solo por músculos y ligamentos. Ayuda a mover la lengua y la laringe. Apoya suavemente los dedos por encima de la nuez, o manzana de Adán, y traga: el hioides se mueve con ella."
+ },
+ "lub-dub": {
+  "title": "El latido de tu corazón es el sonido de puertas que se cierran",
+  "text": "El primer ruido, “lub”, se oye cuando se cierran las dos válvulas entre las cavidades superiores y las inferiores. El segundo, “dub”, cuando se cierran las dos válvulas de salida. Si acercas el oído al pecho de alguien, escuchas cuatro válvulas que trabajan por parejas."
+ },
+ "fist-in-forearm": {
+  "title": "Los músculos que más cierran el puño están en el antebrazo",
+  "text": "Unos tendones largos van desde el antebrazo, pasan por la muñeca y tiran de los huesos de los dedos como si fueran cuerdas. Sujeta tu antebrazo con la otra mano y cierra el puño: notarás cómo se tensan los vientres musculares, lejos de los dedos que mueven."
+ },
+ "swallow-upside-down": {
+  "title": "Podrías tragar incluso cabeza abajo",
+  "text": "La comida no cae sin más al estómago. Unos anillos de músculo en la pared del esófago se contraen por detrás de cada bocado y se relajan por delante, de modo que una onda lo va empujando. Esta onda, llamada peristaltismo, tiene fuerza suficiente para vencer la gravedad."
+ },
+ "floating-brain": {
+  "title": "Tu cerebro flota, y por eso parece más ligero",
+  "text": "El encéfalo tiene una masa de aproximadamente 1,4 kilogramos, pero está bañado en un líquido transparente. Al flotar en él, presiona hacia abajo como si solo pesara entre 25 y 50 gramos. Gran parte de ese líquido se produce en unas cavidades del interior del encéfalo llamadas ventrículos."
+ },
+ "muscle-little-mouse": {
+  "title": "La palabra músculo significa “ratoncito”",
+  "text": "Viene del latín musculus, ratón pequeño. Al parecer, a los romanos les parecía que un bíceps en tensión tiene el aspecto y el movimiento de un ratoncito bajo la piel. Dobla el codo con fuerza, mira la parte delantera del brazo y juzga tú el parecido."
+ },
+ "lungs-not-twins": {
+  "title": "Tus dos pulmones no son iguales",
+  "text": "El pulmón derecho tiene tres partes, llamadas lóbulos, mientras que el izquierdo solo tiene dos. El izquierdo presenta además una escotadura en el borde anterior que deja sitio al corazón. Por eso los dos lados del pecho están ocupados de forma un poco distinta."
+ },
+ "half-in-hands-feet": {
+  "title": "Más de la mitad de tus huesos están en las manos y los pies",
+  "text": "Cada mano tiene 27 huesos y cada pie, 26. En total son 106 de los 206 huesos que se suelen contar en un adulto. Al haber muchos huesos pequeños con articulaciones entre ellos, la mano puede amoldarse a una taza y el pie adaptarse a un suelo irregular."
+ },
+ "blind-spot": {
+  "title": "Cada uno de tus ojos tiene un punto ciego",
+  "text": "En el lugar por donde el nervio óptico sale de la parte posterior del ojo no hay células que detecten la luz. No notas ese hueco porque el cerebro lo rellena con la imagen de alrededor y con lo que ve el otro ojo."
+ },
+ "longest-muscle": {
+  "title": "Tu músculo más largo debe su nombre a los sastres",
+  "text": "El músculo sartorio recorre como una cinta el muslo, desde la parte delantera de la cadera hasta la cara interna de la tibia. Su nombre viene de la palabra latina para sastre, probablemente porque los sastres se sentaban con las piernas cruzadas. Este músculo ayuda a llevar la pierna a esa postura."
+ },
+ "once-a-minute": {
+  "title": "En reposo, tu corazón bombea unos 5 litros por minuto",
+  "text": "Es casi toda la sangre del cuerpo de un adulto. El lado derecho la envía a los pulmones mientras el izquierdo envía la misma cantidad al resto del cuerpo. Con un ejercicio intenso, el flujo puede multiplicarse varias veces."
+ },
+ "small-is-longer": {
+  "title": "El intestino delgado es más largo que el grueso",
+  "text": "En un adulto vivo mide unos 3 metros, mientras que el intestino grueso solo mide más o menos la mitad. “Delgado” se refiere a su anchura: aproximadamente 2,5 centímetros frente a 7,5. Toda esa longitud está plegada en asas en el centro del vientre."
+ },
+ "collarbone-only-link": {
+  "title": "Una pequeña articulación une los huesos del brazo al tronco",
+  "text": "El extremo interno de la clavícula se articula con el esternón, y ese es el único punto donde los huesos del brazo y el hombro se unen al resto del esqueleto. Pon un dedo ahí, junto al hueco de la base del cuello, y encoge los hombros para notar cómo se mueve."
+ },
+ "windpipe-open-rings": {
+  "title": "Unos anillos en forma de C mantienen abierta tu tráquea",
+  "text": "Entre 16 y 20 bandas de cartílago impiden que la vía aérea se cierre. El lado abierto de cada C mira hacia atrás, donde está el esófago. Esa pared posterior blanda deja espacio para que el esófago se ensanche cuando tragas un bocado."
+ },
+ "hippocampus-seahorse": {
+  "title": "Hay un “caballito de mar” en lo profundo de tu cerebro",
+  "text": "El hipocampo recibió el nombre de este animal porque a los primeros anatomistas su forma curva les recordaba a él. Tienes uno a cada lado, escondido dentro del lóbulo temporal, cerca de las orejas. Desempeña un papel clave en la formación de nuevos recuerdos a largo plazo."
+ },
+ "breath-dome": {
+  "title": "Cada respiración empieza con una cúpula que desciende",
+  "text": "El diafragma es una lámina de músculo que se arquea bajo los pulmones. Cuando se contrae, baja, el tórax se hace más amplio y entra el aire. Apoya una mano en la parte alta del vientre y respira despacio: la mano sube mientras la cúpula baja."
+ },
+ "heart-strings": {
+  "title": "Tu corazón tiene cuerdas de verdad",
+  "text": "Unos cordones finos y resistentes van desde las valvas de las válvulas hasta pequeños pilares de músculo situados en las cavidades inferiores. Cuando el corazón se contrae, los pilares tensan los cordones, y así las valvas no pueden ser empujadas hacia atrás. En inglés, los anatomistas los llaman a veces “heart strings”, cuerdas del corazón."
+ },
+ "giraffe-neck": {
+  "title": "Tienes tantos huesos en el cuello como una jirafa",
+  "text": "En ambos casos son siete, igual que en casi todos los demás mamíferos. Los de la jirafa son simplemente mucho más largos, de hasta unos 28 centímetros cada uno. Desliza un dedo por la nuca hacia abajo y notarás las puntas de los más bajos."
+ },
+ "stomach-stretch": {
+  "title": "Tu estómago vacío es más o menos del tamaño de tu puño",
+  "text": "Puede estirarse hasta contener unos 4 litros de comida y bebida, y después volver a encogerse. Los pliegues de su revestimiento se alisan a medida que se llena. Está situado arriba, a la izquierda, en parte bajo las costillas inferiores, y no detrás del ombligo."
+ },
+ "crossed-wires": {
+  "title": "El lado izquierdo de tu cerebro mueve tu mano derecha",
+  "text": "La mayoría de las fibras nerviosas que controlan el movimiento voluntario cruzan al otro lado en la parte inferior del tronco del encéfalo, justo por encima de la médula espinal. Así, cuando saludas con la mano derecha, la orden ha partido de la mitad izquierda del cerebro."
+ },
+ "goose-bumps": {
+  "title": "La piel de gallina son músculos diminutos que tiran del vello",
+  "text": "Cada raíz de pelo tiene su propio músculo pequeño. Cuando tienes frío o miedo, estos músculos se acortan y los pelos se levantan. En los animales con pelaje, esto atrapa una capa de aire que los mantiene calientes, pero en las personas casi siempre deja solo unos bultitos."
+ },
+ "adams-apple": {
+  "title": "Todo el mundo tiene nuez, o manzana de Adán",
+  "text": "Es el borde anterior del cartílago tiroides, el mayor cartílago de la laringe. En los hombres adultos suele sobresalir más, y por eso se ve mejor. Tararea con un dedo apoyado en ella y notarás la vibración."
+ },
+ "atlas-carries": {
+  "title": "El hueso que sostiene tu cabeza se llama atlas",
+  "text": "En la mitología griega, Atlas tenía que sostener el cielo. El hueso más alto de la columna sostiene el cráneo, y por eso recibió su nombre. Mueve la cabeza como para decir que sí: el movimiento se produce sobre todo donde el cráneo se balancea sobre este hueso."
+ },
+ "kneecap-soft": {
+  "title": "Los bebés nacen con rótulas de cartílago",
+  "text": "Tienen rótula, pero todavía es blanda. Suele empezar a convertirse en hueso más o menos entre los tres y los seis años. La rótula está dentro del tendón del gran músculo del muslo, lo que la convierte en el hueso más grande de su clase en el cuerpo."
+ },
+ "pulse-at-wrist": {
+  "title": "El pulso es una onda que puedes notar con la yema de los dedos",
+  "text": "Cada latido envía una oleada de presión por las arterias, cuyas paredes se estiran y vuelven a su forma. En la muñeca, en el lado del pulgar, la arteria radial pasa justo por delante del hueso. Basta con apoyar ahí dos dedos con suavidad para notarla."
+ },
+ "upside-down-picture": {
+  "title": "Tu ojo forma una imagen del mundo al revés",
+  "text": "La luz atraviesa la parte delantera del ojo y el cristalino, y llega a la retina con el arriba y el abajo intercambiados, y también la izquierda y la derecha. Nada endereza esa imagen para ti. El cerebro simplemente trabaja con el patrón que recibe."
+ },
+ "litre-of-saliva": {
+  "title": "Produces un litro de saliva o más cada día",
+  "text": "La media es de aproximadamente 1 a 1,5 litros. En reposo, la mayor parte procede de las dos glándulas submandibulares, situadas bajo la mandíbula. Corta o huele un limón y quizá notes que la saliva aumenta antes de probar nada."
+ },
+ "achilles-shared": {
+  "title": "Dos músculos de la pantorrilla comparten tu tendón más grueso",
+  "text": "El músculo gastrocnemio forma el relieve de la pantorrilla, y el sóleo, que es plano, queda debajo. Los dos tiran del tendón de Aquiles, que termina en el hueso del talón. Ponte de puntillas y toca con dos dedos el cordón que hay encima del talón para notar cómo se tensa."
+ },
+ "ribs-that-float": {
+  "title": "Dos pares de costillas nunca llegan a la parte delantera",
+  "text": "Tienes 12 pares. Los siete primeros se unen al esternón mediante su propio cartílago, y los tres siguientes se unen al cartílago de encima. Los dos últimos pares son cortos y terminan en el músculo de la pared del tronco, por lo que se llaman costillas flotantes."
+ },
+ "twenty-three-forks": {
+  "title": "Tus vías respiratorias se ramifican unas 23 veces",
+  "text": "La tráquea se divide en dos, cada rama vuelve a dividirse, y así sucesivamente hasta que el aire llega a unos sacos microscópicos. Esos sacos miden solo alrededor de una quinta parte de un milímetro de ancho. El conjunto parece un árbol invertido y se conoce como árbol bronquial."
+ },
+ "left-is-thicker": {
+  "title": "El lado izquierdo de tu corazón tiene la pared más gruesa",
+  "text": "Las dos cavidades inferiores expulsan la misma cantidad de sangre en cada latido. Pero la derecha solo tiene que alcanzar los pulmones, que están al lado, mientras que la izquierda debe impulsar la sangre hasta los dedos de los pies. A más presión, más músculo."
+ },
+ "duodenum-twelve": {
+  "title": "Una parte de tu intestino se llama “doce dedos”",
+  "text": "El duodeno es el primer tramo del intestino delgado, justo después del estómago. Su nombre viene de la palabra latina para doce, porque mide más o menos lo mismo que el ancho de doce dedos juntos. Son aproximadamente 25 centímetros."
+ },
+ "little-brain": {
+  "title": "Tu “pequeño cerebro” reúne la mayoría de las neuronas",
+  "text": "Cerebelo viene del latín cerebellum, cerebro pequeño. Ocupa solo alrededor de una décima parte del volumen del encéfalo, pero contiene más neuronas que todo el resto junto. Está situado abajo, en la parte posterior del cráneo, y ayuda a que tus movimientos sean fluidos y precisos."
+ },
+ "punch-muscle": {
+  "title": "A un músculo lo apodan el músculo del boxeador",
+  "text": "El músculo serrato anterior rodea el costado de las costillas y tira de la escápula hacia delante cuando extiendes el brazo o das un puñetazo. Su borde parece los dientes de una sierra, y a eso se refiere su nombre latino. Empuja una pared para usarlo."
+ },
+ "skull-one-moves": {
+  "title": "Solo un hueso de tu cráneo puede moverse con libertad",
+  "text": "El cráneo de un adulto tiene 22 huesos, sin contar los diminutos del interior de los oídos. Todos están fijos entre sí menos la mandíbula. Pon los dedos justo delante de las orejas y abre la boca para notar cómo se deslizan sus articulaciones."
+ },
+ "liver-regrows": {
+  "title": "El hígado puede volver a crecer si se extirpa una parte",
+  "text": "El tejido que queda crece hasta que el órgano se acerca de nuevo a su tamaño anterior, aunque no recupera su forma original. El hígado es además el órgano interno más pesado del cuerpo, con unos 1,5 kilogramos, y ocupa la parte superior derecha del vientre."
+ },
+ "hic": {
+  "title": "El “hic” del hipo son tus cuerdas vocales al cerrarse",
+  "text": "Primero el diafragma da una sacudida y el aire entra de golpe. Unas 35 milésimas de segundo después, el espacio entre las cuerdas vocales se cierra bruscamente y corta el paso del aire. Esa parada repentina produce el sonido, y nadie ha explicado del todo para qué sirve el hipo."
+ },
+ "eye-pulley": {
+  "title": "Un músculo de la órbita del ojo pasa por una polea",
+  "text": "Seis músculos mueven cada ojo. El tendón de uno de ellos, el oblicuo superior, atraviesa un pequeño lazo de cartílago en el ángulo superior interno de la órbita. El lazo cambia la dirección en que tira, igual que hace una polea con una cuerda."
+ },
+ "tibia-flute": {
+  "title": "Tu tibia comparte nombre con una flauta",
+  "text": "En latín, tibia era la palabra para el hueso de la espinilla y también para un tipo de flauta que tocaban los músicos. El borde anterior de la tuya está justo debajo de la piel. Desliza un dedo por la espinilla y tocarás hueso casi todo el camino."
+ },
+ "neck-holes": {
+  "title": "Dos arterias llegan a tu cerebro por agujeros en los huesos",
+  "text": "Las vértebras del cuello tienen una pequeña abertura a cada lado. Las arterias vertebrales suben por los seis pares superiores como un cable por unas anillas y luego entran en el cráneo por su base. Allí las dos se unen en una sola arteria que irriga la parte posterior del encéfalo."
+ },
+ "pea-in-the-wrist": {
+  "title": "Tienes un hueso con forma de guisante en la muñeca",
+  "text": "Pon la palma hacia arriba y presiona en la base de la mano, en el lado del meñique. El bulto firme es el hueso pisiforme, cuyo nombre significa “con forma de guisante” (o arveja). Está encima de un hueso vecino de la muñeca, en lugar de alinearse con los demás."
+ },
+ "bile-tank": {
+  "title": "Tu vesícula biliar guarda la bilis, pero no la fabrica",
+  "text": "El hígado produce la bilis, un líquido que ayuda a digerir las grasas. La vesícula biliar la guarda entre comidas y le quita agua, de modo que la bilis queda varias veces más concentrada. Cuando llega comida grasa al intestino, el pequeño saco se contrae y la libera."
+ },
+ "palmaris-missing": {
+  "title": "A algunas personas les falta este músculo del antebrazo",
+  "text": "Aproximadamente entre el 10 y el 20 por ciento de las personas no tienen el músculo palmar largo, y agarran con la misma fuerza. Junta el pulgar con el meñique y flexiona un poco la muñeca. Si aparece un cordón fino en el centro de la muñeca, lo tienes."
+ },
+ "clear-cornea": {
+  "title": "La parte transparente del ojo no tiene vasos sanguíneos",
+  "text": "Los vasos sanguíneos estorbarían el paso de la luz, así que la córnea se las arregla sin ellos. Gran parte de su oxígeno viene del aire, disuelto en las lágrimas. Aun así, realiza unos dos tercios del trabajo de enfocar la luz."
+ },
+ "nose-air-conditioner": {
+  "title": "Tu nariz calienta y limpia el aire en una sola respiración",
+  "text": "De las paredes laterales de la nariz sobresalen unas láminas curvas de hueso. Remueven el aire que pasa y lo hacen chocar con el revestimiento cálido y húmedo. Cuando llega a la garganta, está más caliente, más húmedo y más limpio que fuera."
+ },
+ "fibula-brooch": {
+  "title": "El otro nombre del peroné, fíbula, significa broche",
+  "text": "Fibula era la palabra latina para un cierre o broche. Visto junto a la tibia, el peroné recuerda un poco a la aguja de un imperdible, o alfiler de gancho. Su extremo inferior es fácil de encontrar: forma el bulto de la cara externa del tobillo."
+ },
+ "longest-vein": {
+  "title": "Tu vena más larga va del pie a la ingle",
+  "text": "La vena safena mayor empieza en el lado interno del pie, pasa por delante del tobillo interno y sube por la pierna justo debajo de la piel. Unas pequeñas válvulas a lo largo del camino impiden que la sangre vuelva a bajar cuando estás de pie."
+ },
+ "yes-and-no": {
+  "title": "Dices sí y no con dos articulaciones distintas",
+  "text": "Asentir ocurre sobre todo donde el cráneo se apoya en la primera vértebra cervical. Negar con la cabeza ocurre un nivel más abajo, donde esa vértebra gira alrededor de un saliente de la segunda, el axis. Prueba los dos gestos despacio y fíjate en cómo cambia el lugar del movimiento."
+ },
+ "tongue-eight": {
+  "title": "Tu lengua está hecha de ocho músculos distintos",
+  "text": "Cuatro de ellos están por completo dentro de la lengua y cambian su forma. Los otros cuatro se anclan fuera de ella y la desplazan. Saca la lengua y luego enróllala o aplánala: estarás alternando entre los dos grupos."
+ },
+ "kidney-lower": {
+  "title": "Tu riñón derecho suele estar más bajo que el izquierdo",
+  "text": "El gran hígado ocupa el espacio que hay por encima en el lado derecho. Los dos riñones están más atrás y más arriba de lo que mucha gente cree, contra la pared posterior del abdomen. Las costillas más bajas cubren por detrás su parte superior."
+ },
+ "hungry-brain": {
+  "title": "En reposo, tu cerebro gasta cerca de un quinto de tu energía",
+  "text": "Representa solo alrededor del 2 por ciento de tu peso, pero pocos órganos consumen tanta energía. La demanda apenas cambia a lo largo del día, porque el cerebro sigue activo incluso mientras descansas. Un aporte constante de sangre le lleva el azúcar y el oxígeno que necesita."
+ },
+ "lung-surface": {
+  "title": "Tus pulmones esconden unos 70 metros cuadrados de superficie",
+  "text": "La zona donde el aire se encuentra con la sangre suma alrededor de 70 metros cuadrados. Cabe en el pecho porque se reparte entre cientos de millones de sacos de aire diminutos. Cada saco está envuelto en vasos sanguíneos muy finos, y el oxígeno atraviesa la delgada pared que los separa."
+ },
+ "elbow-is-ulna": {
+  "title": "La punta del codo pertenece a un hueso del antebrazo",
+  "text": "Es el extremo superior del cúbito, el hueso del lado del meñique. Pon un dedo en la punta del codo y deslízalo hacia ese lado de la muñeca. Puedes seguir el mismo hueso casi todo el camino."
+ },
+ "vena-azygos": {
+  "title": "Una vena de tu pecho se llama “impar”",
+  "text": "Eso es lo que significa ácigos en griego. Muchos vasos sanguíneos forman parejas, uno a la izquierda y otro a la derecha, pero este sube por el lado derecho de la columna sin un verdadero gemelo. Recoge sangre de la pared del tórax."
+ },
+ "heart-feeds-itself": {
+  "title": "Tu corazón es el primero en recibir sangre fresca",
+  "text": "Las dos arterias coronarias son las primeras ramas de la aorta y salen de ella justo por encima de la válvula. Rodean el corazón, y su nombre viene de la palabra latina para corona. El corazón necesita su propio suministro porque trabaja sin descanso."
+ },
+ "key-to-the-knee": {
+  "title": "Un pequeño músculo detrás de la rodilla actúa como una llave",
+  "text": "Cuando estás de pie con las piernas estiradas, el fémur y la tibia giran ligeramente uno respecto al otro y la rodilla queda estable. Para volver a doblarla, el músculo poplíteo hace girar un poco los huesos en sentido contrario. Por eso lo llaman la llave de la rodilla."
+ },
+ "appendix-moves": {
+  "title": "El apéndice no apunta al mismo sitio en todas las personas",
+  "text": "Su base está unida a la primera parte del intestino grueso, pero el extremo libre puede colgar hacia la pelvis, esconderse detrás del intestino o apuntar hacia otro lado. Mide unos 9 centímetros de media y contiene abundante tejido inmunitario."
+ },
+ "spinal-cord-short": {
+  "title": "Tu médula espinal es mucho más corta que tu columna",
+  "text": "En los adultos mide solo unos 45 centímetros y termina cerca del comienzo de la zona lumbar. Durante la infancia, la columna sigue creciendo cuando la médula casi ha dejado de hacerlo. Por debajo de su extremo, un haz de nervios continúa hacia abajo como la cola de un caballo."
+ },
+ "talus-no-muscle": {
+  "title": "Ningún músculo se inserta en este hueso del tobillo",
+  "text": "El astrágalo está entre la tibia y el talón, y transmite el peso del cuerpo al pie. La mayoría de los huesos tienen músculos que tiran de ellos directamente. El astrágalo no tiene ninguno, así que solo se mueve gracias a los huesos y ligamentos que lo rodean."
+ },
+ "food-goes-right": {
+  "title": "¿Se te fue por el otro lado? Suele acabar a la derecha",
+  "text": "La tráquea se divide en dos ramas principales. La derecha es más ancha, más corta y más vertical que la izquierda, de modo que casi continúa la línea de la tráquea. Por eso los objetos pequeños que se aspiran por accidente tienden a acabar en ese lado."
+ },
+ "calf-belly": {
+  "title": "Tu músculo de la pantorrilla se llama “vientre de la pierna”",
+  "text": "Gastrocnemio une dos palabras griegas, una para estómago o vientre y otra para pierna. Encaja con el relieve redondeado de la parte posterior de la pierna. Ponte de puntillas de espaldas a un espejo, gira la cabeza y quizá veas sus dos cabezas, una junto a la otra."
+ },
+ "vein-twice": {
+  "title": "La sangre de tu intestino pasa primero por el hígado",
+  "text": "La mayoría de las venas llevan la sangre directamente de vuelta al corazón. La vena porta hepática da un rodeo: recoge sangre del estómago, los intestinos y el bazo y la lleva al hígado. Allí las sustancias de los alimentos se pueden almacenar, transformar o liberar antes de que la sangre siga su camino."
+ },
+ "foot-springs": {
+  "title": "El arco de tu pie funciona como un resorte",
+  "text": "Cuando apoyas el peso en el pie, sus arcos se aplanan un poco y absorben energía. Cuando lo levantas, recuperan su forma y devuelven parte de esa energía al paso. Mójate los pies y mira la huella: el hueco muestra dónde está el arco."
+ },
+ "under-the-biceps": {
+  "title": "Bajo el bíceps se esconde otro potente flexor del codo",
+  "text": "El músculo braquial va desde la parte delantera del húmero hasta el cúbito, justo por debajo del codo. Como el cúbito no gira con la palma, este músculo flexiona el codo igual de bien mire hacia donde mire la mano. El bíceps se lleva la fama, pero el braquial es el flexor más fuerte."
+ },
+ "tears-to-nose": {
+  "title": "Al llorar te gotea la nariz porque ahí van las lágrimas",
+  "text": "Las lágrimas bañan el ojo y salen por dos aberturas diminutas en el ángulo interno de los párpados. Desde allí, un canal estrecho baja hasta la nariz. Cuando hay demasiadas lágrimas a la vez, unas se desbordan y las demás hacen que te gotee la nariz."
+ },
+ "ureter-waves": {
+  "title": "La orina avanza a empujones, no solo cae gota a gota",
+  "text": "Cada uréter es un tubo fino de músculo que va del riñón a la vejiga. Unas ondas de contracción empujan la orina, que así sigue avanzando incluso si te acuestas. Después la vejiga puede retenerla hasta que encuentres un buen momento."
+ },
+ "navicular-boat": {
+  "title": "Hay un barquito en medio de tu pie",
+  "text": "El hueso navicular tiene en un lado un hueco que a los anatomistas les recordó un barco pequeño, y de ahí viene su nombre latino. Está en lo alto del arco interno del pie, por delante del hueso del tobillo."
+ },
+ "forehead-two-halves": {
+  "title": "Tu frente empezó siendo dos huesos separados",
+  "text": "Al nacer, el hueso frontal está dividido en dos mitades con una sutura en el centro. La sutura suele cerrarse pronto, en los dos primeros años de vida. En unas pocas personas sigue siendo visible toda la vida, lo cual es inofensivo."
+ },
+ "epiglottis-lid": {
+  "title": "Una tapa con forma de hoja protege tu tráquea",
+  "text": "La comida y el aire comparten el mismo espacio en el fondo de la garganta. Cuando tragas, la laringe sube y la epiglotis se pliega sobre su entrada, de modo que la comida se desliza hacia el esófago. Traga con un dedo sobre la garganta para notar cómo sube."
+ },
+ "foot-pulse": {
+  "title": "Tienes pulso en el dorso del pie",
+  "text": "La arteria dorsal del pie pasa sobre los huesos del empeine, muy cerca de la piel. Intenta notarla junto al tendón que levanta el dedo gordo. Si no la encuentras, no es raro: en algunas personas sanas no existe."
+ },
+ "neck-turns-opposite": {
+  "title": "Para mirar a la izquierda usas un músculo de la derecha",
+  "text": "El músculo esternocleidomastoideo sube desde el esternón y la clavícula hasta el bulto de detrás de la oreja. Cuando se contrae el de un lado, la cara gira hacia el lado opuesto. Gira despacio la cabeza a la izquierda y nota cómo sobresale el cordón de la derecha."
+ },
+ "two-halves-talk": {
+  "title": "Al menos 200 millones de fibras unen las mitades del cerebro",
+  "text": "El cuerpo calloso es una banda gruesa de fibras nerviosas, de unos 10 centímetros de largo, entre la mitad izquierda y la derecha del cerebro. Permite que los dos lados compartan lo que sabe cada uno. Su nombre latino significa simplemente cuerpo duro."
+ },
+ "pancreas-two-jobs": {
+  "title": "Tu páncreas hace dos trabajos muy distintos",
+  "text": "La mayor parte produce un jugo que ayuda a digerir los alimentos y que llega al intestino por un conducto. Repartidos entre medias hay grupos diminutos de células que liberan a la sangre hormonas como la insulina. Está colocado de través, en su mayor parte oculto detrás del estómago."
+ },
+ "discs-quarter": {
+  "title": "Cerca de una cuarta parte de tu columna no es hueso",
+  "text": "Entre la mayoría de las vértebras hay discos con un anillo exterior resistente y un centro blando, parecido a un gel. Juntos suponen alrededor del 25 por ciento de la altura desde la pelvis hasta el cráneo. Amortiguan los huesos y permiten que la columna se doble."
+ },
+ "acetabulum-vinegar": {
+  "title": "La cavidad de tu cadera se llama como un cuenco de vinagre",
+  "text": "Los romanos servían el vinagre en un cuenco pequeño llamado acetabulum, y la cavidad profunda y redonda de la cadera se le parecía mucho. Allí se encuentran tres huesos que se fusionan mientras creces. La cabeza del fémur encaja dentro con precisión."
+ },
+ "voice-by-tension": {
+  "title": "Cambias el tono de la voz al estirar las cuerdas vocales",
+  "text": "El músculo cricotiroideo, en la parte baja y delantera de la laringe, inclina dos cartílagos y así estira las cuerdas vocales. Las cuerdas estiradas vibran más rápido y producen una nota más aguda. Tararea de grave a agudo con un dedo debajo de la nuez y notarás que algo se desplaza."
+ },
+ "circle-under-brain": {
+  "title": "Bajo tu cerebro hay un anillo de arterias",
+  "text": "Cuatro arterias llevan sangre al encéfalo, dos por la parte delantera del cuello y dos por la trasera. En la base del encéfalo, sus ramas se conectan formando un anillo. Si una vía se estrecha, la sangre todavía puede llegar por otra."
+ },
+ "biceps-turns": {
+  "title": "Tu bíceps también gira la palma hacia arriba",
+  "text": "Además de flexionar el codo, hace girar el antebrazo, como cuando usas un destornillador. Dobla el codo, sujétate el brazo y gira la palma hacia arriba y hacia abajo. Notarás que el bíceps se abulta cada vez que la palma mira hacia arriba."
+ },
+ "eyes-swap-sides": {
+  "title": "La mitad de las fibras nerviosas de cada ojo cambia de lado",
+  "text": "Los nervios de los dos ojos se encuentran justo debajo del cerebro, donde se cruzan las fibras de la mitad interna de cada retina. Por eso, de todo lo que ves a tu izquierda se ocupa el lado derecho del cerebro, sea cual sea el ojo que lo ve."
+ },
+ "spleen-recycles": {
+  "title": "Tu bazo recicla las células sanguíneas gastadas",
+  "text": "La sangre se filtra por su tejido rojo y blando, donde se retiran los glóbulos rojos viejos y dañados y se guarda su hierro para reutilizarlo. También ayuda a detectar gérmenes en la sangre. Está en el lado izquierdo, bajo las costillas novena a undécima."
+ },
+ "funny-bone": {
+  "title": "El “hueso de la risa” no es un hueso, sino un nervio",
+  "text": "El nervio cubital pasa por detrás de un saliente en la cara interna del codo, cubierto por poco más que piel. Si te golpeas ahí, sientes un calambre que llega hasta el anular y el meñique. El hueso que hay debajo es el húmero."
+ },
+ "xiphoid-sword": {
+  "title": "Tu esternón termina en una pequeña espada",
+  "text": "La punta inferior del esternón se llama apófisis xifoides, por la palabra griega para una espada recta. En los jóvenes es sobre todo cartílago, y en los adultos se va convirtiendo poco a poco en hueso. Está donde se juntan las costillas de ambos lados."
+ },
+ "own-beat": {
+  "title": "Tu corazón marca su propio latido",
+  "text": "Un pequeño grupo de células en la pared de la aurícula derecha se activa con regularidad, sin ninguna orden del cerebro. La señal se extiende por el corazón y hace que se contraiga. Los nervios y las hormonas solo lo aceleran o lo frenan, por ejemplo cuando corres."
+ },
+ "biggest-muscle": {
+  "title": "Tu músculo más grande está en la nalga",
+  "text": "El músculo glúteo mayor da forma a la nalga. Extiende la cadera, así que trabaja cuando subes escaleras, corres o te levantas de una silla. Dos músculos más pequeños, el glúteo medio y el glúteo menor, se disponen en capas debajo de él."
+ },
+ "smallest-bone-ear": {
+  "title": "Tu hueso más pequeño está en lo profundo del oído",
+  "text": "El estribo mide solo unos 3 milímetros y se esconde dentro del hueso temporal, en el lateral del cráneo. Es el último de tres huesos diminutos que transmiten los movimientos del tímpano al oído interno."
+ },
+ "enamel-hardest": {
+  "title": "La sustancia más dura de tu cuerpo está en los dientes",
+  "text": "El esmalte cubre la corona de cada diente y es más duro que el hueso. Una vez formado no contiene células vivas, así que el cuerpo no puede volver a producirlo. Haz chocar con suavidad dos muelas: eso es esmalte contra esmalte."
+ },
+ "thigh-quarter": {
+  "title": "Tu fémur mide cerca de una cuarta parte de tu estatura",
+  "text": "El fémur es el hueso más largo del cuerpo. Su longitud es una parte tan constante de la estatura, cercana al 27 por ciento, que los científicos pueden estimar cuánto medía alguien a partir de este único hueso. Siéntate y verás toda su longitud, de la cadera a la rodilla."
+ },
+ "iris-rainbow": {
+  "title": "La parte coloreada de tu ojo se llama como el arcoíris",
+  "text": "Iris era la palabra griega para arcoíris, y también el nombre de su diosa. El anillo de color es una cortina de músculo, y la pupila negra del centro es simplemente la abertura. Con luz intensa, el anillo se cierra y la pupila se hace más pequeña."
+ },
+ "nose-tip-soft": {
+  "title": "Solo la parte alta de tu nariz es de hueso",
+  "text": "Aprieta el puente entre los ojos y verás que no cede: ahí se juntan dos pequeños huesos nasales. Baja hacia la punta y empezará a doblarse. A partir de ahí la forma la da el cartílago, y por eso una calavera no tiene punta de la nariz."
+ },
+ "sacrum-five": {
+  "title": "Cinco huesos separados se unieron para formar tu sacro",
+  "text": "El hueso sacro es el triángulo de la parte inferior de la columna, encajado entre los huesos coxales. En la infancia todavía consta de cinco vértebras, que poco a poco se fusionan en una sola pieza. Las crestas de su cara posterior muestran dónde estuvieron separadas las puntas de hueso."
+ }
+}
