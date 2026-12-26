@@ -8,6 +8,8 @@ import {localizeExplanation, useConceptName, useLanguage, useNameLanguage, useSy
 import {haptic} from './haptics';
 import SayIt from './SayIt';
 import MuscleCard from './MuscleCard';
+import {AboutText, TextNote} from './Texts';
+import {textOf} from '../study/texts';
 import type {CardView} from '../study/cards';
 import './ui.css';
 import RoomsEntry from '../rooms/RoomsEntry';
@@ -41,6 +43,7 @@ export default function InfoDrawer({card}:{card:CardView|null}){
  const stepOut=useAtlas(s=>s.stepOut);
  const frame=useAtlas(s=>s.frame);
  const setInsets=useAtlas(s=>s.setInsets);
+ const about=useAtlas(s=>s.about);
  const showLatin=useAtlas(s=>s.settings.showLatin);
  const showIntimate=useAtlas(s=>s.settings.showIntimate);
  const explode=useAtlas(s=>s.explode);
@@ -102,8 +105,8 @@ export default function InfoDrawer({card}:{card:CardView|null}){
  const exploding=!!explode&&!explode.closing;
  useEffect(()=>{if(!wide)setCompact(exploding);},[exploding]); // eslint-disable-line react-hooks/exhaustive-deps
 
- // Long breadcrumbs collapse again when the selection moves.
- useEffect(()=>{setCrumbsOpen(false);},[activeConcept]);
+ // Long breadcrumbs collapse again when the selection moves, and the next structure is read from its start.
+ useEffect(()=>{setCrumbsOpen(false);drawerRef.current?.querySelector('.id-body')?.scrollTo(0,0);},[activeConcept]);
 
  if(!shown||!index)return null;
  const concept=index.concept(shown.concept);
@@ -115,6 +118,7 @@ export default function InfoDrawer({card}:{card:CardView|null}){
  const room=roomFor(concept.name,primary);
  const explanation=explanationFor(concept.name,(primary??'') as SystemId);
  const explanationText=localizeExplanation(lang,concept.name,(primary??'') as SystemId|'',explanation);
+ const text=textOf(about,concept.name);
  const primarySystem=primary?systemById(primary):undefined;
  const parentId=path.length>=2?path[path.length-2]:undefined;
  const parent=parentId&&parentId!=='body'?parentId:undefined;
@@ -133,6 +137,34 @@ export default function InfoDrawer({card}:{card:CardView|null}){
  // Structures that are hidden for modesty are not offered as children either.
  const children=index.children(concept.id).filter(id=>showIntimate||!(index.concept(id)?.parts.every(i=>index.atlas.parts[i].intimate==='hide')));
  const shownChildren=children.slice(0,CHILD_LIMIT);
+
+ // On a phone the breadcrumb (up to three rows) comes after what is said about the structure, which is what people open
+ // the sheet for; beside the body there is room for both.
+ const hierarchy=(
+  <nav className="id-crumbs" aria-label={t('drawer.hierarchy')}>
+   {crumbItems.map((item,i)=>{
+    const sep=i>0?<span className="id-sep" aria-hidden="true">›</span>:null;
+    if(item==='more'){
+     return (
+      <span key="more" className="id-crumb-item">
+       {sep}
+       <button type="button" className="id-crumb" aria-label={t('drawer.showLevels',{n:crumbs.length})} onClick={()=>setCrumbsOpen(true)}>…</button>
+      </span>
+     );
+    }
+    const isLast=i===crumbItems.length-1;
+    const label=nameOf(item.id);
+    return (
+     <span key={`${item.id}-${i}`} className="id-crumb-item">
+      {sep}
+      {isLast
+       ?<span className="id-crumb" aria-current="step">{label}</span>
+       :<button type="button" className="id-crumb" onClick={()=>selectConcept(item.id,path)}>{label}</button>}
+     </span>
+    );
+   })}
+  </nav>
+ );
 
  const classes=['id',wide?'is-wide':'is-sheet',leaving?'is-leaving':'',!wide&&compact?'is-compact':''].filter(Boolean).join(' ');
 
@@ -178,34 +210,15 @@ export default function InfoDrawer({card}:{card:CardView|null}){
      </div>
     )}
 
-    <nav className="id-crumbs" aria-label={t('drawer.hierarchy')}>
-     {crumbItems.map((item,i)=>{
-      const sep=i>0?<span className="id-sep" aria-hidden="true">›</span>:null;
-      if(item==='more'){
-       return (
-        <span key="more" className="id-crumb-item">
-         {sep}
-         <button type="button" className="id-crumb" aria-label={t('drawer.showLevels',{n:crumbs.length})} onClick={()=>setCrumbsOpen(true)}>…</button>
-        </span>
-       );
-      }
-      const isLast=i===crumbItems.length-1;
-      const label=nameOf(item.id);
-      return (
-       <span key={`${item.id}-${i}`} className="id-crumb-item">
-        {sep}
-        {isLast
-         ?<span className="id-crumb" aria-current="step">{label}</span>
-         :<button type="button" className="id-crumb" onClick={()=>selectConcept(item.id,path)}>{label}</button>}
-       </span>
-      );
-     })}
-    </nav>
+    {wide&&hierarchy}
 
     {room&&<RoomsEntry room={room}/>}
+    {/* On a phone a muscle's text opens with a few lines, so its card (and the pins it explains) stays in reach. */}
+    {text&&<AboutText key={concept.id} text={text} brief={!!card&&!wide}/>}
     {card&&<MuscleCard view={card}/>}
+    {(text||card)&&<TextNote sources={text?.sources} about={card?card.card.name.en:concept.name}/>}
 
-    {explanation.text&&(
+    {!text&&explanation.text&&(
      <section>
       <h3 className="id-h">
        {explanation.kind==='system'
@@ -215,6 +228,8 @@ export default function InfoDrawer({card}:{card:CardView|null}){
       <p className="id-text">{explanationText}</p>
      </section>
     )}
+
+    {!wide&&hierarchy}
 
     {parent&&(
      <section>

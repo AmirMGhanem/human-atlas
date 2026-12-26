@@ -164,6 +164,15 @@ public/atlas/          <system>.glb ×15 + atlas.json  generated, gitignored, bu
   (`app/study/plan.ts`: the set with the nearest exam, else one already started, at most 10 cards a sitting), the last seven days, the
   student's sets, and six regions leading to the ready-made sets. A set page has one Learn button; renaming, exam date, order, notes,
   reset and delete are behind Edit. Flashcards end back on the set's page. Pictures: `app-store/src/sets-art.mjs` → `public/study/`.
+- **Daily fact** (`data/facts/facts.json` → `atlas/male/facts.json`; `app/ui/DailyFact.tsx`): `factOf(facts, day)` in `app/study/texts.ts` picks
+  the same fact for everyone from the local day number and the English list, so language never changes it. A card on the Study home,
+  and a page (`studyAt` kind `fact`) with sources and the last seven days. A dot on the Study tab until the day's fact was on screen
+  for three seconds (`settings.factSeen`). Its notification (`reminders.ts`, ids 7300-7314, off by default, 09:00) is separate from the
+  challenge reminder (7100-7114); it is offered once on the card, from the first visit after a fact was read. Target: `fact:<day>`.
+- **Longer texts** (`data/about/<area>.json` → `atlas/male/about.json`; `app/study/texts.ts`, `app/ui/Texts.tsx`): what a structure is, what to
+  remember, what is good to know, and an introduction per ready-made set. The key is the name without left/right; a key with the side
+  wins over it. Loaded after the first full frame. On a phone, a muscle's text shows three lines before its card, and the breadcrumb
+  comes after the texts. Structures without a text keep the system's description.
 - **Navigation bar** (`app/ui/NavBar.tsx`: Body, Organs, Play, Study): over the body and each section's home, from the moment the splash is
   gone; it steps aside for a selection, a room, a set, the game and flashcards.
 - **History** (`app/play/History.tsx`, 1.5): the last 100 finished rounds (`history` in `app/play/progress.ts`) by day, with what was missed;
@@ -347,6 +356,9 @@ Replaces OrbitControls. Pose = target + yaw/pitch/distance.
 - **Structure names and muscle cards**: `data/i18n/names/<L>.json` (all 3,432 concepts) and `data/i18n/cards/<L>.json` (every card
   fact) → `scripts/build-i18n.mjs` → `public/atlas/male/i18n/<L>.json`, loaded when the language is chosen (`app/names.ts`); the build
   fails if any name or fact is missing. English stays the fallback while a pack loads.
+- **Daily facts and longer texts**: `data/facts/i18n/<L>.json` and `data/about/i18n/<L>.json` (same keys as the English, no sources; rules in
+  `scripts/texts.mjs`) → `i18n/<L>.facts.json` and `<L>.about.json`. These may be incomplete: the app shows the English text, marked as
+  English, and the build lists what is missing (in full with `CAP_RELEASE=1`; `TEXTS_STRICT=1` makes it fail).
 - **Quality**: these translations were made and cross-checked by AI translators, not yet by native-speaking anatomists. Each
   translator's doubtful items are listed in `data/i18n/review/<L>.json` for human review.
 - RTL: `<html dir>` from the language, logical CSS properties, layer panel on the right, side drawer on the left (reports

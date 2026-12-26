@@ -8,6 +8,7 @@ import {streakOf} from './study/streak';
 import {translate} from './i18n';
 import {localeOf} from './languages';
 import {openTarget} from './open';
+import {factOf, loadFacts, opening, type Fact} from './study/texts';
 import {onHolding, usePro} from './pro';
 import {openPro} from './offer';
 import {useExam} from './exam/store';
@@ -25,15 +26,15 @@ export const DEFAULT_REMINDER_TIME='19:00';
 const native=()=>Capacitor.isNativePlatform();
 
 /** "HH:MM" → [hours, minutes], falling back to the default for anything malformed. */
-export function parseTime(s:string):[number,number]{
+export function parseTime(s:string,fallback=DEFAULT_REMINDER_TIME):[number,number]{
  const m=/^(\d{1,2}):(\d{2})$/.exec(s);
  const h=m?Number(m[1]):NaN,min=m?Number(m[2]):NaN;
- return h>=0&&h<24&&min>=0&&min<60?[h,min]:parseTime(DEFAULT_REMINDER_TIME);
+ return h>=0&&h<24&&min>=0&&min<60?[h,min]:parseTime(fallback);
 }
 
 /** The days (local day numbers) and moments to remind on, given now, the time and whether today's daily is done. */
-export function reminderPlan(now:Date,time:string,doneToday:boolean):{day:number;at:Date}[]{
- const [h,m]=parseTime(time);
+export function reminderPlan(now:Date,time:string,doneToday:boolean,fallback=DEFAULT_REMINDER_TIME):{day:number;at:Date}[]{
+ const [h,m]=parseTime(time,fallback);
  const out:{day:number;at:Date}[]=[];
  for(let k=0;k<=DAYS_AHEAD;k++){
   const at=new Date(now.getFullYear(),now.getMonth(),now.getDate()+k,h,m,0,0);
@@ -73,6 +74,42 @@ async function doSync(){
    extra:{kind:'daily'},
   };
  })}).catch(()=>{});
+}
+
+// ---------- the day's fact ----------
+// Its own notifications (7300-7314), switch and time, beside the challenge reminder and independent of it.
+export const FACT_ID=7300,DEFAULT_FACT_TIME='09:00';
+const FACT_IDS=IDS.map((_,i)=>({id:FACT_ID+i}));
+
+/** The notifications to schedule: each day's own fact, without today's once it has been read. */
+export function factPlan(facts:readonly Fact[],now:Date,time:string,seen:number){
+ return reminderPlan(now,time,seen===today(now),DEFAULT_FACT_TIME).flatMap((p,i)=>{
+  const f=factOf(facts,p.day);
+  return f?[{id:FACT_ID+i,title:f.title.text,body:opening(f.text.text),schedule:{at:p.at,allowWhileIdle:true},extra:{kind:'fact',day:p.day}}]:[];
+ });
+}
+export function syncFacts(){
+ pending=pending.then(doSyncFacts,doSyncFacts);
+ return pending;
+}
+async function doSyncFacts(){
+ if(!native())return;
+ const {settings:s}=useAtlas.getState();
+ const facts=s.factReminder?await loadFacts(s.body,s.language).catch(()=>null):[];
+ // Couldn't be read just now: what is scheduled stays.
+ if(!facts)return;
+ await LocalNotifications.cancel({notifications:FACT_IDS}).catch(()=>{});
+ if(!facts.length||!await remindersAllowed())return;
+ await LocalNotifications.schedule({notifications:factPlan(facts,new Date(),s.factTime,s.factSeen)}).catch(()=>{});
+}
+/** Asks iOS for permission if needed, then turns the daily fact on. False when notifications are off. */
+export async function enableFacts():Promise<boolean>{
+ const set=useAtlas.getState().setSetting;
+ set('factAsked',true);
+ const ok=await allow();
+ set('factReminder',ok);
+ await syncFacts();
+ return ok;
 }
 
 // ---------- before a free trial ends ----------
@@ -133,16 +170,19 @@ export function initReminders(){
   if(language!==lastLang)void syncTrialReminder();
   if(language!==lastLang||reminder!==lastOn||reminderTime!==lastTime){lastLang=language;lastOn=reminder;lastTime=reminderTime;void syncReminders();}
  });
+ const factKey=()=>{const s=useAtlas.getState().settings;return [s.language,s.factReminder,s.factTime,s.factSeen].join();};
+ let lastFacts=factKey();
+ useAtlas.subscribe(()=>{const k=factKey();if(k!==lastFacts){lastFacts=k;void syncFacts();}});
  let lastDone=-1,hydrated=useStudy.getState().hydrated;
  useStudy.subscribe(st=>{
   const done=st.daily&&st.daily.answers.length>=DAILY_COUNT?st.daily.day:-1;
   if(done!==lastDone||st.hydrated!==hydrated){lastDone=done;hydrated=st.hydrated;void syncReminders();}
  });
- document.addEventListener('visibilitychange',()=>{if(!document.hidden)void syncReminders();});
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden){void syncReminders();void syncFacts();}});
  void LocalNotifications.addListener('localNotificationActionPerformed',e=>{
-  const kind=(e.notification.extra as {kind?:string}|undefined)?.kind;
-  if(kind==='daily')openTarget('daily');else if(kind==='trial')openPro('settings');
+  const {kind,day}=(e.notification.extra??{}) as {kind?:string;day?:number};
+  if(kind==='daily')openTarget('daily');else if(kind==='fact')openTarget(day?`fact:${day}`:'fact');else if(kind==='trial')openPro('settings');
  });
  onHolding(()=>void syncTrialReminder());
- void syncReminders();
+ void syncReminders();void syncFacts();
 }

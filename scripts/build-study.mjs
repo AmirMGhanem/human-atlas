@@ -1,10 +1,12 @@
 // Builds public/atlas/male/study.json: the ready-made study sets and the "Find it" game data.
 //   data/study/ready-sets.json  curated sets (names in every UI language)
+//   data/facts, data/about     the daily facts and the longer texts (rules in texts.mjs) → facts.json and about.json
 //   data/study/findable.json    how visible each structure is in the game (scripts/measure-findable.mjs, run by hand)
 // The game's question pool is the structures students are actually taught: every ready-made set item and every
 // muscle with a card (each side), as long as it can be seen and tapped. Obscure FMA nodes ("lateral branch of …")
 // are findable too but never asked unprompted.
 import fs from 'node:fs';
+import {checkAbout,checkFacts,notWritten,readTexts,reportMissing} from './texts.mjs';
 
 const root=new URL('../',import.meta.url),at=p=>new URL(p,root);
 const read=p=>JSON.parse(fs.readFileSync(at(p),'utf8'));
@@ -58,10 +60,16 @@ const level=s=>s>=8000?'easy':s>=1500?'medium':'hard'; // same as app/study/game
 const levels={easy:0,medium:0,hard:0};for(const i of pool)if(seen.get(i).seen>=400)levels[level(seen.get(i).seen)]++;
 if(levels.easy<10||levels.medium<10||levels.hard<5)errors.push(`pool too thin for the daily mix: ${JSON.stringify(levels)}`);
 
+// ---------- daily facts and longer texts ----------
+const texts=readTexts(root),facts=checkFacts(texts.facts,atlas,errors),about=checkAbout(texts.areas,atlas,sets,errors);
+
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 const out={version:1,
  sets:sets.map(s=>({id:s.id,category:s.category,name:s.name,description:s.description,items:s.items})),
  findable:findable.items.map(f=>[f.id,f.scene,f.seen]),
  pool:[...pool].sort()};
 fs.writeFileSync(at('public/atlas/male/study.json'),JSON.stringify(out));
-console.log(JSON.stringify({sets:sets.length,setItems:sets.reduce((n,s)=>n+s.items.length,0),findable:findable.items.length,pool:pool.size,poolLevels:levels,cardSides,warnings:warn.length}));
+fs.writeFileSync(at('public/atlas/male/facts.json'),JSON.stringify(facts));
+fs.writeFileSync(at('public/atlas/male/about.json'),JSON.stringify(about));
+reportMissing('English texts',[...(facts.length?[]:['daily facts']),...notWritten(about,texts.wanted)]);
+console.log(JSON.stringify({facts:facts.length,texts:Object.keys(about.structures).length,intros:Object.keys(about.sets).length,sets:sets.length,setItems:sets.reduce((n,s)=>n+s.items.length,0),findable:findable.items.length,pool:pool.size,poolLevels:levels,cardSides,warnings:warn.length}));

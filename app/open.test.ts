@@ -9,6 +9,7 @@ import {useAtlas} from './store';
 import {useStudy} from './study/sets';
 import {usePlay} from './play/progress';
 import {LANGUAGES} from './languages';
+import {today} from './study/leitner';
 import type {StudyData} from './study/data';
 import type {Findable} from './study/game';
 
@@ -43,6 +44,12 @@ describe('opening what search or Siri asked for',()=>{
   openTarget('set:arm-muscles');expect(useAtlas.getState()).toMatchObject({room:null,sheet:'study',studyAt:{kind:'ready',id:'arm-muscles'}});
   openTarget('set:gone');expect(useAtlas.getState().studyAt).toEqual({kind:'home'});
   openTarget('survival');expect(useAtlas.getState().game?.mode).toBe('survival');
+ });
+ it('opens the fact a notification promised: that day’s, today’s when it is today, never one to come',()=>{
+  loaded();const d=today();
+  expect(parseTarget('fact:x')).toBeNull();
+  openTarget(`fact:${d-2}`);expect(useAtlas.getState()).toMatchObject({sheet:'study',studyAt:{kind:'fact',day:d-2}});
+  for(const s of ['fact',`fact:${d}`,`fact:${d+3}`]){openTarget(s);expect(useAtlas.getState().studyAt,s).toEqual({kind:'fact'});}
  });
  it('never interrupts a round, but leaves finished results',()=>{
   loaded();openTarget('rush');const g=useAtlas.getState().game!;

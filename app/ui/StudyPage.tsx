@@ -15,6 +15,9 @@ import ExamHome from '../exam/ExamHome';
 import ExamHub from '../exam/ExamHub';
 import PlanPage from '../exam/PlanPage';
 import {useConceptName, useLanguage, useSetLabel, useT} from '../i18n';
+import {introOf} from '../study/texts';
+import {FactCard, FactPage} from './DailyFact';
+import {Intro} from './Texts';
 import {haptic} from './haptics';
 import {toast} from './Toast';
 import '../play/play.css';
@@ -75,6 +78,7 @@ export default function StudyPage(){
  if(at.kind==='exam')return <ExamHome/>;
  if(at.kind==='plan')return <PlanPage/>;
  if(at.kind==='map')return null;
+ if(at.kind==='fact')return <FactPage day={at.day}/>;
  return <SetPage key={at.id} set={set} ready={ready??study?.sets.find(r=>set&&ownCopy(r,[set],has))??null}/>;
 }
 
@@ -108,6 +112,7 @@ function Home(){
       </button>
      :<div className="sy-now is-done"><span className="sy-tick" aria-hidden="true"><Check size={30} strokeWidth={3.2}/></span>
        <span className="sy-now-text"><span className="sy-now-title">{now.title}</span><span className="sy-now-sub">{now.sub}</span></span></div>)}
+    <FactCard/>
     <div className="sy-week">
      <ol aria-hidden="true">{lastWeek(activity,day).map(d=><li key={d.day} className={`${d.on?'is-on':''}${d.day===day?' is-today':''}`}><i>{d.on&&<Check size={15} strokeWidth={3.4}/>}</i>{letters.format(new Date(d.day*864e5))}</li>)}</ol>
      <p>{streak>0?<><Flame size={18} aria-hidden="true"/>{t('game.streak',{n:streak})}</>:t('study.noStreak')}</p>
@@ -169,7 +174,7 @@ function Region({category}:{category:SetCategory}){
 
 /** One set. `set` is the student's (with progress), `ready` the ready-made set it is or came from. */
 function SetPage({set,ready}:{set:StudySet|null;ready:ReadySet|null}){
- const t=useT(),lang=useLanguage(),conceptName=useConceptName(),index=useAtlas(s=>s.index)!,cards=useAtlas(s=>s.cards),study=useAtlas(s=>s.study),has=useHas(),art=useArt();
+ const t=useT(),lang=useLanguage(),conceptName=useConceptName(),index=useAtlas(s=>s.index)!,cards=useAtlas(s=>s.cards),study=useAtlas(s=>s.study),about=useAtlas(s=>s.about),has=useHas(),art=useArt();
  const {openStudy,openPlay,openSheet,showSet,selectConcept}=useAtlas.getState(),[editing,setEditing]=useState(false);
  const setLabel=useSetLabel(),at=useAtlas(s=>s.studyAt),name=set?setLabel(set.name):setText(ready!.name,lang);
  const ids=useMemo(()=>(set?set.items.map(i=>i.concept):ready!.items).filter(has),[set,ready,has]);
@@ -177,6 +182,7 @@ function SetPage({set,ready}:{set:StudySet|null;ready:ReadySet|null}){
  const c=set?counts(set.items):null,due=set?dueIn(set,has,today()).length:ids.length,seen=!!set?.items.some(i=>i.seen);
  const mine=()=>set??take(ready!,name,has);
  const exam=set?.exam?new Intl.DateTimeFormat(localeOf(lang),{day:'numeric',month:'long',numberingSystem:'latn'} as Intl.DateTimeFormatOptions).format(new Date(set.exam+'T12:00:00')):'';
+ const intro=introOf(about,ready?.id);
  const back=()=>editing?setEditing(false):openStudy(at.kind==='ready'&&ready?{kind:'region',category:ready.category}:{kind:'home'});
  const pick=()=>{openSheet(null);haptic.light();};
  return (
@@ -187,7 +193,7 @@ function SetPage({set,ready}:{set:StudySet|null;ready:ReadySet|null}){
     <header className="sy-hero"><img src={set?art(set):`study/${ready!.id}.webp`} alt="" draggable={false}/>
      <div><h2 id="sy-set" className="pl-title">{name}</h2><p>{ids.length===1?t('study.item1'):t('study.items',{n:ids.length})}</p>{exam&&<p>{t('study.examOn',{date:exam})}</p>}</div></header>
     {editing&&set?<Edit set={set} onChoose={pick}/>:<>
-     {ready&&!seen&&<p className="sy-desc">{setText(ready.description,lang)}</p>}
+     {intro?<Intro key={ready!.id} intro={intro} name={ready!.name.en}/>:ready&&!seen&&<p className="sy-desc">{setText(ready.description,lang)}</p>}
      {c&&seen&&<div className="sy-progress"><Bar items={set!.items} label={t('study.progress',{k:c.known,n:set!.items.length})}/>
       <p><span className="is-known"><b>{c.known}</b> {t('study.known')}</span><span className="is-shaky"><b>{c.shaky}</b> {t('study.shaky')}</span><span><b>{c.new}</b> {t('study.newItems')}</span></p></div>}
      {ids.length>0?<>

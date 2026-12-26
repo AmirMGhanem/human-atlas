@@ -7,6 +7,8 @@ import {cardFor, factText} from '../study/cards';
 import {useConceptName, useLanguage, useNameLanguage, useSetLabel, useT} from '../i18n';
 import {haptic} from './haptics';
 import SayIt from './SayIt';
+import {CardText} from './Texts';
+import {textOf} from '../study/texts';
 import {goodMoment} from '../rating';
 import './study.css';
 
@@ -20,6 +22,7 @@ export default function ReviewPanel(){
  const nameLanguage=useNameLanguage();
  const index=useAtlas(s=>s.index);
  const cards=useAtlas(s=>s.cards);
+ const about=useAtlas(s=>s.about);
  const review=useAtlas(s=>s.review);
  const reveal=useAtlas(s=>s.reveal);
  const nextCard=useAtlas(s=>s.nextCard);
@@ -61,7 +64,7 @@ export default function ReviewPanel(){
   if(g==='knew')haptic.light();else haptic.medium();
   nextCard(g==='again',AGAIN_GAP);
  };
- const view=concept?cardFor(cards,index,concept.id):null;
+ const view=concept?cardFor(cards,index,concept.id):null,text=concept?textOf(about,concept.name):null;
  const position=Math.min(review.done+1,review.total);
 
  return (
@@ -99,6 +102,7 @@ export default function ReviewPanel(){
         {concept&&<SayIt key={concept.id} name={conceptName(concept)} language={nameLanguage(concept)}/>}
        </div>
        {showLatin&&concept?.latin&&<p className="rv-latin"><bdi dir="ltr">{concept.latin}</bdi></p>}
+       {text&&<CardText key={concept!.id} text={text} name={concept!.name}/>}
        {view&&(
         <dl className="rv-facts">
          <dt>{t('card.origin')}</dt><dd>{factText(view.card.origin,lang)}</dd>
