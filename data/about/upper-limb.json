@@ -1,0 +1,817 @@
+{
+ "structures": {
+  "descending part of trapezius": {
+   "about": "This is the upper portion of the large, flat trapezius muscle that covers the back of the neck and upper back. Its fibres run down and outwards from the skull and neck to the outer third of the collarbone. They lift the shoulder blade, as in a shrug, and support the weight of the arm. Together with the lowest fibres, they also help to rotate the shoulder blade upwards when the arm is raised.",
+   "remember": "Parts of trapezius are named by the direction their fibres run from the spine: these fibres descend, yet they lift the shoulder.",
+   "know": "You can feel it working if you hold a weight in one hand and touch the area between neck and shoulder with the other.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trapezius",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "transverse part of trapezius": {
+   "about": "Between the upper and lower fibres of trapezius lies a middle band that runs almost horizontally from the spine to the shoulder blade. It reaches the acromion, the bony tip of the shoulder, and the ridge called the spine of the scapula. When it contracts, it pulls the shoulder blade towards the midline, a movement called retraction. You use it whenever you draw your shoulder blades together.",
+   "remember": "Horizontal fibres give a horizontal pull: transverse trapezius draws the shoulder blade straight towards the spine.",
+   "know": "The rhomboids lie deep to trapezius and share this action, so the two layers work together to pull the shoulder blade back.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trapezius",
+    "https://en.wikipedia.org/wiki/Rhomboid_major_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "ascending part of trapezius": {
+   "about": "The lowest fibres of trapezius rise from the spines of the thoracic vertebrae and climb outwards to the inner end of the ridge on the shoulder blade. They pull the shoulder blade down. Working with the upper fibres and serratus anterior, they also turn it upwards, so that the shoulder socket can follow the arm when you reach overhead.",
+   "remember": "Look at the fibre direction: they ascend from the spine to the scapula, so they pull the scapula down.",
+   "know": "Although trapezius covers so much of the back, its motor supply is a cranial nerve, the accessory nerve.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trapezius",
+    "https://en.wikipedia.org/wiki/Serratus_anterior_muscle"
+   ]
+  },
+  "levator scapulae": {
+   "about": "A slender muscle at the back and side of the neck, levator scapulae runs diagonally from the upper neck vertebrae down to the upper inner corner of the shoulder blade. Its upper part is covered by sternocleidomastoid and its lower part by trapezius. It lifts the shoulder blade and helps to turn the socket downwards. If the shoulder is held still, it bends the neck to the same side instead.",
+   "remember": "The Latin name is a job description: levator scapulae means lifter of the shoulder blade.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Levator_scapulae_muscle"
+   ]
+  },
+  "rhomboid minor": {
+   "about": "Small and flat, rhomboid minor connects the base of the neck to the inner border of the shoulder blade, level with the ridge called the scapular spine. It lies deep to trapezius, just below levator scapulae and just above rhomboid major. Together with its larger partner it pulls the shoulder blade towards the spine and keeps it pressed against the chest wall while other muscles move the arm.",
+   "remember": "Minor sits above major: rhomboid minor is the smaller and higher of the two rhomboids.",
+   "know": "A slight gap usually separates the two rhomboids, but their neighbouring edges are sometimes joined.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rhomboid_minor_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "rhomboid major": {
+   "about": "Rhomboid major is a diamond-shaped muscle between the upper thoracic spine and the inner border of the shoulder blade, hidden under trapezius. It attaches along the border from the scapular spine down to the lower tip. It draws the shoulder blade towards the spine, tilts the socket downwards and helps to hold the blade against the ribcage. Serratus anterior opposes it by pulling the blade forwards.",
+   "remember": "Rhomboid refers to its diamond shape, and major tells you it is the larger of the pair.",
+   "know": "In some people the two rhomboids are fused into a single muscle.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rhomboid_major_muscle",
+    "https://en.wikipedia.org/wiki/Serratus_anterior_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "clavicular part of pectoralis major": {
+   "about": "This is the upper part of the thick, fan-shaped chest muscle, starting on the inner half of the collarbone. Its fibres slope down and outwards to the upper arm bone, and a slight gap usually separates them from the rest of the muscle. Their direction makes them good at lifting the arm forwards. Like the whole muscle, they also draw the arm inwards and turn it towards the body.",
+   "remember": "The clavicular part comes from above, so it lifts the arm forwards; the lower fibres pull a raised arm back down.",
+   "know": "Its neighbour is the front of the deltoid: only a narrow gap, through which the cephalic vein passes, keeps the two apart.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pectoralis_major",
+    "https://en.wikipedia.org/wiki/Deltoid_muscle"
+   ]
+  },
+  "sternocostal part of pectoralis major": {
+   "about": "This broad part of pectoralis major starts on the breastbone and the cartilages of the upper ribs. The middle fibres run almost horizontally, while the lower ones climb outwards, and all of them converge on the upper arm bone. The part pulls the arm towards and across the body, turns it inwards, and brings a raised arm back down.",
+   "remember": "Sternocostal names its start: sternum, the breastbone, plus costal cartilage, the cartilage of the ribs.",
+   "know": "The deeper fibres turn behind the upper ones near the arm, so the tendon looks twisted.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pectoralis_major",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "abdominal part of pectoralis major": {
+   "about": "The lowest part of pectoralis major begins on the aponeurosis, or flat tendon sheet, of the external oblique muscle of the abdomen. From there its fibres climb upwards and outwards to join the common tendon on the upper arm bone. Because they pull from below, they help to draw the arm down and in towards the trunk.",
+   "remember": "This part begins on a tendon sheet of the abdominal wall instead of on bone.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pectoralis_major"
+   ]
+  },
+  "pectoralis minor": {
+   "about": "Hidden beneath pectoralis major, this thin triangular muscle narrows as it runs up from the ribs to the coracoid process, a hook of bone at the front of the shoulder blade. It draws the shoulder blade forwards and down and holds it steady against the chest wall. When the shoulder is fixed, it can help to lift the ribs in a deep breath. It also forms part of the front wall of the armpit.",
+   "remember": "Unlike pectoralis major, it does not reach the arm bone: it stops at the shoulder blade.",
+   "know": "Surgeons and anatomists use it as a landmark: it divides the axillary artery, which passes behind it, into three parts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pectoralis_minor",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "subclavius": {
+   "about": "Subclavius is a small muscle tucked between the collarbone and the first rib. It runs outwards from the rib to a groove on the underside of the collarbone. Its pull is short but useful: it draws the collarbone down and steadies it while the shoulder and arm move.",
+   "remember": "The name gives the position: sub means under, and the clavicle is the collarbone.",
+   "know": "Important vessels and nerves for the arm run beneath it, and the muscle helps to shield them if the collarbone breaks.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Subclavius_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "serratus anterior": {
+   "about": "Wrapped around the side of the chest, serratus anterior starts as separate slips on the upper eight or nine ribs. It passes between the ribs and the shoulder blade to reach the blade's inner border. It pulls the blade forwards around the ribcage, as when you push or throw a punch, and keeps it flat against the chest. It also turns the blade upwards so that the arm can rise overhead.",
+   "remember": "Serratus comes from the Latin for saw, because its slips along the ribs look like the teeth of a saw.",
+   "know": "If the long thoracic nerve that supplies it is damaged, the inner edge of the shoulder blade can stick out, which is called a winged scapula.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Serratus_anterior_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "clavicular part of deltoid": {
+   "about": "The front part of the deltoid starts on the outer third of the collarbone, right beside pectoralis major. Its fibres run down and slightly backwards to the deltoid tuberosity, a rough patch halfway down the outer side of the upper arm bone. It swings the arm forwards and turns it inwards, so it is busy whenever you reach for something in front of you.",
+   "remember": "Each part of the deltoid is named after its origin: clavicular from the clavicle, at the front.",
+   "know": "The whole deltoid gives the shoulder its rounded outline.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deltoid_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "acromial part of deltoid": {
+   "about": "Covering the outer side of the shoulder, the middle part of the deltoid comes from the acromion, the bony tip of the shoulder. Its fibres pass straight down to the upper arm bone. This is the main muscle for lifting the arm out to the side, a movement called abduction. Supraspinatus works with it, and the deltoid becomes more effective once the arm has moved about 15 degrees.",
+   "remember": "Deltoid is named after the Greek letter delta, a triangle, which matches the shape of the muscle.",
+   "know": "While the deltoid lifts, the rotator cuff muscles hold the head of the arm bone in its socket.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deltoid_muscle",
+    "https://en.wikipedia.org/wiki/Supraspinatus_muscle",
+    "https://en.wikipedia.org/wiki/Rotator_cuff"
+   ]
+  },
+  "spinal part of deltoid": {
+   "about": "At the back of the shoulder, this part of the deltoid starts along the spine of the scapula, the ridge you can feel across the shoulder blade. Its fibres run forwards and outwards to the same rough patch on the arm bone as the other parts. It pulls the arm backwards and turns it outwards, working with infraspinatus and teres minor.",
+   "remember": "Spinal here means the spine of the shoulder blade, not the backbone.",
+   "know": "The front and back parts of the deltoid rotate the arm in opposite directions, even though they share one insertion.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deltoid_muscle",
+    "https://en.wikipedia.org/wiki/Teres_minor_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "supraspinatus": {
+   "about": "Supraspinatus fills the hollow above the ridge on the back of the shoulder blade. Its tendon passes outwards beneath the acromion, the bony tip of the shoulder, to reach the top of the arm bone. It works with the deltoid to lift the arm sideways, and is especially important at the start of the movement. It also holds the head of the arm bone in its shallow socket.",
+   "remember": "Supra means above: supraspinatus lies above the spine of the scapula, and infraspinatus lies below it.",
+   "know": "This is the rotator cuff tendon most often involved in tears.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Supraspinatus_muscle",
+    "https://en.wikipedia.org/wiki/Rotator_cuff",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "infraspinatus muscle": {
+   "about": "This thick, triangular muscle occupies most of the broad hollow below the ridge of the shoulder blade. Its tendon crosses the back of the shoulder joint and strengthens the joint capsule on the way to the arm bone. Infraspinatus is the main muscle for turning the arm outwards. As part of the rotator cuff, it also keeps the head of the arm bone centred in its socket.",
+   "remember": "Infra means below: its home is the hollow below the scapular spine.",
+   "know": "It is sometimes fused with teres minor, the small neighbour along its lower edge that shares its action.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Infraspinatus_muscle",
+    "https://en.wikipedia.org/wiki/Teres_minor_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9492577/"
+   ]
+  },
+  "teres minor": {
+   "about": "Teres minor is a narrow, elongated muscle that runs from the outer border of the shoulder blade up to the back of the arm bone. It lies just below infraspinatus and, like it, turns the arm outwards. It belongs to the rotator cuff and helps to stop the head of the arm bone from sliding upwards while the deltoid lifts the arm.",
+   "remember": "Teres means rounded in Latin; minor is in the rotator cuff, major is not.",
+   "know": "Its nerve is the axillary nerve, the same one that supplies the deltoid.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Teres_minor_muscle",
+    "https://en.wikipedia.org/wiki/Deltoid_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "subscapularis": {
+   "about": "Large and triangular, subscapularis covers the front surface of the shoulder blade, the side that faces the ribs. Its tendon passes across the front of the shoulder joint to the lesser tubercle of the arm bone. It is a powerful inward rotator of the arm, and helps to draw it towards the body. It also guards the front of the joint against the arm bone slipping forwards.",
+   "remember": "Of the four rotator cuff muscles, it is the only one on the front of the shoulder blade.",
+   "know": "It is separated from serratus anterior, the next layer towards the ribs, by a small fluid-filled cushion called a bursa.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Subscapularis_muscle",
+    "https://en.wikipedia.org/wiki/Rotator_cuff",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "teres major": {
+   "about": "Teres major is a thick, slightly flattened muscle that runs from the lower tip of the shoulder blade to the front of the upper arm bone. It lies below teres minor and close to latissimus dorsi, and the two tendons are partly joined. Like latissimus dorsi, it pulls a raised arm down and back and turns it inwards.",
+   "remember": "Same first name, opposite rotation: teres major turns the arm inwards, teres minor turns it outwards.",
+   "know": "It is often mistaken for a rotator cuff muscle, but it does not attach to the capsule of the shoulder joint.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Teres_major_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "coracobrachialis": {
+   "about": "Coracobrachialis lies high on the inner side of the arm, partly hidden by biceps. It runs from the coracoid process, a hook of bone on the shoulder blade, to the middle of the inner side of the arm bone, sharing its starting point with the short head of biceps. It helps to swing the arm forwards and towards the body, but it is a fairly weak mover.",
+   "remember": "The name joins its two ends: the coracoid process and the brachium, or arm.",
+   "know": "The musculocutaneous nerve passes through this muscle, which makes it a helpful landmark when you trace the nerve.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Coracobrachialis_muscle",
+    "https://en.wikipedia.org/wiki/Biceps",
+    "https://en.wikipedia.org/wiki/Brachialis_muscle"
+   ]
+  },
+  "long head of biceps brachii": {
+   "about": "The long head of biceps starts inside the shoulder region, on a small bump just above the socket. Its tendon crosses the joint and runs down a groove at the front of the arm bone before becoming muscle. Together with the short head, it turns the palm upwards and bends the elbow. At the shoulder, it helps to keep the head of the arm bone from moving upwards.",
+   "remember": "Look for the tendon in the groove between the two tubercles of the humerus: only the long head runs there.",
+   "know": "That groove is also called the bicipital groove, after this tendon.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Biceps",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+   ]
+  },
+  "short head of biceps brachii": {
+   "about": "Lying on the inner side of the long head, the short head of biceps comes from the coracoid process of the shoulder blade, beside coracobrachialis. The two heads meet around the middle of the arm and form the familiar bulge above the elbow. Their tendon goes to the radius, so the muscle can both bend the elbow and turn the forearm palm up.",
+   "remember": "Biceps means two-headed: the short head starts on the coracoid, the long head above the shoulder socket.",
+   "know": "In about one person in ten, biceps has a third head, usually arising from the arm bone.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Biceps",
+    "https://en.wikipedia.org/wiki/Coracobrachialis_muscle"
+   ]
+  },
+  "brachialis": {
+   "about": "Beneath biceps, on the lower half of the arm bone, lies brachialis, the strongest muscle for bending the elbow. It crosses the front of the elbow and attaches to the ulna. The ulna does not rotate when you turn your palm, so brachialis works on the elbow whichever way the hand faces. It also forms part of the floor of the hollow in front of the elbow.",
+   "remember": "Biceps goes to the radius and can turn it; brachialis goes to the ulna and can only bend the elbow.",
+   "know": "Biceps gets the attention because it lies on the surface, but brachialis produces more of the force in elbow bending.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brachialis_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "long head of triceps brachii": {
+   "about": "The long head is the only part of triceps that starts on the shoulder blade, from a small bump just below the socket. It runs down the back of the arm between teres minor and teres major, then joins the other heads in one tendon at the tip of the elbow. Besides straightening the elbow, it helps to pull the arm backwards and towards the body.",
+   "remember": "Long heads cross the shoulder: for biceps it starts above the socket, for triceps below it.",
+   "know": "Because it crosses two joints, its length depends on the position of both shoulder and elbow.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Triceps",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+   ]
+  },
+  "lateral head of triceps brachii": {
+   "about": "On the outer side of the back of the arm sits the lateral head of triceps. It starts on the arm bone above and to the outside of the groove for the radial nerve. It joins the shared tendon to the olecranon, the bony point of the elbow, and helps to straighten the elbow.",
+   "remember": "Use the radial groove as a landmark: lateral head above it, medial head below it.",
+   "know": "All three heads of triceps cross the elbow, but only the long head also crosses the shoulder.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Triceps",
+    "https://www.ncbi.nlm.nih.gov/books/NBK536996/"
+   ]
+  },
+  "medial head of triceps brachii": {
+   "about": "The medial head lies deepest of the three heads of triceps, against the back of the arm bone below the groove for the radial nerve. The other two heads cover most of it, so it only shows near the elbow. It helps to straighten the elbow, whether the palm faces up or down.",
+   "remember": "Triceps means three-headed, and the medial head is the hidden one beneath the other two.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Triceps",
+    "https://www.ncbi.nlm.nih.gov/books/NBK536996/"
+   ]
+  },
+  "humeral head of pronator teres": {
+   "about": "Pronator teres crosses the front of the forearm at a slant, just below the elbow, and this is its larger, more superficial head. It starts at the inner side of the lower arm bone and runs to the middle of the outer side of the radius. When it shortens, it rolls the radius over so that the palm turns down. It also gives a little help in bending the elbow.",
+   "remember": "Pronator comes from the Latin pronus, lying face down, and teres means round or cylindrical.",
+   "know": "Its outer edge forms the inner border of the cubital fossa, the triangular hollow in front of the elbow.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pronator_teres_muscle"
+   ]
+  },
+  "ulnar head of pronator teres": {
+   "about": "Much thinner than its partner, the ulnar head of pronator teres is a slim, deep slip from the coronoid process, a ledge of bone near the top of the ulna. It joins the humeral head at a sharp angle, and both continue to the outer side of the radius. Together they turn the palm to face down or backwards.",
+   "remember": "The median nerve usually enters the forearm between the two heads, so the ulnar head lies deep to the nerve.",
+   "know": "The ulnar head is missing in some people.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pronator_teres_muscle"
+   ]
+  },
+  "flexor carpi radialis": {
+   "about": "Flexor carpi radialis runs diagonally down the front of the forearm from the inner side of the elbow towards the base of the index finger. Its long tendon is easy to see near the wrist when you bend it. The muscle bends the wrist forwards and, with the extensors on the thumb side, tilts the hand towards the thumb.",
+   "remember": "Read the name as directions: flexor bends, carpi means of the wrist, radialis means on the radius side.",
+   "know": "Of the tendons visible at the front of the wrist, this one lies closest to the thumb.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexor_carpi_radialis_muscle",
+    "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle",
+    "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle"
+   ]
+  },
+  "palmaris longus": {
+   "about": "Palmaris longus is a slender, spindle-shaped muscle between flexor carpi radialis and flexor carpi ulnaris. Its thin tendon passes over the flexor retinaculum, the band that roofs the carpal tunnel, and spreads into the palmar aponeurosis, a tough sheet under the skin of the palm. It is a weak helper in bending the wrist, and it tightens that sheet.",
+   "remember": "Its tendon runs over the carpal tunnel, not through it, and stands out in the midline of the wrist.",
+   "know": "About one or two people in ten do not have this muscle, and its absence does not affect grip strength.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Palmaris_longus_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+   ]
+  },
+  "humeral head of flexor carpi ulnaris": {
+   "about": "Flexor carpi ulnaris runs along the little finger side of the forearm, and its humeral head comes from the inner side of the elbow with the other superficial flexors. It joins the ulnar head to form one tendon that ends at the wrist. The muscle bends the wrist and tilts the hand towards the little finger.",
+   "remember": "Humeral head from the humerus, ulnar head from the ulna: the names give the origins.",
+   "know": "The ulnar nerve passes between the two heads of this muscle.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle",
+    "https://en.wikipedia.org/wiki/Common_flexor_tendon"
+   ]
+  },
+  "ulnar head of flexor carpi ulnaris": {
+   "about": "This head of flexor carpi ulnaris comes from the olecranon, the bony point of the elbow, and from a long stretch of the back edge of the ulna. It attaches there through a flat tendon sheet. Together with the humeral head it bends the wrist and pulls the hand towards the little finger. Their shared tendon contains the pisiform, a small round wrist bone.",
+   "remember": "Feel for the tendon at the front of the wrist on the little finger side: it leads to the pisiform.",
+   "know": "Pressure on the ulnar nerve where it passes between the two heads is one cause of cubital tunnel syndrome.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle",
+    "https://en.wikipedia.org/wiki/Pisiform_bone"
+   ]
+  },
+  "flexor digitorum superficialis": {
+   "about": "Flexor digitorum superficialis lies under the first layer of forearm flexors. Its four tendons pass through the carpal tunnel to the middle bones of the four fingers. It bends the fingers at their middle joints and, as it keeps pulling, helps at the knuckles and wrist. Near its end each tendon splits, which lets the deeper flexor tendon pass through to the fingertip.",
+   "remember": "Superficialis stops at the middle phalanx and splits; profundus passes through the split to the fingertip.",
+   "know": "The tendon to the little finger is absent in some people.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle",
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "flexor digitorum profundus": {
+   "about": "Flexor digitorum profundus lies deep in the forearm against the ulna. Its four tendons run through the carpal tunnel, pass through the split tendons of superficialis and reach the last bone of each finger. That makes it the muscle that bends the fingertips, as when you hook your fingers or make a fist. In the palm, its tendons are also the starting points of the lumbricals.",
+   "remember": "Profundus means deep, and its old nickname is the perforating muscle, because its tendons pass through those of superficialis.",
+   "know": "It has two nerves: the ulnar nerve for the ring and little finger side, the median nerve for the index and middle finger side.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "flexor pollicis longus": {
+   "about": "This is the long flexor of the thumb, and it lies beside flexor digitorum profundus on the front of the radius. Its single tendon runs through the carpal tunnel and along the thumb to the last bone. It is the muscle that bends the tip of the thumb, which matters whenever you pinch something small or press a button.",
+   "remember": "Pollicis means of the thumb, and longus separates it from the short flexor in the hand.",
+   "know": "A separate long thumb flexor is unusual among primates: humans and gibbons have one, but the great apes do not.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexor_pollicis_longus_muscle",
+    "https://pubmed.ncbi.nlm.nih.gov/22640954/"
+   ]
+  },
+  "pronator quadratus": {
+   "about": "Flat and four-sided, pronator quadratus lies just above the wrist, deep to all the long tendons. Its fibres run straight across from the ulna to the radius. By pulling the radius towards the ulna, it helps to turn the palm down. Its deeper fibres also bind the two bones together near the wrist.",
+   "remember": "Quadratus means square: look for a square muscle joining the lower ends of radius and ulna.",
+   "know": "It is the only muscle that attaches to the ulna at one end and to the radius at the other, and to nothing else.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pronator_quadratus_muscle"
+   ]
+  },
+  "brachioradialis": {
+   "about": "Brachioradialis forms the rounded edge of the forearm on the thumb side. It starts above the elbow, on the outer side of the arm bone, and ends far down the radius near the wrist. It bends the elbow, most strongly when the forearm is halfway between palm up and palm down, as when you hold a mug or a hammer. It can also bring the forearm back to that middle position.",
+   "remember": "Its nerve belongs to the extensors, but its action is flexion: brachioradialis is the exception on this side.",
+   "know": "Near the elbow it forms the outer border of the cubital fossa, the hollow at the front of the elbow.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brachioradialis",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "extensor carpi radialis longus": {
+   "about": "Just behind brachioradialis runs this long wrist extensor. It starts on the ridge above the outer side of the elbow and soon becomes a flat tendon that passes along the radius to the base of the index finger's metacarpal. It bends the wrist backwards and tilts the hand towards the thumb.",
+   "remember": "Longus goes to the second metacarpal and brevis to the third, side by side on the back of the hand.",
+   "know": "Its nerve branch comes straight from the radial nerve, before the nerve divides.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle",
+    "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_brevis_muscle",
+    "https://en.wikipedia.org/wiki/Brachioradialis"
+   ]
+  },
+  "extensor carpi radialis brevis": {
+   "about": "Shorter and thicker than its longus partner, which partly covers it, this muscle starts on the lateral epicondyle, the outer bump of the elbow. Its tendon runs beside that of longus, under the band at the back of the wrist, to the base of the middle finger's metacarpal. It bends the wrist backwards and helps to tilt the hand towards the thumb.",
+   "remember": "Its tendon lines up with the middle finger, while the longus tendon lines up with the index finger.",
+   "know": "Both radial wrist extensor tendons pass beneath two thumb tendons, those of abductor pollicis longus and extensor pollicis brevis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_brevis_muscle"
+   ]
+  },
+  "extensor digitorum": {
+   "about": "Extensor digitorum runs down the middle of the back of the forearm and divides into four tendons, one for each finger. On the back of each finger, the tendon spreads into a flat hood, the extensor expansion, that reaches the middle and end bones. The muscle opens the hand by straightening the fingers, mainly at the knuckles, and then helps to bend the wrist back.",
+   "remember": "The tendons you see on the back of your hand when you straighten your fingers belong mostly to this muscle.",
+   "know": "Small bands link neighbouring tendons on the back of the hand, which is one reason the fingers do not move fully independently.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Extensor_digitorum_muscle",
+    "https://en.wikipedia.org/wiki/Extensor_expansion",
+    "https://en.wikipedia.org/wiki/Extensor_indicis_muscle"
+   ]
+  },
+  "extensor digiti minimi": {
+   "about": "Extensor digiti minimi is a slim muscle on the little finger side of extensor digitorum, and the two are usually connected. Its tendon has its own compartment at the back of the wrist, often splits in two, and joins the extensor expansion of the little finger. It straightens the little finger and helps to bend the wrist back.",
+   "remember": "Digiti minimi means of the smallest finger, so the full name is simply extensor of the little finger.",
+   "know": "Because the little finger and index finger have extra extensors, they can be straightened more independently than the middle and ring fingers.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle",
+    "https://en.wikipedia.org/wiki/Extensor_indicis_muscle"
+   ]
+  },
+  "extensor carpi ulnaris": {
+   "about": "Extensor carpi ulnaris runs along the back of the forearm on the little finger side, close to the ulna, and ends at the base of the little finger's metacarpal. It bends the wrist backwards. Acting with flexor carpi ulnaris on the front, it tilts the hand towards the little finger.",
+   "remember": "Ulnaris refers to the side it runs on, not to its nerve: it is supplied by a branch of the radial nerve.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Extensor_carpi_ulnaris_muscle",
+    "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle"
+   ]
+  },
+  "anconeus": {
+   "about": "Anconeus is a small triangular muscle at the back of the elbow, running from the outer side of the arm bone to the olecranon and the upper ulna. Its upper edge seems to continue into triceps, and some anatomists treat it as part of that muscle. It gives triceps a little help in straightening the elbow, steadies the joint, and makes small movements of the ulna as the forearm turns.",
+   "remember": "Find it just to the outer side of the olecranon, the bony point of the elbow.",
+   "know": "It is thought to keep the joint capsule from being pinched when the elbow straightens.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anconeus_muscle"
+   ]
+  },
+  "supinator": {
+   "about": "Broad and deep, supinator wraps around the upper third of the radius just below the elbow. When it contracts, it turns the radius so that the palm faces forwards or up. It does most of the work in easy turning movements at any elbow position. When more force is needed, biceps joins in, especially with the elbow bent.",
+   "remember": "To supinate is to turn the palm up, and supinator is named after that action.",
+   "know": "The deep branch of the radial nerve passes between its two layers on the way to the extensor muscles.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Supinator_muscle"
+   ]
+  },
+  "abductor pollicis longus": {
+   "about": "Deep on the back of the forearm, just below supinator, abductor pollicis longus starts from both forearm bones. Its tendon slants across to the thumb side of the wrist and reaches the base of the thumb's metacarpal. It moves the thumb away from the palm, and by pulling further it helps to tilt the wrist towards the thumb.",
+   "remember": "With extensor pollicis brevis it forms the lateral border of the anatomical snuffbox, the hollow at the base of the thumb.",
+   "know": "More than one tendon is common, and an extra slip often attaches to the trapezium, a wrist bone.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Abductor_pollicis_longus_muscle",
+    "https://en.wikipedia.org/wiki/Anatomical_snuffbox"
+   ]
+  },
+  "extensor pollicis brevis": {
+   "about": "This short thumb extensor lies right beside abductor pollicis longus, and their tendons share a groove on the thumb side of the radius. It ends on the first bone of the thumb. It straightens the thumb at the knuckle and helps to move it outwards, as when you open the hand to grasp a wide object.",
+   "remember": "Brevis ends on the first bone of the thumb, longus on the last one.",
+   "know": "Stretch your thumb out: this tendon forms part of the lateral edge of the hollow called the anatomical snuffbox.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle",
+    "https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle",
+    "https://en.wikipedia.org/wiki/Anatomical_snuffbox"
+   ]
+  },
+  "extensor pollicis longus": {
+   "about": "Extensor pollicis longus starts on the back of the ulna and sends its tendon across the back of the wrist. There the tendon bends around a small bump on the radius, Lister's tubercle, which works like a pulley, and then heads for the tip of the thumb. It straightens the whole thumb and is the only muscle that can bend the tip fully backwards.",
+   "remember": "Its tendon forms the medial border of the anatomical snuffbox, opposite abductor pollicis longus and extensor pollicis brevis.",
+   "know": "The radial artery passes through the snuffbox, deep to these thumb tendons.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle",
+    "https://en.wikipedia.org/wiki/Anatomical_snuffbox"
+   ]
+  },
+  "extensor indicis": {
+   "about": "A narrow muscle deep on the back of the forearm, extensor indicis lies next to extensor pollicis longus. Its tendon travels with those of extensor digitorum under the band at the back of the wrist and joins the extensor expansion of the index finger. It lets you straighten the index finger alone, as in pointing, and gives a little help in bending the wrist back.",
+   "remember": "On the back of the hand its tendon lies on the little finger side of the extensor digitorum tendon to the index finger.",
+   "know": "Its tendon has no cross-links to its neighbours, unlike the tendons of extensor digitorum.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Extensor_indicis_muscle"
+   ]
+  },
+  "abductor pollicis brevis": {
+   "about": "Thin and flat, abductor pollicis brevis lies just under the skin of the thenar eminence, the fleshy pad at the base of the thumb. It runs from the wrist to the first bone of the thumb. It lifts the thumb forwards, straight away from the palm, and helps to bring it round towards the fingertips.",
+   "remember": "Abduction of the thumb means moving it forwards, at right angles to the palm, not sideways.",
+   "know": "The recurrent branch of the median nerve supplies it, so it is a useful muscle to connect with that nerve.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Abductor_pollicis_brevis_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "flexor pollicis brevis": {
+   "about": "This short thumb flexor lies on the inner side of abductor pollicis brevis in the pad of the thumb. It has a superficial and a deep head, and the long flexor tendon of the thumb runs beside the superficial one. It bends the thumb at the knuckle and helps to swing it across the palm. Both heads end at the base of the first thumb bone.",
+   "remember": "Brevis bends the thumb at the knuckle, longus bends the tip.",
+   "know": "Its two heads often have different nerves: the median nerve for the superficial head, the ulnar nerve for the deep head.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexor_pollicis_brevis_muscle",
+    "https://en.wikipedia.org/wiki/Opponens_pollicis_muscle",
+    "https://en.wikipedia.org/wiki/Flexor_pollicis_longus_muscle"
+   ]
+  },
+  "opponens pollicis": {
+   "about": "Opponens pollicis is a small triangular muscle hidden beneath abductor pollicis brevis. Unlike its thenar neighbours, it attaches along the metacarpal of the thumb, not to the thumb's free part. By pulling that bone forwards and turning it, it brings the thumb round to face the fingers. This movement, opposition, lets the tip of the thumb touch the other fingertips.",
+   "remember": "The two opponens muscles are named for opposition, the meeting of thumb and little finger, and both attach to a metacarpal.",
+   "know": "Full opposition is teamwork: other thumb muscles act on the knuckle joint at the same time.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Opponens_pollicis_muscle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "oblique head of adductor pollicis": {
+   "about": "Adductor pollicis is a fan-shaped muscle deep in the palm, and its oblique head is the part nearer the wrist. It starts on the capitate and the bases of the second and third metacarpals and slants towards the thumb. There it joins the transverse head at the base of the first thumb bone. Together they pull the thumb back against the palm and index finger.",
+   "remember": "Oblique fibres slant from the wrist bones; transverse fibres cross from the third metacarpal.",
+   "know": "The radial artery enters the palm between the two heads of this muscle.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle"
+   ]
+  },
+  "transverse head of adductor pollicis": {
+   "about": "The transverse head of adductor pollicis lies deep in the centre of the palm. It starts broadly along the front of the third metacarpal, and its fibres narrow as they cross to the base of the thumb. With the oblique head, it draws the thumb in towards the palm and index finger, as when you hold a card or a key.",
+   "remember": "The adductor brings the thumb back to the hand; the abductors move it away.",
+   "know": "It lies near the thenar muscles, but its nerve is the ulnar nerve and not the median nerve.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle"
+   ]
+  },
+  "abductor digiti minimi of hand": {
+   "about": "This muscle forms the edge of the palm on the little finger side. It is spindle-shaped, runs from the pisiform bone at the wrist to the first bone of the little finger, and gives the hypothenar eminence much of its shape. It spreads the little finger away from the others and helps to bend it at the knuckle.",
+   "remember": "For the little finger, it does the job that the dorsal interossei do for the middle three fingers.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Abductor_digiti_minimi_muscle_of_the_hand",
+    "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand"
+   ]
+  },
+  "flexor digiti minimi brevis of hand": {
+   "about": "Flexor digiti minimi brevis lies beside the abductor in the fleshy pad below the little finger. It runs from the hook of the hamate, a wrist bone, to the first bone of the little finger. It bends the little finger at the knuckle, which helps the hand to close around an object. The deep branches of the ulnar nerve and artery pass between it and the abductor.",
+   "remember": "From the edge of the palm inwards the order is abductor, flexor, opponens.",
+   "know": "It is sometimes missing, and the abductor beside it is then usually larger than normal.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexor_digiti_minimi_brevis_muscle_of_hand"
+   ]
+  },
+  "opponens digiti minimi of hand": {
+   "about": "Opponens digiti minimi is a triangular muscle that lies beneath the other two muscles of the little finger pad. It runs from the hook of the hamate to the whole length of the fifth metacarpal. It pulls that bone forwards and turns it slightly, so that the palm becomes a cup and the little finger can meet the thumb.",
+   "remember": "Like opponens pollicis, it moves a metacarpal, and the finger simply comes along.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Opponens_digiti_minimi_muscle_of_hand",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "set of lumbricals of hand": {
+   "about": "The lumbricals are four slim muscles in the palm, one for each finger. They are unusual because they do not start on bone: they arise from the tendons of flexor digitorum profundus and end in the extensor expansions on the back of the fingers. They bend the fingers at the knuckles while keeping the other finger joints straight. They are also active in the upstroke when you write.",
+   "remember": "Lumbrical comes from the Latin word for worm, which suits their long, thin shape.",
+   "know": "The usual pattern is two nerves: median for the index and middle fingers, ulnar for the ring and little fingers.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lumbricals_of_the_hand"
+   ]
+  },
+  "set of palmar interossei of hand": {
+   "about": "Set between the metacarpals on the palm side, the palmar interossei are small muscles for the index, ring and little fingers. Each comes from the metacarpal of the finger it moves, on the side facing the middle finger. They draw these fingers together towards the middle finger. They also help the lumbricals to bend the knuckles while the fingers stay straight.",
+   "remember": "Palmar interossei bring the fingers together, dorsal interossei spread them apart.",
+   "know": "The middle finger has no palmar interosseous, because it is the line the other fingers move towards.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Palmar_interossei_muscles",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   ]
+  },
+  "set of dorsal interossei of hand": {
+   "about": "The four dorsal interossei fill the spaces between the metacarpals, towards the back of the hand. Each has two heads, from the two neighbouring metacarpals. They spread the index and ring fingers away from the middle finger, and can move the middle finger to either side. They also help to bend the knuckles and straighten the finger joints beyond them.",
+   "remember": "There are four, but the middle finger has two of them, while the thumb and little finger have none.",
+   "know": "The first one, between thumb and index finger, is the largest, and the radial artery passes between its heads.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand"
+   ]
+  },
+  "clavicle": {
+   "about": "The clavicle, or collarbone, is a slender, S-shaped bone that lies horizontally at the front of the shoulder. Its inner end meets the breastbone and its outer end meets the acromion of the shoulder blade. It works as a strut that holds the shoulder away from the trunk, so the arm can move freely. It also passes forces from the arm to the trunk and helps to protect the nerves and vessels beneath it.",
+   "remember": "The name comes from the Latin for little key; like a key, the bone turns on its long axis when the arm is raised.",
+   "know": "It is the most commonly broken bone in the body, often after a fall onto the shoulder or an outstretched arm.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+    "https://en.wikipedia.org/wiki/Clavicle"
+   ]
+  },
+  "scapula": {
+   "about": "The scapula, or shoulder blade, is a flat, triangular bone on the back of the ribcage. A ridge, the scapular spine, crosses its back and ends in the acromion, the bony tip of the shoulder. At its outer corner a shallow socket, the glenoid cavity, receives the head of the humerus. Its broad hollows give space to the muscles that move and steady the arm.",
+   "remember": "The coracoid process at the front is named for its shape, like a crow's beak.",
+   "know": "The scapula is held in place by muscles and the clavicle, and forms no true joint with the ribs.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+    "https://en.wikipedia.org/wiki/Scapula"
+   ]
+  },
+  "humerus": {
+   "about": "The humerus is the single bone of the upper arm. Its rounded head faces inwards and fits the socket of the shoulder blade, with two bumps beside it, the greater and lesser tubercles, for muscles. At the lower end, the pulley-shaped trochlea meets the ulna and the rounded capitulum meets the radius to form the elbow. The epicondyles, the bumps on either side, anchor many forearm muscles.",
+   "remember": "Trochlea means pulley and lies on the ulna side; capitulum means small head and lies on the radius side.",
+   "know": "The narrowing below the tubercles is called the surgical neck because it is a common place for fractures.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Humerus"
+   ]
+  },
+  "radius": {
+   "about": "The radius is the forearm bone on the thumb side. Its upper end is a small disc, the head, which spins against the humerus and the ulna. Its lower end is wide and forms most of the wrist joint, meeting the scaphoid and lunate. When you turn your palm down, the radius crosses over the ulna and carries the hand with it.",
+   "remember": "Follow the thumb: whichever way the hand turns, the lower end of the radius stays on the thumb side.",
+   "know": "The Colles fracture is a break across the lower end of the radius, usually after a fall onto an outstretched hand.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Radius_(bone)",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements"
+   ]
+  },
+  "ulna": {
+   "about": "The ulna is the forearm bone on the little finger side, slightly longer and thinner than the radius. Its upper end is large, with a C-shaped notch that grips the humerus and makes the elbow a hinge. The olecranon, at the back of this notch, is the bony tip of the elbow. Towards the wrist the ulna narrows to a small head.",
+   "remember": "The ulna is big at the elbow and small at the wrist; the radius is the opposite.",
+   "know": "The ulna does not touch the wrist bones directly: a pad of fibrocartilage lies between them.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Ulna"
+   ]
+  },
+  "scaphoid": {
+   "about": "The scaphoid lies on the thumb side of the wrist, just beyond the radius, and is the largest bone of the first row. Cartilage covers most of its surface, because it meets five other bones. It reaches from the first row towards the second, so it acts as a link when the wrist moves. You can press on it in the anatomical snuffbox, the hollow at the base of the thumb.",
+   "remember": "The name means boat-shaped; begin with it when you list the wrist bones from the thumb side.",
+   "know": "It is the most commonly fractured wrist bone, and it can heal slowly because one end has a limited blood supply.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Scaphoid_bone",
+    "https://en.wikipedia.org/wiki/Anatomical_snuffbox"
+   ]
+  },
+  "lunate": {
+   "about": "The lunate sits in the centre of the first row of wrist bones, between the scaphoid and the triquetral. Its rounded upper surface meets the radius, and its deeply hollowed lower surface holds the head of the capitate. This position makes it a key part of the wrist joint, taking part whenever the hand bends forwards or back.",
+   "remember": "Luna is Latin for moon: the bone has the outline of a crescent moon.",
+   "know": "Of all the wrist bones, the lunate is the one most often dislocated.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Lunate_bone"
+   ]
+  },
+  "triquetral": {
+   "about": "The triquetral, also called triquetrum, is a pyramid-shaped bone in the first row of the wrist, on the little finger side. It lies between the lunate and the pisiform, which sits on its palm surface, and it also meets the hamate. It does not touch the ulna directly, because a disc of fibrocartilage lies between them.",
+   "remember": "The Latin name means three-cornered; look for the small oval facet where the pisiform sits.",
+   "know": "After the scaphoid, it is the wrist bone most often fractured.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Triquetral_bone"
+   ]
+  },
+  "pisiform": {
+   "about": "The pisiform is a small, rounded bone that sits in front of the other wrist bones, on the palm side of the triquetral. It lies within the tendon of flexor carpi ulnaris, which makes it a sesamoid bone, a bone that forms inside a tendon. It has only one joint surface, for the triquetral. It also gives attachment to the band that roofs the carpal tunnel.",
+   "remember": "Pisiform means pea-shaped, and you can feel it as the bump at the little finger side of the palm's base.",
+   "know": "It is the last wrist bone to turn from cartilage into bone, during later childhood.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Pisiform_bone",
+    "https://en.wikipedia.org/wiki/Carpal_bones"
+   ]
+  },
+  "trapezium": {
+   "about": "The trapezium is the wrist bone at the base of the thumb, on the outer end of the second row. Its lower surface is shaped like a saddle and matches the first metacarpal. This saddle joint lets the thumb swing across the palm to meet the fingers. A groove on its palm side guides the tendon of flexor carpi radialis.",
+   "remember": "Trapezium supports the thumb; the trapezoid beside it supports the index finger.",
+   "know": "The joint between the trapezium and the thumb is prone to arthritis.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Trapezium_(bone)",
+    "https://en.wikipedia.org/wiki/Trapezoid_bone"
+   ]
+  },
+  "trapezoid": {
+   "about": "Small and wedge-shaped, the trapezoid is the smallest bone in the second row of the wrist. It lies between the trapezium and the capitate, with the scaphoid above it and the second metacarpal below. Its wide side faces the back of the hand and its narrow side faces the palm. The joint with the second metacarpal hardly moves, which gives the index finger a firm base.",
+   "remember": "Its name means resembling a table, and the name of its neighbour, the trapezium, means table.",
+   "know": "It is the wrist bone least often fractured, because its position between other bones protects it.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Trapezoid_bone"
+   ]
+  },
+  "capitate": {
+   "about": "The capitate is the largest wrist bone and lies at the centre of the wrist. Its rounded head fits into the hollow formed by the scaphoid and lunate, and its lower end mainly supports the third metacarpal. It has the hamate on one side and the trapezoid on the other. Its size suits the load it takes from the middle of the hand.",
+   "remember": "Capitate means head-shaped: find its round head, then follow the line down to the middle finger.",
+   "know": "Because it is so well surrounded, a fracture of the capitate alone is rare.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Capitate_bone"
+   ]
+  },
+  "hamate": {
+   "about": "The hamate is a wedge-shaped bone in the second row of the wrist, on the little finger side. It carries the fourth and fifth metacarpals. A curved hook projects from it into the palm, where it helps to hold the band that roofs the carpal tunnel. Two small muscles of the little finger also start from the hook.",
+   "remember": "Hamate means hooked, and no other wrist bone has such a hook on its palm side.",
+   "know": "Hamate fractures are known from sports played with a club, bat or racket.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Hamate_bone"
+   ]
+  },
+  "first metacarpal bone": {
+   "about": "The first metacarpal is the bone between the wrist and the thumb. It is short, thick and set apart from the other four, so it can move by itself. Its base is saddle-shaped and fits the trapezium, which allows the thumb to swing across the palm and touch the fingertips. Its head meets the first phalanx of the thumb at the knuckle.",
+   "remember": "Counting starts at the thumb, so the first metacarpal is the broad one that stands apart.",
+   "know": "Two tiny sesamoid bones usually sit in front of its head, inside the tendons of thumb muscles.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/First_metacarpal_bone",
+    "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle",
+    "https://en.wikipedia.org/wiki/Flexor_pollicis_brevis_muscle"
+   ]
+  },
+  "second metacarpal bone": {
+   "about": "The second metacarpal supports the index finger and is the longest of the five. Its large base is locked against the trapezoid and also touches the trapezium, the capitate and the third metacarpal. Because it hardly moves, it gives the index finger a stable base for pinching and precise work. Wrist muscles attach to both the front and the back of its base.",
+   "remember": "The longest metacarpal belongs to the index finger, not to the middle finger.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Second_metacarpal_bone",
+    "https://en.wikipedia.org/wiki/Metacarpal_bones"
+   ]
+  },
+  "third metacarpal bone": {
+   "about": "The third metacarpal runs through the middle of the palm and carries the middle finger. Its base rests on the capitate and has a small pointed projection, the styloid process, on the back near the index finger side. Like the second metacarpal, it is firmly fixed, so together they form the stable centre of the hand. Extensor carpi radialis brevis attaches just beside the projection.",
+   "remember": "The styloid process at its base tells the third metacarpal apart from the others.",
+   "know": "The midline of the hand runs through this ray: fingers are said to spread away from it or close towards it.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Third_metacarpal_bone",
+    "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand"
+   ]
+  },
+  "fourth metacarpal bone": {
+   "about": "The fourth metacarpal carries the ring finger and is shorter and thinner than the third. Its small base meets mainly the hamate, with a little contact with the capitate. It has some movement forwards and back, more than the second and third but less than the fifth. This helps the palm to close around an object when you grip it tightly.",
+   "remember": "The hamate carries two metacarpals: the fourth, for the ring finger, and the fifth, for the little finger.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Fourth_metacarpal_bone",
+    "https://en.wikipedia.org/wiki/Hamate_bone",
+    "https://en.wikipedia.org/wiki/Metacarpal_bones"
+   ]
+  },
+  "fifth metacarpal bone": {
+   "about": "The fifth metacarpal lies along the little finger edge of the palm. Its base meets the hamate and the fourth metacarpal, and has a bump on the outer edge for the tendon of extensor carpi ulnaris. It is the most mobile metacarpal after that of the thumb. During a firm grip it is pulled forwards, which presses the little finger side of the hand against the object.",
+   "remember": "Only the first metacarpal is shorter; the fifth is the second shortest.",
+   "know": "A break of its neck is known as a boxer's fracture, because it often follows a punch.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Fifth_metacarpal_bone",
+    "https://en.wikipedia.org/wiki/Metacarpal_bones"
+   ]
+  },
+  "proximal phalanx of thumb": {
+   "about": "This is the first of the two bones in the free part of the thumb. Its base meets the first metacarpal at the thumb's knuckle, and its head meets the last thumb bone at the only joint within the free thumb. Several short thumb muscles attach around its base. They let the thumb bend, move away from the palm and press back against it.",
+   "remember": "Proximal means nearer to the body, so the proximal phalanx is always the one next to the palm.",
+   "know": "Fingers have three phalanges, but the thumb has two, with no middle one.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "https://en.wikipedia.org/wiki/Phalanx_bone"
+   ]
+  },
+  "distal phalanx of thumb": {
+   "about": "The distal phalanx is the bone in the tip of the thumb. Its end widens into a rough tuft that supports the nail and the soft pad. Flexor pollicis longus attaches to its palm side and bends the tip, while extensor pollicis longus attaches to the back and straightens it. Its slightly uneven shape helps the thumb pad to face the pads of the fingers.",
+   "remember": "Distal means further from the body: this is the bone under the thumbnail.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Phalanx_bone",
+    "https://en.wikipedia.org/wiki/Flexor_pollicis_longus_muscle",
+    "https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle"
+   ]
+  },
+  "proximal phalanx of middle finger": {
+   "about": "The first bone of the middle finger runs from the knuckle to the middle joint. Its hollowed base sits on the rounded head of the third metacarpal, so the finger can bend and also move from side to side. The shaft is rounded at the back and slightly hollow on the palm side, where the flexor tendons run in their sheath. Dorsal interossei attach on both sides of its base.",
+   "remember": "Each finger has three phalanges in order from the palm: proximal, middle and distal.",
+   "know": "The knuckle you see in a fist is the head of the metacarpal, and this bone starts just beyond it.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "https://en.wikipedia.org/wiki/Phalanx_bone",
+    "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand"
+   ]
+  },
+  "middle phalanx of middle finger": {
+   "about": "The middle phalanx lies between the two finger joints, and is intermediate in both position and size. Its base has two shallow hollows with a ridge between them, which match the head of the proximal phalanx and keep the movement hinge-like. The split tendon of flexor digitorum superficialis attaches to its sides, and part of the extensor expansion attaches to the back of its base.",
+   "remember": "Superficialis bends this bone; profundus continues past it to bend the last one.",
+   "know": "The thumb has no middle phalanx, which is why it has one joint fewer than the fingers.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Phalanx_bone",
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle",
+    "https://en.wikipedia.org/wiki/Extensor_expansion"
+   ]
+  },
+  "distal phalanx of middle finger": {
+   "about": "The last and smallest bone of the middle finger lies in the fingertip. It widens at the end into a rough, horseshoe-shaped tuft that supports the soft pad on one side and the nail on the other. Flexor digitorum profundus attaches to its palm side and bends the tip. The outer bands of the extensor expansion reach its back and straighten it.",
+   "remember": "Look for the broad, rough tuft at the end: only distal phalanges have it.",
+   "know": "The word phalanx comes from the Greek term for a block of soldiers drawn up in rows.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://en.wikipedia.org/wiki/Phalanx_bone",
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle",
+    "https://en.wikipedia.org/wiki/Extensor_expansion"
+   ]
+  }
+ },
+ "sets": {
+  "shoulder-muscles": {
+   "intro": "The shoulder muscles do two jobs: some position the shoulder blade and collarbone, and others move the arm on that steady base. Start with the positioning group: trapezius, levator scapulae, the rhomboids, pectoralis minor, subclavius and serratus anterior. Then learn the large movers, pectoralis major and deltoid, part by part. Finish with the four rotator cuff muscles, supraspinatus, infraspinatus, teres minor and subscapularis, and add teres major as their neighbour outside the cuff.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "https://en.wikipedia.org/wiki/Rotator_cuff"
+   ]
+  },
+  "arm-muscles": {
+   "intro": "The arm muscles sit in two compartments, one in front of the upper arm bone and one behind it. The front group, biceps, brachialis and coracobrachialis, shares the musculocutaneous nerve and mostly bends the elbow. The back group is the three-headed triceps, supplied by the radial nerve, which straightens the elbow. Learn brachialis first as the main elbow flexor, then the two heads of biceps, then coracobrachialis, and finally the three heads of triceps.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "https://en.wikipedia.org/wiki/Biceps",
+    "https://en.wikipedia.org/wiki/Triceps",
+    "https://en.wikipedia.org/wiki/Brachialis_muscle"
+   ]
+  },
+  "forearm-flexors": {
+   "intro": "These muscles fill the front of the forearm and mainly bend the wrist and fingers or turn the palm down. Most of the superficial ones share one origin, the common flexor tendon on the medial epicondyle, the bony bump on the inner side of the elbow. Learn them from the thumb side to the little finger side: pronator teres, flexor carpi radialis, palmaris longus and flexor carpi ulnaris. Then go deeper to flexor digitorum superficialis, followed by flexor digitorum profundus, flexor pollicis longus and pronator quadratus.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "https://en.wikipedia.org/wiki/Common_flexor_tendon",
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle",
+    "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle"
+   ]
+  },
+  "forearm-extensors": {
+   "intro": "The muscles on the back of the forearm straighten the wrist and fingers, move the thumb outwards and turn the palm up, and all of them are supplied by the radial nerve or its branches. Learn them in two layers. The superficial layer starts at or near the lateral epicondyle, the bony bump on the outer side of the elbow, and runs from brachioradialis on the thumb side to extensor carpi ulnaris and anconeus. The deep layer holds supinator, the three long thumb muscles and extensor indicis.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "https://en.wikipedia.org/wiki/Brachioradialis",
+    "https://en.wikipedia.org/wiki/Supinator_muscle",
+    "https://en.wikipedia.org/wiki/Extensor_indicis_muscle"
+   ]
+  },
+  "hand-muscles": {
+   "intro": "The small muscles that begin and end within the hand give the fingers their fine control, and they form three groups. Start with the thenar group at the base of the thumb: an abductor, a flexor and an opponens, with adductor pollicis deeper in the palm. The hypothenar group mirrors it on the little finger side, and the middle group, lumbricals and interossei, lies in and between. The ulnar nerve supplies most of them, and the median nerve supplies most of the thenar muscles and usually two lumbricals.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "https://en.wikipedia.org/wiki/Lumbricals_of_the_hand",
+    "https://en.wikipedia.org/wiki/Opponens_pollicis_muscle",
+    "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand",
+    "https://en.wikipedia.org/wiki/Palmar_interossei_muscles"
+   ]
+  },
+  "upper-limb-bones": {
+   "intro": "Each upper limb has a simple plan: one bone in the arm, two in the forearm, eight in the wrist, five in the palm and fourteen in the fingers and thumb, joined to the trunk by the collarbone and shoulder blade. Work from the shoulder down, and learn each long bone by its two ends and the joints they form. Take the wrist as two rows of four, always starting on the thumb side. Metacarpals are numbered from the thumb, and every finger has three phalanges while the thumb has two.",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+   ]
+  }
+ }
+}
